@@ -15,7 +15,7 @@ create table if not exists public.rounds (
   updated_at  timestamptz not null default now(),
   check (answered between 0 and total),
   check (correct between 0 and answered),
-  check (score between correct * 100 and correct * 300),
+  check (score between correct * 100 and correct * 425),  -- 300 base + 100 streak bonus + 25 first clear of a topic
   check (jsonb_typeof(answers) = 'array' and jsonb_array_length(answers) <= 25)
 );
 create index if not exists rounds_updated_idx on public.rounds (updated_at desc);
@@ -41,8 +41,12 @@ revoke all on function public.save_round(uuid, text, int, int, int, int, boolean
 grant execute on function public.save_round(uuid, text, int, int, int, int, boolean, jsonb) to anon, authenticated;
 
 -- The old public league table becomes private: visitors may still add (older cached pages), never read.
-drop policy if exists "Anyone can read scores" on public.scores;
-revoke select on public.scores from anon, authenticated;
+do $$ begin
+  if to_regclass('public.scores') is not null then
+    drop policy if exists "Anyone can read scores" on public.scores;
+    revoke select on public.scores from anon, authenticated;
+  end if;
+end $$;
 
 -- Owner-only report: newest rounds first. Accuracy counts only the questions actually answered.
 create or replace view public.rounds_report with (security_invoker = true) as
