@@ -9181,5 +9181,419 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "III",
+    "d": 1,
+    "ref": "DDP/APP/310",
+    "title": "Where does a DDP application go first?",
+    "facts": [
+      [
+        "Applicant",
+        "A custodian bank that is a depository participant"
+      ],
+      [
+        "Plan",
+        "Apply to SEBI directly by email"
+      ],
+      [
+        "Fee",
+        "Application fee ready"
+      ],
+      [
+        "Question",
+        "Is that the right route?"
+      ]
+    ],
+    "q": "Is the route right?",
+    "opts": [
+      "Yes. SEBI accepts applications directly",
+      "Yes, through the RBI as the exchange-control authority",
+      "No. It must go through the stock exchange",
+      "No. The application goes to SEBI through the depository the applicant has an agreement with"
+    ],
+    "ans": 3,
+    "why": "The application is made to SEBI through a depository with which the applicant has an agreement to act as a participant, with the application fee in Part B of the Second Schedule.",
+    "no": [
+      "Reg 10(2) routes the application through a depository.",
+      "RBI is not in the route.",
+      "The depository, not an exchange, forwards it.",
+      null
+    ],
+    "cite": "FPI Regs 2019, Reg 10(2)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 10(2)",
+    "q1": "(2) An application for approval to act as a designated depository participant shall be made to the Board through a depository with which the applicant has an agreement to act as a participant and shall be accompanied by the application fee specified in Part B of the Second Schedule which shall be paid in the manner specified therein.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "III",
+    "d": 2,
+    "ref": "DDP/APP/311",
+    "title": "Depository sits on the application",
+    "facts": [
+      [
+        "Depository",
+        "Received a DDP application 45 days ago"
+      ],
+      [
+        "Status",
+        "Not yet forwarded to SEBI"
+      ],
+      [
+        "Recommendation",
+        "Prepared"
+      ],
+      [
+        "Question",
+        "Is the depository late?"
+      ]
+    ],
+    "q": "Is it late?",
+    "opts": [
+      "Yes. It must forward within thirty days of receipt, with recommendations and a compliance certification",
+      "No. There is no deadline for depositories",
+      "No. The depository has 60 days",
+      "Yes, but only if SEBI sends a reminder"
+    ],
+    "ans": 0,
+    "why": "The depository forwards the application as early as possible, but not later than thirty days from receipt, with its recommendations and after certifying that the participant meets the eligibility criteria.",
+    "no": [
+      null,
+      "Reg 10(3) sets thirty days.",
+      "The limit is thirty days, not sixty.",
+      "The deadline runs from receipt, with no reminder needed."
+    ],
+    "cite": "FPI Regs 2019, Reg 10(3)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 10(3)",
+    "q1": "(3) The depository shall forward the application to the Board, as early as possible, but not later than thirty days from the date of its receipt by the depository, along with its recommendations and after certifying that the participant has complied with the eligibility criteria as provided for in these regulations.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "III",
+    "d": 2,
+    "ref": "DDP/APP/312",
+    "title": "Not a custodian",
+    "facts": [
+      [
+        "Applicant",
+        "Depository participant and Authorised Dealer Category-1 bank"
+      ],
+      [
+        "Custodian registration",
+        "None"
+      ],
+      [
+        "Foreign presence",
+        "Branches abroad"
+      ],
+      [
+        "Question",
+        "Does the standard test pass?"
+      ]
+    ],
+    "q": "Does it meet Reg 11(1)?",
+    "opts": [
+      "Yes. DP registration and an AD-1 licence are enough",
+      "No. It must also be a registered custodian",
+      "Yes, because it has overseas branches",
+      "No. It must be a stock broker instead"
+    ],
+    "ans": 1,
+    "why": "The applicant must be a registered depository participant and a registered custodian, among other conditions including AD-1 status and a multinational presence.",
+    "no": [
+      "Reg 11(1)(b) also requires custodian registration.",
+      null,
+      "Overseas presence is one condition among several.",
+      "A stockbroker registration is not required."
+    ],
+    "cite": "FPI Regs 2019, Reg 11(1)(a)–(d)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 11(1)(a)–(d)",
+    "q1": "(a) the applicant is a registered depository participant under the Securities and Exchange Board of India (Depositories and Participants) Regulations, 1996; (b) the applicant is a registered Custodian under the Securities and Exchange Board of India (Custodian) Regulations, 1996; (c) the applicant is an Authorised Dealer Category-1 bank authorised by the Reserve Bank of India under the Foreign Exchange Management Act, 1999; (d) the applicant has a multinational presence, either through its branches or through agency relationships with overseas intermediaries regulated in their respective home jurisdictions;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "III",
+    "d": 3,
+    "ref": "DDP/APP/313",
+    "title": "Home-regulated entity applying as DDP",
+    "facts": [
+      [
+        "Applicant",
+        "Foreign bank regulated in its home jurisdiction"
+      ],
+      [
+        "SEBI registrations",
+        "Participant and custodian"
+      ],
+      [
+        "AD-1 bank",
+        "Tie-up in place"
+      ],
+      [
+        "Experience",
+        "Long custodial record"
+      ]
+    ],
+    "q": "Can SEBI consider it?",
+    "opts": [
+      "No. Only Indian AD-1 banks can be DDPs",
+      "Yes, automatically, without any satisfaction test",
+      "Yes. Reg 11(2) lets SEBI consider such an entity if satisfied of its custodial experience and the public interest",
+      "No. A tie-up with an AD-1 bank is not acceptable"
+    ],
+    "ans": 2,
+    "why": "SEBI may consider an entity regulated in India or in its home jurisdiction if satisfied it has sufficient experience in providing custodial services and approval is in the interest of securities-market development. The entity must be registered as participant and custodian and have an AD-1 bank tie-up.",
+    "no": [
+      "Reg 11(2) is an exception to Reg 11(1).",
+      "SEBI must be satisfied; the route is not automatic.",
+      null,
+      "The tie-up is exactly what the proviso requires."
+    ],
+    "cite": "FPI Regs 2019, Reg 11(2)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 11(2)",
+    "q1": "(2) Notwithstanding anything contained in sub-regulation (1) of this regulation, the Board may consider an application from an entity, regulated in India or in its home jurisdiction, for grant of approval to act as designated depository participant, upon being satisfied that the applicant has sufficient experience in providing custodial services and that the grant of such approval is in the interest of the development of the securities market: Provided that such entity shall be registered with the Board as a participant and custodian, and shall have a tie up with Authorised Dealer Category-1 bank.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "III",
+    "d": 2,
+    "ref": "DDP/APP/314",
+    "title": "SEBI asks for more information",
+    "facts": [
+      [
+        "Applicant",
+        "DDP applicant"
+      ],
+      [
+        "Request",
+        "SEBI asks for clarification and a personal appearance"
+      ],
+      [
+        "Applicant view",
+        "Appearance is optional"
+      ],
+      [
+        "Question",
+        "Is it?"
+      ]
+    ],
+    "q": "Must the applicant appear?",
+    "opts": [
+      "No. Written replies are always enough",
+      "Only if the depository agrees",
+      "Only after the application is rejected",
+      "Yes, if SEBI requires it"
+    ],
+    "ans": 3,
+    "why": "SEBI may require the applicant or its depository to furnish further information, and the applicant or its representative must appear before SEBI if required.",
+    "no": [
+      "Reg 12(2) lets SEBI require a personal representation.",
+      "The depository has no say.",
+      "Appearance is part of the grant process, not only rejection.",
+      null
+    ],
+    "cite": "FPI Regs 2019, Reg 12(1)–(2)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 12",
+    "q1": "12. (1) The Board may require the applicant or the depository of which the applicant is a participant to furnish such further information or clarification as may be considered necessary for grant of approval to act as a designated depository participant. (2) The applicant or its authorised representative shall, if so required by the Board, appear before it for personal representation in connection with the grant of approval.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "III",
+    "d": 3,
+    "ref": "DDP/REJ/315",
+    "title": "Challenging a rejected DDP application",
+    "facts": [
+      [
+        "Event",
+        "SEBI rejected the application on 3 March"
+      ],
+      [
+        "Reasons",
+        "Communicated in writing on 5 March"
+      ],
+      [
+        "Plan",
+        "Seek reconsideration on 3 April"
+      ],
+      [
+        "Question",
+        "Is the request in time?"
+      ]
+    ],
+    "q": "Is the request in time?",
+    "opts": [
+      "Yes. The thirty days run from receipt of the written decision on 5 March, so 3 April is in time",
+      "No. It had to be filed within seven days",
+      "No. There is no reconsideration route",
+      "Yes, but only before an appeal to the SAT"
+    ],
+    "ans": 0,
+    "why": "An aggrieved applicant may apply for reconsideration within thirty days of receiving the written decision. SEBI decides as soon as possible after hearing the applicant.",
+    "no": [
+      null,
+      "The window is thirty days.",
+      "Reg 15(3) gives a reconsideration right.",
+      "Reconsideration is separate from any appeal."
+    ],
+    "cite": "FPI Regs 2019, Reg 15(2)–(4)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 15(3)",
+    "q1": "(3) The applicant, who is aggrieved by the decision of the Board under sub-regulation (1) may, within a period of thirty days from the date of receipt of communication under sub-regulation (2), apply to the Board for reconsideration of its decision.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "III",
+    "d": 1,
+    "ref": "DDP/VAL/316",
+    "title": "How long does DDP approval last?",
+    "facts": [
+      [
+        "DDP",
+        "Approved in 2020"
+      ],
+      [
+        "Question",
+        "Must it renew every three years?"
+      ],
+      [
+        "Conduct",
+        "Fully compliant"
+      ],
+      [
+        "Date",
+        "Now"
+      ]
+    ],
+    "q": "How long is it valid?",
+    "opts": [
+      "Three years, renewable",
+      "Five years, renewable",
+      "One year, renewable on fee",
+      "It is permanent unless suspended, withdrawn or surrendered"
+    ],
+    "ans": 3,
+    "why": "DDP approval is permanent, subject to compliance, unless suspended, withdrawn or surrendered.",
+    "no": [
+      "That is the FPI block, not the DDP approval.",
+      "There is no five-year renewal for DDPs.",
+      "DDP approval has no annual renewal.",
+      null
+    ],
+    "cite": "FPI Regs 2019, Reg 16",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 16",
+    "q1": "16. Subject to the compliance with the provisions of the Act, these regulations and the circulars issued thereunder, the approval granted by the Board under these regulations shall be permanent unless suspended or withdrawn by the Board or surrendered by the designated depository participant.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "III",
+    "d": 2,
+    "ref": "DDP/SUS/317",
+    "title": "Suspending a DDP",
+    "facts": [
+      [
+        "DDP",
+        "Repeatedly ignored SEBI circulars"
+      ],
+      [
+        "Proposed action",
+        "Withdrawal by SEBI order"
+      ],
+      [
+        "Hearing",
+        "Not offered"
+      ],
+      [
+        "Question",
+        "Can SEBI withdraw without a hearing?"
+      ]
+    ],
+    "q": "Is that valid?",
+    "opts": [
+      "No. SEBI must give a reasonable opportunity of being heard before suspending or withdrawing",
+      "Yes. SEBI may suspend at will",
+      "Yes, because circulars are binding",
+      "No. Only the depository can suspend"
+    ],
+    "ans": 0,
+    "why": "SEBI may suspend or withdraw approval by an order where a DDP breaches conditions, securities laws or circulars, after giving a reasonable opportunity of being heard.",
+    "no": [
+      null,
+      "Reg 17 requires a hearing.",
+      "The hearing is required regardless of the breach.",
+      "The Board, not a depository, passes the order."
+    ],
+    "cite": "FPI Regs 2019, Reg 17",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 17",
+    "q1": "17. Where any designated depository participant who has been granted approval under these regulations- (a) fails to comply with any conditions subject to which an approval has been granted to him under these regulations, or (b) contravenes any of the provisions of the securities laws or directions, instructions or circulars issued thereunder; the Board may, without prejudice to any action under the securities laws or directions, instructions or circulars issued thereunder, by an order suspend or withdraw such approval after providing the designated depository participant a reasonable opportunity of being heard.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "III",
+    "d": 2,
+    "ref": "DDP/SUR/318",
+    "title": "Giving up DDP approval with conditions",
+    "facts": [
+      [
+        "DDP",
+        "Wants to surrender its approval"
+      ],
+      [
+        "SEBI",
+        "Accepts the surrender"
+      ],
+      [
+        "Condition",
+        "Protect clients of the DDP"
+      ],
+      [
+        "Question",
+        "Can SEBI add conditions?"
+      ]
+    ],
+    "q": "Can SEBI add conditions?",
+    "opts": [
+      "Yes. SEBI may impose conditions for investor and client protection and the DDP must comply",
+      "No. Surrender is unconditional",
+      "Only if a court orders it",
+      "Only conditions agreed by the depository"
+    ],
+    "ans": 0,
+    "why": "While accepting a surrender SEBI may impose conditions it deems fit for protection of investors, the DDP clients or the market, and the DDP shall comply.",
+    "no": [
+      null,
+      "Reg 18(2) allows conditions.",
+      "No court order is needed.",
+      "SEBI sets conditions as it deems fit."
+    ],
+    "cite": "FPI Regs 2019, Reg 18(2)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 18(2)",
+    "q1": "(2) While accepting the surrender under sub-regulation (1), the Board may impose such conditions as it deems fit for the protection of investors or the clients of the designated depository participant or the securities market and such person shall comply with such conditions.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
