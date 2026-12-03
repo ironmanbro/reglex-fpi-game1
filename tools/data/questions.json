@@ -18013,5 +18013,741 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/OFF/420",
+    "title": "Moving the portfolio into GIFT City",
+    "facts": [
+      [
+        "FPI",
+        "Offshore fund relocating to an IFSC"
+      ],
+      [
+        "Plan",
+        "One-time off-market transfer of securities to the resultant fund"
+      ],
+      [
+        "Question",
+        "Who may approve it?"
+      ],
+      [
+        "Rule",
+        "Part C para 3(i)"
+      ]
+    ],
+    "q": "Who may approve?",
+    "opts": [
+      "The DDP, after appropriate due diligence",
+      "SEBI only",
+      "RBI only",
+      "The depository"
+    ],
+    "ans": 0,
+    "why": "On relocation to an IFSC, the original fund or its wholly owned SPV may approach its DDP, which after due diligence may approve a one-time off-market transfer of securities to the resultant fund.",
+    "no": [
+      null,
+      "The DDP approves.",
+      "RBI is not the approver.",
+      "The depository is not the approver."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 3",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 3",
+    "q1": "In case of relocation of FPIs to IFSC, FPIs (‘original fund’ or its wholly owned special purpose vehicle) may approach its DDP for approval of a one-time ‘off- market’ transfer of its securities to the ‘resultant fund’.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/OFF/421",
+    "title": "Tax and off-market approvals",
+    "facts": [
+      [
+        "DDP",
+        "Approves an off-market transfer"
+      ],
+      [
+        "Question",
+        "Does the approval settle tax?"
+      ],
+      [
+        "Rule",
+        "Part C para 3(ii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Does the approval affect tax?",
+    "opts": [
+      "Yes, tax is waived",
+      "No. Approval is without prejudice to the provisions of taxation",
+      "Yes, tax is deferred",
+      "Yes, tax is settled"
+    ],
+    "ans": 1,
+    "why": "Any such approval of off-market transactions of assets by DDPs is without prejudice to the provisions of taxation.",
+    "no": [
+      "Tax stays unaffected.",
+      null,
+      "No deferral.",
+      "No settlement."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 3",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 3",
+    "q1": "Any such approval of off market transactions of assets by DDPs will be without prejudice to provisions of taxation.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/OFF/422",
+    "title": "Selling illiquid shares off-market",
+    "facts": [
+      [
+        "FPI",
+        "Holds delisted shares"
+      ],
+      [
+        "Plan",
+        "Sell them off-market"
+      ],
+      [
+        "Question",
+        "Which pricing rules apply?"
+      ],
+      [
+        "Rule",
+        "Part C para 3(iii)"
+      ]
+    ],
+    "q": "Which pricing rules apply?",
+    "opts": [
+      "SEBI’s price band",
+      "Any agreed price",
+      "The pricing guidelines under the FEMA Rules",
+      "The last traded price"
+    ],
+    "ans": 2,
+    "why": "FPIs may sell off-market unlisted, illiquid, suspended and delisted shares in accordance with the pricing guidelines under the FEMA Rules.",
+    "no": [
+      "FEMA pricing applies.",
+      "Price is not free.",
+      null,
+      "Not the last price."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 3",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 3",
+    "q1": "FPIs are permitted to sell off-market unlisted, illiquid, suspended, and delisted shares in accordance with the pricing guidelines for such sale as per FEMA Rules.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/TBL/423",
+    "title": "Shares not yet listed",
+    "facts": [
+      [
+        "FPI",
+        "Applies in an IPO"
+      ],
+      [
+        "Question",
+        "May it acquire “to be listed” shares?"
+      ],
+      [
+        "Also",
+        "FPO, rights, private placement, mergers"
+      ],
+      [
+        "Rule",
+        "Part C para 4"
+      ]
+    ],
+    "q": "May it?",
+    "opts": [
+      "No, only listed shares",
+      "Only IPOs",
+      "Yes. FPIs may acquire to-be-listed shares through IPO, FPO, rights issue, private placement or involuntary corporate actions",
+      "Only with SEBI approval"
+    ],
+    "ans": 2,
+    "why": "FPIs may acquire “to be listed” shares pursuant to an IPO, FPO, rights issue, private placement or involuntary corporate actions such as mergers or demergers.",
+    "no": [
+      "They are permitted.",
+      "Other routes also work.",
+      null,
+      "No approval is required."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 4",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 4",
+    "q1": "FPIs shall be permitted to acquire “to be listed” shares pursuant to initial public offer (IPO), follow-on public offer (FPO), rights issue, private placement or shares received through involuntary corporate actions",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/SHT/424",
+    "title": "Short selling",
+    "facts": [
+      [
+        "FPI",
+        "Wants to short sell shares"
+      ],
+      [
+        "Route",
+        "No SLB framework"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ],
+      [
+        "Rule",
+        "Part C para 5"
+      ]
+    ],
+    "q": "Is it allowed?",
+    "opts": [
+      "No. Short selling is allowed only under SLB or another framework specified by SEBI",
+      "Yes freely",
+      "Yes with a bank guarantee",
+      "Yes in index stocks"
+    ],
+    "ans": 0,
+    "why": "FPIs may not short sell in the Indian market except under Securities Lending & Borrowing or another framework specified by SEBI.",
+    "no": [
+      null,
+      "Not free.",
+      "A guarantee is not the route.",
+      "Index stocks are not an exception."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 5",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 5",
+    "q1": "FPIs are not allowed to short sell in Indian market except as allowed under Securities Lending & Borrowing (SLB) or any other framework specified by the Board.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/SHT/425",
+    "title": "Selling before settlement",
+    "facts": [
+      [
+        "FPI",
+        "Bought shares today"
+      ],
+      [
+        "Plan",
+        "Sell them the same day"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ],
+      [
+        "Rule",
+        "Part C para 5"
+      ]
+    ],
+    "q": "Is it allowed?",
+    "opts": [
+      "Yes, same day",
+      "No. Sales against open purchases are not permitted; it can sell only after settlement",
+      "Yes, next day",
+      "Yes, with a fee"
+    ],
+    "ans": 1,
+    "why": "Sales against open purchases are not permitted; FPIs can sell such securities only after their settlement.",
+    "no": [
+      "Not same day.",
+      null,
+      "Not before settlement.",
+      "No fee changes it."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 5",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 5",
+    "q1": "Further, sales against open purchases are not permitted for FPIs and FPIs can sell such securities only after their settlement.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/IPO/426",
+    "title": "Checking the ten per cent in an IPO",
+    "facts": [
+      [
+        "Issue",
+        "Primary market issue"
+      ],
+      [
+        "Who checks",
+        "Registrar and Transfer Agent"
+      ],
+      [
+        "Question",
+        "Which identifier is used for a single FPI?"
+      ],
+      [
+        "Rule",
+        "Part C para 6(ii)"
+      ]
+    ],
+    "q": "Which identifier?",
+    "opts": [
+      "The LEI",
+      "The CP code",
+      "The CAF number",
+      "The PAN issued by the Income Tax Department"
+    ],
+    "ans": 3,
+    "why": "At finalisation of the basis of allotment, RTAs use PAN to check compliance for a single FPI and obtain validation from depositories for FPI investor groups.",
+    "no": [
+      "PAN is used.",
+      "LEI is not the check.",
+      "CP code is not the check.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 6",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 6",
+    "q1": "To ensure compliance of the above, at the time of finalization of basis of allotment during primary market issuances, Registrar and Transfer Agents ('RTAs') shall use PAN issued by Income Tax Department of India for checking compliance for a single FPI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/IPO/427",
+    "title": "Several bids under one PAN",
+    "facts": [
+      [
+        "FPI",
+        "MIM structure with one PAN"
+      ],
+      [
+        "Bids",
+        "Different client IDs"
+      ],
+      [
+        "Question",
+        "Are they multiple bids?"
+      ],
+      [
+        "Rule",
+        "Part C para 6(iii)"
+      ]
+    ],
+    "q": "Are they multiple bids?",
+    "opts": [
+      "Not necessarily. They may not be treated as multiple bids",
+      "Yes, rejected",
+      "Yes, the lowest wins",
+      "Only one is accepted"
+    ],
+    "ans": 0,
+    "why": "Bids by FPIs under a MIM structure with the same PAN but different beneficiary account numbers, client IDs and DP IDs may not be treated as multiple bids.",
+    "no": [
+      null,
+      "They are not multiple bids.",
+      "Not rejected.",
+      "All are valid."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 6",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 6",
+    "q1": "Bids by FPIs submitted under MIM structure with the same PAN but with different beneficiary account numbers, Client IDs and DP IDs may not be treated as multiple bids.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/RGT/428",
+    "title": "Price of a rights entitlement",
+    "facts": [
+      [
+        "FPI",
+        "Sells its rights entitlements"
+      ],
+      [
+        "Price",
+        "Far below market"
+      ],
+      [
+        "Question",
+        "Is that allowed?"
+      ],
+      [
+        "Rule",
+        "Part C para 7"
+      ]
+    ],
+    "q": "Is it allowed?",
+    "opts": [
+      "Yes any price",
+      "Yes if disclosed",
+      "No. Transfers must be at market price or fair value, as applicable",
+      "Yes if below 10%"
+    ],
+    "ans": 2,
+    "why": "The FPI shall ensure that transfer of rights entitlements is at market price or fair value, as applicable.",
+    "no": [
+      "Price is restricted.",
+      "Disclosure does not fix price.",
+      null,
+      "No 10% test."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 7",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 7",
+    "q1": "FPI shall ensure that the transfer of rights entitlements shall be at market price or fair value, as applicable.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/MRG/429",
+    "title": "Margin for an institutional FPI",
+    "facts": [
+      [
+        "FPI",
+        "Category I institution"
+      ],
+      [
+        "Question",
+        "How are its cash-market trades margined?"
+      ],
+      [
+        "Rule",
+        "Part C para 8(i)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "How are they margined?",
+    "opts": [
+      "On a T+1 basis as specified by SEBI",
+      "Upfront",
+      "On T+3",
+      "No margin"
+    ],
+    "ans": 0,
+    "why": "Trades of FPIs are margined on a T+1 basis as specified by SEBI.",
+    "no": [
+      null,
+      "Upfront is for Category II individuals, family offices and corporates.",
+      "T+1 applies.",
+      "Margining applies."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 8",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 8",
+    "q1": "The trades of FPIs shall be margined on a T+1 basis as specified by SEBI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/MRG/430",
+    "title": "Margin for a family office FPI",
+    "facts": [
+      [
+        "FPI",
+        "Category II family office"
+      ],
+      [
+        "Question",
+        "How are its cash-market trades margined?"
+      ],
+      [
+        "Rule",
+        "Part C para 8(i)(b)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "How are they margined?",
+    "opts": [
+      "On an upfront basis as for non-institutional trades",
+      "On a T+1 basis",
+      "On T+3",
+      "No margin"
+    ],
+    "ans": 0,
+    "why": "Trades of Category II FPIs that are corporate bodies, individuals or family offices are margined upfront under the extant framework for non-institutional trades.",
+    "no": [
+      null,
+      "T+1 is for institutional FPIs.",
+      "Not T+3.",
+      "Margining applies."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 8",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 8",
+    "q1": "However, the trades of Category II FPIs who are corporate bodies, Individuals or Family offices shall be margined on an upfront basis as per the extant margining framework for the non-institutional trades.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/ALC/431",
+    "title": "Splitting a trade among related FPIs",
+    "facts": [
+      [
+        "Entity",
+        "Trades for several related FPIs"
+      ],
+      [
+        "Plan",
+        "Allocate the trade among them after execution"
+      ],
+      [
+        "Question",
+        "What must it first do?"
+      ],
+      [
+        "Rule",
+        "Part C para 8(ii)"
+      ]
+    ],
+    "q": "What must it do first?",
+    "opts": [
+      "Nothing",
+      "Tell SEBI",
+      "Tell the depository after trading",
+      "Inform the stock brokers of the FPIs on whose behalf trades will be done"
+    ],
+    "ans": 3,
+    "why": "Entities trading on behalf of FPIs inform the stock brokers of the FPIs on whose behalf trades will be undertaken; brokers inform exchanges; exchanges permit allocation only among those related FPIs.",
+    "no": [
+      "Prior intimation is needed.",
+      "SEBI is not the first step.",
+      "Not after the fact.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 8",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 8",
+    "q1": "Entities who trade on behalf of FPIs shall inform the stock brokers of the details of FPIs on whose behalf the trades would be undertaken.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/ALC/432",
+    "title": "Allocating to an unrelated FPI",
+    "facts": [
+      [
+        "Trade",
+        "Executed for related FPIs"
+      ],
+      [
+        "Plan",
+        "Allocate part to an unrelated FPI"
+      ],
+      [
+        "Question",
+        "Can the exchange system permit it?"
+      ],
+      [
+        "Rule",
+        "Part C para 8(ii)(c)"
+      ]
+    ],
+    "q": "Can it be permitted?",
+    "opts": [
+      "No. Allocation is permitted only among such related FPIs",
+      "Yes any FPI",
+      "Yes with broker consent",
+      "Yes within the day"
+    ],
+    "ans": 0,
+    "why": "Stock exchanges put in place a mechanism ensuring that allocation of trade is permitted only among such related FPIs.",
+    "no": [
+      null,
+      "Only related FPIs.",
+      "Broker consent is not enough.",
+      "Same-day is not the test."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 8",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 8",
+    "q1": "Stock exchanges shall put-in place suitable mechanism to ensure that allocation of trade is permitted only among such related FPIs.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/DBT/433",
+    "title": "A bond that does not list",
+    "facts": [
+      [
+        "FPI",
+        "Bought a to-be-listed corporate bond"
+      ],
+      [
+        "Listing",
+        "Does not happen within 30 days"
+      ],
+      [
+        "Question",
+        "What must it do?"
+      ],
+      [
+        "Rule",
+        "Part C para 9(iii)"
+      ]
+    ],
+    "q": "What must it do?",
+    "opts": [
+      "Hold it",
+      "Wait 90 days",
+      "Report at continuance",
+      "Immediately dispose of it to a domestic investor or the issuer"
+    ],
+    "ans": 3,
+    "why": "FPIs may invest in to-be-listed corporate debt without end-use restriction, but if listing does not happen within 30 days or the end-use restriction is not met, they must immediately dispose to a domestic investor or the issuer.",
+    "no": [
+      "Disposal is required.",
+      "No 90-day wait.",
+      "Not at continuance.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 9",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 9",
+    "q1": "However, if the listing does not happen within 30 days or the issue is not meeting end use restriction, FPI shall immediately dispose such investment to either domestic investor or issuer",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/DBT/434",
+    "title": "Debt mutual funds",
+    "facts": [
+      [
+        "FPI",
+        "Invests in a debt-oriented mutual fund scheme"
+      ],
+      [
+        "Question",
+        "How is it counted?"
+      ],
+      [
+        "Rule",
+        "Part C para 9(v)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "How is it counted?",
+    "opts": [
+      "As investment in corporate debt",
+      "As equity",
+      "Not counted",
+      "As government securities"
+    ],
+    "ans": 0,
+    "why": "Investments by FPIs in debt-oriented mutual fund schemes are reckoned as investments in corporate debt.",
+    "no": [
+      null,
+      "Not equity.",
+      "It is counted.",
+      "Not G-Sec."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 9",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 9",
+    "q1": "The investments by FPIs in debt oriented mutual fund schemes shall be reckoned as investments in corporate debt.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/DBT/435",
+    "title": "Government bonds and RBI",
+    "facts": [
+      [
+        "FPI",
+        "Invests in Central and State government securities"
+      ],
+      [
+        "Question",
+        "Whose directions guide it?"
+      ],
+      [
+        "Rule",
+        "Part C para 9(i)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Whose directions guide it?",
+    "opts": [
+      "SEBI only",
+      "RBI, from time to time",
+      "The exchange",
+      "The depository"
+    ],
+    "ans": 1,
+    "why": "For government securities and exchange-traded currency and interest rate derivatives, FPIs are guided by directions issued by RBI from time to time.",
+    "no": [
+      "RBI guides.",
+      null,
+      "Not only SEBI.",
+      "Not the exchange."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 9",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 9",
+    "q1": "With respect to FPIs investments into government (Central and State) securities, exchange traded currency and interest rate derivatives, FPIs shall be guided by directions issued by RBI from time to time.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
