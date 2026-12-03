@@ -19715,5 +19715,649 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "ONB/EFI/470",
+    "title": "Is an IFSC investor SEBI-regulated?",
+    "facts": [
+      [
+        "Investor",
+        "Eligible Foreign Investor operating in GIFT IFSC"
+      ],
+      [
+        "Question",
+        "Is it treated as regulated by SEBI?"
+      ],
+      [
+        "Rule",
+        "Part E"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Is it SEBI-regulated?",
+    "opts": [
+      "No. EFIs operating in an IFSC are not treated as entities regulated by SEBI",
+      "Yes always",
+      "Yes if it is also an FPI",
+      "Yes for commodity trades"
+    ],
+    "ans": 0,
+    "why": "EFIs operating in IFSC are not treated as entities regulated by SEBI; SEBI-registered FPIs may operate in IFSC without additional documentation or prior approval.",
+    "no": [
+      null,
+      "They are not so treated.",
+      "Even if an FPI, as an EFI it is not.",
+      "Not for commodities either."
+    ],
+    "cite": "Master Circular (30 May 2024) Part E",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E",
+    "q1": "EFIs operating in International Financial Services Centre (IFSC) shall not be treated as entities regulated by SEBI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "ONB/EFI/471",
+    "title": "An FPI wants to trade in GIFT City",
+    "facts": [
+      [
+        "FPI",
+        "SEBI-registered"
+      ],
+      [
+        "Plan",
+        "Operate in the IFSC as well"
+      ],
+      [
+        "Question",
+        "What approval is needed?"
+      ],
+      [
+        "Rule",
+        "Part E"
+      ]
+    ],
+    "q": "What approval?",
+    "opts": [
+      "SEBI prior approval",
+      "None additional. It may operate without extra documentation or a prior approval process",
+      "RBI approval",
+      "A fresh registration"
+    ],
+    "ans": 1,
+    "why": "SEBI-registered FPIs proposing to operate in IFSC are permitted without additional documentation or prior approval.",
+    "no": [
+      "No additional approval.",
+      null,
+      "RBI is not required.",
+      "No fresh registration."
+    ],
+    "cite": "Master Circular (30 May 2024) Part E",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E",
+    "q1": "Further, SEBI registered FPIs, proposing to operate in IFSC, shall be permitted, without undergoing any additional documentation and/or prior approval process.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 1,
+    "ref": "ONB/EFI/472",
+    "title": "EFI must be non-resident",
+    "facts": [
+      [
+        "Investor",
+        "A person resident in India"
+      ],
+      [
+        "Plan",
+        "Invest in IFSC as an EFI"
+      ],
+      [
+        "Question",
+        "Eligible?"
+      ],
+      [
+        "Rule",
+        "Part E(i)"
+      ]
+    ],
+    "q": "Is it eligible?",
+    "opts": [
+      "Yes",
+      "Yes if Indian citizen abroad",
+      "No. An EFI must not be resident in India",
+      "Yes for small amounts"
+    ],
+    "ans": 2,
+    "why": "An EFI must not be resident in India, not resident in a country named in FATF public statements for AML/CFT deficiencies, and not prohibited from dealing in the Indian securities market.",
+    "no": [
+      "Residence matters.",
+      "Citizenship is not the test.",
+      null,
+      "No amount test."
+    ],
+    "cite": "Master Circular (30 May 2024) Part E para E(i)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E para E(i)",
+    "q1": "a) the investor is not resident in India",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "ONB/EFI/473",
+    "title": "FATF blacklisted country",
+    "facts": [
+      [
+        "Investor",
+        "Resident in a country subject to FATF counter-measures"
+      ],
+      [
+        "Question",
+        "Eligible as an EFI?"
+      ],
+      [
+        "Rule",
+        "Part E(i)(b)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Eligible?",
+    "opts": [
+      "Yes",
+      "Yes with enhanced KYC",
+      "Yes if SEBI is informed",
+      "No. Residents of FATF-identified high-risk or insufficiently progressing jurisdictions are not eligible"
+    ],
+    "ans": 3,
+    "why": "An EFI must not be resident in a country identified in the FATF public statement as a jurisdiction with strategic AML/CFT deficiencies subject to counter-measures, or one not making sufficient progress.",
+    "no": [
+      "They are excluded.",
+      "Enhanced KYC does not cure it.",
+      "Informing SEBI does not cure it.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part E para E(i)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E para E(i)",
+    "q1": "b) the investor is not resident in a country identified in the public statement of FATF as: I. a jurisdiction having a strategic Anti-Money Laundering or Combating the Financing of Terrorism deficiencies to which counter measures apply;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "ONB/EFI/474",
+    "title": "Banned from Indian markets",
+    "facts": [
+      [
+        "Investor",
+        "Barred by SEBI from dealing in the Indian securities market"
+      ],
+      [
+        "Question",
+        "Eligible as an EFI?"
+      ],
+      [
+        "Rule",
+        "Part E(i)(c)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Eligible?",
+    "opts": [
+      "No. An EFI must not be prohibited from dealing in the securities market in India",
+      "Yes, IFSC is separate",
+      "Yes after 90 days",
+      "Yes with approval"
+    ],
+    "ans": 0,
+    "why": "The investor must not be prohibited from dealing in securities market in India.",
+    "no": [
+      null,
+      "The bar applies.",
+      "No waiting period.",
+      "No approval route."
+    ],
+    "cite": "Master Circular (30 May 2024) Part E para E(i)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E para E(i)",
+    "q1": "c) the investor is not prohibited from dealing in securities market in India.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "KYC/EFI/475",
+    "title": "Trading member does the checks",
+    "facts": [
+      [
+        "EFI",
+        "Not an FPI"
+      ],
+      [
+        "Intermediary",
+        "Trading member of an IFSC stock exchange"
+      ],
+      [
+        "Question",
+        "Whose due diligence may it use?"
+      ],
+      [
+        "Rule",
+        "Part E(ii)(a)"
+      ]
+    ],
+    "q": "Whose due diligence may it use?",
+    "opts": [
+      "Only SEBI’s",
+      "Its own, or that of a bank permitted by RBI to operate in IFSC",
+      "Only the DDP’s",
+      "Nobody’s"
+    ],
+    "ans": 1,
+    "why": "For an EFI not registered as an FPI, an IFSC trading member may do due diligence itself or rely on that of an RBI-permitted bank in IFSC at account opening.",
+    "no": [
+      "Own or bank’s.",
+      null,
+      "Not only SEBI’s.",
+      "It needs some due diligence."
+    ],
+    "cite": "Master Circular (30 May 2024) Part E para E(ii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E para E(ii)",
+    "q1": "a trading member of the recognized stock exchange in IFSC, may carry out the due diligence on its own or it may rely upon the due diligence carried out by a bank, which is permitted by RBI to operate in IFSC, during the account opening process of EFI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "KYC/EFI/476",
+    "title": "KYC level for an EFI without an IFSC bank account",
+    "facts": [
+      [
+        "EFI",
+        "Not an FPI; no bank account in IFSC"
+      ],
+      [
+        "Question",
+        "Which KYC applies, and is PAN needed?"
+      ],
+      [
+        "Rule",
+        "Part E(ii)(b)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What applies?",
+    "opts": [
+      "Category I KYC with PAN",
+      "No KYC",
+      "Category II FPI KYC; PAN is not applicable",
+      "Category II KYC with PAN"
+    ],
+    "ans": 2,
+    "why": "Such EFIs follow KYC as applicable to Category II FPIs, but PAN does not apply for KYC of EFIs in IFSC.",
+    "no": [
+      "Category II applies.",
+      "KYC is required.",
+      null,
+      "PAN is not applicable."
+    ],
+    "cite": "Master Circular (30 May 2024) Part E para E(ii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E para E(ii)",
+    "q1": "KYC as applicable to Category II FPI as per the new FPI categorization shall be made applicable. However, PAN shall not be applicable for KYC of EFIs in IFSC.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "KYC/EFI/477",
+    "title": "Reusing an FPI’s onboarding",
+    "facts": [
+      [
+        "FPI",
+        "Registered; now participates in IFSC"
+      ],
+      [
+        "Question",
+        "Whose due diligence counts?"
+      ],
+      [
+        "Rule",
+        "Part E(ii)(c)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Whose?",
+    "opts": [
+      "None, redo all",
+      "The IFSC authority’s only",
+      "The FPI’s own",
+      "That carried out by the SEBI-registered intermediary at account opening and registration"
+    ],
+    "ans": 3,
+    "why": "For FPIs participating in IFSC, due diligence carried out by the SEBI registered intermediary at account opening and registration is considered.",
+    "no": [
+      "It is considered.",
+      "No redo is required.",
+      "Intermediary’s checks count.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part E para E(ii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E para E(ii)",
+    "q1": "In case of participation of FPI in IFSC, due diligence carried out by SEBI registered Intermediary during the time of account opening and registration shall be considered.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "ONB/EFI/478",
+    "title": "Keeping the two markets apart",
+    "facts": [
+      [
+        "FPI",
+        "Operates in India and the IFSC"
+      ],
+      [
+        "Question",
+        "What must it ensure?"
+      ],
+      [
+        "Rule",
+        "Part E(iii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What must it ensure?",
+    "opts": [
+      "Clear segregation of funds and securities, and keep its custodian informed of IFSC participation",
+      "Nothing",
+      "One combined account",
+      "Pooling for efficiency"
+    ],
+    "ans": 0,
+    "why": "FPIs operating both in the Indian market and the IFSC ensure clear segregation of funds and securities and keep their custodians informed; custodians monitor compliance.",
+    "no": [
+      null,
+      "Segregation is required.",
+      "Accounts stay separate.",
+      "Pooling is not allowed."
+    ],
+    "cite": "Master Circular (30 May 2024) Part E para E(iii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E para E(iii)",
+    "q1": "FPIs, who presently operate in Indian securities market and propose to operate in IFSC also, shall be required to ensure clear segregation of funds and securities.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "INV/CMD/479",
+    "title": "Commodity derivatives in the IFSC",
+    "facts": [
+      [
+        "EFI",
+        "Wants to trade agricultural commodity derivatives on an IFSC exchange"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ],
+      [
+        "Rule",
+        "Part E(iv)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Is it allowed?",
+    "opts": [
+      "Yes any commodity",
+      "Yes physically settled",
+      "Yes in rupees",
+      "No. Only non-agricultural commodity derivatives, cash settled on overseas prices, denominated in foreign currency"
+    ],
+    "ans": 3,
+    "why": "EFIs and FPIs may participate in IFSC commodity derivatives limited to non-agricultural commodities, cash settled on overseas settlement prices, denominated in foreign currency.",
+    "no": [
+      "Non-agricultural only.",
+      "Cash settled only.",
+      "Foreign currency only.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part E para E(iv)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part E para E(iv)",
+    "q1": "a) The participation would be limited to the derivatives contracts in non- agricultural commodities only, b) Contracts would be cash settled on the settlement price determined on overseas exchanges, and c) All the transactions shall be denominated in foreign currency only.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 1,
+    "ref": "DDO/CHR/480",
+    "title": "The investor charter on the website",
+    "facts": [
+      [
+        "DDP",
+        "Has a charter in its drawer"
+      ],
+      [
+        "Question",
+        "What must it do with it?"
+      ],
+      [
+        "Rule",
+        "Part F"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What must it do?",
+    "opts": [
+      "Keep it internal",
+      "Send it to SEBI only",
+      "Bring it to clients’ notice and display it prominently on its website",
+      "Publish it yearly"
+    ],
+    "ans": 2,
+    "why": "DDPs bring the Investor Charter to clients’ notice and prominently display it on their websites.",
+    "no": [
+      "It must be public.",
+      "Not SEBI only.",
+      null,
+      "Continuous display."
+    ],
+    "cite": "Master Circular (30 May 2024) Part F para F",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part F para F",
+    "q1": "All the registered DDPs shall take necessary steps to bring the Investor Charter, as provided in “Annexure-H”, to the notice of their clients and ensure that the Investor Charter is prominently displayed on their respective website for ease of accessibility of investors.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/CMP/481",
+    "title": "Complaint data",
+    "facts": [
+      [
+        "DDP",
+        "Received complaints in the month"
+      ],
+      [
+        "Question",
+        "By when must it disclose complaint data on its website?"
+      ],
+      [
+        "Rule",
+        "Part F"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "By when?",
+    "opts": [
+      "By the 10th",
+      "By month-end",
+      "By the 7th of the succeeding month",
+      "Quarterly"
+    ],
+    "ans": 2,
+    "why": "DDPs disclose monthly data on complaints received and redressal on their websites latest by the 7th of the succeeding month in the Annexure-I format.",
+    "no": [
+      "The 7th, not the 10th.",
+      "The 7th, not month-end.",
+      null,
+      "Monthly."
+    ],
+    "cite": "Master Circular (30 May 2024) Part F para F",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part F para F",
+    "q1": "Additionally, all DDPs shall disclose on their respective websites, the monthly data on complaints received and redressal thereof, latest by 7th of succeeding month",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/NIL/482",
+    "title": "Nothing to report",
+    "facts": [
+      [
+        "DDP",
+        "Granted no registration or continuance last month"
+      ],
+      [
+        "Question",
+        "Does it still file the fee report?"
+      ],
+      [
+        "Rule",
+        "Annexure D"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Does it still file?",
+    "opts": [
+      "No report is needed",
+      "Only a verbal note",
+      "Yes. It must send a “Nil” report",
+      "Only quarterly"
+    ],
+    "ans": 2,
+    "why": "If a DDP has not granted any registration or continuance in the previous month, it is still required to send a “Nil” report.",
+    "no": [
+      "A nil report is required.",
+      "Written report required.",
+      null,
+      "Monthly."
+    ],
+    "cite": "Master Circular (30 May 2024) Part F para Annexure D",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part F para Annexure D",
+    "q1": "If a DDP has not granted any registration/continuance of registration during the previous month, then it is required to send a \"Nil\" report.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "KYC/BO/483",
+    "title": "Walking up the chain",
+    "facts": [
+      [
+        "FPI ABC",
+        "A trust, 75% held by XYZ Ltd"
+      ],
+      [
+        "XYZ",
+        "Controlled by PQR fund"
+      ],
+      [
+        "Individuals",
+        "Mr ST holds 35% and Mr UV 15% of PQR"
+      ],
+      [
+        "Question",
+        "Who is identified as BO at the 25% threshold?"
+      ]
+    ],
+    "q": "Who is the BO?",
+    "opts": [
+      "Mr UV",
+      "Mr ST",
+      "Both",
+      "XYZ Ltd"
+    ],
+    "ans": 1,
+    "why": "In the Annexure E illustration, XYZ and PQR are identified through look-through, and Mr ST at 35% is the BO whereas Mr UV at 15% is not.",
+    "no": [
+      "UV is at 15%.",
+      null,
+      "UV is below threshold.",
+      "XYZ is an entity, not a natural person."
+    ],
+    "cite": "Master Circular (30 May 2024) Part F para Annexure E",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part F para Annexure E",
+    "q1": "Mr. ST is holding 35% in PQR fund and Mr. UV is holding 15% in PQR fund - So, Mr. ST needs to be identified as BO.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
