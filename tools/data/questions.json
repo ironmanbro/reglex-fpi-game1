@@ -8310,7 +8310,7 @@
   },
   {
     "ch": "V",
-    "d": "Hard",
+    "d": 3,
     "ref": "INV/ODI/422",
     "title": "Issuing ODIs from a regular FPI",
     "facts": [
@@ -8356,7 +8356,7 @@
   },
   {
     "ch": "V",
-    "d": "Medium",
+    "d": 2,
     "ref": "INV/ODI/423",
     "title": "ODIs on derivatives",
     "facts": [
@@ -8402,7 +8402,7 @@
   },
   {
     "ch": "V",
-    "d": "Hard",
+    "d": 3,
     "ref": "INV/ODI/424",
     "title": "When an ODI subscriber must disclose owners",
     "facts": [
@@ -8448,7 +8448,7 @@
   },
   {
     "ch": "IV",
-    "d": "Easy",
+    "d": 1,
     "ref": "KYC/DOC/240",
     "title": "Power of attorney signed digitally",
     "facts": [
@@ -8494,7 +8494,7 @@
   },
   {
     "ch": "GS",
-    "d": "Medium",
+    "d": 2,
     "ref": "GSF/CHG/305",
     "title": "Material change at a G-Sec-only fund",
     "facts": [
@@ -8540,7 +8540,7 @@
   },
   {
     "ch": "GS",
-    "d": "Easy",
+    "d": 1,
     "ref": "GSF/INV/306",
     "title": "Investor group details for a G-Sec-only FPI",
     "facts": [
@@ -8586,7 +8586,7 @@
   },
   {
     "ch": "II",
-    "d": "Hard",
+    "d": 3,
     "ref": "ONB/IFS/123",
     "title": "GIFT City fund with mostly NRI money",
     "facts": [
@@ -8632,7 +8632,7 @@
   },
   {
     "ch": "II",
-    "d": "Easy",
+    "d": 1,
     "ref": "ONB/CAF/241",
     "title": "Abridged common application form",
     "facts": [
@@ -8678,7 +8678,7 @@
   },
   {
     "ch": "II",
-    "d": "Easy",
+    "d": 1,
     "ref": "ONB/REN/219",
     "title": "Continuing registration",
     "facts": [
@@ -8718,6 +8718,466 @@
     "status": "live",
     "q1s": "SEBI circular 30 Oct 2026 (KYC review and continuance; in force 1 Dec 2026), Part A para 4(i)–(ii)",
     "q1": "ii. FPI shall pay the fees for continuance of its registration at least 15 days prior to current validity of its registration in order to facilitate a smooth continuance process.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "ONB/IFS/124",
+    "title": "GIFT City fund buys too much of one company",
+    "facts": [
+      [
+        "Applicant",
+        "IFSC fund, regulated by IFSCA, with NRI/OCI/RI investors"
+      ],
+      [
+        "Corpus",
+        "US$100 million"
+      ],
+      [
+        "Position",
+        "US$30 million in one listed Indian company"
+      ],
+      [
+        "Date",
+        "At registration"
+      ]
+    ],
+    "q": "Does the fund keep its exemption?",
+    "opts": [
+      "Yes. Any listed holding is fine for an IFSC fund",
+      "No. At most 20% of the corpus may sit in one listed entity, and it has three months to fix it at registration",
+      "No. The limit is 10% and there is no cure period",
+      "Yes, because the limit counts only unlisted companies"
+    ],
+    "ans": 1,
+    "why": "The IFSC exemption from NRI/OCI/RI constituent requirements needs diversification of investments: at most 20% of the corpus in the equity of one Indian listed entity. An applicant that misses it at registration has three months to comply. Here 30% breaches the 20% limit.",
+    "no": [
+      "The 20% single-company limit applies to every fund using the exemption.",
+      null,
+      "The limit is 20%, and the cure period is three months from registration.",
+      "The limit applies to equity of an Indian listed entity."
+    ],
+    "cite": "SEBI circular 27 Jun 2024, SEBI/HO/AFD/AFD-POD-2/P/CIR/2024/89, IFSC conditions",
+    "status": "live",
+    "q1s": "SEBI circular 27 Jun 2024, SEBI/HO/AFD/AFD-POD-2/P/CIR/2024/89, Part A para 1(ii)",
+    "q1": "III. Diversification of investments: At every point of time, up to a maximum of 20% of the corpus of the FPI can be invested in the equity shares of an Indian listed entity.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "ONB/IFS/125",
+    "title": "GIFT City fund with a concentrated investor base",
+    "facts": [
+      [
+        "Applicant",
+        "IFSC fund with NRI/OCI/RI investors"
+      ],
+      [
+        "Investors",
+        "12 investors"
+      ],
+      [
+        "Largest holder",
+        "30% of the corpus"
+      ],
+      [
+        "Date",
+        "At registration"
+      ]
+    ],
+    "q": "Does it meet the diversification-of-investors condition?",
+    "opts": [
+      "Yes. Twelve investors is enough",
+      "No. It needs at least 20 investors, none above 25% of the corpus",
+      "Yes, if the largest investor is an NRI",
+      "No. It needs at least 50 investors"
+    ],
+    "ans": 1,
+    "why": "The IFSC exemption needs at least 20 investors, each contributing no more than 25% of the corpus. With 12 investors and a 30% holder, both limbs fail. An applicant must comply within three months of registration.",
+    "no": [
+      "The minimum is 20 investors.",
+      null,
+      "The 25% cap applies to every investor.",
+      "The minimum is 20, not 50."
+    ],
+    "cite": "SEBI circular 27 Jun 2024, SEBI/HO/AFD/AFD-POD-2/P/CIR/2024/89, IFSC conditions",
+    "status": "live",
+    "q1s": "SEBI circular 27 Jun 2024, SEBI/HO/AFD/AFD-POD-2/P/CIR/2024/89, Part A para 1(ii)",
+    "q1": "IV. Diversification of investors: The investors in the FPI are diversified at every point of time with the FPI having a minimum of 20 investors with each investor contributing not more than 25% to the corpus of the FPI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "KYC/REV/232",
+    "title": "KYC review for a high-risk-jurisdiction Category I FPI",
+    "facts": [
+      [
+        "FPI",
+        "Category I, registered under Reg 5(a)(i)"
+      ],
+      [
+        "Jurisdiction",
+        "High risk"
+      ],
+      [
+        "Date",
+        "After 1 December 2026"
+      ],
+      [
+        "Question",
+        "How often is KYC reviewed?"
+      ]
+    ],
+    "q": "What is the review period?",
+    "opts": [
+      "Every 2 years",
+      "Every 8 years",
+      "Every year",
+      "At each continuance, every 3 years"
+    ],
+    "ans": 1,
+    "why": "Under Table 6 (substituted by the 30 Oct 2026 circular), a Category I FPI registered under Reg 5(a)(i) in a high-risk jurisdiction is reviewed every 8 years. Other Category I FPIs in high-risk jurisdictions are reviewed every 2 years.",
+    "no": [
+      "Two years applies to other Category I FPIs in high-risk jurisdictions.",
+      null,
+      "The annual cycle was removed.",
+      "Review is no longer tied to continuance."
+    ],
+    "cite": "SEBI circular 30 Oct 2026 (KYC review and continuance; in force 1 Dec 2026), Part B para 5 Table 6",
+    "status": "live",
+    "q1s": "SEBI circular 30 Oct 2026 (KYC review and continuance; in force 1 Dec 2026), Part B para 5, Table 6",
+    "q1": "Table 6 Jurisdiction FPI Category – I FPI Category – II Registered under Regulation 5(a)(i) – every 8 High Risk years Every 2 years Others – every 2 years",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "FEE",
+    "d": 1,
+    "ref": "FEE/REG/175",
+    "title": "Registration fee for a Category I fund in 2027",
+    "facts": [
+      [
+        "Applicant",
+        "Category I pension fund"
+      ],
+      [
+        "Certificate granted",
+        "March 2027"
+      ],
+      [
+        "Block",
+        "Three years"
+      ],
+      [
+        "Question",
+        "What is the registration fee?"
+      ]
+    ],
+    "q": "How much?",
+    "opts": [
+      "₹2,30,000 for each three-year block",
+      "₹23,000 for each three-year block",
+      "US$2,500 for each three-year block",
+      "₹90,000 for each three-year block"
+    ],
+    "ans": 0,
+    "why": "From 3 January 2027 a Category I FPI pays ₹2,30,000 for each three-year block (US$2,500 earlier). ₹23,000 is Category II, and ₹90,000 is the Reg 43B relaxation application fee.",
+    "no": [
+      null,
+      "That is the Category II amount.",
+      "US$ amounts applied only until 2 January 2027.",
+      "That is the fee for applying for relaxation under Reg 43B."
+    ],
+    "cite": "FPI Regs 2019, Second Schedule Part A(1)–(2), as amended w.e.f. 3 Jan 2027",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Second Schedule, Part A(1)–(2), as amended w.e.f. 3 Jan 2027",
+    "q1": "(1) Foreign portfolio investor belonging to Category I and II shall pay registration fees of Rs. 2,30,000 and Rs. 23,000 in eligible foreign exchange equivalent, respectively or any other amount specified by the Board from time to time prior to the grant of certificate of registration to the designated depository participant. (2) Foreign portfolio investor belonging to Category I and II shall pay registration fees for every block of three years, till the validity of its registration, Provided that a SWAGAT-FI shall pay registration fees for every block of ten years, till the validity of its registration.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "FEE",
+    "d": 2,
+    "ref": "FEE/LAT/176",
+    "title": "Paying the fee late",
+    "facts": [
+      [
+        "FPI",
+        "Category II"
+      ],
+      [
+        "Fee due",
+        "Block expired in February 2027"
+      ],
+      [
+        "Paid",
+        "Eleven days late, within 30 days"
+      ],
+      [
+        "Question",
+        "What late fee applies per day?"
+      ]
+    ],
+    "q": "What is the per-day late fee?",
+    "opts": [
+      "₹4,500",
+      "₹500",
+      "₹90,000",
+      "No late fee within 30 days"
+    ],
+    "ans": 1,
+    "why": "Registration fee is treated as paid in time if paid with the late fee within 30 days of the expiry. The late fee from 3 January 2027 is ₹4,500 a day for Category I and ₹500 a day for Category II (earlier US$50 and US$5).",
+    "no": [
+      "₹4,500 a day is the Category I rate.",
+      null,
+      "₹90,000 is the Reg 43B relaxation fee.",
+      "The 30 days is the window to pay fee plus late fee, not a free period."
+    ],
+    "cite": "FPI Regs 2019, Second Schedule Part A(4), as amended w.e.f. 3 Jan 2027",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Second Schedule, Part A(4), as amended w.e.f. 3 Jan 2027",
+    "q1": "Provided that a foreign portfolio investor shall, wherever applicable, pay the late fee of Rs. 4,500 in eligible foreign exchange equivalent per day for Category I and Rs. 500 in eligible foreign exchange equivalent per day for Category-II foreign portfolio investors.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/CMD/430",
+    "title": "First step before trading physically settled commodity futures",
+    "facts": [
+      [
+        "FPI",
+        "Wants to trade non-agricultural physically settled futures"
+      ],
+      [
+        "Effective",
+        "1 June 2027"
+      ],
+      [
+        "Broker setup",
+        "Separate trading and clearing members"
+      ],
+      [
+        "Question",
+        "What must be signed first?"
+      ]
+    ],
+    "q": "What is required before trading?",
+    "opts": [
+      "Nothing; FPIs trade like any client",
+      "A tripartite agreement with the Clearing Member and Trading Member",
+      "A bipartite agreement with SEBI",
+      "A fresh FPI registration"
+    ],
+    "ans": 1,
+    "why": "The FPI must sign a tripartite agreement with the Clearing Member and Trading Member (or a bipartite one with a Trading cum Clearing Member). The TM/TCM becomes the designated TM/TCM for devolvement. The Clearing Member informs the exchange and clearing corporation before the FPI trades.",
+    "no": [
+      "An agreement is mandatory before trading.",
+      null,
+      "The agreement is with the members, not SEBI.",
+      "No new registration; only the agreement is needed."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, effective 1 Jun 2027",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, effective 1 Jun 2027, para 4.2.3(i)",
+    "q1": "(a) An FPI shall enter into a tripartite agreement with the Clearing Member (CM) and Trading Member(TM), or a bipartite agreement with the Trading Cum Clearing Member(TCM) (or any other nomenclature used by the exchanges in this regard) as per their membership structure. The TM/TCM entering into such agreement, only for the purpose of devolvement of open positions, shall henceforth be called as designated TM/TCM.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/CMD/431",
+    "title": "Open position on the day before tender",
+    "facts": [
+      [
+        "FPI",
+        "Holds an expiring non-cash settled commodity future"
+      ],
+      [
+        "Position",
+        "Not squared off or rolled over"
+      ],
+      [
+        "Day",
+        "The day before the tender period starts (T-1)"
+      ],
+      [
+        "Question",
+        "What happens?"
+      ]
+    ],
+    "q": "What happens to the position?",
+    "opts": [
+      "It goes to physical delivery in the FPI name",
+      "It devolves on the designated TM/TCM after market close on T-1",
+      "SEBI cancels the FPI registration",
+      "The exchange extends the contract for the FPI"
+    ],
+    "ans": 1,
+    "why": "Open (residual) positions at the end of the day preceding the tender period devolve on the designated TM/TCM, automatically after market hours on T-1 and before the clearing corporation starts end-of-day activity.",
+    "no": [
+      "FPIs cannot take delivery. The position devolves.",
+      null,
+      "Devolvement is not a registration action.",
+      "No extension exists."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, effective 1 Jun 2027",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, effective 1 Jun 2027, para 4.2.3 and Master Circular Part C",
+    "q1": "(c) Any open (residual) positions of the FPI at the end of the day preceding the start of the tender period shall devolve upon the designated TM/TCM",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/CMD/432",
+    "title": "Adding to a position close to tender",
+    "facts": [
+      [
+        "FPI",
+        "Trades non-agricultural commodity futures"
+      ],
+      [
+        "Timing",
+        "Two trading days before the tender period"
+      ],
+      [
+        "Order",
+        "Buy more of the expiring futures"
+      ],
+      [
+        "Question",
+        "Is it allowed?"
+      ]
+    ],
+    "q": "Can the FPI add?",
+    "opts": [
+      "Yes, until T-1",
+      "No. Three trading days before tender, no fresh positions that increase the FPI position are allowed",
+      "Yes, with prior exchange approval",
+      "No. FPIs may not hold commodity futures at all"
+    ],
+    "ans": 1,
+    "why": "Three trading days before the tender period starts, no fresh position that increases the FPI existing position in the expiring contract is allowed. Positions arising from devolvement of options on futures on expiry are not treated as fresh positions.",
+    "no": [
+      "The bar starts three trading days before.",
+      null,
+      "No approval route exists.",
+      "FPIs may participate until the tender period starts."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, effective 1 Jun 2027",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, effective 1 Jun 2027, Master Circular Part C",
+    "q1": "(b) Three trading days prior to the commencement of the tender/staggered delivery period, no fresh positions that result in an increase in the FPI's existing positions in the expiring futures contract shall be allowed; however, positions arising from the devolvement of options on futures on expiry shall not be treated as fresh positions for this purpose.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/NET/433",
+    "title": "Settling cash market trades on a net basis",
+    "facts": [
+      [
+        "FPI",
+        "Buys and sells the same shares in one day"
+      ],
+      [
+        "Question",
+        "Can funds be settled on a net basis?"
+      ],
+      [
+        "Transactions",
+        "Outright cash-market transactions"
+      ],
+      [
+        "Date",
+        "2026 circular"
+      ]
+    ],
+    "q": "What did SEBI permit?",
+    "opts": [
+      "Nothing changed; settlement stays gross",
+      "Net settlement of funds for outright cash-market transactions",
+      "Intraday square-off for FPIs",
+      "Net settlement for all derivatives"
+    ],
+    "ans": 1,
+    "why": "SEBI permitted net settlement of funds for outright transactions by FPIs in the cash market to cut liquidity and funding costs. Day trading (intraday square-off) is still not allowed for institutional investors.",
+    "no": [
+      "The circular permits net settlement of funds.",
+      null,
+      "No intraday square-off is allowed for institutions.",
+      "The circular covers cash-market outright transactions only."
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, FPI cash market)",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, FPI cash market)",
+    "q1": "it is decided to permit net settlement of funds for outright transactions undertaken by FPIs in cash market.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/ODI/425",
+    "title": "Hedging an ODI",
+    "facts": [
+      [
+        "Issuer",
+        "FPI with an ODI-suffix registration"
+      ],
+      [
+        "ODI",
+        "On Indian equity shares"
+      ],
+      [
+        "Plan",
+        "Hedge with index futures"
+      ],
+      [
+        "Date",
+        "After 17 Dec 2024"
+      ]
+    ],
+    "q": "How must the ODI be hedged?",
+    "opts": [
+      "With index futures on the exchange",
+      "One-to-one with the same securities, throughout the ODI tenure",
+      "Not at all",
+      "Half with securities, half with futures"
+    ],
+    "ans": 1,
+    "why": "ODIs may only have securities (other than derivatives) as underlying and must be fully hedged with the same securities, one-to-one, for the whole tenure. Hedging ODIs with derivative positions on Indian exchanges is not allowed.",
+    "no": [
+      "Derivative hedges are barred.",
+      null,
+      "ODIs must be fully hedged.",
+      "Hedging must be fully with securities."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 1",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 1",
+    "q1": "Accordingly, ODIs shall only have securities (other than derivatives) as underlying and shall be fully hedged with the same securities on a one-to-one basis, throughout the tenure of the ODI.",
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"

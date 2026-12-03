@@ -60,3 +60,7 @@ Short names: **Regs** = SEBI (FPI) Regulations 2019 as amended; **MC** = Master 
 
 ## Not covered (unverified)
 RBI/FEMA debt limits, VRR, tax rates and SWAGAT-FI fee amounts come from secondary sources and are kept out until read from primary text.
+
+---
+## Where these cases live in the game
+The case studies are now playable case files in `question-bank/Question_Bank.xlsx` / `questions.csv`: ONB/IFS/122–125, ONB/REN/219, KYC/REV/231–232, FEE/REG/171, 175, FEE/LAT/176, FEE/ODI/174, INV/ODI/422–425, GSF/CHG/305, GSF/INV/306, INV/CMD/430–432, INV/NET/433, MON/CHG/110.
