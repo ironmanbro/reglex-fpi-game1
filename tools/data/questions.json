@@ -21003,5 +21003,859 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "SET/NET/700",
+    "title": "What counts as outright",
+    "facts": [
+      [
+        "FPI trade",
+        "Bought shares of Stock X today, no sale of X"
+      ],
+      [
+        "Cycle",
+        "Same settlement cycle"
+      ],
+      [
+        "Question",
+        "Is X an outright transaction?"
+      ],
+      [
+        "Rule",
+        "Para 3"
+      ]
+    ],
+    "q": "Is X outright?",
+    "opts": [
+      "Yes. Outright means only a purchase or only a sale in that security in the cycle",
+      "No, outright needs a purchase and a sale",
+      "No, only sales are outright",
+      "Only if the trade is above INR 1 crore"
+    ],
+    "ans": 0,
+    "why": "An outright transaction is either a purchase or a sale, but not both, in a security in a settlement cycle by an FPI.",
+    "no": [
+      null,
+      "That describes a non-outright security.",
+      "Outright covers a pure purchase too.",
+      "There is no value test."
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 3",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 3",
+    "q1": "‘outright transactions’ shall mean either a purchase or a sale transaction, but not both, in a security in a settlement cycle undertaken by an FPI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "SET/NET/701",
+    "title": "Security bought and sold same day",
+    "facts": [
+      [
+        "FPI",
+        "Buys and sells Stock B in the same cycle"
+      ],
+      [
+        "Stock A",
+        "Outright buy"
+      ],
+      [
+        "Stock C",
+        "Outright sell"
+      ],
+      [
+        "Question",
+        "How is B settled?"
+      ]
+    ],
+    "q": "How is B settled?",
+    "opts": [
+      "Netted with A and C",
+      "Gross, as now. It is left out of netting",
+      "Netted only with C",
+      "Not settled until next cycle"
+    ],
+    "ans": 1,
+    "why": "Securities having both purchase and sale in a settlement cycle are excluded from netting and settled on gross basis.",
+    "no": [
+      "Securities with both sides are excluded from netting.",
+      null,
+      "B is excluded; no netting with any security.",
+      "Settlement timing does not change."
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 4(a)",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 4(a)",
+    "q1": "Transactions in securities having both purchase and sale transactions in a settlement cycle shall be excluded from netting.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "SET/NET/702",
+    "title": "Excess outright sale",
+    "facts": [
+      [
+        "Outright sales",
+        "INR 3,000"
+      ],
+      [
+        "Outright purchases",
+        "INR 1,000"
+      ],
+      [
+        "Non-outright purchase obligation",
+        "INR 500"
+      ],
+      [
+        "Question",
+        "Can the INR 2,000 excess sale cover the INR 500?"
+      ]
+    ],
+    "q": "Can it cover it?",
+    "opts": [
+      "Yes in full",
+      "Yes up to INR 1,000",
+      "No. Excess outright sale cannot be adjusted against non-outright purchase obligations",
+      "Yes if the custodian agrees"
+    ],
+    "ans": 2,
+    "why": "If outright sale exceeds outright purchase, the excess outright sale is not adjusted towards non-outright purchase obligations.",
+    "no": [
+      "The framework bars this adjustment.",
+      "No partial adjustment is allowed.",
+      null,
+      "Custodian consent does not change the rule."
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 4(b)",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 4(b)",
+    "q1": "if value of outright sale exceeds the value of outright purchase, the excess outright sale shall not be adjusted towards non-outright purchase obligations.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "SET/NET/703",
+    "title": "Shortfall in outright sales",
+    "facts": [
+      [
+        "Outright sales",
+        "INR 1,000"
+      ],
+      [
+        "Outright purchases",
+        "INR 2,500"
+      ],
+      [
+        "Non-outright purchase obligation",
+        "INR 700"
+      ],
+      [
+        "Question",
+        "What must the FPI fund?"
+      ]
+    ],
+    "q": "What must it fund?",
+    "opts": [
+      "Only INR 1,500",
+      "Only INR 700",
+      "INR 2,500 in full",
+      "The INR 1,500 residual plus the INR 700 non-outright purchase obligation"
+    ],
+    "ans": 3,
+    "why": "If outright sale is less than outright purchase, the residual amount along with non-outright purchase obligations is funded by the FPI.",
+    "no": [
+      "The non-outright obligation is funded too.",
+      "The residual must also be funded.",
+      "The outright sale offsets part of the purchases.",
+      null
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 4(b)",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 4(b)",
+    "q1": "the residual amount along with non-outright purchase obligations shall be funded by the FPI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "SET/NET/704",
+    "title": "Securities still move gross",
+    "facts": [
+      [
+        "FPI",
+        "Wants netting of funds"
+      ],
+      [
+        "Question",
+        "How do securities settle between FPI and custodian?"
+      ]
+    ],
+    "q": "How do they settle?",
+    "opts": [
+      "Still on gross basis; only funds are netted",
+      "Net basis",
+      "Not settled",
+      "Settled at the exchange only"
+    ],
+    "ans": 0,
+    "why": "Settlement of securities continues on gross basis between FPI and custodian.",
+    "no": [
+      null,
+      "The circular nets funds, not securities.",
+      "Securities must still be delivered.",
+      "Settlement stays between FPI and custodian."
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 5",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 5",
+    "q1": "settlement of securities shall continue to be carried out on gross basis between FPI and custodian.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "SET/NET/705",
+    "title": "Tax on netted trades",
+    "facts": [
+      [
+        "FPI",
+        "Net settles outright trades"
+      ],
+      [
+        "Question",
+        "On what basis do STT and stamp duty apply?"
+      ]
+    ],
+    "q": "On what basis?",
+    "opts": [
+      "On the net amount",
+      "Delivery basis, as before",
+      "Waived",
+      "Intraday basis"
+    ],
+    "ans": 1,
+    "why": "Securities Transaction Tax and stamp duty continue to be charged on delivery basis.",
+    "no": [
+      "Tax is not charged on net funds.",
+      null,
+      "Netting gives no waiver.",
+      "Delivery trades are not intraday."
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 5",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 5",
+    "q1": "Securities Transaction Tax (STT) and stamp duty shall continue to be charged on delivery basis.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "SET/NET/706",
+    "title": "Why netting was allowed",
+    "facts": [
+      [
+        "Market concern",
+        "Extra liquidity, forex slippage, operational burden"
+      ],
+      [
+        "Peak days",
+        "Index rebalancing"
+      ],
+      [
+        "Question",
+        "What aim does the circular state?"
+      ]
+    ],
+    "q": "What is the stated aim?",
+    "opts": [
+      "Cutting FPI limits",
+      "Raising STT",
+      "Better operational efficiency and lower cost of funding for FPIs",
+      "Allowing FPI day trading"
+    ],
+    "ans": 2,
+    "why": "The framework is to enhance operational efficiency and reduce funding cost for FPIs.",
+    "no": [
+      "It is a relief measure.",
+      "It does not touch tax rates.",
+      null,
+      "Institutions still cannot square off intraday."
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 3",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 3",
+    "q1": "with an objective to enhance operational efficiency and reduce cost of funding for FPIs",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "SET/NET/707",
+    "title": "Who sets the standards",
+    "facts": [
+      [
+        "Circular",
+        "Needs implementation standards"
+      ],
+      [
+        "Question",
+        "Who formulates them?"
+      ]
+    ],
+    "q": "Who does it?",
+    "opts": [
+      "Each FPI separately",
+      "The RBI alone",
+      "The stock exchanges only",
+      "The Custodians and Designated Depository Participants Standards Setting Forum after consulting stakeholders"
+    ],
+    "ans": 3,
+    "why": "CDSSF formulates the implementation standards after consulting relevant stakeholders.",
+    "no": [
+      "No single FPI sets them.",
+      "The circular names a forum.",
+      "The forum consults the stakeholders.",
+      null
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 7",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 7",
+    "q1": "The implementation standards shall be formulated by the Custodians and Designated Depository Participants Standards Setting Forum (CDSSF), after consulting the relevant stakeholders.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "SET/NET/708",
+    "title": "Deadline for netting",
+    "facts": [
+      [
+        "Circular date",
+        "24 April 2026"
+      ],
+      [
+        "Question",
+        "By when must it be implemented?"
+      ]
+    ],
+    "q": "By when?",
+    "opts": [
+      "On or before 31 December 2026",
+      "1 April 2026",
+      "30 June 2026",
+      "31 March 2027"
+    ],
+    "ans": 0,
+    "why": "The provisions are to be implemented on or before 31 December 2026.",
+    "no": [
+      null,
+      "That is before the circular date.",
+      "Earlier than the deadline.",
+      "Later than the deadline."
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 9",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 9",
+    "q1": "The provisions of this circular shall be implemented on or before December 31, 2026.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "SET/NET/709",
+    "title": "Why FPIs settle gross today",
+    "facts": [
+      [
+        "Rule",
+        "Institutional investors cannot day trade"
+      ],
+      [
+        "Effect",
+        "FPI trades grossed at custodian level"
+      ],
+      [
+        "Question",
+        "How does the custodian settle with the clearing corporation?"
+      ]
+    ],
+    "q": "How?",
+    "opts": [
+      "Gross",
+      "On a net basis",
+      "Cash only",
+      "Not at all"
+    ],
+    "ans": 1,
+    "why": "Transactions are grossed at custodian level, but custodians settle their deliveries net with the clearing corporations.",
+    "no": [
+      "Custodians already net with the CC.",
+      null,
+      "Mode is not cash only.",
+      "Settlement does occur."
+    ],
+    "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 1",
+    "status": "live",
+    "q1s": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 1",
+    "q1": "The custodians, however, settle their deliveries on a net basis with the Clearing Corporations (CCs).",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "CMD/ETC/710",
+    "title": "Which commodity contracts",
+    "facts": [
+      [
+        "FPI",
+        "Wants to trade physically settled futures"
+      ],
+      [
+        "Commodity",
+        "Non-agricultural"
+      ],
+      [
+        "Question",
+        "Which contracts are barred for FPIs?"
+      ]
+    ],
+    "q": "What stays barred?",
+    "opts": [
+      "All non-agricultural futures",
+      "Only index contracts",
+      "Options in goods; FPIs may take other non-agricultural contracts and indices",
+      "Nothing is barred"
+    ],
+    "ans": 2,
+    "why": "FPIs may participate in non-agricultural commodity derivative contracts (except options in goods) and indices of non-agricultural commodities, with conditions for non-cash settled ones.",
+    "no": [
+      "Futures are permitted under the revised para.",
+      "Indices are also permitted.",
+      null,
+      "Options in goods are excluded."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.1 (4.2.2.(i))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.1 (4.2.2.(i))",
+    "q1": "FPIs are allowed to participate in non-agricultural commodity derivative contracts (except in option in goods)",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "CMD/ETC/711",
+    "title": "Who is the designated trading member",
+    "facts": [
+      [
+        "FPI",
+        "Has several trading members"
+      ],
+      [
+        "Question",
+        "How many designated TM/TCMs may it appoint?"
+      ]
+    ],
+    "q": "How many?",
+    "opts": [
+      "One per contract",
+      "Any number",
+      "None needed",
+      "One, across all exchanges and commodities, or one per exchange, or one per commodity or group within an exchange"
+    ],
+    "ans": 3,
+    "why": "The FPI may trade through multiple trading members but has only one designated TM/TCM under one of three structures.",
+    "no": [
+      "The circular does not allow one per contract.",
+      "The FPI may trade through many members but have a single designated one in the chosen structure.",
+      "A designated TM/TCM is required.",
+      null
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(i)(c))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(i)(c))",
+    "q1": "there shall be only one designated TM/TCM, as specified below:",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "CMD/ETC/712",
+    "title": "Agreement before first trade",
+    "facts": [
+      [
+        "FPI",
+        "Plans its first deliverable commodity trade"
+      ],
+      [
+        "Question",
+        "When may the exchange allow trading?"
+      ]
+    ],
+    "q": "When?",
+    "opts": [
+      "Only after the clearing member confirms the agreement to the clearing corporation",
+      "Any time",
+      "After KYC alone",
+      "After the first margin call"
+    ],
+    "ans": 0,
+    "why": "The exchange allows trading for the FPI client only upon confirmation of the agreement by the clearing member to the clearing corporation.",
+    "no": [
+      null,
+      "An agreement is needed first.",
+      "KYC alone is not enough.",
+      "Margin calls come after."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(i)(b))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(i)(b))",
+    "q1": "The Exchange shall allow trading for the FPI client only upon confirmation of such agreement by the CM to the CC.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "CMD/ETC/713",
+    "title": "Informing the designated member of devolution",
+    "facts": [
+      [
+        "Open position",
+        "Not squared off"
+      ],
+      [
+        "Today",
+        "Day T-2"
+      ],
+      [
+        "Question",
+        "Who must inform the designated TM and by when?"
+      ]
+    ],
+    "q": "Who and by when?",
+    "opts": [
+      "The FPI, on T-1",
+      "The FPI’s clearing member, by end of day on T-2",
+      "The exchange, on T",
+      "The clearing member, after devolvement"
+    ],
+    "ans": 1,
+    "why": "The clearing member informs the designated TM by end of day T-2 of open positions liable to devolve, so margins can be arranged.",
+    "no": [
+      "The duty is on the clearing member.",
+      null,
+      "Not the exchange, and not on T.",
+      "It must be before the devolvement."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(iii)(b))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(iii)(b))",
+    "q1": "the Clearing Member of FPI shall, by end-of-day on T-2, inform the designated TM of the FPI's open position that is liable to devolve under the Safeguard Mechanism.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "CMD/ETC/714",
+    "title": "Price at devolvement",
+    "facts": [
+      [
+        "FPI",
+        "Failed to square off by T-1"
+      ],
+      [
+        "Question",
+        "At what price is the position devolved?"
+      ]
+    ],
+    "q": "At what price?",
+    "opts": [
+      "The previous day’s price",
+      "A negotiated price",
+      "The Closing Price or Daily Settlement Price declared that day",
+      "The tender period price"
+    ],
+    "ans": 2,
+    "why": "Devolvement is executed at the Closing Price or Daily Settlement Price declared by the exchange on that day and treated as a Normal Market trade.",
+    "no": [
+      "Not the previous day.",
+      "Price is set by the exchange.",
+      null,
+      "Devolvement happens before tender."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(iii)(c))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(iii)(c))",
+    "q1": "the devolvement of the open position of the FPI shall be executed at the Closing Price/Daily Settlement Price, as declared by the Exchange on the day of devolvement of the position.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "CMD/ETC/715",
+    "title": "After devolvement",
+    "facts": [
+      [
+        "FPI",
+        "Position devolved to designated TM"
+      ],
+      [
+        "Question",
+        "What rights does the FPI keep over that position?"
+      ]
+    ],
+    "q": "What rights?",
+    "opts": [
+      "It keeps delivery rights",
+      "It keeps price risk",
+      "It keeps margin duty",
+      "None. The position is closed for the FPI, and all rights and obligations vest in the designated TM/TCM"
+    ],
+    "ans": 3,
+    "why": "On devolvement, the FPI ceases to have any right, title, obligation or exposure, including in the tender and delivery process.",
+    "no": [
+      "It ceases to have right or exposure.",
+      "All exposure moves to the TM/TCM.",
+      "The FPI has no further obligation.",
+      null
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(iii)(d))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(iii)(d))",
+    "q1": "the FPI's open position in the contract shall be treated as closed, and the FPI shall cease to have any further right, title, obligation, or exposure in respect of such position",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "CMD/ETC/716",
+    "title": "Clearing member blocks new positions",
+    "facts": [
+      [
+        "Day",
+        "T-3"
+      ],
+      [
+        "FPI",
+        "Tries to add to near-month deliverable futures"
+      ],
+      [
+        "Question",
+        "What must the clearing member do?"
+      ]
+    ],
+    "q": "What must it do?",
+    "opts": [
+      "Not accept or clear any trade that increases the FPI’s open position",
+      "Accept the trade",
+      "Accept if margin is paid",
+      "Accept up to half"
+    ],
+    "ans": 0,
+    "why": "From T-3, the clearing member does not accept or clear any trade that increases an FPI’s open position in the near-month deliverable futures contract.",
+    "no": [
+      null,
+      "It is barred from T-3.",
+      "Margin does not change the bar.",
+      "There is no partial allowance."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(iii)(e))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(iii)(e))",
+    "q1": "From T-3 day, the clearing member shall not accept or clear any trade that results in an increase of an FPI's open position",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "CMD/ETC/717",
+    "title": "Is devolvement an OTC deal",
+    "facts": [
+      [
+        "FPI",
+        "Devolved position to designated TM"
+      ],
+      [
+        "Question",
+        "How is the devolvement treated?"
+      ]
+    ],
+    "q": "How is it treated?",
+    "opts": [
+      "As an OTC derivative",
+      "As a trade with applicable statutory levies, not as an OTC derivative or off-market transfer",
+      "As an off-market transfer",
+      "As a gift"
+    ],
+    "ans": 1,
+    "why": "Devolvement under the special arrangement is not treated as OTC, and transfer-between-client-code rules do not apply; it is considered a trade with applicable statutory levies.",
+    "no": [
+      "It is not OTC.",
+      null,
+      "Off-market transfer rules do not apply.",
+      "It is a trade."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.1 (4.2.2.(i)(d))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.1 (4.2.2.(i)(d))",
+    "q1": "shall not be treated as OTC derivatives",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "CMD/ETC/718",
+    "title": "Time to cut position limits",
+    "facts": [
+      [
+        "Designated TM",
+        "Proprietary account breaches position limit because of devolved FPI positions"
+      ],
+      [
+        "Question",
+        "How long to reduce?"
+      ]
+    ],
+    "q": "How long?",
+    "opts": [
+      "Same day",
+      "Five trading days",
+      "Up to two trading days, without penal action",
+      "Thirty days"
+    ],
+    "ans": 2,
+    "why": "The TM/TCM gets up to two trading days from devolvement to bring positions within limits, and the position is not a violation during that period.",
+    "no": [
+      "Two days are allowed.",
+      "Longer than allowed.",
+      null,
+      "Longer than allowed."
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(v))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(v))",
+    "q1": "the TM/TCM shall be permitted a period up to two trading days from the date of devolvement to reduce such position to within the prescribed limits",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "CMD/ETC/719",
+    "title": "Risk Absorption Charge",
+    "facts": [
+      [
+        "FPI",
+        "Failed to square off by T-1"
+      ],
+      [
+        "Agreement",
+        "Includes a pre-agreed charge"
+      ],
+      [
+        "Question",
+        "What must be true of the charge?"
+      ]
+    ],
+    "q": "What must be true?",
+    "opts": [
+      "Set by the exchange later",
+      "Not disclosed",
+      "Only from the FPI’s next trade",
+      "Its quantum and computation must be disclosed to and agreed by the FPI at onboarding"
+    ],
+    "ans": 3,
+    "why": "The Risk Absorption Charge, if included, is disclosed to and agreed by the FPI at onboarding and is without prejudice to any exchange penalty.",
+    "no": [
+      "It is pre-agreed.",
+      "Disclosure is mandatory.",
+      "It is set at onboarding.",
+      null
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(vi)(a))",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.3 (4.2.3(vi)(a))",
+    "q1": "The quantum and manner of computation of the said charge shall be disclosed to, and agreed by, the FPI at the time of onboarding",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "CMD/ETC/720",
+    "title": "When it starts",
+    "facts": [
+      [
+        "Circular date",
+        "27 Nov 2026"
+      ],
+      [
+        "Question",
+        "When do the changes come into effect?"
+      ]
+    ],
+    "q": "When?",
+    "opts": [
+      "1 Dec 2026",
+      "1 Jan 2027",
+      "Immediately",
+      "1 June 2027"
+    ],
+    "ans": 3,
+    "why": "The circular comes into effect from 1 June 2027.",
+    "no": [
+      "Too early.",
+      "Too early.",
+      "The circular names a later date.",
+      null
+    ],
+    "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 3",
+    "status": "live",
+    "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 3",
+    "q1": "The circular shall come into effect from June 01, 2027.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
