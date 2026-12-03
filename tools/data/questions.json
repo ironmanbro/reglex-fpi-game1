@@ -21857,5 +21857,595 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "GS",
+    "d": 3,
+    "ref": "GSF/TRN/310",
+    "title": "Regular FPI moves to G-Sec only",
+    "facts": [
+      [
+        "FPI",
+        "Existing regular FPI holding equity and G-Secs"
+      ],
+      [
+        "Wish",
+        "Become a GS-FPI"
+      ],
+      [
+        "DDP check",
+        "Required"
+      ],
+      [
+        "Question",
+        "What must the DDP ensure?"
+      ]
+    ],
+    "q": "What must the DDP ensure?",
+    "opts": [
+      "Only that fees are paid",
+      "That equity is held below 10%",
+      "The FPI has divested all holdings except Government Securities, and the demat account is closed or fail-safe controls bar other assets",
+      "Nothing; a declaration is enough"
+    ],
+    "ans": 2,
+    "why": "On a transition request to GS-FPI, DDPs ensure the FPI has divested all holdings except Government Securities, and with depositories that the demat account is closed or has fail-safe controls.",
+    "no": [
+      "Fees are not the test.",
+      "No equity may remain.",
+      null,
+      "A declaration is needed, but the DDP must also check divestment."
+    ],
+    "cite": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 19(iii)",
+    "status": "live",
+    "q1s": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 19(iii)",
+    "q1": "DDPs shall ensure the FPI has divested all its holdings, except the securities permitted for GS-FPIs, i.e., Government Securities.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "GS",
+    "d": 3,
+    "ref": "GSF/TRN/311",
+    "title": "G-Sec fund becomes a regular FPI",
+    "facts": [
+      [
+        "GS-FPI",
+        "Wants to buy equity"
+      ],
+      [
+        "Question",
+        "What must it give DDP?"
+      ]
+    ],
+    "q": "What must it give?",
+    "opts": [
+      "Only a declaration",
+      "Nothing; it can buy now",
+      "A fresh registration after 6 months",
+      "A declaration, incremental information and documents as applicable to a regular FPI"
+    ],
+    "ans": 3,
+    "why": "A GS-FPI transitioning to regular FPI makes a declaration to its DDP, provides incremental information and documents applicable to regular FPIs, and complies as a regular FPI from the effective date.",
+    "no": [
+      "Incremental documents are also required.",
+      "Equity needs prior transition.",
+      "No waiting period is stated.",
+      null
+    ],
+    "cite": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 19(iv)",
+    "status": "live",
+    "q1s": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 19(iv)",
+    "q1": "shall provide incremental information and submit documents as are applicable to a regular FPI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "GS",
+    "d": 2,
+    "ref": "GSF/TRN/312",
+    "title": "New applicant says it is G-Sec only",
+    "facts": [
+      [
+        "Applicant",
+        "New FPI, only Government Securities"
+      ],
+      [
+        "Question",
+        "How does it identify as a GS-FPI?"
+      ]
+    ],
+    "q": "How?",
+    "opts": [
+      "By a declaration to its DDP at onboarding",
+      "By a letter to SEBI",
+      "By a request to RBI",
+      "After a year of G-Sec trading"
+    ],
+    "ans": 0,
+    "why": "New FPI applicants willing to invest only in Government Securities identify themselves as GS-FPIs by declaration to their DDPs at onboarding.",
+    "no": [
+      null,
+      "The DDP receives it.",
+      "RBI is not the channel.",
+      "No trading history is needed."
+    ],
+    "cite": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 19(i)",
+    "status": "live",
+    "q1s": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 19(i)",
+    "q1": "New FPI applicants willing to invest only in Government Securities may identify themselves as GS-FPIs by making appropriate declaration to their DDPs at the time of on boarding.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "GS",
+    "d": 3,
+    "ref": "GSF/CHG/313",
+    "title": "Change at a G-Sec-only FPI",
+    "facts": [
+      [
+        "GS-FPI",
+        "Material change (Type I or II)"
+      ],
+      [
+        "Question",
+        "By when must it inform and give documents?"
+      ]
+    ],
+    "q": "By when?",
+    "opts": [
+      "Within 7 days",
+      "At next renewal",
+      "Within 180 days",
+      "As soon as possible and within 30 days"
+    ],
+    "ans": 3,
+    "why": "GS-FPIs inform all material changes (Type I and II) and provide documents as soon as possible and within 30 days.",
+    "no": [
+      "Longer than 7 days is allowed.",
+      "Not deferred until renewal.",
+      "Too long.",
+      null
+    ],
+    "cite": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 14(i)(d)",
+    "status": "live",
+    "q1s": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 14(i)(d)",
+    "q1": "in case of GS-FPIs, all material changes (both Type I and Type II) shall be informed and supporting documents (if any) shall be provided by such FPIs as soon as possible and within 30 days of such change.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "GS",
+    "d": 3,
+    "ref": "GSF/KYC/314",
+    "title": "KYC review cycle for G-Sec fund",
+    "facts": [
+      [
+        "FPI",
+        "GS-FPI"
+      ],
+      [
+        "Question",
+        "What sets its custodian KYC review periodicity?"
+      ]
+    ],
+    "q": "What sets it?",
+    "opts": [
+      "A fixed 2 years",
+      "It follows the periodicity applicable to its bank accounts as prescribed by RBI",
+      "A fixed 10 years",
+      "The exchange rules"
+    ],
+    "ans": 1,
+    "why": "For GS-FPIs, KYC review periodicity is harmonised with that for their bank accounts as prescribed by RBI.",
+    "no": [
+      "No fixed 2-year rule applies to GS-FPIs.",
+      null,
+      "10 years is for SWAGAT-FI.",
+      "Exchanges do not set it."
+    ],
+    "cite": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part B para 5(ii)",
+    "status": "live",
+    "q1s": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part B para 5(ii)",
+    "q1": "In case of GS-FPIs, periodicity of KYC review by custodians shall be harmonized with the applicable periodicity of KYC review of their respective bank accounts, as prescribed by RBI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "GS",
+    "d": 2,
+    "ref": "GSF/EFF/315",
+    "title": "When GS-FPI relief started",
+    "facts": [
+      [
+        "Circular",
+        "10 Sep 2025"
+      ],
+      [
+        "Question",
+        "From when did these provisions apply?"
+      ]
+    ],
+    "q": "From when?",
+    "opts": [
+      "8 February 2026",
+      "10 Sep 2025",
+      "1 Dec 2026",
+      "1 Jun 2026"
+    ],
+    "ans": 0,
+    "why": "The provisions came into force with effect from 8 February 2026.",
+    "no": [
+      null,
+      "That is the circular date.",
+      "That is another circular’s date.",
+      "That is the SWAGAT date."
+    ],
+    "cite": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, para 6",
+    "status": "live",
+    "q1s": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, para 6",
+    "q1": "The provisions of this circular shall come into force with effect from February 08, 2026.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "GS",
+    "d": 2,
+    "ref": "GSF/SOP/316",
+    "title": "Who writes the SOP",
+    "facts": [
+      [
+        "Circular",
+        "Needs a standard operating procedure"
+      ],
+      [
+        "Question",
+        "Who formulates it?"
+      ]
+    ],
+    "q": "Who?",
+    "opts": [
+      "Each DDP",
+      "Each depository",
+      "CDSSF, in consultation with SEBI",
+      "The FPI"
+    ],
+    "ans": 2,
+    "why": "CDSSF, in consultation with SEBI, formulates the SOP for implementing the circular.",
+    "no": [
+      "A common SOP is needed.",
+      "Depositories do not write it.",
+      null,
+      "FPIs do not write it."
+    ],
+    "cite": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, para 5",
+    "status": "live",
+    "q1s": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, para 5",
+    "q1": "Custodians and Designated Depository Participants Standards Setting Forum (CDSSF), in consultation with SEBI, shall formulate a standard operating procedure",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "GS",
+    "d": 3,
+    "ref": "GSF/GRP/317",
+    "title": "Investor group no longer needed",
+    "facts": [
+      [
+        "FPI",
+        "Invests only in Government Securities"
+      ],
+      [
+        "Date",
+        "After 7 Sep 2026"
+      ],
+      [
+        "Reason",
+        "RBI withdrew the concentration limit for the General Route on 5 Jun 2026"
+      ],
+      [
+        "Question",
+        "Must it furnish investor group details?"
+      ]
+    ],
+    "q": "Must it?",
+    "opts": [
+      "Yes always",
+      "Yes if it uses the General Route",
+      "No. FPIs investing only in G-Secs need not furnish investor group details",
+      "Only if registered before 2026"
+    ],
+    "ans": 2,
+    "why": "Since RBI withdrew the concentration limit for G-Sec investment through the General Route, FPIs investing only in G-Secs need not furnish investor group details.",
+    "no": [
+      "The requirement was removed.",
+      "The General Route limit is withdrawn.",
+      null,
+      "Registration date is irrelevant."
+    ],
+    "cite": "SEBI circular 7 Sep 2026 (GS-FPIs, investor group), HO/(485)2026-AFD-POD2/I/20296/2026, paras 3–4",
+    "status": "live",
+    "q1s": "SEBI circular 7 Sep 2026 (GS-FPIs, investor group), HO/(485)2026-AFD-POD2/I/20296/2026, paras 3–4",
+    "q1": "FPIs investing only in Government Securities shall not be required to furnish investor group details.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "GS",
+    "d": 3,
+    "ref": "GSF/NRI/318",
+    "title": "Residents in a G-Sec fund",
+    "facts": [
+      [
+        "GS-FPI",
+        "Has resident Indian contributors"
+      ],
+      [
+        "Question",
+        "What condition applies to their money?"
+      ]
+    ],
+    "q": "What condition applies?",
+    "opts": [
+      "No condition",
+      "Only above INR 1 crore",
+      "Only through banks abroad",
+      "It comes through LRS and into global funds with Indian exposure below 50%"
+    ],
+    "ans": 3,
+    "why": "For GS-FPIs, resident Indian individual contributions must be made through the LRS notified by RBI and be in global funds whose Indian exposure is less than 50%.",
+    "no": [
+      "A condition applies.",
+      "There is no value test.",
+      "LRS is the route.",
+      null
+    ],
+    "cite": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 1(ii)(da)",
+    "status": "live",
+    "q1s": "SEBI circular 10 Sep 2025 (GS-FPIs; effective 8 Feb 2026), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 1(ii)(da)",
+    "q1": "contribution of resident Indian individuals shall be made through the LRS notified by RBI and shall be in global funds whose Indian exposure is less than 50%.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 2,
+    "ref": "INV/ODX/510",
+    "title": "Extension of ODI disclosure start",
+    "facts": [
+      [
+        "Original date",
+        "5 months after 17 Dec 2024"
+      ],
+      [
+        "Revised date",
+        "?"
+      ],
+      [
+        "Question",
+        "To when was the timeline extended?"
+      ]
+    ],
+    "q": "To when?",
+    "opts": [
+      "17 November 2025",
+      "17 May 2025",
+      "1 Jan 2026",
+      "8 Feb 2026"
+    ],
+    "ans": 0,
+    "why": "The timeline in paras 4 and 5 of the 17 Dec 2024 circular was extended to 17 November 2025.",
+    "no": [
+      null,
+      "That is the circular date.",
+      "Not the extended date.",
+      "That is the GS-FPI start date."
+    ],
+    "cite": "SEBI circular 16 May 2025 (extension of ODI disclosure timeline), SEBI/HO/AFD/AFD-POD-3/P/CIR/2025/71, para 3",
+    "status": "live",
+    "q1s": "SEBI circular 16 May 2025 (extension of ODI disclosure timeline), SEBI/HO/AFD/AFD-POD-3/P/CIR/2025/71, para 3",
+    "q1": "it has been decided to extend the above timeline, prescribed under Paragraphs 4 and 5 of the said circular, to November 17, 2025.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODX/511",
+    "title": "What did the extension cover",
+    "facts": [
+      [
+        "ODI rules",
+        "Paras 2.2 to 2.7 of the Dec 2024 circular"
+      ],
+      [
+        "Question",
+        "What do those paras cover?"
+      ]
+    ],
+    "q": "What do they cover?",
+    "opts": [
+      "Fee changes",
+      "Additional disclosures by ODI subscribers and FPIs with segregated portfolios",
+      "KYC review",
+      "Net settlement"
+    ],
+    "ans": 1,
+    "why": "The delayed provisions covered additional disclosures by ODI subscribers and FPIs with segregated portfolios.",
+    "no": [
+      "No fee changes.",
+      null,
+      "KYC review is separate.",
+      "Net settlement is separate."
+    ],
+    "cite": "SEBI circular 16 May 2025 (extension of ODI disclosure timeline), SEBI/HO/AFD/AFD-POD-3/P/CIR/2025/71, para 1",
+    "status": "live",
+    "q1s": "SEBI circular 16 May 2025 (extension of ODI disclosure timeline), SEBI/HO/AFD/AFD-POD-3/P/CIR/2025/71, para 1",
+    "q1": "provided for additional disclosures to be made by ODI subscribers and FPIs with segregated portfolios.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "SW",
+    "d": 2,
+    "ref": "KYC/POA/320",
+    "title": "No notary for digital PoA",
+    "facts": [
+      [
+        "FPI",
+        "Executes PoA with a digital signature under the IT Act, 2000"
+      ],
+      [
+        "Question",
+        "Is notarisation, apostille or consularisation still needed?"
+      ]
+    ],
+    "q": "Is it needed?",
+    "opts": [
+      "Yes, notarisation",
+      "Yes, apostille",
+      "No. It removes that need",
+      "Yes, consularisation"
+    ],
+    "ans": 2,
+    "why": "A digitally signed PoA under the IT Act, 2000 eliminates notarisation, apostillisation or consularisation.",
+    "no": [
+      "Digital signing replaces it.",
+      "Digital signing replaces it.",
+      null,
+      "Digital signing replaces it."
+    ],
+    "cite": "SEBI circular 20 Aug 2026 (digitally signed PoA), HO/19/34/14(8)2026-AFD-POD2/I/19251/2026, para 3",
+    "status": "live",
+    "q1s": "SEBI circular 20 Aug 2026 (digitally signed PoA), HO/19/34/14(8)2026-AFD-POD2/I/19251/2026, para 3",
+    "q1": "This eliminates the need for notarisation, apostillisation or consularisation of Power of Attorney",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "SW",
+    "d": 2,
+    "ref": "KYC/POA/321",
+    "title": "Date digital PoA took effect",
+    "facts": [
+      [
+        "Circular",
+        "20 Aug 2026"
+      ],
+      [
+        "Question",
+        "From when does it apply?"
+      ]
+    ],
+    "q": "From when?",
+    "opts": [
+      "From 1 Jan 2027",
+      "From 1 Dec 2026",
+      "From 1 Jun 2027",
+      "From 20 August 2026"
+    ],
+    "ans": 3,
+    "why": "The circular came into force on 20 August 2026.",
+    "no": [
+      "That is a later date.",
+      "That is the KYC date.",
+      "That is the ETCD date.",
+      null
+    ],
+    "cite": "SEBI circular 20 Aug 2026 (digitally signed PoA), HO/19/34/14(8)2026-AFD-POD2/I/19251/2026, para 5",
+    "status": "live",
+    "q1s": "SEBI circular 20 Aug 2026 (digitally signed PoA), HO/19/34/14(8)2026-AFD-POD2/I/19251/2026, para 5",
+    "q1": "The provisions of this circular shall come into force with effect from August 20, 2026.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "NRI/CPC/330",
+    "title": "NRI derivative trader without CP code",
+    "facts": [
+      [
+        "Client",
+        "NRI trading exchange traded derivatives"
+      ],
+      [
+        "Question",
+        "How are its position limits monitored?"
+      ]
+    ],
+    "q": "How?",
+    "opts": [
+      "Under a separate NRI cap",
+      "Not monitored",
+      "Only by the clearing member",
+      "Like client-level limits, and the NRI limit equals the client-level limit"
+    ],
+    "ans": 3,
+    "why": "Exchange or clearing corporation monitors NRI position limits like client-level limits, and the NRI limits are the same as client-level limits.",
+    "no": [
+      "The limit is the same as the client level.",
+      "Limits still apply.",
+      "Exchange or CC monitors.",
+      null
+    ],
+    "cite": "SEBI circular 29 Jul 2025 (NRI position limits in ETD), SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109, para 2",
+    "status": "live",
+    "q1s": "SEBI circular 29 Jul 2025 (NRI position limits in ETD), SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109, para 2",
+    "q1": "the Exchange/Clearing Corporation shall monitor the NRI position limits in the manner similar to the client level position limits monitored by them.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "NRI/CPC/331",
+    "title": "Leaving the CP code",
+    "facts": [
+      [
+        "NRI",
+        "Holds a CP code"
+      ],
+      [
+        "Question",
+        "Within how many days of the circular could it ask to exit?"
+      ]
+    ],
+    "q": "Within how many days?",
+    "opts": [
+      "Within 90 days of issuance, by email request",
+      "7 days",
+      "30 days",
+      "1 year"
+    ],
+    "ans": 0,
+    "why": "Members give existing NRI clients an option to exit CP code by email within 90 days from issuance.",
+    "no": [
+      null,
+      "Too short.",
+      "30 days is for exchange guidelines.",
+      "Too long."
+    ],
+    "cite": "SEBI circular 29 Jul 2025 (NRI position limits in ETD), SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109, para 3.4",
+    "status": "live",
+    "q1s": "SEBI circular 29 Jul 2025 (NRI position limits in ETD), SEBI/HO/MIRSD/MIRSD-PoD/P/CIR/2025/109, para 3.4",
+    "q1": "advise their members to provide an option to existing NRI clients to exit from CP code on submission of request through email communication within 90 days from issuance of this circular.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
