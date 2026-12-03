@@ -30,6 +30,22 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 | `tools/` | Scripts that rebuild the workbook and CSV from `tools/data/questions.json`, and extract regulation quotes |
 | `tests/` | Playwright scripts used to test rounds, the answer review and locked review (reference) |
 
+## How cases are picked and scored
+
+**Picker** (`drawNext` in `index.html`): weighted random draw over cases not yet used in the round. A case's weight is
+
+| Factor | Effect |
+|---|---|
+| Difficulty fit | 1.0 at the player's current level, 0.35 one step away, 0.08 two steps |
+| Topic spacing | topic = first two parts of the ref (e.g. `INV/LIM`); ×0.01 if asked last turn, ×0.08 if within the last 4 |
+| Chapter spread | ×0.6 if same chapter as the last case, and ÷(1 + 0.5 × cases already drawn from that chapter) |
+| Freshness | ÷(1 + times shown on this browser)^1.5, so unseen cases come first across rounds |
+| Revisit | ×(1 + 0.5 × recent misses on the topic, max 2) so missed topics return |
+
+Memory (`cdl-mem`) is kept only in the browser's localStorage. Simulation of 25-case rounds: 0–1 same-topic repeats in a window of four, 21–25 distinct topics, all chapters appear.
+
+**Points:** base 100 / 200 / 300 for Rookie / Detective / Inspector files, plus a streak bonus (+25 per correct answer in a row, max +100) and +25 the first time a topic is cleared on this browser. A wrong answer scores 0 and resets the streak. Difficulty adapts up after a right answer and down after a wrong one.
+
 ## Updating questions
 
 1. Edit `question-bank/Question_Bank.xlsx` (Questions sheet). Only `status = live` rows reach players; the `check` column must say OK.

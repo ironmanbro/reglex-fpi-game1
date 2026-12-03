@@ -37,7 +37,7 @@ def row_for(c):
     r = {k:"" for k in HDR}
     r.update(ref=c["ref"], status=c.get("status","live"), chapter=c['ch'], difficulty=c['d'], title=c['title'],
              question=c['q'], answer=L[c['ans']], explanation=c['why'], citation=c['cite'],
-             verify="Y" if c.get('t')=='secondary' else "", as_of="Oct 2026",
+             verify="Y" if c.get('t')=='secondary' else "", as_of=c.get("as_of","Dec 2026"),
              quote_1_source=c.get('q1s',''), quote_1=c.get('q1',''), quote_2_source=c.get('q2s',''), quote_2=c.get('q2',''))
     for i,(k,v) in enumerate(c['facts'],1):
         r[f"fact{i}_label"]=k; r[f"fact{i}_value"]=v
