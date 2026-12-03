@@ -62,3 +62,7 @@ The start screen shows how many live questions loaded and names any skipped rows
 - CDSSF SOP for Registration as SWAGAT-FI, updated 27 May 2026
 
 Questions tagged **Verify** rely on secondary summaries (GS-FPI circulars of Sep 2025 / Sep 2026).
+
+## Fallback cases
+
+`index.html` embeds 60 current cases (20 per rank) that only show if `questions.csv` cannot load. After editing `tools/data/questions.json`, refresh them with `python3 -I tools/sync_fallback.py` and commit `index.html`.
