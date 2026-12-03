@@ -16817,5 +16817,1201 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/APX/390",
+    "title": "A group with no promoter",
+    "facts": [
+      [
+        "FPI",
+        "60% of Indian equity AUM in one corporate group"
+      ],
+      [
+        "Apex company",
+        "Has no identified promoter"
+      ],
+      [
+        "Question",
+        "May the 50% test be disregarded?"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xvii)"
+      ]
+    ],
+    "q": "Can it avoid the disclosure?",
+    "opts": [
+      "Possibly. It is excused if all three conditions are met, the first being that the apex company has no identified promoter",
+      "No, 50% always triggers",
+      "Yes, automatically",
+      "Yes, if it is a Category I FPI"
+    ],
+    "ans": 0,
+    "why": "An FPI with more than 50% of its Indian equity AUM in a corporate group is not required to make the disclosures if, among other conditions, the apex company has no identified promoter.",
+    "no": [
+      null,
+      "Conditions can excuse it.",
+      "The conditions must all be met.",
+      "Category is not the test."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xvii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xvii)",
+    "q1": "i. The apex company of such corporate group has no identified promoter.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/APX/391",
+    "title": "Excluding the apex company",
+    "facts": [
+      [
+        "FPI",
+        "70% in a corporate group"
+      ],
+      [
+        "Apex holding",
+        "25% of its AUM sits in the apex company with no promoter"
+      ],
+      [
+        "Question",
+        "Is the second condition met?"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xvii)(ii)"
+      ]
+    ],
+    "q": "Is the condition met?",
+    "opts": [
+      "No, 70% fails",
+      "Yes. After disregarding the apex company holding, the group share is 45%, which is not more than 50%",
+      "No, 25% fails",
+      "Yes only if 70% of AUM"
+    ],
+    "ans": 1,
+    "why": "The FPI must hold not more than 50% of its Indian equity AUM in the group after disregarding its holding in the apex company.",
+    "no": [
+      "The apex holding is disregarded.",
+      null,
+      "The apex holding is disregarded, not tested.",
+      "The test is not more than 50% after disregarding."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xvii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xvii)",
+    "q1": "ii. The FPI holds not more than 50% of its Indian equity AUM in the corporate group, after disregarding its holding in the apex company (with no identified promoter).",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/APX/392",
+    "title": "The 3% pool",
+    "facts": [
+      [
+        "Apex company",
+        "No identified promoter"
+      ],
+      [
+        "FPIs",
+        "Several concentrated FPIs hold 3.4% in aggregate"
+      ],
+      [
+        "Question",
+        "Is the third condition met?"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xvii)(iii)"
+      ]
+    ],
+    "q": "Is the condition met?",
+    "opts": [
+      "Yes below 5%",
+      "Yes below 10%",
+      "No. The composite holdings must be less than 3% of the equity share capital of the apex company",
+      "Yes at any level"
+    ],
+    "ans": 2,
+    "why": "The composite holdings of all such FPIs in the apex company must be less than 3% of its total equity share capital.",
+    "no": [
+      "The limit is 3%.",
+      "The limit is 3%.",
+      null,
+      "A limit applies."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xvii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xvii)",
+    "q1": "iii. The composite holdings of all such FPIs (that meet the 50% concentration criteria excluding FPIs which are either exempted or have disclosed) in the apex company is less than 3% of the total equity share capital of the apex company.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/APX/393",
+    "title": "Telling the market the pool is full",
+    "facts": [
+      [
+        "Depositories",
+        "Track the 3% utilisation daily"
+      ],
+      [
+        "Event",
+        "3% limit is met"
+      ],
+      [
+        "Question",
+        "What must they do?"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xviii)"
+      ]
+    ],
+    "q": "What must the depositories do?",
+    "opts": [
+      "Wait for a month-end report",
+      "Tell SEBI only",
+      "Do nothing",
+      "Make the information public before start of trading on the next day"
+    ],
+    "ans": 3,
+    "why": "Custodians and depositories track utilisation of the 3% limit at the end of each day; when it is met or breached, depositories make the information public before trading starts next day.",
+    "no": [
+      "Public disclosure is next-day.",
+      "It must be public.",
+      "Action is required.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xviii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xviii)",
+    "q1": "When the 3% limit is met or breached, Depositories shall make this information public before start of trading on the next day.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/APX/394",
+    "title": "Buying more in the apex company",
+    "facts": [
+      [
+        "FPI",
+        "Meets the 50% concentration criteria"
+      ],
+      [
+        "Plan",
+        "Buy more of the apex company after the 3% pool is met"
+      ],
+      [
+        "Question",
+        "What must it do?"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xix)"
+      ]
+    ],
+    "q": "What must it do?",
+    "opts": [
+      "Realign below the 50% threshold within 10 trading days or make the additional disclosures",
+      "Nothing",
+      "Realign within 90 days",
+      "Surrender registration"
+    ],
+    "ans": 0,
+    "why": "For prospective investment in the apex company by FPIs meeting the 50% criteria, they must realign below 50% within 10 trading days or make additional disclosures.",
+    "no": [
+      null,
+      "The duty applies.",
+      "The window is 10 trading days.",
+      "Surrender is not required."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xix)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xix)",
+    "q1": "Thereafter, for any prospective investment in the apex company by FPIs, that meet the 50% concentration criteria in the corporate group",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/RLN/395",
+    "title": "Crossing 50% in one group",
+    "facts": [
+      [
+        "FPI",
+        "Crosses 50% of Indian equity AUM in a corporate group"
+      ],
+      [
+        "Question",
+        "How long to realign?"
+      ],
+      [
+        "Meanwhile",
+        "Purchases of that group"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xx)(a)"
+      ]
+    ],
+    "q": "How long to realign, and what about purchases?",
+    "opts": [
+      "10 trading days; no fresh purchases of that group’s shares for the next 30 calendar days",
+      "90 days; no restriction",
+      "30 trading days; none",
+      "10 days; all purchases barred"
+    ],
+    "ans": 0,
+    "why": "FPIs holding more than 50% of Indian equity AUM in a single corporate group have 10 trading days to realign and must not make fresh purchases of the group’s shares for 30 calendar days from the date the threshold was exceeded.",
+    "no": [
+      null,
+      "The realign window is 10 trading days.",
+      "The window is shorter, with a restriction.",
+      "Only the group’s shares are barred."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xx)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xx)",
+    "q1": "a. FPIs holding more than 50% of their Indian Equity AUM in a single Indian corporate group: 10 trading days from the date on which such FPIs exceed the threshold. Such FPIs shall not make fresh purchases of the equity shares of any company belonging to such Indian corporate group, during the next 30 calendar days from the date on which the FPIs exceeded the threshold.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/RLN/396",
+    "title": "Size criterion breached",
+    "facts": [
+      [
+        "FPI",
+        "Group exceeds the size criterion for equity AUM"
+      ],
+      [
+        "Question",
+        "How long to realign?"
+      ],
+      [
+        "If not",
+        "Accounts are blocked for equity purchases"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xx)(b)"
+      ]
+    ],
+    "q": "How long to realign?",
+    "opts": [
+      "10 trading days",
+      "90 calendar days from the date of exceeding the threshold",
+      "30 calendar days",
+      "180 calendar days"
+    ],
+    "ans": 1,
+    "why": "FPIs including their investor group above the size criterion get 90 calendar days to realign; accounts of all such FPIs are blocked for further equity purchases until holdings are brought below the threshold, now INR 50,000 crore after the 9 Apr 2025 circular.",
+    "no": [
+      "10 days applies to the concentration test.",
+      null,
+      "30 days is the purchase bar for the concentration test.",
+      "180 days is the later exit period."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xx)(b), as amended 9 Apr 2025",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xx)(b), as amended 9 Apr 2025",
+    "q1": "FPIs, including their investor group, holding more than INR 25,000 crore of equity AUM in the Indian markets: 90 calendar days from date on which such FPIs exceed the threshold.",
+    "q2s": "SEBI circular 9 Apr 2025, SEBI/HO/AFD/AFD-POD-3/P/CIR/2025/52",
+    "q2": "it has been decided to increase the threshold under size criteria from INR 25,000 crore to INR 50,000 crore.",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/RLN/397",
+    "title": "Back over the line",
+    "facts": [
+      [
+        "FPI",
+        "Realigned within the window"
+      ],
+      [
+        "Later",
+        "Holdings exceed the threshold again"
+      ],
+      [
+        "Question",
+        "What happens to the timeline?"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xx)"
+      ]
+    ],
+    "q": "What happens to the timeline?",
+    "opts": [
+      "It carries on from the first breach",
+      "No realignment right",
+      "It restarts from the subsequent date",
+      "It halves"
+    ],
+    "ans": 2,
+    "why": "After realignment, if holdings exceed the threshold on a later date, the timeline to realign restarts from that subsequent date.",
+    "no": [
+      "It restarts.",
+      "The right continues.",
+      null,
+      "No halving."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xx)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xx)",
+    "q1": "After realignment, in case the FPI’s holdings exceed the prescribed threshold on a subsequent date, the timeline for FPI to realign with the limits shall restart from such subsequent date.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/RLN/398",
+    "title": "After the window expires",
+    "facts": [
+      [
+        "FPI",
+        "Still over the threshold after the realignment window"
+      ],
+      [
+        "Question",
+        "What must it do?"
+      ],
+      [
+        "Disclosures",
+        "Para xiii"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xxi)"
+      ]
+    ],
+    "q": "What must it do?",
+    "opts": [
+      "Within 10 days",
+      "Within 180 days",
+      "Nothing",
+      "Make the disclosures to its DDP within 30 trading days from the expiry of the timeline"
+    ],
+    "ans": 3,
+    "why": "FPIs whose investments continue to exceed the threshold after the timelines make the disclosures to their DDPs within 30 trading days from expiry.",
+    "no": [
+      "Thirty trading days.",
+      "A longer window.",
+      "Action is required.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xxi)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xxi)",
+    "q1": "FPIs whose investments continue to exceed the prescribed threshold post expiry of timelines mentioned in Para xx shall make the disclosures as specified in Para xiii to their DDPs within 30 trading days from the expiry of such timelines.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/RLN/399",
+    "title": "Non-disclosure",
+    "facts": [
+      [
+        "FPI",
+        "Fails to make the required disclosure"
+      ],
+      [
+        "Effect",
+        "Registration invalid"
+      ],
+      [
+        "Question",
+        "What must it do?"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xxi)"
+      ]
+    ],
+    "q": "What must it do?",
+    "opts": [
+      "Make no further purchases and liquidate and exit by surrendering the registration within 180 calendar days of invalidity",
+      "Continue trading",
+      "Exit within 30 days",
+      "Wait for SEBI instructions"
+    ],
+    "ans": 0,
+    "why": "Non-disclosure renders the registration invalid; the FPI makes no further purchases and liquidates and surrenders within 180 calendar days.",
+    "no": [
+      null,
+      "No further purchases.",
+      "The exit window is 180 days.",
+      "No waiting."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xxi)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xxi)",
+    "q1": "shall render the registration of the FPI invalid and the FPI shall not make any further purchases. Further, the FPI shall liquidate its securities and exit the Indian securities market by surrendering its FPI registration within 180 calendar days from the day the certificate becomes invalid.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/VOT/400",
+    "title": "Voting rights during exit",
+    "facts": [
+      [
+        "FPI",
+        "Registration invalid; in its 180-day exit period"
+      ],
+      [
+        "Question",
+        "What happens to its votes?"
+      ],
+      [
+        "Who acts",
+        "Investee companies"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xxii)"
+      ]
+    ],
+    "q": "What limit applies to its votes?",
+    "opts": [
+      "The lower of its actual shareholding and the shareholding corresponding to 50% of its equity AUM at invalidity",
+      "No limit",
+      "Zero votes",
+      "The higher of the two"
+    ],
+    "ans": 0,
+    "why": "During the 180 days, investee companies restrict the FPI’s voting rights to the lower of its actual shareholding and its shareholding corresponding to 50% of its equity AUM on the date the registration is rendered invalid.",
+    "no": [
+      null,
+      "Voting rights are restricted.",
+      "Not zero.",
+      "It is the lower."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xxii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xxii)",
+    "q1": "the investee companies shall restrict the FPI’s voting rights to its actual shareholding or its shareholding corresponding to 50% of its equity AUM on the date its FPI registration is rendered invalid, whichever is lower.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/MAT/401",
+    "title": "Disclosure as material information",
+    "facts": [
+      [
+        "FPI",
+        "Made a look-through disclosure"
+      ],
+      [
+        "Question",
+        "How is it treated under Reg 22(1)(c)?"
+      ],
+      [
+        "Duration",
+        "While holdings exceed the thresholds"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xxiii)"
+      ]
+    ],
+    "q": "How is it treated?",
+    "opts": [
+      "As a routine filing",
+      "As confidential only",
+      "As material information under Reg 22(1)(c) while holdings exceed the thresholds",
+      "Not treated at all"
+    ],
+    "ans": 2,
+    "why": "Disclosures are considered material information under Regulation 22(1)(c) until holdings are no longer in excess of the thresholds.",
+    "no": [
+      "It is material.",
+      "It is not confidential-only.",
+      null,
+      "It has a status."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xxiii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xxiii)",
+    "q1": "Disclosures made as per Para xiii of this circular shall be considered material information in terms of Regulation 22(1)(c) of the FPI Regulations",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/RPT/402",
+    "title": "Quarterly DDP exemption report",
+    "facts": [
+      [
+        "DDP",
+        "Granted exemptions to some FPIs"
+      ],
+      [
+        "Question",
+        "How often does it report them?"
+      ],
+      [
+        "Where",
+        "SEBI Intermediary Portal"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xxvii)"
+      ]
+    ],
+    "q": "How often?",
+    "opts": [
+      "Monthly",
+      "Annually",
+      "On request",
+      "Quarterly, uploaded within 15 calendar days of quarter-end"
+    ],
+    "ans": 3,
+    "why": "DDPs report details of FPIs granted exemption quarterly to SEBI on the SI Portal, within 15 calendar days from the end of each quarter.",
+    "no": [
+      "It is quarterly.",
+      "Not annually.",
+      "Not on request.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xxvii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xxvii)",
+    "q1": "DDP shall report details of FPIs granted exemption as mentioned above in this section on a quarterly basis to SEBI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/EXM/403",
+    "title": "Look-through of an exempt owner",
+    "facts": [
+      [
+        "FPI",
+        "Its owner is itself an exempt entity"
+      ],
+      [
+        "Question",
+        "Must the DDP look further?"
+      ],
+      [
+        "Rule",
+        "Part C para 1(xvi)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Must it look further?",
+    "opts": [
+      "No. Further identification of owners of such an exempt entity is not required",
+      "Yes, to natural persons",
+      "Yes, once more",
+      "Only for Category I"
+    ],
+    "ans": 0,
+    "why": "Where the entity found on look-through falls under an exempt sub-category, no further identification of its owners is required.",
+    "no": [
+      null,
+      "Not required.",
+      "Not once more.",
+      "Category is not the test."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 1(xvi)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 1(xvi)",
+    "q1": "further identification of entities having ownership interest, economic interest, or control rights of such an entity on look through basis, shall not be required.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/SYS/404",
+    "title": "Where limits are monitored",
+    "facts": [
+      [
+        "System",
+        "Foreign investment limit monitoring"
+      ],
+      [
+        "Question",
+        "Where is it housed?"
+      ],
+      [
+        "Rule",
+        "Part C para 2(A)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Where is it housed?",
+    "opts": [
+      "At the stock exchanges",
+      "At RBI",
+      "At the depositories, NSDL and CDSL",
+      "At each DDP"
+    ],
+    "ans": 2,
+    "why": "The system for monitoring foreign investment limits in listed Indian companies is implemented and housed at the depositories (NSDL and CDSL).",
+    "no": [
+      "The depositories house it.",
+      "Exchanges feed data.",
+      null,
+      "DDPs do not house it."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2",
+    "q1": "The system for monitoring the foreign investment limits in listed Indian companies shall be implemented and housed at the depositories (NSDL and CDSL).",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/SYS/405",
+    "title": "The designated depository",
+    "facts": [
+      [
+        "Company",
+        "Listed Indian company"
+      ],
+      [
+        "Question",
+        "Who appoints the designated depository?"
+      ],
+      [
+        "Role",
+        "Lead depository"
+      ],
+      [
+        "Rule",
+        "Part C para 2(B)–(D)"
+      ]
+    ],
+    "q": "Who appoints it?",
+    "opts": [
+      "SEBI",
+      "The exchange",
+      "The FPI",
+      "The company appoints any one depository; the other acts as the feed depository"
+    ],
+    "ans": 3,
+    "why": "The company appoints any one depository as its Designated Depository; it acts as lead depository and the other depository acts as feed depository.",
+    "no": [
+      "The company chooses.",
+      "The exchange does not.",
+      "The FPI does not.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2",
+    "q1": "The company shall appoint any one depository as its Designated Depository for the purpose of monitoring the foreign investment limit.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/SYS/406",
+    "title": "Telling the depository about a changed cap",
+    "facts": [
+      [
+        "Company",
+        "Sectoral cap raised by the Government"
+      ],
+      [
+        "Question",
+        "What must the company do?"
+      ],
+      [
+        "To",
+        "Its Designated Depository"
+      ],
+      [
+        "Rule",
+        "Part C para 2(G)"
+      ]
+    ],
+    "q": "What must it do?",
+    "opts": [
+      "Inform the Designated Depository of the change with supporting documentation",
+      "Nothing",
+      "Inform the exchange only",
+      "Wait for the depository to find out"
+    ],
+    "ans": 0,
+    "why": "If the FPI or NRI aggregate limits, the sectoral cap or the sector of the company changes, the company informs its Designated Depository with supporting documentation.",
+    "no": [
+      null,
+      "Reporting is required.",
+      "The depository is the recipient.",
+      "It is the company’s duty."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2",
+    "q1": "In the event of any change in any of the details pertaining to the company, such as increase/decrease of the aggregate FPI/NRI limits or the sectoral cap or a change of the sector of the company, etc. the company shall inform such changes along with the supporting documentation to its Designated Depository.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/SYS/407",
+    "title": "T+1 trade reports",
+    "facts": [
+      [
+        "Custodians",
+        "Report confirmed FPI trades"
+      ],
+      [
+        "Question",
+        "When?"
+      ],
+      [
+        "Use",
+        "Basis for FPI holdings data"
+      ],
+      [
+        "Rule",
+        "Part C para 2(H)"
+      ]
+    ],
+    "q": "When do they report?",
+    "opts": [
+      "Same day",
+      "On a T+1 basis",
+      "T+3",
+      "Monthly"
+    ],
+    "ans": 1,
+    "why": "Custodians report confirmed trades of FPI clients to depositories on a T+1 basis, and that data is the basis for calculating FPI holdings.",
+    "no": [
+      "It is T+1.",
+      null,
+      "Not T+3.",
+      "Not monthly."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2",
+    "q1": "At present, as per SEBI guidelines, the custodians are reporting confirmed trades of their FPI clients to the depositories on a T+1 basis.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/SYS/408",
+    "title": "NRI trades",
+    "facts": [
+      [
+        "Investor",
+        "An NRI buying on a repatriable basis"
+      ],
+      [
+        "Question",
+        "Who reports the trade to the depositories?"
+      ],
+      [
+        "Guide",
+        "RBI circulars"
+      ],
+      [
+        "Rule",
+        "Part C para 2(I)"
+      ]
+    ],
+    "q": "Who reports?",
+    "opts": [
+      "Custodians",
+      "Exchanges",
+      "Authorised Dealer banks",
+      "SEBI"
+    ],
+    "ans": 2,
+    "why": "AD Banks report transactions of their NRI clients to the depositories, guided by RBI circulars.",
+    "no": [
+      "AD banks report NRI trades.",
+      "Custodians report FPI trades.",
+      null,
+      "SEBI does not report."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2",
+    "q1": "With respect to NRI (repatriable) trades, Authorized Dealer (AD) Banks shall continue to report the transactions of their NRI clients to the depositories.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/SYS/409",
+    "title": "Which capital base",
+    "facts": [
+      [
+        "System",
+        "Monitors foreign investment limits"
+      ],
+      [
+        "Question",
+        "Which capital figure is used?"
+      ],
+      [
+        "Rule",
+        "Part C para 2(J)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Which figure is used?",
+    "opts": [
+      "Market capitalisation",
+      "Authorised capital",
+      "Free float only",
+      "Paid-up equity capital on a fully diluted basis"
+    ],
+    "ans": 3,
+    "why": "Monitoring is based on paid-up equity capital on a fully diluted basis so all foreign investment complies with the limits.",
+    "no": [
+      "It is paid-up capital.",
+      "Not authorised.",
+      "Not free float.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2",
+    "q1": "The monitoring of the foreign investment limits shall be based on the paid-up equity capital of the company on a fully diluted basis",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/RED/410",
+    "title": "Red flag",
+    "facts": [
+      [
+        "Company",
+        "FPI headroom left is 2.5% of the aggregate limit"
+      ],
+      [
+        "Question",
+        "What happens?"
+      ],
+      [
+        "Rule",
+        "Part C para 2(K)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What happens?",
+    "opts": [
+      "Nothing",
+      "Purchases are halted",
+      "The company is delisted",
+      "A red flag is activated, since headroom is 3% or less of the limit"
+    ],
+    "ans": 3,
+    "why": "A red flag is activated whenever foreign investment is within 3% or less of the aggregate NRI or FPI limit or the sectoral cap.",
+    "no": [
+      "The trigger is 3% headroom.",
+      "Halting is for a breach.",
+      "No delisting.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2",
+    "q1": "A red flag shall be activated whenever the foreign investment is 3% or less than 3% of the aggregate NRI/FPI limits or the sectoral cap.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/RED/411",
+    "title": "What the sectoral cap counts",
+    "facts": [
+      [
+        "System",
+        "Sectoral cap check"
+      ],
+      [
+        "Question",
+        "What is added to compute total foreign investment?"
+      ],
+      [
+        "Rule",
+        "Part C para 2(i)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What is added?",
+    "opts": [
+      "Aggregate NRI investment, aggregate FPI investment and other foreign investment from the company master",
+      "FPI investment only",
+      "NRI investment only",
+      "Only FDI"
+    ],
+    "ans": 0,
+    "why": "For the sectoral cap the system adds aggregate NRI investment, aggregate FPI investment and other foreign investment as provided by the company in the company master.",
+    "no": [
+      null,
+      "All three are added.",
+      "All three are added.",
+      "All three are added."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2",
+    "q1": "The system shall calculate the total foreign investment in the company by adding the aggregate NRI investment, the aggregate FPI investment and other foreign investment",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/RED/412",
+    "title": "Trading into a red flag",
+    "facts": [
+      [
+        "Scrip",
+        "Red flag active"
+      ],
+      [
+        "FPI",
+        "Buys anyway"
+      ],
+      [
+        "Later",
+        "Limit is breached"
+      ],
+      [
+        "Question",
+        "What must the investors do?"
+      ]
+    ],
+    "q": "What must they do?",
+    "opts": [
+      "Nothing",
+      "Disinvest the excess within five trading days from the date of settlement of the trades",
+      "Within 30 days",
+      "Within the year"
+    ],
+    "ans": 1,
+    "why": "After a red flag, foreign investors trade consciously knowing they must disinvest the excess within five trading days from settlement if the limit or sectoral cap is breached.",
+    "no": [
+      "They are liable.",
+      null,
+      "The window is five trading days.",
+      "Not a year."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2(L)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2(L)",
+    "q1": "Once a red flag has been activated for a given scrip, the foreign investors shall take a conscious decision to trade in the shares of the scrip",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/BRC/413",
+    "title": "Who is halted",
+    "facts": [
+      [
+        "Event",
+        "The aggregate FPI limit of a company is breached"
+      ],
+      [
+        "Question",
+        "Who is halted from buying?"
+      ],
+      [
+        "Rule",
+        "Part C para 2(M)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Who is halted?",
+    "opts": [
+      "All foreign investors",
+      "NRIs only",
+      "FPIs only",
+      "Nobody"
+    ],
+    "ans": 2,
+    "why": "Exchanges halt further purchases by FPIs if the aggregate FPI limit is breached, by NRIs if the NRI limit is breached, and by all foreign investors if the sectoral cap is breached.",
+    "no": [
+      "That is the sectoral-cap case.",
+      "NRIs are halted only if the NRI limit is breached.",
+      null,
+      "A halt applies."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2(M)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2(M)",
+    "q1": "a. FPIs, if the aggregate FPI limit is breached b. NRIs, if the aggregate NRI limit is breached c. All foreign investors, if the sectoral cap is breached",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/BRC/414",
+    "title": "To whom may the excess be sold",
+    "facts": [
+      [
+        "Breach",
+        "Sectoral cap breached"
+      ],
+      [
+        "Foreign investors",
+        "Must divest the excess"
+      ],
+      [
+        "Question",
+        "To whom may they sell?"
+      ],
+      [
+        "Rule",
+        "Part C para 2(N)"
+      ]
+    ],
+    "q": "To whom?",
+    "opts": [
+      "To other FPIs",
+      "To NRIs",
+      "To anyone",
+      "Only to domestic investors"
+    ],
+    "ans": 3,
+    "why": "Foreign investors divest the excess within 5 trading days from settlement, by selling shares only to domestic investors.",
+    "no": [
+      "Not to other foreign investors.",
+      "Not to NRIs.",
+      "There is a restriction.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2(N)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2(N)",
+    "q1": "In the event of a breach of the sectoral cap/aggregate FPI limit/aggregate NRI limit, the foreign investors shall divest their excess holding within 5 trading days from the date of settlement of the trades, by selling shares only to domestic investors.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/BRC/415",
+    "title": "Who sells how much",
+    "facts": [
+      [
+        "Breach",
+        "400 shares over the sectoral cap"
+      ],
+      [
+        "Buyers",
+        "Several foreign investors bought that day"
+      ],
+      [
+        "Question",
+        "How is the disinvestment spread?"
+      ],
+      [
+        "Rule",
+        "Part C para 2(O)"
+      ]
+    ],
+    "q": "How is it spread?",
+    "opts": [
+      "Proportionately across all foreign investors that were net buyers on the day of the breach",
+      "Only the last buyer sells",
+      "Only the largest holder sells",
+      "By lottery"
+    ],
+    "ans": 0,
+    "why": "The proportionate disinvestment methodology is followed so the breached quantity is uniformly spread across all net-buyer foreign investors on the day of the breach.",
+    "no": [
+      null,
+      "It is proportionate.",
+      "It is proportionate.",
+      "It is proportionate."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 2(O)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 2(O)",
+    "q1": "The proportionate disinvestment methodology shall be followed for disinvestment of the excess shares so as to bring the foreign investment in a company within permissible limits.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
