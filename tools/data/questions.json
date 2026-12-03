@@ -20359,5 +20359,649 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/490",
+    "title": "University endowment as ODI subscriber",
+    "facts": [
+      [
+        "Subscriber",
+        "University endowment eligible as Category I FPI"
+      ],
+      [
+        "Indian equity ODI positions",
+        "20% of global AUM"
+      ],
+      [
+        "Global AUM",
+        "Above INR 10,000 crore equivalent"
+      ],
+      [
+        "Question",
+        "Is it exempt from the additional disclosure?"
+      ]
+    ],
+    "q": "Is it exempt?",
+    "opts": [
+      "No, universities are never exempt",
+      "Yes with no conditions",
+      "Yes, if it also files returns evidencing non-profit tax-exempt status in its home jurisdiction",
+      "Only if global AUM is under INR 10,000 crore"
+    ],
+    "ans": 2,
+    "why": "University funds and endowments registered or eligible as Category I FPIs are exempt if Indian equity ODI positions are under 25% of global AUM, global AUM exceeds INR 10,000 crore equivalent, and returns evidence non-profit tax-exempt status.",
+    "no": [
+      "Conditions exist.",
+      "Conditions apply.",
+      null,
+      "The AUM must be above INR 10,000 crore."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(iii)(f)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(iii)(f)",
+    "q1": "f) University Funds and University related Endowments, registered or eligible to be registered as Category I FPI, subject to them fulfilling the following additional conditions: I. Indian equity ODI positions being less than 25% of global AUM II. Global AUM being more than INR 10,000 crore equivalent III. Appropriate return/filing to the respective tax authorities in their home jurisdiction to evidence the nature of a non-profit organisation exempt from tax.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/491",
+    "title": "Frozen ODI positions",
+    "facts": [
+      [
+        "Subscriber",
+        "Cannot liquidate excess positions"
+      ],
+      [
+        "Reason",
+        "Regulatory freeze order"
+      ],
+      [
+        "Question",
+        "Must it disclose?"
+      ],
+      [
+        "Rule",
+        "Para 4(iii)(e)"
+      ]
+    ],
+    "q": "Must it disclose now?",
+    "opts": [
+      "Yes at once",
+      "Yes in 10 days",
+      "Yes in 90 days",
+      "No. It is exempt while the restriction exists"
+    ],
+    "ans": 3,
+    "why": "ODI subscribers unable to liquidate excess positions due to statutory restrictions such as freezes by regulatory orders are exempt till the restrictions exist.",
+    "no": [
+      "Exempt during the restriction.",
+      "Not 10 days.",
+      "Not 90 days.",
+      null
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(iii)(e)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(iii)(e)",
+    "q1": "e) ODI subscribers that are unable to liquidate their excess ODI positions due to statutory restrictions",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/492",
+    "title": "ODI pooled funds and the 25% test",
+    "facts": [
+      [
+        "Subscriber",
+        "Regulated pooled vehicle"
+      ],
+      [
+        "Equity ODIs on one corporate group",
+        "20% of global AUM at scheme level"
+      ],
+      [
+        "Question",
+        "Does it avoid the concentration disclosure?"
+      ],
+      [
+        "Rule",
+        "Para 4(iii)(d)"
+      ]
+    ],
+    "q": "Does it avoid it?",
+    "opts": [
+      "Yes. Pooled vehicles with under 25% of global AUM in equity ODIs on a single group are exempt, subject to validation by the issuing FPI",
+      "No",
+      "Only if under 10%",
+      "Only if listed"
+    ],
+    "ans": 0,
+    "why": "Regulated pooled vehicles are exempt from the concentration limb if their positions in equity ODIs on one Indian corporate group are below 25% of overall global AUM at scheme level, subject to independent validation by the ODI issuing FPI.",
+    "no": [
+      null,
+      "They are exempt.",
+      "25% is the test.",
+      "Listing is not the test."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(iii)(d)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(iii)(d)",
+    "q1": "I. their positions in equity ODIs referenced to securities of a single Indian corporate group is below 25% of their overall global AUM at a scheme level",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 2,
+    "ref": "INV/ODS/493",
+    "title": "Daily tracking of the 3% pool",
+    "facts": [
+      [
+        "Who",
+        "ODI issuing FPIs and depositories"
+      ],
+      [
+        "Question",
+        "How often is the 3% pool tracked?"
+      ],
+      [
+        "Rule",
+        "Para 4(vii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "How often?",
+    "opts": [
+      "Weekly",
+      "At the end of each day",
+      "Monthly",
+      "Quarterly"
+    ],
+    "ans": 1,
+    "why": "ODI issuing FPIs and depositories track utilisation of the 3% limit for apex companies without identified promoters at the end of each day.",
+    "no": [
+      "Daily.",
+      null,
+      "Daily.",
+      "Daily."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(vii)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(vii)",
+    "q1": "ODI issuing FPIs and Depositories shall track the utilisation of this 3% limit for apex companies, without an identified promoter, at the end of each day.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/494",
+    "title": "ODI subscriber crosses 50% in one group",
+    "facts": [
+      [
+        "Subscriber",
+        "55% of its equity ODI positions on one corporate group"
+      ],
+      [
+        "Question",
+        "How long to realign, and what is barred meanwhile?"
+      ],
+      [
+        "Rule",
+        "Para 4(ix)(a)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What are the timeline and the bar?",
+    "opts": [
+      "90 days; none",
+      "30 days; none",
+      "10 trading days; no fresh equity ODI positions on that group for the next 30 calendar days",
+      "10 days; all ODIs barred"
+    ],
+    "ans": 2,
+    "why": "ODI subscribers above the concentration trigger have 10 trading days to realign and may not take fresh positions in equity ODIs on that group for the next 30 calendar days from the breach.",
+    "no": [
+      "That is the size limb.",
+      "Too long.",
+      null,
+      "Only that group is barred."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(ix)(a)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(ix)(a)",
+    "q1": "a) ODI subscribers meeting criteria specified at Para (i) (a): 10 trading days from the date of breach of specified threshold. Such ODI subscribers shall not be permitted to take fresh positions in equity ODIs referenced to securities of any company belonging to such Indian corporate group, during the next 30 calendar days from the date on which the ODI subscriber exceeded the threshold.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/495",
+    "title": "ODI size trigger timeline",
+    "facts": [
+      [
+        "Subscriber",
+        "Exceeds the equity position size criterion"
+      ],
+      [
+        "Question",
+        "How long to realign?"
+      ],
+      [
+        "Rule",
+        "Para 4(ix)(b)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "How long?",
+    "opts": [
+      "10 trading days",
+      "30 calendar days",
+      "180 days",
+      "90 calendar days from the date of breach"
+    ],
+    "ans": 3,
+    "why": "ODI subscribers meeting the size criterion get 90 calendar days from the date of breach to realign.",
+    "no": [
+      "That is the concentration limb.",
+      "Not 30.",
+      "Not 180.",
+      null
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(ix)(b)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(ix)(b)",
+    "q1": "b) ODI subscribers meeting criteria specified at Para (i) (b): 90 calendar days from the date of breach of specified threshold.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/496",
+    "title": "Re-breach",
+    "facts": [
+      [
+        "Subscriber",
+        "Realigned within the window"
+      ],
+      [
+        "Later",
+        "Positions exceed the threshold again"
+      ],
+      [
+        "Question",
+        "What happens to the timeline?"
+      ],
+      [
+        "Rule",
+        "Para 4(x)"
+      ]
+    ],
+    "q": "What happens to it?",
+    "opts": [
+      "It restarts from the subsequent date",
+      "It continues",
+      "It halves",
+      "There is none"
+    ],
+    "ans": 0,
+    "why": "After realignment, if positions exceed the threshold on a subsequent date, the timeline for realignment restarts from that date.",
+    "no": [
+      null,
+      "Restarts.",
+      "Restarts.",
+      "A fresh timeline applies."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(x)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(x)",
+    "q1": "After realignment, in case the ODI subscriber’s positions exceed the specified threshold on a subsequent date, the timeline for realignment shall restart from such subsequent date.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/497",
+    "title": "Collecting late disclosures",
+    "facts": [
+      [
+        "Subscriber",
+        "Still above the threshold after the window"
+      ],
+      [
+        "Question",
+        "By when must the issuer collect disclosures?"
+      ],
+      [
+        "Rule",
+        "Para 4(xi)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "By when?",
+    "opts": [
+      "10 trading days",
+      "Within 30 trading days from the expiry of the timelines",
+      "90 calendar days",
+      "180 days"
+    ],
+    "ans": 1,
+    "why": "ODI issuing FPIs collect disclosures from subscribers still above the threshold within 30 trading days from expiry of the timelines.",
+    "no": [
+      "Too short.",
+      null,
+      "Wrong unit.",
+      "That is the redemption window."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xi)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xi)",
+    "q1": "ODI issuing FPIs shall collect the details/disclosures as specified in Para (i) from the ODI subscribers whose equity ODI positions continue to exceed the specified threshold post expiry of timelines mentioned in Para (ix) within 30 trading days from the expiry of such timelines.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/498",
+    "title": "Passing disclosures to depositories",
+    "facts": [
+      [
+        "ODI issuer",
+        "Received a subscriber’s disclosure"
+      ],
+      [
+        "Question",
+        "By when must it send it to depositories?"
+      ],
+      [
+        "Rule",
+        "Para 4(xi)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "By when?",
+    "opts": [
+      "Within 30 days",
+      "Within the month",
+      "Within 5 trading days of the disclosure",
+      "At the end of the quarter"
+    ],
+    "ans": 2,
+    "why": "ODI issuing FPIs submit disclosures made by subscribers to depositories within 5 trading days from the date of the disclosure.",
+    "no": [
+      "It is 5 trading days.",
+      "It is 5 trading days.",
+      null,
+      "It is 5 trading days."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xi)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xi)",
+    "q1": "ODI issuing FPIs shall submit the disclosures made by ODI subscribers to Depositories within 5 trading days from the date of such disclosure made by such ODI subscribers.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/499",
+    "title": "Subscriber refuses to disclose",
+    "facts": [
+      [
+        "Subscriber",
+        "Refuses the required disclosure"
+      ],
+      [
+        "Effect",
+        "Ineligible to hold any ODI"
+      ],
+      [
+        "Question",
+        "What must the issuers do?"
+      ],
+      [
+        "Rule",
+        "Para 4(xi)"
+      ]
+    ],
+    "q": "What must they do?",
+    "opts": [
+      "Redeem within 30 days",
+      "Let it hold",
+      "Transfer to another issuer",
+      "Redeem all its ODI positions within 180 calendar days of the ineligibility"
+    ],
+    "ans": 3,
+    "why": "Non-disclosure renders the subscriber ineligible to subscribe or hold ODI positions through any issuer; issuers redeem all positions within 180 calendar days from the date of ineligibility.",
+    "no": [
+      "180 days is allowed.",
+      "Holding is barred.",
+      "No transfer route.",
+      null
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xi)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xi)",
+    "q1": "Non-disclosure by ODI subscriber in this regard shall render the ODI subscriber ineligible to subscribe/hold any ODI positions through any ODI issuing FPI. ODI issuing FPIs shall redeem all ODI positions held by such ODI subscriber(s) within 180 calendar days from the date of such ineligibility.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/500",
+    "title": "Keeping subscriber details fresh",
+    "facts": [
+      [
+        "ODI subscriber",
+        "Changes its ownership"
+      ],
+      [
+        "Question",
+        "By when must the issuer inform depositories?"
+      ],
+      [
+        "Rule",
+        "Para 4(xii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "By when?",
+    "opts": [
+      "Within 5 days",
+      "Within a quarter",
+      "Within 30 days of the change",
+      "At continuance"
+    ],
+    "ans": 2,
+    "why": "ODI issuing FPIs ensure details collected from subscribers are updated and informed to depositories within 30 days of any change.",
+    "no": [
+      "That is a different step.",
+      "Too long.",
+      null,
+      "Not at continuance."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xii)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xii)",
+    "q1": "ODI issuing FPI shall ensure that the details collected from ODI subscribers as specified in Para (i) are updated and informed to the Depositories within 30 days of any change in such details.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 2,
+    "ref": "INV/ODS/501",
+    "title": "No double counting",
+    "facts": [
+      [
+        "Subscriber",
+        "ODI positions and the issuer’s hedge holdings relate to the same shares"
+      ],
+      [
+        "Question",
+        "How are they counted?"
+      ],
+      [
+        "Rule",
+        "Para 4(i) Notes"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "How are they counted?",
+    "opts": [
+      "Twice",
+      "Neither",
+      "Only the ODI",
+      "Only once, to avoid double counting"
+    ],
+    "ans": 3,
+    "why": "ODI positions of subscribers and holdings of issuing FPIs corresponding to the same underlying shares may be counted only once to avoid double counting.",
+    "no": [
+      "Counted once.",
+      "Counted once.",
+      "Counted once.",
+      null
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(i))",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(i))",
+    "q1": "ODI positions of ODI subscribers and holdings of ODI issuing FPIs corresponding to the same underlying/reference shares may be counted only once so as to avoid double counting.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/502",
+    "title": "Who is told of a breach",
+    "facts": [
+      [
+        "Depositories",
+        "Monitor ODI subscriber positions"
+      ],
+      [
+        "Event",
+        "A subscriber breaches the thresholds"
+      ],
+      [
+        "Question",
+        "Who do they notify?"
+      ],
+      [
+        "Rule",
+        "Para 4(xiv)"
+      ]
+    ],
+    "q": "Who?",
+    "opts": [
+      "The ODI issuing FPI(s) of that subscriber",
+      "The subscriber only",
+      "SEBI only",
+      "The exchange"
+    ],
+    "ans": 0,
+    "why": "Depositories monitor ODI subscriber positions and notify the ODI issuing FPIs with respect to subscribers in breach of the thresholds.",
+    "no": [
+      null,
+      "Issuers are notified.",
+      "Not only SEBI.",
+      "Not the exchange."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xiv)",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4(xiv)",
+    "q1": "The Depositories shall monitor the positions taken by ODI subscribers and notify the ODI issuing FPI(s) with respect to their ODI subscribers that are in breach of the thresholds specified in Para (i).",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODS/503",
+    "title": "Counting a subscriber’s FPI holdings together with ODIs",
+    "facts": [
+      [
+        "Entity",
+        "Holds equity as an FPI and ODI positions as a subscriber"
+      ],
+      [
+        "Question",
+        "Are both counted for the size test?"
+      ],
+      [
+        "Rule",
+        "Para 2.3 of the circular"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Are both counted?",
+    "opts": [
+      "No, FPI only",
+      "Yes. Holdings include equity holdings as FPI and equity ODI positions taken as an ODI subscriber",
+      "No, ODI only",
+      "No, neither"
+    ],
+    "ans": 1,
+    "why": "For the size criterion, holdings include the FPI’s equity holdings, its investor-group FPIs’ holdings, its equity ODI positions as subscriber, and ODI positions of subscribers with common ownership or control.",
+    "no": [
+      "Both are counted.",
+      null,
+      "Both are counted.",
+      "Both are counted."
+    ],
+    "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4()",
+    "status": "live",
+    "q1s": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 4()",
+    "q1": "Explanation: For the purpose of this clause, holdings shall include: I. Equity holdings of the FPI II. Equity holdings of the FPIs that are part of the investor group of the FPI (in terms of Regulation 22(3) of the FPI Regulations) III. Equity ODI positions taken by such FPI as an ODI subscriber through one or more ODI issuing FPIs",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
