@@ -184,7 +184,11 @@ footer{position:relative;z-index:1;font-size:13px;color:var(--smoke);border-top:
 .howto ol li::before{content:counter(s);font-family:var(--f-display);font-weight:600;color:var(--amber)}
 .howto .c{color:var(--moss);font-weight:600} .howto .e{color:var(--blood);font-weight:600}
 .howto .ranks{margin-top:16px;padding-top:14px;border-top:1px solid var(--rule);gap:8px}
-.howto .ranks li{grid-template-columns:86px minmax(0,1fr);font-size:13.5px;padding-bottom:7px}
+.howto .ranks li.tier{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:10px 12px;border:1px solid var(--rule);border-left:3px solid var(--amber-dim);border-radius:2px;font-size:13.5px;transition:border-color .12s,background .12s}
+.howto .ranks li.tier:hover{border-left-color:var(--amber);background:var(--desk-2)}
+.howto .ranks li.tier b{font-size:16px}.howto .ranks li.tier em{font-style:normal;font-family:var(--f-display);font-size:13px;color:var(--amber);border:1px solid var(--amber-dim);padding:1px 7px;border-radius:2px;align-self:center}
+.howto .ranks li.tier span{grid-column:1/-1}
+footer details summary{cursor:pointer;color:var(--amber);font-family:var(--f-type)}
 .panel.side{padding:18px 20px}
 .panel.side h2{font-size:20px}
 /* progress strip: answered segments are buttons you can revisit */
@@ -265,15 +269,15 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
           <li><span>At the end of the round, review every call you made.</span></li>
         </ol>
         <ul class="ranks">
-          <li><b>Rookie</b>Straight reads of the rules. 100 points.</li>
-          <li><b>Detective</b>Two rules colliding. 200 points.</li>
-          <li><b>Inspector</b>The fine print that trips up experienced desks. 300 points.</li>
+          <li class="tier t1"><b>Rookie</b><em>+100 PTS</em><span>Straight reads of the rules.</span></li>
+          <li class="tier t2"><b>Detective</b><em>+200 PTS</em><span>Two rules colliding.</span></li>
+          <li class="tier t3"><b>Inspector</b><em>+300 PTS</em><span>The fine print that trips up experienced desks.</span></li>
         </ul>
       </section>
     </aside>
   </div>
   <footer>
-    <p>Cases are built from public SEBI material: the SEBI (FPI) Regulations 2019, SEBI's FPI operational guidelines, the SWAGAT-FI circular of 16 January 2026 and the CDSSF SWAGAT-FI SOP of 27 May 2026. Quotes are reproduced from those documents; list numbering may be omitted. Files marked Verify rely on secondary summaries. Every entity is fictional. Not legal advice. Rules as of December 2026.</p>
+    <details><summary>About &amp; sources</summary><p>Cases are built from public SEBI material: the SEBI (FPI) Regulations 2019, SEBI's FPI operational guidelines, the SWAGAT-FI circular of 16 January 2026 and the CDSSF SWAGAT-FI SOP of 27 May 2026. Quotes are reproduced from those documents; list numbering may be omitted. Files marked Verify rely on secondary summaries. Every entity is fictional. Not legal advice. Rules as of December 2026.</p></details>
     <span class="by">Built by <a href="https://www.linkedin.com/in/kishansinghania/" target="_blank" rel="noopener">Kishan Singhania</a></span>
   </footer>
 </div>
