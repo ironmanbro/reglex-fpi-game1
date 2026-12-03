@@ -14149,5 +14149,1247 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "ONB/RCL/310",
+    "title": "Blocked for 180 days",
+    "facts": [
+      [
+        "FPI",
+        "Reclassification pending; fresh purchases blocked"
+      ],
+      [
+        "Holding",
+        "Still holds securities after 180 days"
+      ],
+      [
+        "Question",
+        "What happens next?"
+      ],
+      [
+        "Rule",
+        "Part A 13"
+      ]
+    ],
+    "q": "What happens next?",
+    "opts": [
+      "The DDP cancels the registration",
+      "Nothing; holdings may stay",
+      "It is referred to SEBI for further action",
+      "The custodian sells the securities"
+    ],
+    "ans": 2,
+    "why": "The FPI may sell securities it has bought; if it still holds securities 180 days after blocking, it is referred to SEBI for further action.",
+    "no": [
+      "The Master Circular refers such FPIs to SEBI.",
+      "Holding on past 180 days is not tolerated.",
+      null,
+      "The custodian does not force a sale."
+    ],
+    "cite": "Master Circular (30 May 2024) Part A para 13",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 13",
+    "q1": "If such FPI continues to hold securities 180 days after blocking, such FPI shall be referred to SEBI for any further action.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "MON/JUR/311",
+    "title": "Changing jurisdiction",
+    "facts": [
+      [
+        "FPI",
+        "Moves its seat from one country to another"
+      ],
+      [
+        "DDP",
+        "Asked to update the jurisdiction"
+      ],
+      [
+        "Question",
+        "Can the DDP process it?"
+      ],
+      [
+        "Rule",
+        "Part A 14(ii)"
+      ]
+    ],
+    "q": "Can the DDP process the change?",
+    "opts": [
+      "Yes, with a fee",
+      "Yes, within 30 days",
+      "No. The FPI may apply for a new FPI registration",
+      "Yes, if SEBI agrees"
+    ],
+    "ans": 2,
+    "why": "The DDP re-assesses material changes but shall not process any request for change in jurisdiction; the FPI may apply for new registration.",
+    "no": [
+      "A jurisdiction change is not processed.",
+      "No 30-day route.",
+      null,
+      "SEBI agreement is not the route."
+    ],
+    "cite": "Master Circular (30 May 2024) Part A para 14(ii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 14(ii)",
+    "q1": "However, DDP shall not process any request for change in jurisdiction of the FPI and in such cases, FPI may apply for new FPI registration.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "MON/DLY/312",
+    "title": "Which late changes get a quick email",
+    "facts": [
+      [
+        "DDP",
+        "Learns of a late change of senior managing official"
+      ],
+      [
+        "Question",
+        "Does the 2-working-day email to SEBI apply?"
+      ],
+      [
+        "Excluded",
+        "Name, SMO, BO not changing investor grouping"
+      ],
+      [
+        "Rule",
+        "Part A 14(iii)"
+      ]
+    ],
+    "q": "Does the quick email apply?",
+    "opts": [
+      "Yes, all late changes",
+      "Yes, but within 10 days",
+      "Only if the delay exceeds 12 months",
+      "No. Changes in name, senior managing official or beneficial owner not changing grouping are excluded"
+    ],
+    "ans": 3,
+    "why": "DDPs report delays in certain material changes, excluding name change, change in senior managing official and BO change not leading to change in investor grouping, within 2 working days by email.",
+    "no": [
+      "SMO changes are excluded.",
+      "The timeline is two working days.",
+      "The test is the type of change.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part A para 14(iii)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 14(iii)",
+    "q1": "DDPs shall continue to submit delay in intimation of certain material changes (excluding change in Name, Change in Senior Managing Official and Change in Beneficial owner not leading to change in Investor Grouping)",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "MON/JUR/313",
+    "title": "A country drops off the list",
+    "facts": [
+      [
+        "FPI",
+        "Registered when its country was compliant"
+      ],
+      [
+        "Event",
+        "Country ceases to be a member of the IOSCO MMoU"
+      ],
+      [
+        "Question",
+        "What may the FPI do?"
+      ],
+      [
+        "Rule",
+        "Part A 15"
+      ]
+    ],
+    "q": "What may it do?",
+    "opts": [
+      "Sell or hold existing securities, but not make fresh purchases until the jurisdiction complies",
+      "Nothing; it must liquidate at once",
+      "Continue to buy for 90 days",
+      "Buy freely"
+    ],
+    "ans": 0,
+    "why": "If a compliant jurisdiction becomes non-compliant, the custodian blocks fresh purchases until compliance, but the FPI may sell or continue to hold securities already bought. The DDP informs SEBI.",
+    "no": [
+      null,
+      "It may sell or hold.",
+      "Fresh buying is blocked.",
+      "Buying is restricted."
+    ],
+    "cite": "Master Circular (30 May 2024) Part A para 15(i)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 15(i)",
+    "q1": "then concerned Custodian shall not allow such FPIs to make fresh purchases till the time the jurisdiction/FPI is compliant with the Regulations. However, the FPI shall be allowed to sell the securities or continue to hold the securities already purchased by it.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "MON/SAN/314",
+    "title": "On the UN sanctions list",
+    "facts": [
+      [
+        "FPI",
+        "An underlying investor with 30% of the corpus appears on the UNSC Sanctions List"
+      ],
+      [
+        "Question",
+        "What must the custodian do?"
+      ],
+      [
+        "Timeline",
+        "Notify SEBI"
+      ],
+      [
+        "Rule",
+        "Part A 15"
+      ]
+    ],
+    "q": "What must the custodian do?",
+    "opts": [
+      "Block only buys",
+      "Notify SEBI within 30 days",
+      "Stop any further buy or sell in the account and notify SEBI as soon as possible but not later than two working days",
+      "Wait for SEBI instructions"
+    ],
+    "ans": 2,
+    "why": "If the FPI or underlying investors with 25% or more of the corpus, or identified on control, come under the UNSC Sanctions List, the custodian stops buying and selling and notifies SEBI within two working days.",
+    "no": [
+      "Both buy and sell are blocked.",
+      "The time limit is two working days.",
+      null,
+      "No waiting for instructions."
+    ],
+    "cite": "Master Circular (30 May 2024) Part A para 15",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 15",
+    "q1": "Further, in case the FPI itself or its underlying investors contributing twenty-five percent or more in the corpus of the FPI or identified on the basis of control, come under the Sanctions List notified by the United Nations Security Council, custodian",
+    "q2s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 15",
+    "q2": "shall not allow any further buy/sell in the account of such FPI and shall as soon as possible but not later than two working days notify such instances to SEBI.",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 1,
+    "ref": "MON/OTH/315",
+    "title": "A new compliance officer",
+    "facts": [
+      [
+        "FPI",
+        "Changes its Compliance Officer"
+      ],
+      [
+        "Contact",
+        "Also a new address"
+      ],
+      [
+        "Question",
+        "What does the DDP do?"
+      ],
+      [
+        "Rule",
+        "Part A 16"
+      ]
+    ],
+    "q": "What does the DDP do?",
+    "opts": [
+      "Takes note and updates the records",
+      "Re-register the FPI",
+      "Cancel the certificate",
+      "Refer to SEBI"
+    ],
+    "ans": 0,
+    "why": "DDPs take note of other changes such as Compliance Officer, contact details and address, and update the records.",
+    "no": [
+      null,
+      "Minor changes need only record updates.",
+      "No cancellation.",
+      "No referral."
+    ],
+    "cite": "Master Circular (30 May 2024) Part A para 16",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 16",
+    "q1": "DDP shall take note of the other changes such as change in Compliance Officer, change in contact details and address and update the records accordingly.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "KYC/CAT/320",
+    "title": "High-risk country Category I",
+    "facts": [
+      [
+        "FPI",
+        "Category I from a high-risk jurisdiction, not under Reg 5(a)(i)"
+      ],
+      [
+        "Question",
+        "Which KYC documentation applies?"
+      ],
+      [
+        "Rule",
+        "Part B para 1 note ii"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Which KYC set applies?",
+    "opts": [
+      "Category I documentation",
+      "A reduced set",
+      "The documentation for Category II FPIs",
+      "None until the first trade"
+    ],
+    "ans": 2,
+    "why": "For Category I FPIs from a high-risk jurisdiction (other than those under Reg 5(a)(i)), KYC documentation equivalent to Category II applies.",
+    "no": [
+      "The note raises it to Category II.",
+      "It is not reduced.",
+      null,
+      "KYC is needed before trading."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "For FPI Category - I coming from high-risk jurisdiction (other than those registered under Regulation 5(a)(i), the KYC documentation equivalent to FPI Category II shall apply.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "KYC/CAT/321",
+    "title": "Category II treated like Category I",
+    "facts": [
+      [
+        "FPI",
+        "Category II registered under Reg 5(b)(i)"
+      ],
+      [
+        "Question",
+        "Which KYC set?"
+      ],
+      [
+        "Extra",
+        "BO format"
+      ],
+      [
+        "Rule",
+        "Part B para 1 note iii"
+      ]
+    ],
+    "q": "Which KYC set applies?",
+    "opts": [
+      "Category II documentation",
+      "Half of Category I",
+      "None",
+      "Category I documentation, with BO details in the specified format"
+    ],
+    "ans": 3,
+    "why": "A Category II FPI registered under Reg 5(b)(i) provides KYC documentation equivalent to Category I, but BO details must be in the specified format.",
+    "no": [
+      "Reg 5(b)(i) FPIs are lifted to Category I documentation.",
+      "No half set exists.",
+      "KYC is required.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "FPI Category – II registered under Regulation 5(b)(i), shall provide KYC documentation equivalent to FPI Category - I. However, BO details need to be provided in specified format.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "KYC/REL/322",
+    "title": "Relying on the group’s KYC",
+    "facts": [
+      [
+        "Local custodian",
+        "Wants to rely on the global custodian’s KYC"
+      ],
+      [
+        "Global custodian",
+        "Regulated, from a FATF member country"
+      ],
+      [
+        "Documents",
+        "Non-PAN KYC"
+      ],
+      [
+        "Question",
+        "May it rely?"
+      ]
+    ],
+    "q": "May the local custodian rely?",
+    "opts": [
+      "No, never",
+      "Yes, including PAN",
+      "Yes, with no further steps",
+      "Yes, for non-PAN KYC documents, with an undertaking, while still collecting constitution documents and BO declarations and uploading evidence of reliance on the KRA"
+    ],
+    "ans": 3,
+    "why": "For non-PAN KYC documents a local custodian can rely on KYC carried out by a regulated entity of the same financial group from a FATF member country, with an undertaking; it must still collect constitution documents and BO declarations and upload evidence of reliance on the KRA.",
+    "no": [
+      "Reliance is permitted for non-PAN KYC.",
+      "PAN is excluded.",
+      "Further steps remain.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "For non-PAN related KYC documents (including KYC form), a local custodian can rely on KYC carried out by another entity of the same financial group (like a Global Custodian or Investment Manager) which is regulated and coming from an FATF member country, where KYC is carried out as per their home jurisdiction standards.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 1,
+    "ref": "KYC/DOC/323",
+    "title": "A prospectus instead of a charter",
+    "facts": [
+      [
+        "FPI",
+        "Fund with no formal constitutive document"
+      ],
+      [
+        "Offered",
+        "Prospectus"
+      ],
+      [
+        "Question",
+        "Acceptable?"
+      ],
+      [
+        "Rule",
+        "Part B para 1 note v"
+      ]
+    ],
+    "q": "Is the prospectus acceptable?",
+    "opts": [
+      "No, only MoA",
+      "Only if notarised",
+      "Only for Category I",
+      "Yes. A prospectus or information memorandum is acceptable instead of an official constitutional document"
+    ],
+    "ans": 3,
+    "why": "A prospectus and Information Memorandum are acceptable in lieu of an official constitutional document.",
+    "no": [
+      "The note allows it.",
+      "Notarisation is not stated.",
+      "It applies to both categories.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "Prospectus and Information Memorandum are acceptable in lieu of an official constitutional document.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 1,
+    "ref": "KYC/FAT/324",
+    "title": "FATCA at account opening",
+    "facts": [
+      [
+        "FPI",
+        "Opening a demat account"
+      ],
+      [
+        "Document",
+        "FATCA/CRS form"
+      ],
+      [
+        "Question",
+        "When is it needed?"
+      ],
+      [
+        "Rule",
+        "Part B para 1 note vi"
+      ]
+    ],
+    "q": "When is it needed?",
+    "opts": [
+      "After the first year",
+      "At the time of account opening",
+      "At continuance",
+      "Never for FPIs"
+    ],
+    "ans": 1,
+    "why": "Valid FATCA/CRS documentation must be submitted at the time of account opening.",
+    "no": [
+      "It is needed upfront.",
+      null,
+      "Not deferred to continuance.",
+      "It is required."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "Valid FATCA / CRS documentations is required to be submitted at the time of account opening.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "KYC/PAN/325",
+    "title": "PAN for signatories",
+    "facts": [
+      [
+        "FPI",
+        "Fund with foreign authorised signatories"
+      ],
+      [
+        "Request",
+        "Intermediary asks for PAN of each signatory and UBO"
+      ],
+      [
+        "Question",
+        "Is PAN mandatory for them?"
+      ],
+      [
+        "Rule",
+        "Part B para 1 note vii"
+      ]
+    ],
+    "q": "Is PAN mandatory?",
+    "opts": [
+      "Yes, for all",
+      "Yes, for UBOs only",
+      "No. PAN is not mandatory for UBOs, senior management and authorised signatories",
+      "Yes, for signatories only"
+    ],
+    "ans": 2,
+    "why": "PAN is not mandatory for UBO, senior management and authorised signatories of the FPI.",
+    "no": [
+      "They are excluded.",
+      "UBOs are excluded too.",
+      null,
+      "Signatories are excluded too."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "PAN is not mandatory for UBO, senior management and authorized signatories of FPI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 1,
+    "ref": "KYC/PAN/326",
+    "title": "Certifying the PAN card",
+    "facts": [
+      [
+        "FPI",
+        "Submits a PAN copy"
+      ],
+      [
+        "Intermediary",
+        "Wants it certified"
+      ],
+      [
+        "Question",
+        "Is certification needed?"
+      ],
+      [
+        "Rule",
+        "Part B para 1 note vii"
+      ]
+    ],
+    "q": "Is certification needed?",
+    "opts": [
+      "Yes, notarised",
+      "Yes, apostilled",
+      "Yes, by the custodian",
+      "No. No certification of the PAN document is required from the FPI"
+    ],
+    "ans": 3,
+    "why": "The intermediary can verify PAN online on the Income Tax department website, and no certification of the PAN document is required from the FPI.",
+    "no": [
+      "No certification is needed.",
+      "Apostille is not needed.",
+      "No custodian certification is needed.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "To clarify no certification of PAN document required from FPI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "KYC/PAN/327",
+    "title": "UN agency and PAN",
+    "facts": [
+      [
+        "Entity",
+        "Multilateral agency exempt from Indian tax"
+      ],
+      [
+        "Question",
+        "Is PAN mandatory?"
+      ],
+      [
+        "Source",
+        "KYC note viii"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Is PAN mandatory?",
+    "opts": [
+      "No. PAN is not mandatory for UN entities and multilateral agencies exempt from paying taxes or filing returns in India",
+      "Yes",
+      "Yes, unless it has no investments",
+      "Only for UN entities"
+    ],
+    "ans": 0,
+    "why": "PAN is not mandatory for UN entities or multilateral agencies exempt from paying taxes or filing tax returns in India.",
+    "no": [
+      null,
+      "The note exempts them.",
+      "Investment level is not the test.",
+      "Multilateral agencies are also exempt."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "PAN is not mandatory for UN entities/multilateral agencies exempt from paying taxes/filing tax returns in India.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "KYC/BRL/328",
+    "title": "No paper, no Board Resolution",
+    "facts": [
+      [
+        "FPI",
+        "Investment manager from a FATF member country"
+      ],
+      [
+        "Interaction",
+        "No exchange of physically signed documents with the local broker"
+      ],
+      [
+        "Question",
+        "Is Board Resolution and ASL needed?"
+      ],
+      [
+        "Rule",
+        "Part B para 1 note ix"
+      ]
+    ],
+    "q": "Are they needed?",
+    "opts": [
+      "Yes always",
+      "Yes for Category II",
+      "No. They are not required if there is no exchange of physically signed documents or agreements",
+      "Yes for each trade"
+    ],
+    "ans": 2,
+    "why": "The Board Resolution and authorised signatory list are not required if there is no exchange of physically signed documents or agreements between the local broker and the FPI or its authorised representative investment manager regulated in a FATF member country.",
+    "no": [
+      "The note drops them.",
+      "Category is not the test.",
+      null,
+      "No per-trade requirement."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "Board Resolution and the authorized signatory list (ASL) is also not required if there is no exchange of physically signed documents",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 1,
+    "ref": "KYC/FRM/329",
+    "title": "One form is enough",
+    "facts": [
+      [
+        "FPI",
+        "KYC Form Part I and II details are all in the main form"
+      ],
+      [
+        "Question",
+        "Is a separate KYC form needed?"
+      ],
+      [
+        "Rule",
+        "Part B para 1 note xi"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Is a separate form needed?",
+    "opts": [
+      "No. If all information is in the form itself, no separate KYC Form is required",
+      "Yes always",
+      "Yes for Category II",
+      "Yes for continuance"
+    ],
+    "ans": 0,
+    "why": "If all information required in the KYC Form (Part I and II) is provided in the form itself, no separate KYC Form is required.",
+    "no": [
+      null,
+      "No separate form is needed.",
+      "Category is not the test.",
+      "It is not needed at continuance either."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 1",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 1",
+    "q1": "If all information required in KYC Form (Part I and II) is provided in Form itself, no separate KYC Form (Part I and II) will be required to be submitted.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 1,
+    "ref": "KYC/BNK/330",
+    "title": "Sharing KYC with the bank",
+    "facts": [
+      [
+        "Intermediary",
+        "Holds an FPI’s KYC"
+      ],
+      [
+        "Bank",
+        "Needs it for the FPI bank account"
+      ],
+      [
+        "Question",
+        "May the intermediary share?"
+      ],
+      [
+        "Rule",
+        "Part B para 2"
+      ]
+    ],
+    "q": "May it share?",
+    "opts": [
+      "No, KYC is confidential",
+      "Yes, without any authorisation",
+      "Yes, based on appropriate authorisation",
+      "Only with SEBI"
+    ],
+    "ans": 2,
+    "why": "Intermediaries are advised to share the relevant KYC documents with the concerned banks based on appropriate authorisation.",
+    "no": [
+      "Sharing is advised.",
+      "Authorisation is needed.",
+      null,
+      "Banks are covered."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 2",
+    "q1": "Intermediaries are advised to share the relevant KYC documents with the banks concerned based on appropriate authorization.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "KYC/CUS/331",
+    "title": "Demat accounts at both depositories",
+    "facts": [
+      [
+        "FPI",
+        "Holds demat accounts at NSDL and CDSL"
+      ],
+      [
+        "Plan",
+        "Appoint a different custodian for each"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ],
+      [
+        "Rule",
+        "Part B para 3"
+      ]
+    ],
+    "q": "Is it allowed?",
+    "opts": [
+      "Yes, one per depository",
+      "Yes, with SEBI approval",
+      "Yes, for Category II",
+      "No. It may appoint only one custodian"
+    ],
+    "ans": 3,
+    "why": "If an FPI holds separate depository accounts in both NSDL and CDSL, it may appoint only one custodian.",
+    "no": [
+      "Only one custodian is allowed.",
+      "No approval route.",
+      "Category is not the test.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 3",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 3",
+    "q1": "In case, a FPI holds separate depository accounts in both NSDL and CDSL, it is allowed to appoint only one custodian.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 1,
+    "ref": "KYC/BO/332",
+    "title": "Who is a beneficial owner",
+    "facts": [
+      [
+        "Term",
+        "Beneficial Owner"
+      ],
+      [
+        "Source",
+        "Rule 9 of the PMLA Rules"
+      ],
+      [
+        "Question",
+        "What is a BO?"
+      ],
+      [
+        "Rule",
+        "Part B para 4"
+      ]
+    ],
+    "q": "What is a beneficial owner?",
+    "opts": [
+      "Any shareholder",
+      "The fund manager",
+      "A natural person who ultimately owns or controls an FPI",
+      "The custodian"
+    ],
+    "ans": 2,
+    "why": "Beneficial Owners are the natural persons who ultimately own or control an FPI, identified per Rule 9 of the PMLA Rules.",
+    "no": [
+      "A BO is a natural person.",
+      "A manager is not necessarily a BO.",
+      null,
+      "A custodian is not a BO."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 4",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
+    "q1": "Beneficial Owners (BOs) are the natural persons who ultimately own or control an FPI",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 1,
+    "ref": "KYC/BO/333",
+    "title": "No BO details for Category I",
+    "facts": [
+      [
+        "FPI",
+        "Category I under Reg 5(a)(i)"
+      ],
+      [
+        "Question",
+        "Must it provide BO details?"
+      ],
+      [
+        "Rule",
+        "Part B para 4(ii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Must it?",
+    "opts": [
+      "Yes",
+      "Only above 10%",
+      "Only on request",
+      "No. Category I FPIs registered under Reg 5(a)(i) are exempt"
+    ],
+    "ans": 3,
+    "why": "Category I FPIs registered under Regulation 5(a)(i) are exempt from providing BO details.",
+    "no": [
+      "They are exempt.",
+      "No 10% test for them.",
+      "They are exempt, not on request.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 4",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
+    "q1": "Category I FPI registered under Regulation 5(a)(i) are exempt from providing BO details.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "KYC/BO/334",
+    "title": "Lower threshold for risky countries",
+    "facts": [
+      [
+        "FPI",
+        "Category II from a high-risk jurisdiction"
+      ],
+      [
+        "Question",
+        "What materiality threshold may intermediaries apply?"
+      ],
+      [
+        "Rule",
+        "Part B para 4(iii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What threshold may apply?",
+    "opts": [
+      "A lower materiality threshold of 10%",
+      "25%",
+      "50%",
+      "No threshold"
+    ],
+    "ans": 0,
+    "why": "For FPIs from high-risk jurisdictions (other than Category I under Reg 5(a)(i)), intermediaries may apply a lower materiality threshold of 10% to identify BOs.",
+    "no": [
+      null,
+      "Lower than 25%.",
+      "Lower than 50%.",
+      "A threshold applies."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 4",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
+    "q1": "the intermediaries may apply lower materiality threshold of 10% for identification of BO.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "KYC/BO/335",
+    "title": "The intermediate owner that is itself a Category I FPI",
+    "facts": [
+      [
+        "FPI",
+        "Owned by an entity eligible as a Category I FPI under Reg 5(a)(i)"
+      ],
+      [
+        "Question",
+        "Must look-through continue?"
+      ],
+      [
+        "Rule",
+        "Part B para 4(iv)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Must it continue?",
+    "opts": [
+      "Yes, to the natural person",
+      "No. No further BO identification is needed for such an intermediate owner",
+      "Yes, once more",
+      "Only for Category II"
+    ],
+    "ans": 1,
+    "why": "If the intermediate shareholder or owner entity is eligible for registration as Category I under Reg 5(a)(i), no further identification and verification of its beneficial owner is needed.",
+    "no": [
+      "The look-through stops.",
+      null,
+      "Not even once more.",
+      "Category is not the test."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 4",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
+    "q1": "In case the intermediate shareholder/ owner entity is eligible for registration as Category I FPI under Regulation 5(a)(i), there is no need for further identification",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "KYC/SMO/336",
+    "title": "Senior managing official",
+    "facts": [
+      [
+        "Term",
+        "SMO"
+      ],
+      [
+        "Question",
+        "Who is an SMO?"
+      ],
+      [
+        "Use",
+        "BO identification"
+      ],
+      [
+        "Rule",
+        "Part B para 4(v)"
+      ]
+    ],
+    "q": "Who is an SMO?",
+    "opts": [
+      "An individual designated by the FPI who holds a senior management position and makes key decisions",
+      "Any employee",
+      "The custodian officer",
+      "The largest investor"
+    ],
+    "ans": 0,
+    "why": "The senior managing official is an individual designated by the FPI who holds a senior management position and makes key decisions relating to the FPI.",
+    "no": [
+      null,
+      "An SMO holds a senior position.",
+      "Not the custodian’s staff.",
+      "Investor size is not the test."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 4",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
+    "q1": "The term senior managing official (SMO), for identification as BO, means individual(s) as designated by the FPI",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "KYC/BO/337",
+    "title": "Foreign company exemption",
+    "facts": [
+      [
+        "Applicant",
+        "Foreign company"
+      ],
+      [
+        "Claim",
+        "Exemption from BO rules under Rule 9(3)(f) of the PMLA Rules"
+      ],
+      [
+        "Question",
+        "Entitled?"
+      ],
+      [
+        "Rule",
+        "Part B para 4(vi)"
+      ]
+    ],
+    "q": "Is it entitled?",
+    "opts": [
+      "Yes if listed",
+      "Yes if Category I",
+      "Yes if under 10%",
+      "No. No foreign company is entitled to that exemption"
+    ],
+    "ans": 3,
+    "why": "No foreign company is entitled to exemption under Rule 9(3)(f) of the PMLA Rules.",
+    "no": [
+      "Listed foreign companies are not exempt either.",
+      "Category is not the test.",
+      "No threshold exemption.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 4",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
+    "q1": "No foreign company shall be entitled to exemption under Rule 9(3)(f) of PMLA Rules.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "KYC/BO/338",
+    "title": "The nominee owner",
+    "facts": [
+      [
+        "FPI",
+        "Owned through a nominee shareholder"
+      ],
+      [
+        "Question",
+        "Can the nominee be reported as BO?"
+      ],
+      [
+        "Rule",
+        "Part B para 4(vii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Can the nominee be the BO?",
+    "opts": [
+      "No. The BO should not be a nominee of another person; the real BO must be identified",
+      "Yes, nominees may be BOs",
+      "Yes, if registered",
+      "Only if a lawyer"
+    ],
+    "ans": 0,
+    "why": "The BO should not be a nominee of another person and the real BO should be identified.",
+    "no": [
+      null,
+      "A nominee is not the real BO.",
+      "Registration is not the test.",
+      "A lawyer nominee is not a BO either."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 4",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
+    "q1": "It is clarified that BO should not be a nominee of another person and real BO should be identified.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 3,
+    "ref": "KYC/BO/339",
+    "title": "Partnership structures",
+    "facts": [
+      [
+        "FPI",
+        "General Partner / Limited Partnership fund"
+      ],
+      [
+        "Question",
+        "How are BOs identified?"
+      ],
+      [
+        "Rule",
+        "Part B para 4"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "How are BOs identified?",
+    "opts": [
+      "On ownership only",
+      "On an ownership or entitlement basis and on a control basis",
+      "On control only",
+      "Not required"
+    ],
+    "ans": 1,
+    "why": "BOs of FPIs with a General Partner / Limited Partnership structure are identified on both ownership or entitlement basis and control basis.",
+    "no": [
+      "Both bases apply.",
+      null,
+      "Control also counts.",
+      "It is required."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 4",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
+    "q1": "BOs of FPIs having General Partner/Limited Partnership structure shall be identified on ownership or entitlement basis and control basis.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "II",
+    "d": 2,
+    "ref": "KYC/DAT/340",
+    "title": "Protecting BO data",
+    "facts": [
+      [
+        "Body",
+        "KYC Registration Agency"
+      ],
+      [
+        "Data",
+        "BO and SMO personal information"
+      ],
+      [
+        "Question",
+        "What must it do?"
+      ],
+      [
+        "Rule",
+        "Part B para 6"
+      ]
+    ],
+    "q": "What must the KRA do?",
+    "opts": [
+      "Publish it",
+      "Secure the personal information of the BO including the SMO",
+      "Share freely",
+      "Delete it yearly"
+    ],
+    "ans": 1,
+    "why": "KRAs secure personal information about the beneficial owner, including the SMO, and make it available to intermediaries only on a need-to-know basis.",
+    "no": [
+      "It must be secured.",
+      null,
+      "Not freely shared.",
+      "No yearly deletion is stated."
+    ],
+    "cite": "Master Circular (30 May 2024) Part B para 6",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 6",
+    "q1": "The KYC Registration Agencies (KRAs) shall secure personal information provided with regard to beneficial owner including SMO of FPI.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
