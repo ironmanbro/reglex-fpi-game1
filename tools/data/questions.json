@@ -24,18 +24,18 @@
     ],
     "q": "Can the DDP register it?",
     "opts": [
-      "Yes, as Category II",
       "No. It fails the home-regulator test in Reg 4(d)",
       "Yes, if its manager is from a FATF member country",
-      "Yes, as Category I, because it is regulated"
+      "Yes, as Category I, because it is regulated",
+      "Yes, as Category II"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Reg 4(d) requires the applicant to be resident in a country whose securities regulator has signed the IOSCO MMoU (Appendix A) or has a bilateral MoU with SEBI. The two exceptions are a government investor from a country approved by the Government of India, and an applicant set up in an IFSC.",
     "no": [
-      "Choosing a category doesn't cure eligibility. Reg 4 applies to every category, so Category II is still blocked.",
       null,
       "The FATF-manager test only helps an applicant get into Category I under Reg 5. It doesn't override Reg 4(d).",
-      "Being regulated affects the category, but the applicant has to pass Reg 4(d) first."
+      "Being regulated affects the category, but the applicant has to pass Reg 4(d) first.",
+      "Choosing a category doesn't cure eligibility. Reg 4 applies to every category, so Category II is still blocked."
     ],
     "cite": "FPI Regs 2019, Reg 4(d) and proviso",
     "ch": "II",
@@ -118,18 +118,18 @@
     ],
     "q": "What extra step applies before you register it?",
     "opts": [
+      "Register it now, then tell RBI within 7 working days of approval",
       "None. Process it like any other Category I bank",
       "Send it to SEBI first, which gets RBI's comments",
-      "Ask the applicant to get RBI's approval directly",
-      "Register it now, then tell RBI within 7 working days of approval"
+      "Ask the applicant to get RBI's approval directly"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "When the applicant or its group entity is a bank with a branch or representative office in India, or is a central bank, the DDP sends the form to SEBI. SEBI asks RBI for comments and passes them to the DDP to consider. This isn't repeated at continuance.",
     "no": [
+      "RBI's comments come before registration, not after it.",
       "The Indian branch triggers a reference to SEBI and RBI. Skipping it is a process breach.",
       null,
-      "The DDP routes the form through SEBI. The applicant doesn't go to RBI itself.",
-      "RBI's comments come before registration, not after it."
+      "The DDP routes the form through SEBI. The applicant doesn't go to RBI itself."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 2",
     "ch": "II",
@@ -165,18 +165,18 @@
     ],
     "q": "Which category?",
     "opts": [
-      "Category I",
       "Category II, because the fund itself is unregulated",
       "Not eligible",
-      "Category II until the fund is regulated"
+      "Category II until the fund is regulated",
+      "Category I"
     ],
-    "ans": 0,
+    "ans": 3,
     "why": "Under Reg 5(a)(iv)(II), an unregulated fund from a FATF member country is Category I when its manager is appropriately regulated, is registered as a Category I FPI, and takes responsibility for the fund's acts and omissions. Luxembourg is a FATF member.",
     "no": [
-      null,
       "Reg 5(a)(iv)(II) lets an unregulated fund from a FATF country take Category I through a regulated Category I manager.",
       "Unregulated funds can register. Reg 5(b)(viii) even lists them under Category II.",
-      "Category I is available now, without the fund being regulated."
+      "Category I is available now, without the fund being regulated.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 5(a)(iv)(II)",
     "ch": "II",
@@ -212,18 +212,18 @@
     ],
     "q": "Which category?",
     "opts": [
-      "Category II, because Cayman isn't a FATF member",
       "Category I, under Reg 5(a)(v)(A)",
       "Not eligible",
-      "Category I only if Cayman regulates the fund"
+      "Category I only if Cayman regulates the fund",
+      "Category II, because Cayman isn't a FATF member"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Reg 5(a)(v)(A) looks at the manager, not where the fund sits. An entity whose manager is from a FATF member country and is registered as a Category I FPI qualifies for Category I, provided the manager takes responsibility. Without that registration and undertaking, the fund would fall to Category II.",
     "no": [
-      "That would be right under Reg 5(a)(iv), which looks at the fund's country. Reg 5(a)(v)(A) looks at the manager's.",
       null,
       "Nothing here fails the Reg 4 eligibility tests, and unregulated funds can register.",
-      "The fund doesn't need to be regulated. The manager route gives Category I."
+      "The fund doesn't need to be regulated. The manager route gives Category I.",
+      "That would be right under Reg 5(a)(iv), which looks at the fund's country. Reg 5(a)(v)(A) looks at the manager's."
     ],
     "cite": "FPI Regs 2019, Reg 5(a)(v)(A) and proviso",
     "ch": "II",
@@ -306,18 +306,18 @@
     ],
     "q": "What timeline applies?",
     "opts": [
+      "Stop all trading today and report the breach to SEBI",
       "Sell all Indian holdings within 5 trading days of the breach",
       "90 days to fix it, then a purchase block and a 180-day exit",
-      "No action needed, because a passive breach doesn't count",
-      "Stop all trading today and report the breach to SEBI"
+      "No action needed, because a passive breach doesn't count"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "A temporary breach of the NRI/OCI/RI limits gives the FPI 90 days to comply again. If it is still in breach after 90 days, it can't make fresh purchases and must sell its positions within the following 180 days.",
     "no": [
+      "Nothing is blocked on day one. The FPI gets 90 days to comply first.",
       "5 trading days is the timeline for breaching an investment limit, not for breaching the investor-mix limits.",
       null,
-      "A temporary breach still counts. The 90-day period exists to fix exactly this.",
-      "Nothing is blocked on day one. The FPI gets 90 days to comply first."
+      "A temporary breach still counts. The 90-day period exists to fix exactly this."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 1(ii)(g), as renumbered by SEBI circular 27 Jun 2024",
     "ch": "II",
@@ -353,18 +353,18 @@
     ],
     "q": "What's the position?",
     "opts": [
-      "Fine. Each FPI is below 10% on its own, so no breach",
-      "Breach. Sell the excess in 5 trading days or it all becomes FDI",
       "Fine, as long as the aggregate FPI limit still has room",
-      "Breach, and the exchange reverses B's new purchase to cure it"
+      "Breach, and the exchange reverses B's new purchase to cure it",
+      "Fine. Each FPI is below 10% on its own, so no breach",
+      "Breach. Sell the excess in 5 trading days or it all becomes FDI"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Common ownership above 50%, or common control, puts FPIs in one investor group, and their holdings count together against the below-10% limit on a fully diluted basis. If the excess isn't sold within 5 trading days of settlement, the group's entire investment in the company is treated as FDI, and it can't make further portfolio investment in that company.",
     "no": [
-      "Common ownership above 50% makes them one investor group, so the limit applies to the combined 10.3%.",
-      null,
       "The aggregate FPI limit is a separate cap at company level. The 10% group limit still applies.",
-      "Exchange trades aren't reversed. The fix is to sell down within 5 trading days, or the holding turns into FDI."
+      "Exchange trades aren't reversed. The fix is to sell down within 5 trading days, or the holding turns into FDI.",
+      "Common ownership above 50% makes them one investor group, so the limit applies to the combined 10.3%.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 20(7), Reg 22(3)",
     "ch": "IV",
@@ -400,18 +400,18 @@
     ],
     "q": "Are they combined for the 10% limit?",
     "opts": [
-      "Yes. Common control makes them one investor group",
       "No. That rule doesn't apply to regulated public retail funds",
       "Yes, unless SEBI grants these two funds a specific exemption order",
-      "No, because they are domiciled in different countries"
+      "No, because they are domiciled in different countries",
+      "Yes. Common control makes them one investor group"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Reg 22(4) switches off the common-control rule where the FPIs are appropriately regulated public retail funds, or retail funds with regulated managers. The relief covers common control only. If they also shared more than 50% ownership, they would still be combined.",
     "no": [
-      "Normally yes, but Reg 22(4) switches off the common-control rule for appropriately regulated public retail funds.",
       null,
       "The exemption is written into Reg 22(4) itself. No SEBI order is needed.",
-      "Country doesn't decide investor groups. Ownership and control do."
+      "Country doesn't decide investor groups. Ownership and control do.",
+      "Normally yes, but Reg 22(4) switches off the common-control rule for appropriately regulated public retail funds."
     ],
     "cite": "FPI Regs 2019, Reg 22(4)",
     "ch": "V",
@@ -494,18 +494,18 @@
     ],
     "q": "Can the DDP make the change?",
     "opts": [
+      "Yes, because both countries are FATF members",
       "Yes. Update the registration and its country code",
       "No. It needs a new FPI registration",
-      "Yes, but only with SEBI's prior written approval",
-      "Yes, because both countries are FATF members"
+      "Yes, but only with SEBI's prior written approval"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The DDP re-assesses most material changes, but it can't process a change in the FPI's jurisdiction. The FPI has to apply for a new registration.",
     "no": [
+      "FATF membership is irrelevant here. A change of jurisdiction can't be processed on an existing registration at all.",
       "The guidelines specifically bar DDPs from processing a change of jurisdiction.",
       null,
-      "There's no SEBI approval route for this. A fresh registration is the only option.",
-      "FATF membership is irrelevant here. A change of jurisdiction can't be processed on an existing registration at all."
+      "There's no SEBI approval route for this. A fresh registration is the only option."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 14",
     "ch": "V",
@@ -541,18 +541,18 @@
     ],
     "q": "What do you tell the client?",
     "opts": [
-      "Fine. Accept the fee with a written reason for the delay",
-      "Not possible. Surrender, then file a fresh application",
       "Allowed, since it's still within 90 days of expiry",
-      "Allowed, but only with SEBI's specific permission"
+      "Allowed, but only with SEBI's specific permission",
+      "Fine. Accept the fee with a written reason for the delay",
+      "Not possible. Surrender, then file a fresh application"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "A registration stops being valid after the date fees were paid up to, and continuance can't be applied for after expiry. The entity must surrender and apply fresh. Fees and updates should reach the DDP at least 15 days before validity ends.",
     "no": [
-      "A reason for delay covers renewal papers that arrive late but before expiry. After expiry, continuance isn't possible.",
-      null,
       "There's no 90-day grace period after expiry.",
-      "The guidelines give no SEBI permission route. It has to surrender and reapply."
+      "The guidelines give no SEBI permission route. It has to surrender and reapply.",
+      "A reason for delay covers renewal papers that arrive late but before expiry. After expiry, continuance isn't possible.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part A para 4; FPI Regs 2019, Reg 9(3)",
     "ch": "II",
@@ -588,18 +588,18 @@
     ],
     "q": "Can all four clients invest through this registration?",
     "opts": [
-      "Yes. All four would be eligible as FPIs on their own",
       "No. The trading company can't be a client",
       "Yes, if the broker also holds a Category I registration",
-      "No. Brokers can't invest on behalf of clients at all"
+      "No. Brokers can't invest on behalf of clients at all",
+      "Yes. All four would be eligible as FPIs on their own"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Regulated entities can invest for clients as Category II FPIs, but those clients must be individuals or family offices, must themselves be eligible as FPIs, and can't act for third parties. Client details go to the DDP every quarter.",
     "no": [
-      "Being FPI-eligible is necessary but not enough. The client also has to be an individual or a family office.",
       null,
       "A Category I registration covers the broker's own money. It doesn't widen who the client registration can serve.",
-      "Regulated entities, brokers included, can invest for clients through a Category II registration."
+      "Regulated entities, brokers included, can invest for clients through a Category II registration.",
+      "Being FPI-eligible is necessary but not enough. The client also has to be an individual or a family office."
     ],
     "cite": "FPI Regs 2019, Reg 5(b)(vii); Master Circular (30 May 2024) Part A para 2",
     "ch": "II",
@@ -682,18 +682,18 @@
     ],
     "q": "What changes for this FPI?",
     "opts": [
+      "Nothing changes until the next renewal",
       "It must sell everything within 180 days",
       "No fresh purchases; it may hold or sell",
-      "The registration is cancelled by the DDP",
-      "Nothing changes until the next renewal"
+      "The registration is cancelled by the DDP"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "When a jurisdiction stops being compliant (it leaves IOSCO, a SEBI MoU or the BIS, or FATF names it high-risk), the custodian blocks fresh purchases. The FPI may keep or sell what it holds, and the DDP reports the affected FPIs to SEBI.",
     "no": [
+      "The custodian acts as soon as the status changes, not at renewal.",
       "There's no forced sale. The FPI can keep or sell its holdings.",
       null,
-      "The registration isn't cancelled. Fresh purchases are blocked until the jurisdiction is compliant again.",
-      "The custodian acts as soon as the status changes, not at renewal."
+      "The registration isn't cancelled. Fresh purchases are blocked until the jurisdiction is compliant again."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 15",
     "ch": "II",
@@ -729,18 +729,18 @@
     ],
     "q": "What's the right route?",
     "opts": [
-      "Ask SEBI to reconsider within 30 days",
-      "Fix the gaps and reapply, with any DDP",
       "Wait six months before reapplying anywhere",
-      "Reapply only through DDP A, which rejected it"
+      "Reapply only through DDP A, which rejected it",
+      "Ask SEBI to reconsider within 30 days",
+      "Fix the gaps and reapply, with any DDP"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "An applicant can ask SEBI to reconsider within 30 days, but not when the rejection was technical: missing information or documents, or unpaid fees. Another DDP can take the application once it has checked why it was rejected and confirmed the gaps are fixed.",
     "no": [
-      "The 30-day reconsideration route exists, but Reg 8(3) excludes technical rejections like missing documents or fees.",
-      null,
       "There's no waiting period. It can reapply as soon as the gaps are fixed.",
-      "Any DDP can take it, after checking the rejection reason in the depositories' shared database."
+      "Any DDP can take it, after checking the rejection reason in the depositories' shared database.",
+      "The 30-day reconsideration route exists, but Reg 8(3) excludes technical rejections like missing documents or fees.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 8(3)",
     "ch": "II",
@@ -776,18 +776,18 @@
     ],
     "q": "Can it take the full 30%?",
     "opts": [
-      "Yes. Category III AIF units are permitted for FPIs",
       "No. An FPI can't hold more than 25% in a Category III AIF",
       "Only with RBI's prior approval for the stake above 25%",
-      "Only Category II FPIs can invest in AIFs"
+      "Only Category II FPIs can invest in AIFs",
+      "Yes. Category III AIF units are permitted for FPIs"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "FPIs can invest in units of Category III AIFs, REITs and InvITs, but a single FPI can't hold more than 25% of a Category III AIF.",
     "no": [
-      "They are permitted, but capped at 25% of any one AIF.",
       null,
       "No RBI approval lifts the 25% cap.",
-      "Both categories can invest in Category III AIF units."
+      "Both categories can invest in Category III AIF units.",
+      "They are permitted, but capped at 25% of any one AIF."
     ],
     "cite": "FPI Regs 2019, Reg 20(1)(e); Master Circular (30 May 2024) Part C para 15",
     "ch": "IV",
@@ -870,18 +870,18 @@
     ],
     "q": "What has to happen first?",
     "opts": [
+      "Wait for SEBI to cancel the registration on its own initiative",
       "Nothing. Residual shares don't block a surrender",
       "Get holdings to nil, by off-market sale or write-off",
-      "Transfer the stranded shares to the custodian",
-      "Wait for SEBI to cancel the registration on its own initiative"
+      "Transfer the stranded shares to the custodian"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The DDP asks SEBI for a no-objection certificate only after confirming nil securities, nil bank balance and nil open derivatives. Delisted shares can be sold off-market under FEMA pricing. If that fails, an FPI that intends to surrender can write them off, reported as a sale with nil proceeds.",
     "no": [
+      "Surrender is a request through the DDP with SEBI's no-objection certificate. Nothing happens automatically.",
       "The DDP seeks SEBI's no-objection certificate only after confirming nil holdings.",
       null,
-      "The custodian doesn't take the shares. A write-off removes them from its books and freezes the demat account.",
-      "Surrender is a request through the DDP with SEBI's no-objection certificate. Nothing happens automatically."
+      "The custodian doesn't take the shares. A write-off removes them from its books and freezes the demat account."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 10; Part C 3(iii) and 17",
     "ch": "II",
@@ -917,18 +917,18 @@
     ],
     "q": "Can this go through the FPI route?",
     "opts": [
-      "Yes, because it's well under the 10% limit",
-      "No. Buying unlisted equity is FDI",
       "Yes, but only with SEBI's prior approval",
-      "Yes, if it's booked as an off-market transfer"
+      "Yes, if it's booked as an off-market transfer",
+      "Yes, because it's well under the 10% limit",
+      "No. Buying unlisted equity is FDI"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The FPI route covers shares of companies that are listed, or about to be listed, on an Indian exchange. Buying shares in an unlisted company is foreign direct investment under FEMA.",
     "no": [
-      "The 10% limit only matters for securities an FPI is allowed to buy, and unlisted equity isn't one of them.",
-      null,
       "No SEBI approval brings unlisted equity into the FPI route.",
-      "Off-market sales of unlisted shares are allowed for getting out, at FEMA pricing, not for buying in."
+      "Off-market sales of unlisted shares are allowed for getting out, at FEMA pricing, not for buying in.",
+      "The 10% limit only matters for securities an FPI is allowed to buy, and unlisted equity isn't one of them.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 20(1)(a)",
     "ch": "IV",
@@ -1059,18 +1059,18 @@
     ],
     "q": "Is it eligible?",
     "opts": [
+      "Yes, if unit-linked money is under 50%",
       "Yes. Regulated insurers always qualify",
       "No. The segregated portfolios rule it out",
-      "Yes, by applying as a pension fund instead",
-      "Yes, if unit-linked money is under 50%"
+      "Yes, by applying as a pension fund instead"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The insurance route covers an appropriately regulated insurer investing its own funds without segregated portfolios, and the insurer has to show evidence of that. Portfolios each tied to one policyholder fail the test.",
     "no": [
+      "There's no percentage threshold. Any segregated portfolio fails the test.",
       "Only insurers investing their own funds, with no segregated portfolios, qualify.",
       null,
-      "An insurer isn't a pension fund, and a different label doesn't remove the segregated portfolios.",
-      "There's no percentage threshold. Any segregated portfolio fails the test."
+      "An insurer isn't a pension fund, and a different label doesn't remove the segregated portfolios."
     ],
     "cite": "SEBI circular 16 Jan 2026, para 3.2 (vi)(I)(c); SWAGAT SOP, section 8",
     "ch": "SW",
@@ -1106,18 +1106,18 @@
     ],
     "q": "Does either fact block SWAGAT-FI?",
     "opts": [
-      "Yes. The manager is a contributor, so the manager isn't independent",
-      "No. Skin-in-the-game money and a same-group manager are both allowed",
       "Yes. The manager must come from outside the sponsor's group to be independent",
-      "Only if the stake exceeds 2%"
+      "Only if the stake exceeds 2%",
+      "Yes. The manager is a contributor, so the manager isn't independent",
+      "No. Skin-in-the-game money and a same-group manager are both allowed"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The SOP clarifies that the test of contributors not controlling the fund ignores a manager's skin-in-the-game money. And the independence test doesn't stop a manager from the FPI's own group from managing or controlling the fund.",
     "no": [
-      "The SOP leaves skin-in-the-game money out of the control and independence tests.",
-      null,
       "The SOP says a manager from the same group doesn't breach independence.",
-      "The SOP sets no percentage threshold for skin in the game."
+      "The SOP sets no percentage threshold for skin in the game.",
+      "The SOP leaves skin-in-the-game money out of the control and independence tests.",
+      null
     ],
     "cite": "SWAGAT SOP 27 May 2026, section 3 B.1(b)–(c)",
     "ch": "SW",
@@ -1154,18 +1154,18 @@
     ],
     "q": "What does it need to submit and pay?",
     "opts": [
-      "A fresh KYC pack for the DDP, plus the US$2,500 SWAGAT fee",
       "A declaration of intent only, with no fee now",
       "A full re-registration with the DDP",
-      "A one-time conversion fee of US$250"
+      "A one-time conversion fee of US$250",
+      "A fresh KYC pack for the DDP, plus the US$2,500 SWAGAT fee"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "An FPI already registered as a government or government-related investor only declares its intent, using the SWAGAT requisition letter, with no further documents. No fee is due on transition. SEBI fees fall due at the next renewal after a 10-year block.",
     "no": [
-      "A government investor that's already registered needs no further documents, and no fee is due at transition.",
       null,
       "Converting is an application to the existing DDP, not a new registration.",
-      "There's no conversion fee. US$250 is the regular Category II registration fee."
+      "There's no conversion fee. US$250 is the regular Category II registration fee.",
+      "A government investor that's already registered needs no further documents, and no fee is due at transition."
     ],
     "cite": "SWAGAT SOP, section 3 A.2 and B.6(a), section 8 row 1",
     "ch": "SW",
@@ -1248,18 +1248,18 @@
     ],
     "q": "Is the 2029 date right?",
     "opts": [
+      "Yes, but only because it's a pension fund",
       "Yes. KYC review is every 3 years for every FPI",
       "No. The default for SWAGAT-FIs is every 10 years",
-      "No. Once tagged SWAGAT-FI, it never needs a KYC review again",
-      "Yes, but only because it's a pension fund"
+      "No. Once tagged SWAGAT-FI, it never needs a KYC review again"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "For SWAGAT-FIs, both continuance and KYC review move to a 10-year cycle. The SOP leaves room for a different period set by RBI, for RBI-regulated entities, or by the DDP's own risk policy.",
     "no": [
+      "The 10-year cycle applies to every type of SWAGAT-FI, pension funds included.",
       "Three years is the usual cycle for regular, lower-risk FPIs. SWAGAT-FIs move to 10 years.",
       null,
-      "The review still happens, every 10 years by default.",
-      "The 10-year cycle applies to every type of SWAGAT-FI, pension funds included."
+      "The review still happens, every 10 years by default."
     ],
     "cite": "Circular 16 Jan 2026, paras 3.3–3.4; SWAGAT SOP, section 3 B.2",
     "ch": "SW",
@@ -1295,18 +1295,18 @@
     ],
     "q": "Where's the problem?",
     "opts": [
-      "The NRI at 30%, which breaks the 25% single-investor cap",
-      "The resident Indian money, given 65% India exposure",
       "Nothing. SWAGAT-FIs are exempt from all contributor rules",
-      "Both the NRI stake and the resident Indian money"
+      "Both the NRI stake and the resident Indian money",
+      "The NRI at 30%, which breaks the 25% single-investor cap",
+      "The resident Indian money, given 65% India exposure"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The per-investor and combined NRI/OCI/RI caps don't apply to SWAGAT-FIs. But one condition stays: resident Indian individuals can only invest through LRS, and only in global funds whose India exposure is below 50%. At 65%, this fund fails.",
     "no": [
-      "The per-investor and combined caps are switched off for SWAGAT-FIs.",
-      null,
       "The LRS condition for resident Indians still applies.",
-      "Only the resident Indian money fails. The NRI stake is fine."
+      "Only the resident Indian money fails. The NRI stake is fine.",
+      "The per-investor and combined caps are switched off for SWAGAT-FIs.",
+      null
     ],
     "cite": "Circular 16 Jan 2026, para 3.1 (Master Circular Part A para 1(ii)(db))",
     "ch": "SW",
@@ -1342,18 +1342,18 @@
     ],
     "q": "Can the DDP approve on this?",
     "opts": [
-      "Yes. The applicant's own declaration is enough",
       "No. The DDP needs evidence such as the prospectus",
       "Yes, because SEC registration proves retail status",
-      "No. US funds can't be SWAGAT-FIs at all"
+      "No. US funds can't be SWAGAT-FIs at all",
+      "Yes. The applicant's own declaration is enough"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Where the home rules don't show a condition, the applicant must provide a certificate from its regulator or its own documents, such as the prospectus, with the relevant clauses marked. The DDP can't rely on a declaration alone. For US funds the SOP marks openness to retail investors as To Be Verified.",
     "no": [
-      "The SOP specifically says the DDP can't rely on a mere declaration.",
       null,
       "SEC registration doesn't settle retail access. Some registered funds are sold only to accredited investors.",
-      "US funds are covered in the SOP's Annex B. They can qualify with evidence."
+      "US funds are covered in the SOP's Annex B. They can qualify with evidence.",
+      "The SOP specifically says the DDP can't rely on a mere declaration."
     ],
     "cite": "SWAGAT SOP 27 May 2026, section 3 B.1(a); Annex B (USA)",
     "ch": "SW",
@@ -1437,18 +1437,18 @@
     ],
     "q": "What's needed?",
     "opts": [
+      "SEBI's approval under the FVCI Regulations",
       "A full FVCI application with fresh KYC",
       "No further documents; renewal dates align",
-      "A separate DDP for the FVCI registration",
-      "SEBI's approval under the FVCI Regulations"
+      "A separate DDP for the FVCI registration"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "A SWAGAT-FI that holds or is applying for FPI registration can also register as an FVCI without further documentation. The FVCI renewal date lines up with the FPI's.",
     "no": [
+      "No separate SEBI approval step is described. The DDP handles the registration.",
       "The SOP says a SWAGAT-FI can add FVCI without further documentation.",
       null,
-      "The same DDP handles it, and the depositories keep one combined account.",
-      "No separate SEBI approval step is described. The DDP handles the registration."
+      "The same DDP handles it, and the depositories keep one combined account."
     ],
     "cite": "SWAGAT SOP, section 3 A.3 and B.6(b)",
     "ch": "SW",
@@ -1484,18 +1484,18 @@
     ],
     "q": "What does it need to continue?",
     "opts": [
-      "Only the renewal fee",
       "The fee plus a no-change declaration",
       "A full KYC refresh plus the fee",
-      "Nothing. GS-FPI registration is permanent"
+      "Nothing. GS-FPI registration is permanent",
+      "Only the renewal fee"
     ],
-    "ans": 0,
+    "ans": 3,
     "why": "Since the 30 Oct 2026 circular (in force 1 Dec 2026), every FPI continues by paying the fee to its DDP, with no intimation of changes and no no-change declaration. GS-FPIs were already exempt from both under the 10 Sep 2025 circular. Pay at least 15 days before validity ends.",
     "no": [
-      null,
       "The no-change declaration applies to regular FPIs. GS-FPIs don't have to report changes at renewal.",
       "For GS-FPIs, renewal is just the fee.",
-      "The fee is still due for every 3-year block."
+      "The fee is still due for every 3-year block.",
+      null
     ],
     "cite": "SEBI circular 10 Sep 2025 (GS-FPIs), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 4; SEBI circular 30 Oct 2026 (KYC review and continuance; in force 1 Dec 2026)",
     "ch": "GS",
@@ -1531,18 +1531,18 @@
     ],
     "q": "What's the position now?",
     "opts": [
-      "Full investor-group details are still required",
       "Not required, whatever the route",
       "Only required for investors using FAR",
-      "Required, unless SEBI approves a waiver"
+      "Required, unless SEBI approves a waiver",
+      "Full investor-group details are still required"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The September 2025 circular exempted GS-FPIs investing under the Fully Accessible Route from giving investor-group details. Reports say a 7 September 2026 circular extended this to all FPIs investing only in G-Secs, after RBI dropped the general route's concentration limit. Check the circular itself before relying on this.",
     "no": [
-      "That was the rule for general-route investors before September 2026.",
       null,
       "It's the other way round: FAR investors were exempted first, in 2025.",
-      "The exemption comes from the circular itself. There's no case-by-case approval."
+      "The exemption comes from the circular itself. There's no case-by-case approval.",
+      "That was the rule for general-route investors before September 2026."
     ],
     "cite": "SEBI circular 10 Sep 2025 (GS-FPIs), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127; SEBI circular 7 Sep 2026 (GS-FPIs), HO/(485)2026-AFD-POD2/I/20296/2026",
     "ch": "GS",
@@ -1626,19 +1626,19 @@
     ],
     "q": "Is there a contributor problem?",
     "opts": [
+      "Yes. Both of the contributor conditions fail",
       "Yes. The largest NRI is above the 25% cap",
       "No. Both contributor conditions are met",
-      "Yes. Resident Indians can't invest in FPIs at all",
-      "Yes. Both of the contributor conditions fail"
+      "Yes. Resident Indians can't invest in FPIs at all"
     ],
-    "ans": 1,
+    "ans": 2,
     "t": "secondary",
     "why": "The SWAGAT circular adds sub-para (db) next to an existing (da) for GS-FPIs, and both follow the same pattern. The NRI/OCI/RI percentage caps don't apply, but resident Indian individuals can only invest through LRS, in global funds with India exposure below 50%. This fund passes. Check the wording of (da) in the September 2025 circular.",
     "no": [
+      "Neither condition fails here.",
       "The percentage caps are relaxed for GS-FPIs.",
       null,
-      "Resident Indian individuals can invest through LRS in funds with India exposure below 50%.",
-      "Neither condition fails here."
+      "Resident Indian individuals can invest through LRS in funds with India exposure below 50%."
     ],
     "cite": "Master Circular Part A para 1(ii)(da), as referenced in circular 16 Jan 2026",
     "ch": "GS",
@@ -1674,18 +1674,18 @@
     ],
     "q": "How should the DDP treat the residency and home-regulator tests?",
     "opts": [
-      "Reject it, since an Indian-resident entity can't be an FPI",
-      "Skip them, since Reg 4's proviso switches them off for IFSC",
       "Register it as Category II only, since IFSCA isn't a foreign regulator",
-      "Ask SEBI for a one-off relaxation under Reg 43B"
+      "Ask SEBI for a one-off relaxation under Reg 43B",
+      "Reject it, since an Indian-resident entity can't be an FPI",
+      "Skip them, since Reg 4's proviso switches them off for IFSC"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The proviso to Reg 4 says clauses (a), (d) and (e) don't apply to an applicant incorporated or set up in an IFSC. Those are the resident-Indian bar, the IOSCO or MoU jurisdiction test, and the BIS test for banks. The Explanation to Reg 5 also deems IFSC applicants appropriately regulated. The other tests, such as sanctions and fit and proper, still apply.",
     "no": [
-      "The residency bar in Reg 4(a) is one of the clauses the proviso switches off for IFSC applicants.",
-      null,
       "IFSC applicants are deemed appropriately regulated, so they aren't pushed into Category II for that reason.",
-      "No relaxation is needed. The carve-out is already in the regulation."
+      "No relaxation is needed. The carve-out is already in the regulation.",
+      "The residency bar in Reg 4(a) is one of the clauses the proviso switches off for IFSC applicants.",
+      null
     ],
     "cite": "FPI Regs 2019, proviso to Reg 4; Explanation to Reg 5",
     "status": "live",
@@ -1766,18 +1766,18 @@
     ],
     "q": "Which category fits?",
     "opts": [
+      "Not eligible, because it's partly private",
       "Category I, as a government-related investor",
       "Category II, as an unregulated corporate body",
-      "Category I, but only if 100% government owned",
-      "Not eligible, because it's partly private"
+      "Category I, but only if 100% government owned"
     ],
-    "ans": 0,
+    "ans": 1,
     "why": "Reg 5(a)(i) covers government and government-related investors. That includes entities they control, or own at least 75% of, directly or indirectly. 80% clears the test.",
     "no": [
+      "Mixed ownership is fine as long as the 75% or control test is met.",
       null,
       "Corporate bodies usually fall in Category II, but 75%+ government ownership moves this one into Category I.",
-      "The test is control or at least 75% ownership, not 100%.",
-      "Mixed ownership is fine as long as the 75% or control test is met."
+      "The test is control or at least 75% ownership, not 100%."
     ],
     "cite": "FPI Regs 2019, Reg 5(a)(i)",
     "status": "live",
@@ -1812,18 +1812,18 @@
     ],
     "q": "By when must the DDP decide?",
     "opts": [
+      "There is no deadline",
       "30 days from 2 March",
       "30 days from 25 March",
-      "7 working days from 25 March",
-      "There is no deadline"
+      "7 working days from 25 March"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Under Reg 7(2), the DDP should decide as soon as possible. The latest is 30 days after it receives the application, or after the further information it asked for under Reg 6 arrives, whichever is later. Here that means 30 days from 25 March.",
     "no": [
+      "Reg 7(2) sets a 30-day outer limit.",
       "The clock runs from whichever date is later, and the requested documents arrived later.",
       null,
-      "7 working days is the FPI's deadline for reporting changes, not the DDP's decision deadline.",
-      "Reg 7(2) sets a 30-day outer limit."
+      "7 working days is the FPI's deadline for reporting changes, not the DDP's decision deadline."
     ],
     "cite": "FPI Regs 2019, Reg 6(1), Reg 7(2)",
     "status": "live",
@@ -1858,18 +1858,18 @@
     ],
     "q": "What's correct?",
     "opts": [
-      "The certificate expires every three years and is reissued",
-      "It's permanent, but fees are due for every three-year block",
       "It expires after 10 years",
-      "It's permanent and no further fees are due"
+      "It's permanent and no further fees are due",
+      "The certificate expires every three years and is reissued",
+      "It's permanent, but fees are due for every three-year block"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Reg 9(1) makes registration permanent unless SEBI suspends or cancels it, or the FPI surrenders it. Separately, the Second Schedule makes fees payable for every three-year block, and a registration stops being valid beyond the period fees cover.",
     "no": [
-      "There's no reissue. The certificate stands, and the FPI pays continuance fees.",
-      null,
       "10-year blocks apply only to SWAGAT-FIs.",
-      "Fees are still due every three years to keep the registration valid."
+      "Fees are still due every three years to keep the registration valid.",
+      "There's no reissue. The certificate stands, and the FPI pays continuance fees.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 9(1); First Schedule; Second Schedule Part A(2)",
     "status": "live",
@@ -1904,18 +1904,18 @@
     ],
     "q": "What happens to the registration?",
     "opts": [
-      "It stays active indefinitely until the client responds",
       "It's treated as surrendered, subject to SEBI's approval",
       "The DDP cancels the registration on the due date",
-      "SEBI starts enforcement proceedings against it for non-payment"
+      "SEBI starts enforcement proceedings against it for non-payment",
+      "It stays active indefinitely until the client responds"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Under Reg 9(3), an FPI that doesn't pay continuance fees by the due date and has no cash, securities or derivatives in India is treated as having applied for surrender. The DDP processes the surrender after getting SEBI's approval.",
     "no": [
-      "Without the fee the registration stops being valid, and the rule treats it as surrendered.",
       null,
       "The DDP doesn't cancel registrations. It processes the surrender, and only with SEBI's approval.",
-      "Unpaid fees with nothing held are handled as a surrender, not as a violation."
+      "Unpaid fees with nothing held are handled as a surrender, not as a violation.",
+      "Without the fee the registration stops being valid, and the rule treats it as surrendered."
     ],
     "cite": "FPI Regs 2019, Reg 9(3)–(4)",
     "status": "live",
@@ -2043,18 +2043,18 @@
     ],
     "q": "Can SEBI approve it as a DDP?",
     "opts": [
+      "Yes, as long as NSDL recommends the application",
       "No. Reg 11(1) requires AD Category-1 status, full stop",
       "Possibly, under Reg 11(2), with an AD Category-1 tie-up",
-      "Yes. DP and custodian registration with SEBI is enough on its own",
-      "Yes, as long as NSDL recommends the application"
+      "Yes. DP and custodian registration with SEBI is enough on its own"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Reg 11(1) sets the standard tests: registered DP, registered custodian, AD Category-1 bank, multinational presence, anti-money-laundering systems, and fit and proper. Reg 11(2) lets SEBI consider an entity with enough custody experience where approval helps develop the market. The entity must be registered as a participant and custodian and have a tie-up with an AD Category-1 bank.",
     "no": [
+      "The depository forwards the application with its recommendation, but SEBI decides on the regulation's tests.",
       "Reg 11(2) is an express exception to Reg 11(1).",
       null,
-      "Under Reg 11(1) it would also need AD Category-1 status. Without that, only the Reg 11(2) route is open.",
-      "The depository forwards the application with its recommendation, but SEBI decides on the regulation's tests."
+      "Under Reg 11(1) it would also need AD Category-1 status. Without that, only the Reg 11(2) route is open."
     ],
     "cite": "FPI Regs 2019, Reg 11(1)–(2)",
     "status": "live",
@@ -2089,18 +2089,18 @@
     ],
     "q": "What's the right route?",
     "opts": [
-      "File directly with SEBI and pay ₹5,00,000",
-      "File through NSDL with a ₹10,000 application fee",
       "File with RBI, which consults SEBI",
-      "File through an existing DDP, which sponsors it"
+      "File through an existing DDP, which sponsors it",
+      "File directly with SEBI and pay ₹5,00,000",
+      "File through NSDL with a ₹10,000 application fee"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Under Reg 10(2)–(3), the application goes through the depository the applicant is a participant of, with a ₹10,000 application fee. The depository certifies eligibility and forwards it to SEBI within 30 days with its recommendation. The ₹5,00,000 approval fee is due when SEBI grants approval.",
     "no": [
-      "₹5,00,000 is the approval fee, paid when approval is granted, and the application goes through the depository.",
-      null,
       "DDP approval sits with SEBI under the FPI Regulations, not RBI.",
-      "DDPs register FPIs. They don't sponsor other DDPs."
+      "DDPs register FPIs. They don't sponsor other DDPs.",
+      "₹5,00,000 is the approval fee, paid when approval is granted, and the application goes through the depository.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 10(2)–(3); Second Schedule Part B",
     "status": "live",
@@ -2135,18 +2135,18 @@
     ],
     "q": "Which is correct?",
     "opts": [
-      "Approval lapses after five years, so SEBI can simply let it run out",
       "Approval is permanent; SEBI can withdraw it by order after a hearing",
       "SEBI can withdraw it immediately without a hearing",
-      "Only RBI can withdraw a DDP's approval"
+      "Only RBI can withdraw a DDP's approval",
+      "Approval lapses after five years, so SEBI can simply let it run out"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Reg 16 makes DDP approval permanent unless it is suspended, withdrawn or surrendered. Under Reg 17, if a DDP breaches its conditions or the securities laws, SEBI may suspend or withdraw approval by order, after giving the DDP a reasonable opportunity to be heard.",
     "no": [
-      "DDP approval has no fixed term under Reg 16.",
       null,
       "Reg 17 requires a reasonable opportunity to be heard first.",
-      "SEBI grants the approval, and only SEBI withdraws it."
+      "SEBI grants the approval, and only SEBI withdraws it.",
+      "DDP approval has no fixed term under Reg 16."
     ],
     "cite": "FPI Regs 2019, Reg 16–18",
     "status": "live",
@@ -2227,18 +2227,18 @@
     ],
     "q": "Is this allowed?",
     "opts": [
+      "Yes, up to 10% of the company",
       "Yes, through a registered broker",
       "No. FPIs must take and give delivery",
-      "Yes, for Category I only",
-      "Yes, up to 10% of the company"
+      "Yes, for Category I only"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Under Reg 20(4)(a), FPIs deal in securities only by taking and giving delivery. The exceptions include exchange-traded derivatives, short selling under SEBI's framework, and market-making arrangements. Selling against purchases that haven't settled isn't allowed either.",
     "no": [
+      "The 10% limit is about holding size, not delivery.",
       "A registered broker is required, but that doesn't remove the delivery rule.",
       null,
-      "The delivery rule applies to both categories.",
-      "The 10% limit is about holding size, not delivery."
+      "The delivery rule applies to both categories."
     ],
     "cite": "FPI Regs 2019, Reg 20(4)(a)–(b)",
     "status": "live",
@@ -2273,18 +2273,18 @@
     ],
     "q": "Which is right?",
     "opts": [
-      "Yes. Every FPI deal goes through a registered broker",
-      "No. Buyback sales are exempt from the broker rule",
       "Only Category II FPIs are exempt",
-      "Buybacks aren't open to FPIs"
+      "Buybacks aren't open to FPIs",
+      "Yes. Every FPI deal goes through a registered broker",
+      "No. Buyback sales are exempt from the broker rule"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Reg 20(4)(c) requires FPIs to deal through SEBI-registered brokers, but Reg 20(4)(d) lists exceptions. They include G-Sec deals done as RBI specifies, open offers, delisting offers, buybacks, government disinvestment offers, corporate bonds, and transfers of rights entitlements.",
     "no": [
-      "Reg 20(4)(d) lists specific exceptions, and buybacks are one of them.",
-      null,
       "The exceptions apply to all FPIs.",
-      "FPIs can tender. The regulation names buyback sales specifically."
+      "FPIs can tender. The regulation names buyback sales specifically.",
+      "Reg 20(4)(d) lists specific exceptions, and buybacks are one of them.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 20(4)(c)–(d)",
     "status": "live",
@@ -2319,18 +2319,18 @@
     ],
     "q": "Can the shares be held that way?",
     "opts": [
-      "Yes. Omnibus holding is routine for global custodians",
       "No. They must be in the FPI's own name",
       "Yes, if the FPI gives the custodian a power of attorney",
-      "Yes, but only for its Government Securities"
+      "Yes, but only for its Government Securities",
+      "Yes. Omnibus holding is routine for global custodians"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Under Reg 20(6), unless SEBI approves otherwise, securities are registered in the FPI's name as beneficial owner. FPIs also hold securities only in demat form, with narrow exceptions for older physical shares and rights entitlements.",
     "no": [
-      "Omnibus holding isn't allowed in India without SEBI approval.",
       null,
       "A power of attorney lets the custodian act, but it doesn't change whose name the securities are in.",
-      "Reg 20(6) has no G-Sec carve-out."
+      "Reg 20(6) has no G-Sec carve-out.",
+      "Omnibus holding isn't allowed in India without SEBI approval."
     ],
     "cite": "FPI Regs 2019, Reg 20(4)(e), Reg 20(6)",
     "status": "live",
@@ -2411,18 +2411,18 @@
     ],
     "q": "What's needed?",
     "opts": [
+      "The DDP's consent",
       "Nothing. ODIs move freely between eligible persons",
       "The issuer's prior consent",
-      "SEBI's approval of each transfer",
-      "The DDP's consent"
+      "SEBI's approval of each transfer"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Under Reg 21(2), an ODI can only be transferred to someone who meets the issuance conditions. The issuing FPI's prior consent is also needed, unless it has pre-approved the transferee. Issuers report all transfers, including those during the month, in their monthly ODI reports.",
     "no": [
+      "The DDP has no consent role for ODI transfers.",
       "The transferee must be eligible, and the issuer must also consent unless it pre-approved them.",
       null,
-      "SEBI receives reports. It doesn't approve each transfer.",
-      "The DDP has no consent role for ODI transfers."
+      "SEBI receives reports. It doesn't approve each transfer."
     ],
     "cite": "FPI Regs 2019, Reg 21(2)",
     "status": "live",
@@ -2457,18 +2457,18 @@
     ],
     "q": "Is this allowed?",
     "opts": [
-      "Yes. FPIs can pledge their holdings freely",
-      "No. Only regulatory encumbrances are allowed",
       "Yes, as long as the prime broker is regulated",
-      "Yes, up to 10% of its Indian holdings"
+      "Yes, up to 10% of its Indian holdings",
+      "Yes. FPIs can pledge their holdings freely",
+      "No. Only regulatory encumbrances are allowed"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Under Reg 22(1)(k), an FPI must keep its securities free from all encumbrances. Encumbrances created to meet statutory or regulatory requirements, such as margin obligations, don't count.",
     "no": [
-      "Reg 22(1)(k) bans encumbrances unless they meet a statutory or regulatory requirement.",
-      null,
       "The prime broker being regulated doesn't create an exception.",
-      "There's no percentage allowance."
+      "There's no percentage allowance.",
+      "Reg 22(1)(k) bans encumbrances unless they meet a statutory or regulatory requirement.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(k) and Explanation",
     "status": "live",
@@ -2550,18 +2550,18 @@
     ],
     "q": "Can it split them?",
     "opts": [
-      "Yes. Any custodian bank will do",
       "No. They must be the same entity",
       "Yes, with SEBI's prior approval",
-      "Yes, because both are approved DDPs"
+      "Yes, because both are approved DDPs",
+      "Yes. Any custodian bank will do"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Under Reg 24, the FPI's DDP and its custodian must be the same entity at all times. Before investing, the FPI or its global custodian signs a custody agreement with that DDP (Reg 25).",
     "no": [
-      "Reg 24 requires one entity for both roles.",
       null,
       "Reg 24 has no approval route.",
-      "Being approved DDPs doesn't let the roles be split between two of them."
+      "Being approved DDPs doesn't let the roles be split between two of them.",
+      "Reg 24 requires one entity for both roles."
     ],
     "cite": "FPI Regs 2019, Reg 24–25",
     "status": "live",
@@ -2642,18 +2642,18 @@
     ],
     "q": "What went wrong?",
     "opts": [
+      "Only the stock exchange needed to be told",
       "Nothing. FPIs may comment on stocks freely",
       "The fund's long position wasn't disclosed",
-      "FPI employees can't appear in the media",
-      "Only the stock exchange needed to be told"
+      "FPI employees can't appear in the media"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Under Reg 28, an FPI or its employees can't give investment advice about a security in public media without disclosing their interest, including long or short positions, at the time. An employee also discloses the interests of dependent family members and of the employer.",
     "no": [
+      "The disclosure goes to the audience at the time of the advice.",
       "Advice is allowed, but only with disclosure.",
       null,
-      "Appearing is allowed. The rule is about disclosing interests.",
-      "The disclosure goes to the audience at the time of the advice."
+      "Appearing is allowed. The rule is about disclosing interests."
     ],
     "cite": "FPI Regs 2019, Reg 28",
     "status": "live",
@@ -2688,18 +2688,18 @@
     ],
     "q": "What's the minimum retention?",
     "opts": [
-      "One year after the surrender",
-      "Five years from SEBI's approval",
       "Eight years from the last trade",
-      "They can go once surrender is approved"
+      "They can go once surrender is approved",
+      "One year after the surrender",
+      "Five years from SEBI's approval"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Reg 29 lists the records an FPI keeps: remittance accounts, bank statements, contract notes and communications with intermediaries. Reg 30 says to keep them for at least five years from the date SEBI approves the surrender or cancellation. DDPs, by contrast, keep their records at all times (Reg 32(3)).",
     "no": [
-      "The minimum is five years, not one.",
-      null,
       "The clock starts from SEBI's approval of surrender or cancellation, and the period is five years.",
-      "Records must be kept for five years after surrender."
+      "Records must be kept for five years after surrender.",
+      "The minimum is five years, not one.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 29–30, Reg 32(3)",
     "status": "live",
@@ -2734,18 +2734,18 @@
     ],
     "q": "What's the rule?",
     "opts": [
-      "Yes. A separate compliance officer is mandatory",
       "No. The individual is responsible",
       "The DDP acts as its compliance officer",
-      "Only Category I FPIs need one"
+      "Only Category I FPIs need one",
+      "Yes. A separate compliance officer is mandatory"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Reg 27 requires every FPI to appoint a compliance officer, who reports any non-compliance straight to SEBI and the DDP. For an individual FPI, the individual carries that responsibility.",
     "no": [
-      "The proviso to Reg 27(1) makes the individual responsible.",
       null,
       "The DDP has its own compliance officer under Reg 33. It doesn't act for the FPI.",
-      "Reg 27 applies to every FPI."
+      "Reg 27 applies to every FPI.",
+      "The proviso to Reg 27(1) makes the individual responsible."
     ],
     "cite": "FPI Regs 2019, Reg 27",
     "status": "live",
@@ -2826,18 +2826,18 @@
     ],
     "q": "What's the duty?",
     "opts": [
+      "Write to all its FPI clients within 30 days of the order",
       "Tell SEBI only, in its next annual audit report",
       "SEBI, depositories and exchanges, in 2 working days",
-      "Tell RBI only, since RBI imposed the penalty",
-      "Write to all its FPI clients within 30 days of the order"
+      "Tell RBI only, since RBI imposed the penalty"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Under Reg 31(1)(g), a DDP reports any penalty, pending litigation, proceedings or adverse inspection findings by any regulator to SEBI, the depositories and the stock exchanges, as soon as possible and within two working days. Changes to its own information go to SEBI within two working days too. Compare FPIs, who get seven working days.",
     "no": [
+      "The regulation names SEBI, the depositories and the exchanges, not clients.",
       "The annual audit is too late, and the depositories and exchanges must be told as well.",
       null,
-      "RBI already knows. The duty is to inform SEBI, the depositories and the exchanges.",
-      "The regulation names SEBI, the depositories and the exchanges, not clients."
+      "RBI already knows. The duty is to inform SEBI, the depositories and the exchanges."
     ],
     "cite": "FPI Regs 2019, Reg 31(1)(b), (c), (g)",
     "status": "live",
@@ -2872,18 +2872,18 @@
     ],
     "q": "Can the DDP open it?",
     "opts": [
-      "Yes. FPIs can open as many accounts as they need",
-      "No. One per depository, unless for VRR-type schemes",
       "Yes, if it's opened through a different custodian",
-      "Yes, once SEBI has been informed in writing beforehand"
+      "Yes, once SEBI has been informed in writing beforehand",
+      "Yes. FPIs can open as many accounts as they need",
+      "No. One per depository, unless for VRR-type schemes"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Under Reg 31(2)(c), the DDP checks before opening an account that the applicant holds no other FPI account at that depository. Separate accounts are allowed for the Voluntary Retention Route or other schemes RBI or SEBI specify. An FPI may hold an account at both NSDL and CDSL, but with only one custodian.",
     "no": [
-      "The rule is one account per depository.",
-      null,
       "The DDP and the custodian must be the same entity, and the one-account rule applies anyway.",
-      "There's no notification route around Reg 31(2)(c)."
+      "There's no notification route around Reg 31(2)(c).",
+      "The rule is one account per depository.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 31(2)(c)",
     "status": "live",
@@ -3010,18 +3010,18 @@
     ],
     "q": "What does it pay?",
     "opts": [
-      "₹23,000 for each three-year block",
-      "₹2,30,000 for each three-year block",
       "US$250 for each three-year block",
-      "₹23,000 once, for life"
+      "₹23,000 once, for life",
+      "₹23,000 for each three-year block",
+      "₹2,30,000 for each three-year block"
     ],
-    "ans": 0,
+    "ans": 2,
     "why": "Under the Second Schedule Part A, Category I pays ₹2,30,000 and Category II ₹23,000 (in eligible foreign exchange equivalent), paid before the certificate is granted and for every three-year block while registered. These replaced US$2,500 and US$250 with effect from 3 January 2027. (A SWAGAT-FI pays per ten-year block.)",
     "no": [
-      null,
-      "That is the Category I amount.",
       "US$250 was the amount until 2 January 2027. Rupee amounts apply from 3 January 2027.",
-      "The fee is paid for every block of three years while the registration stays valid."
+      "The fee is paid for every block of three years while the registration stays valid.",
+      null,
+      "That is the Category I amount."
     ],
     "cite": "FPI Regs 2019, Second Schedule Part A(1)–(2), as amended w.e.f. 3 Jan 2027",
     "status": "live",
@@ -3056,18 +3056,18 @@
     ],
     "q": "What does it pay?",
     "opts": [
-      "₹2,30,000, like any other Category I FPI",
-      "Nothing. It's exempt",
       "₹23,000, at a reduced rate for aid bodies",
-      "The ₹75,000 regulatory fee instead"
+      "The ₹75,000 regulatory fee instead",
+      "₹2,30,000, like any other Category I FPI",
+      "Nothing. It's exempt"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The Second Schedule Part A(3) exempts international or multilateral agencies, such as the World Bank, from registration fees. They must be set up outside India to provide aid and have privileges and immunities granted by the Central Government. Separately, World Bank Group entities are exempt from combining holdings for the 10% limit.",
     "no": [
-      "The Part A(3) exemption overrides the standard Category I fee.",
-      null,
       "There's no reduced rate. It's a full exemption.",
-      "₹75,000 is the regulatory fee on ODI subscribers (US$800 until 2 January 2027)."
+      "₹75,000 is the regulatory fee on ODI subscribers (US$800 until 2 January 2027).",
+      "The Part A(3) exemption overrides the standard Category I fee.",
+      null
     ],
     "cite": "FPI Regs 2019, Second Schedule Part A(3); Master Circular (30 May 2024) Part C para 1",
     "status": "live",
@@ -3148,18 +3148,18 @@
     ],
     "q": "What's the fee?",
     "opts": [
+      "No fee. Only the issuer pays its FPI fee",
       "₹75,000 per subscriber, once every three years",
       "₹90,000 per subscriber, every year",
-      "₹2,30,000 per subscriber, once",
-      "No fee. Only the issuer pays its FPI fee"
+      "₹2,30,000 per subscriber, once"
     ],
-    "ans": 0,
+    "ans": 1,
     "why": "Under Second Schedule Part C the issuing FPI collects the regulatory fee from every ODI subscriber and deposits it with SEBI once every three years (counting from 1 April 2017). The amount is US$800 until 2 January 2027 and ₹75,000 from 3 January 2027.",
     "no": [
+      "The issuing FPI must collect the fee from each subscriber and deposit it with SEBI.",
       null,
       "The fee is collected once every three years, not yearly, and ₹90,000 is the Reg 43B relaxation fee.",
-      "₹2,30,000 is the Category I registration fee.",
-      "The issuing FPI must collect the fee from each subscriber and deposit it with SEBI."
+      "₹2,30,000 is the Category I registration fee."
     ],
     "cite": "FPI Regs 2019, Reg 21(4); Second Schedule Part C, as amended w.e.f. 3 Jan 2027",
     "status": "live",
@@ -3194,18 +3194,18 @@
     ],
     "q": "Does the country-level IOSCO status carry it through?",
     "opts": [
+      "No. Federal countries are excluded from FPI registration",
       "Yes. The country has an IOSCO signatory, which is enough",
       "No. Its own province's regulator must qualify",
-      "Yes, if the neighbouring regulator gives a no-objection",
-      "No. Federal countries are excluded from FPI registration"
+      "Yes, if the neighbouring regulator gives a no-objection"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Where a country has separate securities regulators for different provinces or states, only applicants from provinces whose regulator signs the IOSCO MMoU, or has a bilateral MoU with SEBI, are eligible.",
     "no": [
+      "Federal countries aren't excluded. Applicants from qualifying provinces can register.",
       "The test runs at province level. One province's signature doesn't cover another.",
       null,
-      "There is no no-objection route between regulators.",
-      "Federal countries aren't excluded. Applicants from qualifying provinces can register."
+      "There is no no-objection route between regulators."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 1; FPI Regs 2019, Reg 4(d)",
     "verify": "",
@@ -3242,18 +3242,18 @@
     ],
     "q": "How does the DDP apply the FATF-country test?",
     "opts": [
-      "By place of incorporation alone, nothing else",
-      "By primary place of business and regulator",
       "By the nationality of the largest investor",
-      "By where the custodian bank is located"
+      "By where the custodian bank is located",
+      "By place of incorporation alone, nothing else",
+      "By primary place of business and regulator"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "An entity 'from a FATF member country' means one whose primary place of business is in a FATF member country and, if regulated, is appropriately regulated in a FATF member country. Here both Singapore facts point the same way.",
     "no": [
-      "Incorporation sets the country code, but the FATF test looks at the primary place of business and regulator.",
-      null,
       "Investor nationality isn't part of this definition.",
-      "The custodian's location is irrelevant to the applicant's FATF status."
+      "The custodian's location is irrelevant to the applicant's FATF status.",
+      "Incorporation sets the country code, but the FATF test looks at the primary place of business and regulator.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part A para 1",
     "verify": "",
@@ -3290,18 +3290,18 @@
     ],
     "q": "Which country code is used?",
     "opts": [
-      "United Kingdom, where the manager is based",
       "Ireland, its registered address",
       "India, since the registration is Indian",
-      "Whichever the applicant prefers"
+      "Whichever the applicant prefers",
+      "United Kingdom, where the manager is based"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The country code in the FPI registration number is the country of the applicant's registered or residence address, established from its incorporation or regulatory documents.",
     "no": [
-      "The manager's location doesn't set the applicant's country code.",
       null,
       "The code identifies the FPI's own country, not India.",
-      "It's fixed by the registered address, not by choice."
+      "It's fixed by the registered address, not by choice.",
+      "The manager's location doesn't set the applicant's country code."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 1",
     "verify": "",
@@ -3386,18 +3386,18 @@
     ],
     "q": "Can the DDP still consider it?",
     "opts": [
+      "Only with RBI's prior comments",
       "No. A suspension anywhere is disqualifying",
       "Yes, if trading elsewhere is unaffected",
-      "Only once the suspension has been lifted everywhere",
-      "Only with RBI's prior comments"
+      "Only once the suspension has been lifted everywhere"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "If an applicant present in several jurisdictions is suspended by one regulator, and that doesn't affect the entity's or its affiliates' ability to trade elsewhere, the DDP can consider it eligible, subject to the other requirements.",
     "no": [
+      "RBI comments apply to banks with an Indian presence, not to this case.",
       "The guidelines expressly allow such applicants to be considered.",
       null,
-      "There's no requirement to wait for the suspension to end.",
-      "RBI comments apply to banks with an Indian presence, not to this case."
+      "There's no requirement to wait for the suspension to end."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 1",
     "verify": "",
@@ -3434,18 +3434,18 @@
     ],
     "q": "Is the suffix allowed?",
     "opts": [
-      "No. The name must match its incorporation documents",
-      "Yes. A manager or umbrella suffix is allowed",
       "Only with SEBI's approval",
-      "Only for Category II applicants"
+      "Only for Category II applicants",
+      "No. The name must match its incorporation documents",
+      "Yes. A manager or umbrella suffix is allowed"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "An applicant may add the name of its investment manager, umbrella fund or trustee as a suffix to its name.",
     "no": [
-      "The guidelines specifically allow this suffix.",
-      null,
       "No SEBI approval is needed.",
-      "The option isn't limited to Category II."
+      "The option isn't limited to Category II.",
+      "The guidelines specifically allow this suffix.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part A para 1",
     "verify": "",
@@ -3482,18 +3482,18 @@
     ],
     "q": "Is it 'appropriately regulated'?",
     "opts": [
-      "No. It needs a dedicated banking regulator at home",
       "Yes. A unified regulator counts",
       "Only if the securities regulator also licenses it",
-      "Only after RBI confirms"
+      "Only after RBI confirms",
+      "No. It needs a dedicated banking regulator at home"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "A bank applicant (other than a central bank) is deemed appropriately regulated if it's regulated by the unified financial-sector regulator or by a banking regulator in its home jurisdiction.",
     "no": [
-      "A unified regulator is expressly accepted.",
       null,
       "No separate securities licence is needed for this test.",
-      "RBI comments arise only for banks with an Indian presence."
+      "RBI comments arise only for banks with an Indian presence.",
+      "A unified regulator is expressly accepted."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 2; FPI Regs 2019, Reg 2(1)(b)",
     "verify": "",
@@ -3578,18 +3578,18 @@
     ],
     "q": "Which category?",
     "opts": [
+      "Not eligible",
       "Category II, because the vehicle itself is unregulated",
       "Category I, through its 80% owner",
-      "Category I only if the vehicle gets its own licence",
-      "Not eligible"
+      "Category I only if the vehicle gets its own licence"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Reg 5(a)(v)(B) puts in Category I an entity at least 75% owned, directly or indirectly, by an entity eligible under Reg 5(a)(ii)–(iv) from a FATF member country, provided that owner takes responsibility for its acts and omissions.",
     "no": [
+      "It's eligible, and in Category I.",
       "Ownership by an eligible regulated parent lifts it into Category I.",
       null,
-      "Its own licence isn't needed on this route.",
-      "It's eligible, and in Category I."
+      "Its own licence isn't needed on this route."
     ],
     "cite": "FPI Regs 2019, Reg 5(a)(v)(B) and proviso",
     "verify": "",
@@ -3626,18 +3626,18 @@
     ],
     "q": "Is this allowed?",
     "opts": [
-      "No. One entity, one registration, one DDP",
-      "Yes, with limits clubbed across them",
       "Yes, and each registration gets its own 10% limit",
-      "Only if each manager gets its own PAN"
+      "Only if each manager gets its own PAN",
+      "No. One entity, one registration, one DDP",
+      "Yes, with limits clubbed across them"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "An entity with multiple external investment managers can obtain multiple FPI registrations, naming the manager in each. It may use different DDPs. All registrations share one PAN, and investments are clubbed for investment limits.",
     "no": [
-      "Multiple-manager structures are expressly allowed.",
-      null,
       "Investments under these registrations are clubbed for limits.",
-      "They share the same PAN."
+      "They share the same PAN.",
+      "Multiple-manager structures are expressly allowed.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part A para 3",
     "verify": "",
@@ -3723,18 +3723,18 @@
     ],
     "q": "What does the DDP need, and what follows?",
     "opts": [
-      "A fresh registration application",
       "Proof of the change and an undertaking",
       "Nothing. Name changes don't need reporting",
-      "SEBI's prior approval of the new name before use"
+      "SEBI's prior approval of the new name before use",
+      "A fresh registration application"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The FPI submits proof (regulator's website, certified regulator or registrar documents, or a board resolution) and an undertaking that it's a mere name change with no change in beneficial ownership, category or structure. The DDP issues a letter and fresh certificate. The FPI also updates its PAN records.",
     "no": [
-      "A name change doesn't need a new registration.",
       null,
       "Name changes must be reported with supporting evidence.",
-      "The DDP processes it; no SEBI approval is needed."
+      "The DDP processes it; no SEBI approval is needed.",
+      "A name change doesn't need a new registration."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 9",
     "verify": "",
@@ -3819,18 +3819,18 @@
     ],
     "q": "What's the transfer deadline?",
     "opts": [
+      "No deadline applies to transfers",
       "7 working days from the approval",
       "30 days, plus one 30-day extension",
-      "90 days from the approval",
-      "No deadline applies to transfers"
+      "90 days from the approval"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Once the change of DDP or custodian is approved, the FPI transfers accounts and assets within 30 days. If that isn't done, it gives reasons and may seek a further 30 days. Both DDPs then confirm completion to SEBI.",
     "no": [
+      "The guidelines set a 30-day window.",
       "7 working days is the material-change reporting deadline, not the transfer window.",
       null,
-      "The window is 30 days, plus one 30-day extension.",
-      "The guidelines set a 30-day window."
+      "The window is 30 days, plus one 30-day extension."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 11",
     "verify": "",
@@ -3867,18 +3867,18 @@
     ],
     "q": "What does DDP B have to do?",
     "opts": [
-      "Redo full due diligence before accepting the transfer",
-      "Rely on DDP A now; redo checks at continuance",
       "Nothing, ever. DDP A's checks carry over permanently",
-      "Ask SEBI to approve the reliance"
+      "Ask SEBI to approve the reliance",
+      "Redo full due diligence before accepting the transfer",
+      "Rely on DDP A now; redo checks at continuance"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "On a change of DDP, the new DDP may rely on the due diligence carried out by the old DDP. It must carry out adequate due diligence itself when the FPI applies for continuance.",
     "no": [
-      "Full re-diligence isn't required at transfer.",
-      null,
       "Reliance lasts only until continuance.",
-      "No SEBI approval is needed for this reliance."
+      "No SEBI approval is needed for this reliance.",
+      "Full re-diligence isn't required at transfer.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part A para 11",
     "verify": "",
@@ -3915,18 +3915,18 @@
     ],
     "q": "What applies?",
     "opts": [
-      "The FPIs must each apply themselves",
       "Allowed; it tells each FPI's compliance officer",
       "Allowed only with SEBI's prior approval",
-      "Not allowed for more than 10 FPIs in one request"
+      "Not allowed for more than 10 FPIs in one request",
+      "The FPIs must each apply themselves"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "A global custodian can request the change on behalf of its underlying FPIs if explicitly authorised by them. The transferee custodian then informs the compliance officer of each FPI about the change.",
     "no": [
-      "An authorised global custodian can request it for them.",
       null,
       "No SEBI approval is needed for the request.",
-      "There's no cap on the number of FPIs."
+      "There's no cap on the number of FPIs.",
+      "An authorised global custodian can request it for them."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 11",
     "verify": "",
@@ -4011,18 +4011,18 @@
     ],
     "q": "What's the position until the DDP confirms continuance?",
     "opts": [
+      "Only debt purchases until the review is done",
       "Business as usual, since the fee is paid",
       "No purchases until continuance is confirmed",
-      "The registration lapses",
-      "Only debt purchases until the review is done"
+      "The registration lapses"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "If the DDP receives fees before the validity date but due diligence, including KYC review, isn't complete because the FPI hasn't sent information, no further purchases are allowed until the DDP intimates continuance.",
     "no": [
+      "The block covers all purchases.",
       "Paying the fee alone doesn't unlock purchases here.",
       null,
-      "It doesn't lapse, because the fee was paid in time.",
-      "The block covers all purchases."
+      "It doesn't lapse, because the fee was paid in time."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 4",
     "verify": "",
@@ -4059,18 +4059,18 @@
     ],
     "q": "Is the applicant right?",
     "opts": [
-      "No. Every FPI must list UBOs",
-      "Yes. Reg 5(a)(i) FPIs are exempt",
       "Only if it also gives a board resolution confirming it",
-      "Only for its first registration"
+      "Only for its first registration",
+      "No. Every FPI must list UBOs",
+      "Yes. Reg 5(a)(i) FPIs are exempt"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "UBO details aren't required for government and government-related entities. Category I FPIs registered under Reg 5(a)(i) are exempt from providing BO details.",
     "no": [
-      "Government-related Category I FPIs are expressly exempt.",
-      null,
       "The exemption doesn't depend on a board resolution.",
-      "It isn't limited to first registration."
+      "It isn't limited to first registration.",
+      "Government-related Category I FPIs are expressly exempt.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part B para 1, Part B para 4",
     "verify": "",
@@ -4107,18 +4107,18 @@
     ],
     "q": "What KYC applies?",
     "opts": [
-      "The standard Category I set is enough for this fund",
       "Category II-level documents",
       "No KYC; Category I is exempt",
-      "It must re-register as Category II"
+      "It must re-register as Category II",
+      "The standard Category I set is enough for this fund"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "For Category I FPIs from high-risk jurisdictions (other than Reg 5(a)(i) entities), Category II-level KYC documentation applies, and intermediaries may apply a lower 10% materiality threshold to identify beneficial owners.",
     "no": [
-      "High-risk jurisdiction triggers heavier documentation.",
       null,
       "Only Reg 5(a)(i) entities get BO exemptions, and KYC still applies.",
-      "Its category doesn't change; its documentation does."
+      "Its category doesn't change; its documentation does.",
+      "High-risk jurisdiction triggers heavier documentation."
     ],
     "cite": "Master Circular (30 May 2024) Part B para 1, Part B para 4",
     "verify": "",
@@ -4203,18 +4203,18 @@
     ],
     "q": "Can the DDP proceed?",
     "opts": [
+      "Only for Category II",
       "No. A board resolution is mandatory",
       "Yes. A power of attorney and SWIFT cover it",
-      "Only if the resolution follows within 30 days",
-      "Only for Category II"
+      "Only if the resolution follows within 30 days"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "A power of attorney granted to the global or local custodian is accepted in place of a board resolution, and the board resolution and authorised signatory list aren't required if SWIFT is used for instructions.",
     "no": [
+      "The relief isn't limited to Category II.",
       "The guidelines accept substitutes for the resolution.",
       null,
-      "No later submission is required.",
-      "The relief isn't limited to Category II."
+      "No later submission is required."
     ],
     "cite": "Master Circular (30 May 2024) Part B para 1",
     "verify": "",
@@ -4251,18 +4251,18 @@
     ],
     "q": "What must the local custodian still do?",
     "opts": [
-      "Nothing more; reliance covers everything",
-      "Collect constitution and BO papers; log it on the KRA",
       "Redo all of the KYC from scratch itself",
-      "Get SEBI approval for the reliance"
+      "Get SEBI approval for the reliance",
+      "Nothing more; reliance covers everything",
+      "Collect constitution and BO papers; log it on the KRA"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "For non-PAN KYC documents, a local custodian can rely on KYC by a same-group regulated entity from a FATF country, with an undertaking to produce documents on demand. It must still collect constitution documents and BO declarations, and upload evidence of the reliance to the KRA.",
     "no": [
-      "Reliance doesn't cover constitution documents, BO declarations or KRA upload.",
-      null,
       "Reliance is allowed, so full re-KYC isn't needed.",
-      "No SEBI approval is needed."
+      "No SEBI approval is needed.",
+      "Reliance doesn't cover constitution documents, BO declarations or KRA upload.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part B para 1",
     "verify": "",
@@ -4299,18 +4299,18 @@
     ],
     "q": "Is the prospectus acceptable?",
     "opts": [
-      "No. Only official constitutive documents are accepted",
       "Yes. A prospectus is accepted",
       "Only if notarised in India",
-      "Only for Category I"
+      "Only for Category I",
+      "No. Only official constitutive documents are accepted"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "A prospectus or information memorandum is acceptable in lieu of an official constitutional document.",
     "no": [
-      "The guidelines accept a prospectus as a substitute.",
       null,
       "There's no Indian notarisation requirement here.",
-      "It isn't limited to Category I."
+      "It isn't limited to Category I.",
+      "The guidelines accept a prospectus as a substitute."
     ],
     "cite": "Master Circular (30 May 2024) Part B para 1",
     "verify": "",
@@ -4395,18 +4395,18 @@
     ],
     "q": "Does the DDP need to look further through the holding company?",
     "opts": [
+      "Only if the jurisdiction is high risk",
       "Yes. Always look through to the natural persons",
       "No. That holding company is carved out",
-      "Only if it holds over 50%",
-      "Only if the jurisdiction is high risk"
+      "Only if it holds over 50%"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "BO identification uses a look-through basis for material intermediate owners. Where the intermediate owner is eligible as a Category I FPI under Reg 5(a)(i), no further identification of its beneficial owners is needed.",
     "no": [
+      "Jurisdiction risk doesn't change this carve-out.",
       "The guidelines carve out Reg 5(a)(i) intermediate owners.",
       null,
-      "The carve-out doesn't depend on a 50% holding.",
-      "Jurisdiction risk doesn't change this carve-out."
+      "The carve-out doesn't depend on a 50% holding."
     ],
     "cite": "Master Circular (30 May 2024) Part B para 4",
     "verify": "",
@@ -4443,18 +4443,18 @@
     ],
     "q": "Is the BO list acceptable?",
     "opts": [
-      "Yes. The registered holders are the beneficial owners",
-      "No. The real owners must be named",
       "Yes, if the law firm is regulated",
-      "Only if the partners sign an undertaking"
+      "Only if the partners sign an undertaking",
+      "Yes. The registered holders are the beneficial owners",
+      "No. The real owners must be named"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Where companies or trusts are represented by service providers such as lawyers or accountants, the FPI must give details of the real owners or effective controllers. A BO can't be a nominee of another person.",
     "no": [
-      "Nominees aren't beneficial owners.",
-      null,
       "Regulation of the law firm doesn't change this.",
-      "An undertaking doesn't replace identifying the real owners."
+      "An undertaking doesn't replace identifying the real owners.",
+      "Nominees aren't beneficial owners.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part B para 4",
     "verify": "",
@@ -4491,18 +4491,18 @@
     ],
     "q": "On what basis are BOs identified?",
     "opts": [
-      "Ownership only, so the general partner is ignored",
       "Both ownership or entitlement and control",
       "Control only, so only the general partner",
-      "Whoever signed the subscription agreement"
+      "Whoever signed the subscription agreement",
+      "Ownership only, so the general partner is ignored"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "For FPIs with a general partner and limited partnership structure, beneficial owners are identified on both an ownership or entitlement basis and a control basis.",
     "no": [
-      "Control matters too, so the general partner can't be ignored.",
       null,
       "Ownership matters too, so large LPs count.",
-      "Signing the subscription agreement doesn't define BO status."
+      "Signing the subscription agreement doesn't define BO status.",
+      "Control matters too, so the general partner can't be ignored."
     ],
     "cite": "Master Circular (30 May 2024) Part B para 4",
     "verify": "",
@@ -4539,18 +4539,18 @@
     ],
     "q": "What's the review cycle?",
     "opts": [
-      "Every three years, at continuance",
       "Every year",
       "Every two years",
-      "Every eight years"
+      "Every eight years",
+      "Every three years, at continuance"
     ],
-    "ans": 2,
+    "ans": 1,
     "why": "Table 6 as substituted by the 30 Oct 2026 circular (in force 1 Dec 2026): in a non-high-risk jurisdiction a Category I FPI is reviewed every 8 years, and a Category II FPI every 8 years if a regulated entity but every 2 years otherwise. The old \"annual or at continuance\" cycle no longer applies.",
     "no": [
-      "That was the old Category I cycle. Continuance no longer carries a KYC review.",
       "Annual review was the old rule for other Category II FPIs.",
       null,
-      "Eight years applies to regulated Category II entities, not unregulated ones."
+      "Eight years applies to regulated Category II entities, not unregulated ones.",
+      "That was the old Category I cycle. Continuance no longer carries a KYC review."
     ],
     "cite": "SEBI circular 30 Oct 2026 (KYC review and continuance; in force 1 Dec 2026), Part B para 5 Table 6",
     "verify": "",
@@ -4587,18 +4587,18 @@
     ],
     "q": "What's needed?",
     "opts": [
+      "A fresh document issued in English by the regulator",
       "Nothing; any language works",
       "An English translation",
-      "A Hindi translation",
-      "A fresh document issued in English by the regulator"
+      "A Hindi translation"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "If any proof of identity or address is in a foreign language, a translation into English is required.",
     "no": [
+      "A translation suffices; reissue isn't required.",
       "The guidelines require translation for foreign-language documents.",
       null,
-      "The requirement is English, not Hindi.",
-      "A translation suffices; reissue isn't required."
+      "The requirement is English, not Hindi."
     ],
     "cite": "Master Circular (30 May 2024) Part B para 8",
     "verify": "",
@@ -4635,18 +4635,18 @@
     ],
     "q": "Which can the DDP accept?",
     "opts": [
-      "Both of them",
-      "The bank statement only",
       "The utility bill only",
-      "Neither of them"
+      "Neither of them",
+      "Both of them",
+      "The bank statement only"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Utility bills used as address proof must be no more than two months old, and bank statements no more than three months old. Ten weeks is within three months, so the statement works.",
     "no": [
-      "The utility bill is over the two-month limit.",
-      null,
       "It's the other way round.",
-      "The bank statement is within its three-month limit."
+      "The bank statement is within its three-month limit.",
+      "The utility bill is over the two-month limit.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part B para 9",
     "verify": "",
@@ -4683,18 +4683,18 @@
     ],
     "q": "Are the copies acceptable?",
     "opts": [
-      "Yes. Any of its own officers can attest copies",
       "No. Only a notary or authorised bank official",
       "Yes, if the FPI self-certifies too",
-      "Only if apostilled in India"
+      "Only if apostilled in India",
+      "Yes. Any of its own officers can attest copies"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Where originals aren't produced, copies must be attested by authorised persons: a notary public, or officials of multinational foreign banks or banks regulated by RBI, with name, designation and seal.",
     "no": [
-      "An in-house officer isn't an authorised attester.",
       null,
       "Self-certification is no longer required, and doesn't replace attestation.",
-      "Indian apostille isn't the stated route."
+      "Indian apostille isn't the stated route.",
+      "An in-house officer isn't an authorised attester."
     ],
     "cite": "Master Circular (30 May 2024) Part B para 8",
     "verify": "",
@@ -4779,18 +4779,18 @@
     ],
     "q": "What's the rule?",
     "opts": [
+      "They can be destroyed at closure",
       "One year after the account is closed",
       "Five years from cessation, or until the case ends",
-      "Until the next audit",
-      "They can be destroyed at closure"
+      "Until the next audit"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The custodian keeps KYC records in original for at least five years from the date transactions with the FPI cease. If litigation is pending, records are kept until proceedings end.",
     "no": [
+      "Records must be kept after closure.",
       "The minimum is five years, not one.",
       null,
-      "Audits don't set the retention period.",
-      "Records must be kept after closure."
+      "Audits don't set the retention period."
     ],
     "cite": "Master Circular (30 May 2024) Part B para 7",
     "verify": "",
@@ -4827,18 +4827,18 @@
     ],
     "q": "How does the download work?",
     "opts": [
-      "Immediate download; the flag is only informational",
-      "It needs the FPI representative's consent first",
       "The broker must ask SEBI",
-      "Downloads are blocked permanently"
+      "Downloads are blocked permanently",
+      "Immediate download; the flag is only informational",
+      "It needs the FPI representative's consent first"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "With the consent flag set to Yes (the default), the KRA emails the FPI's authorised representative a link to approve or reject, tells the broker the request was sent, and permits download once consent arrives.",
     "no": [
-      "Yes means consent is required first.",
-      null,
       "SEBI isn't involved in KRA downloads.",
-      "Downloads are allowed once the FPI consents."
+      "Downloads are allowed once the FPI consents.",
+      "Yes means consent is required first.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part B para 6",
     "verify": "",
@@ -4875,18 +4875,18 @@
     ],
     "q": "When is FATCA/CRS documentation needed?",
     "opts": [
-      "Within 90 days of the first trade",
       "At the time of account opening",
       "Only at continuance",
-      "Only for Category II"
+      "Only for Category II",
+      "Within 90 days of the first trade"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "Valid FATCA/CRS documentation must be submitted at the time of account opening.",
     "no": [
-      "It's needed at account opening, not later.",
       null,
       "It's needed at opening, not only at continuance.",
-      "It applies to both categories."
+      "It applies to both categories.",
+      "It's needed at account opening, not later."
     ],
     "cite": "Master Circular (30 May 2024) Part B para 1",
     "verify": "",
@@ -4971,18 +4971,18 @@
     ],
     "q": "Who grants approval?",
     "opts": [
+      "The stock exchanges",
       "NSDL, as the depository",
       "SEBI",
-      "RBI, as banking regulator",
-      "The stock exchanges"
+      "RBI, as banking regulator"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "No person can act as a DDP without SEBI's approval. The application goes through the depository, which forwards it with a recommendation, but SEBI decides.",
     "no": [
+      "Exchanges have no role in DDP approval.",
       "The depository forwards and recommends; it doesn't approve.",
       null,
-      "DDP approval sits with SEBI, not RBI.",
-      "Exchanges have no role in DDP approval."
+      "DDP approval sits with SEBI, not RBI."
     ],
     "cite": "FPI Regs 2019, Reg 10(1)–(3), Reg 13(1)",
     "verify": "",
@@ -5019,18 +5019,18 @@
     ],
     "q": "Does it qualify on this test?",
     "opts": [
-      "No. It needs its own foreign branches to qualify",
-      "Yes. Regulated agency ties count",
       "Only with branches in at least five countries",
-      "Only if SEBI waives the test"
+      "Only if SEBI waives the test",
+      "No. It needs its own foreign branches to qualify",
+      "Yes. Regulated agency ties count"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Reg 11(1)(d) requires a multinational presence either through branches or through agency relationships with overseas intermediaries regulated in their home jurisdictions.",
     "no": [
-      "Branches are one way; regulated agency relationships are the other.",
-      null,
       "The regulation sets no branch count.",
-      "No waiver is needed; the test is met."
+      "No waiver is needed; the test is met.",
+      "Branches are one way; regulated agency relationships are the other.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 11(1)(d)",
     "verify": "",
@@ -5067,18 +5067,18 @@
     ],
     "q": "By when should SEBI decide?",
     "opts": [
-      "1 July",
       "Within 30 days of 8 July",
       "Within 7 working days of 8 July",
-      "There's no time limit"
+      "There's no time limit",
+      "1 July"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "SEBI disposes of a DDP application as soon as possible and no later than 30 days after receipt, or after the further information is furnished, whichever is later.",
     "no": [
-      "The clock runs from the later date, when the information arrived.",
       null,
       "7 working days isn't the decision window.",
-      "Reg 13(2) sets a 30-day limit."
+      "Reg 13(2) sets a 30-day limit.",
+      "The clock runs from the later date, when the information arrived."
     ],
     "cite": "FPI Regs 2019, Reg 12, Reg 13(2)",
     "verify": "",
@@ -5163,18 +5163,18 @@
     ],
     "q": "What must SEBI do before rejecting?",
     "opts": [
+      "Approve it provisionally",
       "Nothing; deficient applications are rejected outright",
       "Give it a fair chance to fix the gap",
-      "Refer it back to the depository for a new recommendation",
-      "Approve it provisionally"
+      "Refer it back to the depository for a new recommendation"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "A deficient DDP application is liable to be rejected, but before rejecting, SEBI gives the applicant a reasonable opportunity to remove the deficiency within the time it specifies.",
     "no": [
+      "There's no provisional approval.",
       "Reg 14 requires a chance to fix the deficiency first.",
       null,
-      "The regulation doesn't require a fresh depository recommendation.",
-      "There's no provisional approval."
+      "The regulation doesn't require a fresh depository recommendation."
     ],
     "cite": "FPI Regs 2019, Reg 14",
     "verify": "",
@@ -5211,18 +5211,18 @@
     ],
     "q": "Is it eligible?",
     "opts": [
-      "Yes; the systems can follow after approval",
-      "No. The systems are a precondition",
       "Yes, if it hires a compliance officer",
-      "Only for Category II clients"
+      "Only for Category II clients",
+      "Yes; the systems can follow after approval",
+      "No. The systems are a precondition"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Reg 11(1)(e) requires a DDP applicant to have systems and procedures to comply with FATF standards, PMLA and SEBI circulars before approval.",
     "no": [
-      "The systems are a precondition, not a follow-up.",
-      null,
       "A compliance officer alone doesn't meet the systems test.",
-      "Eligibility applies to the DDP as a whole."
+      "Eligibility applies to the DDP as a whole.",
+      "The systems are a precondition, not a follow-up.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 11(1)(e)",
     "verify": "",
@@ -5259,18 +5259,18 @@
     ],
     "q": "Which is not permitted through the FPI route?",
     "opts": [
+      "Private unlisted company shares",
       "Units of a listed REIT",
       "Indian Depository Receipts",
-      "Exchange-traded index futures",
-      "Private unlisted company shares"
+      "Exchange-traded index futures"
     ],
-    "ans": 3,
+    "ans": 0,
     "why": "Reg 20(1) lets FPIs invest in listed or to-be-listed shares, mutual fund units, CIS units, exchange-traded derivatives, REIT, InvIT and Category III AIF units, IDRs, and permitted debt. Private unlisted shares aren't on the list; buying them is FDI.",
     "no": [
+      null,
       "REIT units are permitted under Reg 20(1)(e).",
       "Indian Depository Receipts are permitted under Reg 20(1)(f).",
-      "Exchange-traded derivatives are permitted under Reg 20(1)(d).",
-      null
+      "Exchange-traded derivatives are permitted under Reg 20(1)(d)."
     ],
     "cite": "FPI Regs 2019, Reg 20(1)",
     "verify": "",
@@ -5355,18 +5355,18 @@
     ],
     "q": "Can the FPI hold them this way?",
     "opts": [
+      "Only with SEBI approval",
       "No. Everything it holds must be in demat form",
       "Yes. Rights entitlements are exempt",
-      "Only for 30 days",
-      "Only with SEBI approval"
+      "Only for 30 days"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "FPIs hold securities only in demat form, but a proviso allows all rights entitlements to be held or transferred in non-dematerialised form. Old physical shares that can't be dematerialised may also stay physical.",
     "no": [
+      "No SEBI approval is needed.",
       "The proviso specifically exempts rights entitlements.",
       null,
-      "There's no 30-day limit.",
-      "No SEBI approval is needed."
+      "There's no 30-day limit."
     ],
     "cite": "FPI Regs 2019, Reg 20(4)(e) and provisos",
     "verify": "",
@@ -5403,18 +5403,18 @@
     ],
     "q": "Can it sell now?",
     "opts": [
-      "Yes, through a registered broker",
-      "No. It must wait for settlement",
       "Yes, up to half the quantity",
-      "Yes, if it borrows the shares under SLB first"
+      "Yes, if it borrows the shares under SLB first",
+      "Yes, through a registered broker",
+      "No. It must wait for settlement"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "FPIs can't short sell except under SLB or another SEBI framework, and sales against open purchases aren't permitted. FPIs can sell such securities only after settlement.",
     "no": [
-      "A broker doesn't change the open-purchase rule.",
-      null,
       "There's no partial allowance.",
-      "Borrowing creates a different position. It doesn't let it sell the unsettled purchase itself."
+      "Borrowing creates a different position. It doesn't let it sell the unsettled purchase itself.",
+      "A broker doesn't change the open-purchase rule.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part C para 5",
     "verify": "",
@@ -5451,18 +5451,18 @@
     ],
     "q": "Can the DDP process it?",
     "opts": [
-      "No. All FPI transfers must go through the exchange",
       "Yes, between same-PAN registrations",
       "Only with SEBI's approval",
-      "Only for debt securities"
+      "Only for debt securities",
+      "No. All FPI transfers must go through the exchange"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "FPIs under a multiple-manager structure with the same PAN may request off-market transfers between themselves through their DDPs. Approval is without prejudice to tax.",
     "no": [
-      "Off-market transfers are allowed in this case.",
       null,
       "The DDP processes them; SEBI approval isn't needed.",
-      "It isn't limited to debt."
+      "It isn't limited to debt.",
+      "Off-market transfers are allowed in this case."
     ],
     "cite": "Master Circular (30 May 2024) Part C para 3; FPI Regs 2019, Reg 20(4)(d)(xiii)",
     "verify": "",
@@ -5547,18 +5547,18 @@
     ],
     "q": "How are the bids treated?",
     "opts": [
+      "Both are rejected",
       "As multiple bids, so one of them is rejected",
       "Not as multiple bids; PAN is checked",
-      "Only the larger bid counts",
-      "Both are rejected"
+      "Only the larger bid counts"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Bids by FPIs under a multiple-manager structure with the same PAN but different demat accounts may not be treated as multiple bids. At allotment, registrars check the single-FPI limit using PAN and validate investor-group limits with the depositories.",
     "no": [
+      "There's no basis to reject both.",
       "The guidelines say such bids may not be treated as multiple bids.",
       null,
-      "Both can count, subject to the limit check.",
-      "There's no basis to reject both."
+      "Both can count, subject to the limit check."
     ],
     "cite": "Master Circular (30 May 2024) Part C para 6",
     "verify": "",
@@ -5595,18 +5595,18 @@
     ],
     "q": "At what price must it transfer them?",
     "opts": [
-      "Any price the parties agree",
-      "Market price or fair value",
       "Face value of the entitlements",
-      "Zero, since they're related"
+      "Zero, since they're related",
+      "Any price the parties agree",
+      "Market price or fair value"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "An FPI must make sure rights entitlements are transferred at market price or fair value, as applicable. Transfers of rights entitlements are also exempt from the broker requirement.",
     "no": [
-      "The price can't be anything agreed.",
-      null,
       "Face value isn't the rule.",
-      "Relatedness doesn't permit a nominal price."
+      "Relatedness doesn't permit a nominal price.",
+      "The price can't be anything agreed.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part C para 7; FPI Regs 2019, Reg 20(4)(d)(xi)",
     "verify": "",
@@ -5643,18 +5643,18 @@
     ],
     "q": "How is it margined?",
     "opts": [
-      "T+1, like all FPIs",
       "Upfront",
       "T+2, after settlement",
-      "No margin for FPIs"
+      "No margin for FPIs",
+      "T+1, like all FPIs"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "FPI trades are generally margined on a T+1 basis, but trades of Category II FPIs that are corporate bodies, individuals or family offices are margined upfront, like non-institutional trades.",
     "no": [
-      "T+1 applies to most FPIs, not this sub-category.",
       null,
       "T+2 isn't the rule.",
-      "FPI trades are margined."
+      "FPI trades are margined.",
+      "T+1 applies to most FPIs, not this sub-category."
     ],
     "cite": "Master Circular (30 May 2024) Part C para 8",
     "verify": "",
@@ -5739,18 +5739,18 @@
     ],
     "q": "How are these units counted?",
     "opts": [
+      "As government securities",
       "As equity investment",
       "As corporate debt",
-      "Outside all FPI limits",
-      "As government securities"
+      "Outside all FPI limits"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "FPI investments in debt-oriented mutual fund schemes are reckoned as investments in corporate debt.",
     "no": [
+      "They aren't treated as G-Secs.",
       "They count as corporate debt, not equity.",
       null,
-      "They're inside the corporate debt limits.",
-      "They aren't treated as G-Secs."
+      "They're inside the corporate debt limits."
     ],
     "cite": "Master Circular (30 May 2024) Part C para 9",
     "verify": "",
@@ -5787,18 +5787,18 @@
     ],
     "q": "What's the fix?",
     "opts": [
-      "Sell to any buyer within 30 days of the breach",
-      "Sell within 5 trading days, only to domestic buyers",
       "The exchange cancels the last trades",
-      "The company issues new shares to dilute"
+      "The company issues new shares to dilute",
+      "Sell to any buyer within 30 days of the breach",
+      "Sell within 5 trading days, only to domestic buyers"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "In a breach of the sectoral cap or aggregate FPI or NRI limit, foreign investors divest the excess within 5 trading days of settlement, selling only to domestic investors. The excess is spread proportionately across the foreign investors that were net buyers on the breach day.",
     "no": [
-      "The window is 5 trading days, and sales go to domestic investors.",
-      null,
       "Exchange trades in breach aren't annulled.",
-      "Dilution isn't the prescribed fix."
+      "Dilution isn't the prescribed fix.",
+      "The window is 5 trading days, and sales go to domestic investors.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part C para 2",
     "verify": "",
@@ -5835,18 +5835,18 @@
     ],
     "q": "Does the obligation fall away?",
     "opts": [
-      "Yes, since there's no longer any breach to fix",
       "No. It must still sell",
       "Yes, if it applies to SEBI",
-      "Only half must be sold"
+      "Only half must be sold",
+      "Yes, since there's no longer any breach to fix"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "If foreign shareholding comes back within limits during the divestment period because others sold, the FPIs advised to divest must still do so within the period, even though headroom has reappeared.",
     "no": [
-      "The guidelines say the obligation stands despite new headroom.",
       null,
       "There's no application route.",
-      "The full advised quantity must be sold."
+      "The full advised quantity must be sold.",
+      "The guidelines say the obligation stands despite new headroom."
     ],
     "cite": "Master Circular (30 May 2024) Part C para 2",
     "verify": "",
@@ -5931,18 +5931,18 @@
     ],
     "q": "What changes after choosing FDI?",
     "opts": [
+      "It needs RBI approval for every trade",
       "Nothing; it can keep trading there as an FPI",
       "No more portfolio investment in that company",
-      "It must sell everything within 180 days",
-      "It needs RBI approval for every trade"
+      "It must sell everything within 180 days"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "If an FPI and its group reach 10% or more and opt to treat their investment as FDI, they make no further portfolio investment in that company. The custodian reports the choice; holdings are marked FDI, can be sold only through the route they were acquired, and the custodian makes LEC reporting.",
     "no": [
+      "Trade-by-trade RBI approval isn't required.",
       "Electing FDI ends portfolio investment in that company.",
       null,
-      "There's no forced exit.",
-      "Trade-by-trade RBI approval isn't required."
+      "There's no forced exit."
     ],
     "cite": "Master Circular (30 May 2024) Part C para 17; FPI Regs 2019, Reg 20(7), Reg 22(3)",
     "verify": "",
@@ -5979,18 +5979,18 @@
     ],
     "q": "Are they one investor group?",
     "opts": [
-      "No. Separate individuals are never clubbed",
-      "Yes. Relatives are clubbed",
       "Only if they share a demat account",
-      "Only if one funds the other"
+      "Only if one funds the other",
+      "No. Separate individuals are never clubbed",
+      "Yes. Relatives are clubbed"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "For individuals registered as FPIs, the individual and relatives who are also registered as FPIs are considered together as an investor group. 'Relative' follows Section 2(77) of the Companies Act, 2013. Together they're at 11%.",
     "no": [
-      "Relatives are clubbed for individual FPIs.",
-      null,
       "Clubbing doesn't depend on a shared account.",
-      "Funding isn't the test; the relationship is."
+      "Funding isn't the test; the relationship is.",
+      "Relatives are clubbed for individual FPIs.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part C para 1",
     "verify": "",
@@ -6027,18 +6027,18 @@
     ],
     "q": "Is this a breach?",
     "opts": [
-      "Yes. World Bank Group entities are one investor group",
       "No. They're exempt from clubbing",
       "Yes, unless RBI approves",
-      "Only if they share a custodian"
+      "Only if they share a custodian",
+      "Yes. World Bank Group entities are one investor group"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "A Government of India letter exempts World Bank Group entities (IBRD, IDA, MIGA and IFC) from clubbing of investment limits for the below-10% FPI limit in a single company.",
     "no": [
-      "They're specifically exempt from clubbing.",
       null,
       "The exemption comes from the Government; no RBI approval is needed.",
-      "Custodians don't affect the exemption."
+      "Custodians don't affect the exemption.",
+      "They're specifically exempt from clubbing."
     ],
     "cite": "Master Circular (30 May 2024) Part C para 1",
     "verify": "",
@@ -6123,18 +6123,18 @@
     ],
     "q": "How is it monitored?",
     "opts": [
+      "SEBI checks at continuance",
       "Each custodian checks only its own client's holdings",
       "Depositories club and monitor holdings daily",
-      "The FPIs self-report monthly",
-      "SEBI checks at continuance"
+      "The FPIs self-report monthly"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Where group FPIs use different custodians, the custodians report holdings to both depositories. The depositories club the group's investments, monitor them on an end-of-day basis, and report breaches to SEBI. Group FPIs can ask NSDL for the group's aggregate holding before investing.",
     "no": [
+      "It's daily, not at continuance.",
       "Depositories combine the data, not individual custodians.",
       null,
-      "Monitoring is daily by the depositories.",
-      "It's daily, not at continuance."
+      "Monitoring is daily by the depositories."
     ],
     "cite": "Master Circular (30 May 2024) Part C para 1; FPI Regs 2019, Reg 25(2)(d)",
     "verify": "",
@@ -6171,18 +6171,18 @@
     ],
     "q": "How is the 10% limit applied?",
     "opts": [
-      "Separately to FPI holdings and ODI positions",
-      "To FPI holdings and ODI positions together",
       "To FPI holdings only",
-      "To ODI positions only"
+      "To ODI positions only",
+      "Separately to FPI holdings and ODI positions",
+      "To FPI holdings and ODI positions together"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The below-10% limit applies to ODI subscribers too, and where an investor has both FPI investments and ODI positions in the same company, the limit applies to the two together. At 11%, this investor is over.",
     "no": [
-      "The guidelines club FPI and ODI exposure.",
-      null,
       "ODI positions count too.",
-      "FPI holdings count too."
+      "FPI holdings count too.",
+      "The guidelines club FPI and ODI exposure.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part D 1(vii)",
     "verify": "",
@@ -6219,18 +6219,18 @@
     ],
     "q": "Is this an ODI?",
     "opts": [
-      "No. The Indian weight is under the 20% threshold",
       "Yes. Custom baskets always are",
       "No, unless Indian weight exceeds 50%",
-      "Only if sold to Indian residents"
+      "Only if sold to Indian residents",
+      "No. The Indian weight is under the 20% threshold"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "For non-proprietary indices like MSCI World, trades with less than 20% Indian weight aren't treated as ODIs. Custom baskets hedged onshore are always ODIs, whatever the Indian share. ODI rules have been revised since the 2019 guidelines, so confirm against the current Master Circular.",
     "no": [
-      "The 20% threshold is for non-proprietary indices, not custom baskets.",
       null,
       "There's no 50% test.",
-      "ODI status doesn't depend on buyer residence."
+      "ODI status doesn't depend on buyer residence.",
+      "The 20% threshold is for non-proprietary indices, not custom baskets."
     ],
     "cite": "Master Circular (30 May 2024) Part D para 1",
     "verify": "Y",
@@ -6364,18 +6364,18 @@
     ],
     "q": "Is it allowed?",
     "opts": [
+      "Only if clients consent",
       "Yes, if records are kept",
       "No. They must be segregated",
-      "Yes, for Category I FPIs",
-      "Only if clients consent"
+      "Yes, for Category I FPIs"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The FPI code of conduct requires clear segregation of the FPI's own money and securities from its clients', and an arm's-length relationship between its fund-management business and other businesses.",
     "no": [
+      "Client consent doesn't override the code.",
       "Record-keeping doesn't replace segregation.",
       null,
-      "The code applies to all FPIs.",
-      "Client consent doesn't override the code."
+      "The code applies to all FPIs."
     ],
     "cite": "FPI Regs 2019, Third Schedule, para 4",
     "verify": "",
@@ -6412,18 +6412,18 @@
     ],
     "q": "Is this a breach?",
     "opts": [
-      "No. The relative isn't the FPI itself",
-      "Yes. Trading via relatives is covered",
       "Only if the FPI profited",
-      "Only if SEBI files charges"
+      "Only if SEBI files charges",
+      "No. The relative isn't the FPI itself",
+      "Yes. Trading via relatives is covered"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The code bars the FPI and its directors or managers from insider trading through their own accounts or through associates, family members, relatives or friends. It also bars passing price-sensitive information.",
     "no": [
-      "Trading through relatives is expressly covered.",
-      null,
       "Profit isn't required for a breach.",
-      "The obligation exists regardless of charges."
+      "The obligation exists regardless of charges.",
+      "Trading through relatives is expressly covered.",
+      null
     ],
     "cite": "FPI Regs 2019, Third Schedule, paras 9–10",
     "verify": "",
@@ -6460,18 +6460,18 @@
     ],
     "q": "What's the officer's duty?",
     "opts": [
-      "Wait for the quarterly board meeting to decide",
       "Report it to SEBI and the DDP now",
       "Report only to the global custodian",
-      "Fix it quietly and log it"
+      "Fix it quietly and log it",
+      "Wait for the quarterly board meeting to decide"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The compliance officer must immediately and independently report any non-compliance observed to SEBI and the DDP.",
     "no": [
-      "The duty is immediate, not quarterly.",
       null,
       "The report goes to SEBI and the DDP.",
-      "Fixing it doesn't replace reporting."
+      "Fixing it doesn't replace reporting.",
+      "The duty is immediate, not quarterly."
     ],
     "cite": "FPI Regs 2019, Reg 27(2)",
     "verify": "",
@@ -6508,18 +6508,18 @@
     ],
     "q": "Which is not on the required list?",
     "opts": [
-      "Accounts of remittances and gains or losses",
-      "Bank statements",
       "Contract notes",
-      "Board minutes of every investee company"
+      "Board minutes of every investee company",
+      "Accounts of remittances and gains or losses",
+      "Bank statements"
     ],
-    "ans": 3,
+    "ans": 1,
     "why": "Reg 29 lists the FPI's required records: accounts of remittances and realised gains or losses, bank statements, contract notes, and communications with DDPs, brokers and DPs. Investee companies' board minutes aren't on it.",
     "no": [
-      "Remittance accounts are required under Reg 29(a).",
-      "Bank statements are required under Reg 29(b).",
       "Contract notes are required under Reg 29(c).",
-      null
+      null,
+      "Remittance accounts are required under Reg 29(a).",
+      "Bank statements are required under Reg 29(b)."
     ],
     "cite": "FPI Regs 2019, Reg 29",
     "verify": "",
@@ -6556,18 +6556,18 @@
     ],
     "q": "What's the deadline?",
     "opts": [
+      "Within 90 days of the launch",
       "At its next continuance",
       "Within 7 working days",
-      "Only when combined holdings near 10%",
-      "Within 90 days of the launch"
+      "Only when combined holdings near 10%"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Any direct or indirect change in common ownership or control must be brought to the DDP notice as soon as possible and within 7 working days (Reg 22(5) now leaves the timeline to the Board; the Master Circular sets seven working days; GS-FPIs have 30 days). The FPI must keep investor-group details accurate at all times.",
     "no": [
+      "The deadline is 7 working days.",
       "Continuance is too late.",
       null,
-      "The duty doesn't wait for the 10% limit.",
-      "The deadline is 7 working days."
+      "The duty doesn't wait for the 10% limit."
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(c), (l), Reg 22(5); SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 14(i)",
     "verify": "",
@@ -6604,18 +6604,18 @@
     ],
     "q": "When must BO details be given?",
     "opts": [
-      "At the umbrella fund's next continuance",
-      "Before it invests in India",
       "Within 30 days of its first trade",
-      "Never; the umbrella's details suffice"
+      "Never; the umbrella's details suffice",
+      "At the umbrella fund's next continuance",
+      "Before it invests in India"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "FPIs with segregated portfolios give a BO declaration for each sub-fund or share class that invests in India. For a new one, BO information must be given before investing in India through it.",
     "no": [
-      "Continuance is too late for a new sub-fund.",
-      null,
       "It's due before the first investment, not after.",
-      "Each investing sub-fund needs its own declaration."
+      "Each investing sub-fund needs its own declaration.",
+      "Continuance is too late for a new sub-fund.",
+      null
     ],
     "cite": "Master Circular (30 May 2024) Part A para 12",
     "verify": "",
@@ -6652,18 +6652,18 @@
     ],
     "q": "What's required?",
     "opts": [
-      "Nothing",
       "Intimate the DDP as soon as possible, within seven working days",
       "Tell SEBI at continuance",
-      "Apply for fresh registration"
+      "Apply for fresh registration",
+      "Nothing"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "When a sub-fund, share class or equivalent structure that invests in India is deleted, the FPI must intimate the DDP as soon as possible but not later than seven working days.",
     "no": [
-      "Deletion must be reported.",
       null,
       "The DDP must be told within seven working days, not at continuance.",
-      "No fresh registration is needed."
+      "No fresh registration is needed.",
+      "Deletion must be reported."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 12",
     "verify": "",
@@ -6748,18 +6748,18 @@
     ],
     "q": "Who may sign?",
     "opts": [
+      "Nobody; none is needed",
       "Only the FPI itself",
       "The FPI or its global custodian",
-      "Only the DDP",
-      "Nobody; none is needed"
+      "Only the DDP"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "An FPI, or a global custodian acting on its behalf, must enter into an agreement with the DDP to act as custodian before making any investment.",
     "no": [
+      "An agreement is required before investing.",
       "A global custodian acting for it may sign.",
       null,
-      "The DDP is the counterparty, not the signer for the FPI.",
-      "An agreement is required before investing."
+      "The DDP is the counterparty, not the signer for the FPI."
     ],
     "cite": "FPI Regs 2019, Reg 25(1)",
     "verify": "",
@@ -6796,18 +6796,18 @@
     ],
     "q": "What's the DDP's duty?",
     "opts": [
-      "Process it; renewal can follow",
-      "Block it",
       "Process it on a promise to renew",
-      "Ask SEBI what to do first"
+      "Ask SEBI what to do first",
+      "Process it; renewal can follow",
+      "Block it"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "A DDP must ensure that only registered FPIs are allowed to invest in the securities market.",
     "no": [
-      "The DDP can't let an unregistered entity invest.",
-      null,
       "A promise doesn't restore registration.",
-      "The duty is the DDP's own; it doesn't need SEBI first."
+      "The duty is the DDP's own; it doesn't need SEBI first.",
+      "The DDP can't let an unregistered entity invest.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 31(1)(e)",
     "verify": "",
@@ -6844,18 +6844,18 @@
     ],
     "q": "Is it allowed?",
     "opts": [
-      "Yes, as long as the RM is senior enough",
       "No. Registration must be segregated",
       "Yes, for Category I only",
-      "Yes, with client consent"
+      "Yes, with client consent",
+      "Yes, as long as the RM is senior enough"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "A DDP must segregate activities so there's no conflict of interest between granting FPI registration as a DDP and its other activities.",
     "no": [
-      "Seniority doesn't remove the conflict.",
       null,
       "The rule applies to all registrations.",
-      "Client consent doesn't override the segregation duty."
+      "Client consent doesn't override the segregation duty.",
+      "Seniority doesn't remove the conflict."
     ],
     "cite": "FPI Regs 2019, Reg 31(3)",
     "verify": "",
@@ -6940,18 +6940,18 @@
     ],
     "q": "What's required?",
     "opts": [
+      "Only on request",
       "Weekly is fine",
       "Daily",
-      "Monthly",
-      "Only on request"
+      "Monthly"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The custodian reports to the depositories and SEBI, on a daily basis, the transactions entered into by FPIs. It also monitors FPI investments and keeps true and fair records.",
     "no": [
+      "Reporting is routine, not on request.",
       "Weekly batches don't meet the daily requirement.",
       null,
-      "Monthly is too infrequent.",
-      "Reporting is routine, not on request."
+      "Monthly is too infrequent."
     ],
     "cite": "FPI Regs 2019, Reg 25(2)(a)–(c)",
     "verify": "",
@@ -6988,18 +6988,18 @@
     ],
     "q": "What must the review cover?",
     "opts": [
-      "IT security only",
-      "Systems, controls and regulatory compliance",
       "Financial statements only",
-      "Complaints received only"
+      "Complaints received only",
+      "IT security only",
+      "Systems, controls and regulatory compliance"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The annual independent review covers the DDP's systems, procedures and controls for meeting its obligations to clients, regulators and other bodies, and its compliance with the regulations and circulars.",
     "no": [
-      "The scope is wider than IT security.",
-      null,
       "It's a systems and compliance review, not a financial audit.",
-      "Complaints are only part of it."
+      "Complaints are only part of it.",
+      "The scope is wider than IT security.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 31(5) and Explanation",
     "verify": "",
@@ -7036,18 +7036,18 @@
     ],
     "q": "What's required?",
     "opts": [
-      "Nothing at all",
       "Tell SEBI the location in writing",
       "Get RBI's prior approval",
-      "Tell each FPI client"
+      "Tell each FPI client",
+      "Nothing at all"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "A DDP must intimate SEBI in writing of the location where books, records and documents are kept, and preserve them at all times.",
     "no": [
-      "SEBI must be told the location.",
       null,
       "RBI approval isn't the requirement.",
-      "The duty is to SEBI, not clients."
+      "The duty is to SEBI, not clients.",
+      "SEBI must be told the location."
     ],
     "cite": "FPI Regs 2019, Reg 32(2)–(3)",
     "verify": "",
@@ -7132,18 +7132,18 @@
     ],
     "q": "What must the DDP do?",
     "opts": [
+      "Publish it on its website",
       "Keep the reason internal",
       "Record it in the shared applicant database",
-      "Email the other DDPs",
-      "Publish it on its website"
+      "Email the other DDPs"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The depositories keep a database of FPI applicants. Every DDP inputs applicant details and, where it rejects an application, records the reason, which all DDPs can see.",
     "no": [
+      "Public disclosure isn't the requirement.",
       "The reason must go in the shared database.",
       null,
-      "The database is the channel, not email.",
-      "Public disclosure isn't the requirement."
+      "The database is the channel, not email."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 6",
     "verify": "",
@@ -7180,18 +7180,18 @@
     ],
     "q": "What must the officer do?",
     "opts": [
-      "Report only to the DDP's own board",
-      "Report it to SEBI immediately",
       "Report to each affected FPI",
-      "Wait for the annual review"
+      "Wait for the annual review",
+      "Report only to the DDP's own board",
+      "Report it to SEBI immediately"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Every DDP appoints a compliance officer who must immediately and independently report any non-compliance observed to SEBI.",
     "no": [
-      "Reporting internally isn't enough.",
-      null,
       "The duty runs to SEBI.",
-      "It's immediate."
+      "It's immediate.",
+      "Reporting internally isn't enough.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 33",
     "verify": "",
@@ -7228,18 +7228,18 @@
     ],
     "q": "What's missing?",
     "opts": [
-      "Nothing is missing",
       "The signatory's name",
       "SEBI's countersignature",
-      "The FPI's PAN number"
+      "The FPI's PAN number",
+      "Nothing is missing"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The DDP must mention the name of its signatory or signatories in the FPI registration approval it communicates to the FPI.",
     "no": [
-      "The guidelines require the signatory's name.",
       null,
       "SEBI doesn't countersign DDP approvals.",
-      "PAN isn't the missing requirement here."
+      "PAN isn't the missing requirement here.",
+      "The guidelines require the signatory's name."
     ],
     "cite": "Master Circular (30 May 2024) Part A para 1",
     "verify": "",
@@ -7324,18 +7324,18 @@
     ],
     "q": "Who bears the cost?",
     "opts": [
+      "The FPI clients",
       "SEBI",
       "The DDP",
-      "The depository",
-      "The FPI clients"
+      "The depository"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "SEBI may recover from the DDP the expenses it incurs in inspecting or investigating its books, records and systems, including fees paid to auditors.",
     "no": [
+      "Clients aren't charged.",
       "SEBI can recover the cost.",
       null,
-      "The depository doesn't pay.",
-      "Clients aren't charged."
+      "The depository doesn't pay."
     ],
     "cite": "FPI Regs 2019, Reg 41–42",
     "verify": "",
@@ -7372,18 +7372,18 @@
     ],
     "q": "What was required?",
     "opts": [
-      "Nothing; DDPs don't manage money",
-      "Disclosure of its interests",
       "SEBI's pre-approval of the podcast",
-      "A general disclaimer only"
+      "A general disclaimer only",
+      "Nothing; DDPs don't manage money",
+      "Disclosure of its interests"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "A DDP or its employees can't give investment advice in public media without disclosing their interest, including long or short positions. An employee also discloses the interests of dependent family and the employer.",
     "no": [
-      "The disclosure rule applies to DDPs too.",
-      null,
       "No pre-approval is needed, only disclosure.",
-      "A generic disclaimer doesn't disclose the actual interest."
+      "A generic disclaimer doesn't disclose the actual interest.",
+      "The disclosure rule applies to DDPs too.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 35",
     "verify": "",
@@ -7420,18 +7420,18 @@
     ],
     "q": "What's the rule?",
     "opts": [
-      "In yearly instalments",
       "Every three years, in advance",
       "Once, at first registration",
-      "Monthly, with remittance"
+      "Monthly, with remittance",
+      "In yearly instalments"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "DDPs collect registration fees from FPIs in advance once every three years and remit them to SEBI in the prescribed manner.",
     "no": [
-      "Fees aren't collected yearly.",
       null,
       "They recur every three-year block.",
-      "Collection is three-yearly; it's the remittance to SEBI that's monthly."
+      "Collection is three-yearly; it's the remittance to SEBI that's monthly.",
+      "Fees aren't collected yearly."
     ],
     "cite": "FPI Regs 2019, Second Schedule Part A(4)",
     "verify": "",
@@ -7516,18 +7516,18 @@
     ],
     "q": "What's the fee?",
     "opts": [
+      "₹23,000",
       "No fee at all",
       "₹90,000, non-refundable",
-      "₹2,30,000, refundable if rejected",
-      "₹23,000"
+      "₹2,30,000, refundable if rejected"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "SEBI may relax strict enforcement where non-compliance is beyond the entity's control or the requirement is procedural or technical. The application must carry a non-refundable fee: US$1,000 until 2 January 2027, ₹90,000 from 3 January 2027.",
     "no": [
+      "₹23,000 is the Category II registration fee.",
       "Reg 43B(2) requires a non-refundable fee.",
       null,
-      "The fee is not refundable, and ₹2,30,000 is the Category I registration fee.",
-      "₹23,000 is the Category II registration fee."
+      "The fee is not refundable, and ₹2,30,000 is the Category I registration fee."
     ],
     "cite": "FPI Regs 2019, Reg 43B(1)–(2), as amended w.e.f. 3 Jan 2027",
     "verify": "",
@@ -7564,18 +7564,18 @@
     ],
     "q": "When is it due?",
     "opts": [
-      "With the application",
-      "At grant of approval",
       "After the first year",
-      "It's waived for banks"
+      "It's waived for banks",
+      "With the application",
+      "At grant of approval"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "A DDP pays the ₹10,000 application fee when applying, and the ₹5,00,000 approval fee when SEBI grants approval. Both must be paid before it starts activity.",
     "no": [
-      "Only the ₹10,000 goes with the application.",
-      null,
       "It's due at grant, not after a year.",
-      "There's no waiver for banks."
+      "There's no waiver for banks.",
+      "Only the ₹10,000 goes with the application.",
+      null
     ],
     "cite": "FPI Regs 2019, Second Schedule Part B",
     "verify": "",
@@ -7661,18 +7661,18 @@
     ],
     "q": "When can the tag take effect?",
     "opts": [
-      "From 16 January 2026",
       "From 1 June 2026",
       "From 1 April 2027",
-      "Immediately on application"
+      "Immediately on application",
+      "From 16 January 2026"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The SWAGAT-FI circular is dated 16 January 2026 but its provisions came into force on 1 June 2026.",
     "no": [
-      "The circular date isn't its effective date.",
       null,
       "1 April 2027 isn't the effective date.",
-      "The tag follows the circular's effective date."
+      "The tag follows the circular's effective date.",
+      "The circular date isn't its effective date."
     ],
     "cite": "SEBI circular 16 Jan 2026, para 5",
     "verify": "",
@@ -7757,18 +7757,18 @@
     ],
     "q": "How is it recorded?",
     "opts": [
+      "A separate certificate from SEBI",
       "A note in the DDP's internal file only",
       "SWAGAT flags on the portal and depository",
-      "A new registration number",
-      "A separate certificate from SEBI"
+      "A new registration number"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The depository provides for selecting the SWAGAT-FI-FPI and SWAGAT-FI-FVCI flags on the FPI registration portal and in the depository system.",
     "no": [
+      "SEBI doesn't issue a separate certificate.",
       "The status is flagged in shared systems, not just internally.",
       null,
-      "The registration number doesn't change.",
-      "SEBI doesn't issue a separate certificate."
+      "The registration number doesn't change."
     ],
     "cite": "SWAGAT SOP 27 May 2026, section 3 B.3",
     "verify": "",
@@ -7805,18 +7805,18 @@
     ],
     "q": "What do depositories provide?",
     "opts": [
-      "Separate, unconnected accounts",
-      "One unified account view",
       "A view of FPI holdings only",
-      "Nothing; it reconciles itself"
+      "Nothing; it reconciles itself",
+      "Separate, unconnected accounts",
+      "One unified account view"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Depositories facilitate a single unified accounting and investing experience for SWAGAT-FIs, so securities held as an FPI, an FVCI, or a foreign investor in investment vehicles are kept in a unified manner.",
     "no": [
-      "The circular requires a unified experience.",
-      null,
       "FVCI holdings are included.",
-      "Depositories have a duty to facilitate this."
+      "Depositories have a duty to facilitate this.",
+      "The circular requires a unified experience.",
+      null
     ],
     "cite": "SEBI circular 16 Jan 2026, para 3.2 (vi)(IV)",
     "verify": "",
@@ -7853,18 +7853,18 @@
     ],
     "q": "Under which route can it qualify?",
     "opts": [
-      "None; segregated accounts disqualify it",
       "As a government-related investor",
       "Only as a pension fund",
-      "As an insurer, ignoring the segregated accounts"
+      "As an insurer, ignoring the segregated accounts",
+      "None; segregated accounts disqualify it"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The SOP says an insurer or reinsurer eligible for registration as a government-related investor, but registered under the insurance sub-category, is eligible for SWAGAT-FI as a government-related investor. That route has no segregated-portfolio test.",
     "no": [
-      "The government-related route remains open.",
       null,
       "It isn't a pension fund.",
-      "The insurance route does have the segregated-portfolio test."
+      "The insurance route does have the segregated-portfolio test.",
+      "The government-related route remains open."
     ],
     "cite": "SWAGAT SOP 27 May 2026, section 8, row 3 note",
     "verify": "",
@@ -7949,18 +7949,18 @@
     ],
     "q": "Which evidence fits?",
     "opts": [
+      "A self-declaration",
       "A letter from its bank",
       "A DOL Form 5500 record or IRS letter",
-      "An SEC fund registration",
-      "A self-declaration"
+      "An SEC fund registration"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The SOP's Annex C lists the US Department of Labor (ERISA, with a Form 5500 search) or the Internal Revenue Service, where a certified copy of the determination letter is proof of tax-exempt pension status.",
     "no": [
+      "A self-declaration isn't enough.",
       "A bank letter isn't the listed evidence.",
       null,
-      "SEC registration is for funds, not pension plans.",
-      "A self-declaration isn't enough."
+      "SEC registration is for funds, not pension plans."
     ],
     "cite": "SWAGAT SOP 27 May 2026, Annex C (United States)",
     "verify": "",
@@ -7997,18 +7997,18 @@
     ],
     "q": "What does the SOP say to check?",
     "opts": [
-      "MAS's list of licensed banks",
-      "OPERA's 'Offers for CIS' listings",
       "The Singapore company registry",
-      "The fund's own website"
+      "The fund's own website",
+      "MAS's list of licensed banks",
+      "OPERA's 'Offers for CIS' listings"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "OPERA holds offer documents lodged with MAS. Under 'Offers for CIS', schemes constituted in Singapore are Authorised Schemes and those constituted abroad are Recognised Schemes.",
     "no": [
-      "The bank list doesn't show fund status.",
-      null,
       "The company registry doesn't show retail-fund status.",
-      "The SOP points to the regulator's portal."
+      "The SOP points to the regulator's portal.",
+      "The bank list doesn't show fund status.",
+      null
     ],
     "cite": "SWAGAT SOP 27 May 2026, Annex B (Singapore)",
     "verify": "",
@@ -8045,18 +8045,18 @@
     ],
     "q": "What does the SOP suggest?",
     "opts": [
-      "Assume retail access, since it's a mutual fund",
       "Check SEDAR+ and the simplified prospectus",
       "Ask the Ontario Securities Commission for a letter",
-      "Retail status can't be confirmed for Canadian funds"
+      "Retail status can't be confirmed for Canadian funds",
+      "Assume retail access, since it's a mutual fund"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The SOP notes that NI 81-101 doesn't mandate retail access, so the prospectus is used. Funds recognised as a conventional or alternative mutual fund on SEDAR+ that file a simplified prospectus can be treated as public retail funds after checking it.",
     "no": [
-      "The SOP marks retail access To Be Verified.",
       null,
       "A regulator letter isn't the suggested route.",
-      "It can be confirmed from the prospectus."
+      "It can be confirmed from the prospectus.",
+      "The SOP marks retail access To Be Verified."
     ],
     "cite": "SWAGAT SOP 27 May 2026, Annex B (Canada)",
     "verify": "",
@@ -8141,18 +8141,18 @@
     ],
     "q": "Does it qualify?",
     "opts": [
+      "Only as Category II",
       "No. Only foreign jurisdictions are identified in the SOP",
       "Yes. IFSCA retail schemes are listed",
-      "Only if it also registers in Luxembourg",
-      "Only as Category II"
+      "Only if it also registers in Luxembourg"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The SOP's Annex B lists retail schemes under the IFSCA Fund Management Regulations 2025 as meeting all five public retail fund conditions.",
     "no": [
+      "Category doesn't decide SWAGAT eligibility.",
       "GIFT IFSC is specifically listed.",
       null,
-      "No foreign registration is needed.",
-      "Category doesn't decide SWAGAT eligibility."
+      "No foreign registration is needed."
     ],
     "cite": "SWAGAT SOP 27 May 2026, Annex B (GIFT IFSC)",
     "verify": "",
@@ -8189,18 +8189,18 @@
     ],
     "q": "Can it use the pension route?",
     "opts": [
-      "No. Hong Kong isn't covered",
-      "Yes. MPF and ORSO schemes are listed",
       "Only as a retail unit trust",
-      "Only if government owned"
+      "Only if government owned",
+      "No. Hong Kong isn't covered",
+      "Yes. MPF and ORSO schemes are listed"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Annex C lists Hong Kong's Mandatory Provident Fund Schemes Authority. MPF schemes registered under the MPF Schemes Ordinance and occupational schemes registered under ORSO are retirement schemes for this purpose.",
     "no": [
-      "Hong Kong appears in Annex C.",
-      null,
       "The pension route is available.",
-      "Government ownership isn't required for pension funds."
+      "Government ownership isn't required for pension funds.",
+      "Hong Kong appears in Annex C.",
+      null
     ],
     "cite": "SWAGAT SOP 27 May 2026, Annex C (Hong Kong)",
     "verify": "",
@@ -8237,18 +8237,18 @@
     ],
     "q": "What's required?",
     "opts": [
-      "A full new application with fresh KYC",
       "Pay the continuance fee to its DDP, at least 15 days before validity ends",
       "Nothing; status is permanent",
-      "Pay the fee and a no-change declaration"
+      "Pay the fee and a no-change declaration",
+      "A full new application with fresh KYC"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "A SWAGAT-FI continuing for the next 10-year block pays the fee to its DDP at least 15 days before validity ends. From 1 Dec 2026 no change intimation or no-change declaration is needed. (Fee amounts for SWAGAT-FI come from the SOP, which is not primary text.)",
     "no": [
-      "Continuance is by fee payment, not re-application.",
       null,
       "The registration lapses without the fee.",
-      "The no-change declaration was dropped from 1 Dec 2026."
+      "The no-change declaration was dropped from 1 Dec 2026.",
+      "Continuance is by fee payment, not re-application."
     ],
     "cite": "SEBI circular 30 Oct 2026 (KYC review and continuance; in force 1 Dec 2026), Part A para 4; SEBI circular 16 Jan 2026 (SWAGAT-FI), HO/19/34/14(5)2025-AFD-POD2/I/2703/2026",
     "verify": "",
@@ -8333,18 +8333,18 @@
     ],
     "q": "What must it do?",
     "opts": [
-      "Obtain a separate dedicated FPI registration with \"ODI\" as suffix, under the same PAN",
-      "Nothing; it may issue from its current registration",
       "Register under a new PAN with no suffix",
-      "Ask SEBI for a one-off exemption each time"
+      "Ask SEBI for a one-off exemption each time",
+      "Obtain a separate dedicated FPI registration with \"ODI\" as suffix, under the same PAN",
+      "Nothing; it may issue from its current registration"
     ],
-    "ans": 0,
+    "ans": 2,
     "why": "ODIs may only be issued through a separate dedicated FPI registration with no proprietary investments, in the FPI name with \"ODI\" suffix under the same PAN. The requirement does not apply to ODIs referenced to Government securities.",
     "no": [
-      null,
-      "Since the 17 Dec 2024 circular, a dedicated ODI registration is required.",
       "The same PAN is used, with an \"ODI\" suffix.",
-      "No exemption route; the circular applies to all equity-referenced ODIs."
+      "No exemption route; the circular applies to all equity-referenced ODIs.",
+      null,
+      "Since the 17 Dec 2024 circular, a dedicated ODI registration is required."
     ],
     "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 1",
     "status": "live",
@@ -8379,18 +8379,18 @@
     ],
     "q": "Is this allowed?",
     "opts": [
-      "No. ODIs cannot have derivatives as underlying or be hedged with derivatives",
       "Yes, if fully hedged on exchange",
       "Yes, with prior SEBI approval",
-      "Only the hedging is barred"
+      "Only the hedging is barred",
+      "No. ODIs cannot have derivatives as underlying or be hedged with derivatives"
     ],
-    "ans": 0,
+    "ans": 3,
     "why": "A FPI shall not issue ODIs with derivatives as reference/underlying and shall not hedge ODIs with derivative positions on Indian exchanges. ODIs must be fully hedged one-to-one with the same securities.",
     "no": [
-      null,
       "Hedging with derivatives is itself barred.",
       "There is no approval route.",
-      "Both issuing derivative-referenced ODIs and hedging with derivatives are barred."
+      "Both issuing derivative-referenced ODIs and hedging with derivatives are barred.",
+      null
     ],
     "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 1",
     "status": "live",
@@ -8471,18 +8471,18 @@
     ],
     "q": "Is it accepted?",
     "opts": [
+      "Only with consularisation",
       "Yes. Digital signature under the IT Act is accepted",
       "No. It must be notarised or apostilled",
-      "Only for Category I FPIs",
-      "Only with consularisation"
+      "Only for Category I FPIs"
     ],
-    "ans": 0,
+    "ans": 1,
     "why": "The 20 Aug 2026 circular amends Part B para 9(B)(iv) so a PoA executed using a digital signature under the IT Act, 2000 is accepted, removing the need for notarisation, apostille or consularisation.",
     "no": [
+      "No consularisation is required for digital signing.",
       null,
       "Digital signing is now an alternative to notarised copies.",
-      "It applies to all FPIs.",
-      "No consularisation is required for digital signing."
+      "It applies to all FPIs."
     ],
     "cite": "SEBI circular 20 Aug 2026 (digitally signed PoA)",
     "status": "live",
@@ -8517,18 +8517,18 @@
     ],
     "q": "What's the deadline?",
     "opts": [
-      "As soon as possible and within 30 days of the change",
-      "Within seven working days",
       "At the next continuance",
-      "No reporting needed"
+      "No reporting needed",
+      "As soon as possible and within 30 days of the change",
+      "Within seven working days"
     ],
-    "ans": 0,
+    "ans": 2,
     "why": "For GS-FPIs, all material changes (both Type I and Type II) must be informed, with supporting documents, as soon as possible and within 30 days.",
     "no": [
-      null,
-      "Seven working days applies to other FPIs.",
       "The duty applies when the change occurs.",
-      "Material changes must be reported."
+      "Material changes must be reported.",
+      null,
+      "Seven working days applies to other FPIs."
     ],
     "cite": "SEBI circular 10 Sep 2025 (GS-FPIs), SEBI/HO/AFD/AFD-PoD-3/P/CIR/2025/127, Part A para 14(i)(d)",
     "status": "live",
@@ -8563,18 +8563,18 @@
     ],
     "q": "Must it?",
     "opts": [
-      "No. It is not required to furnish them",
       "Yes, always",
       "Only above INR 50,000 crore",
-      "Only at continuance"
+      "Only at continuance",
+      "No. It is not required to furnish them"
     ],
-    "ans": 0,
+    "ans": 3,
     "why": "After RBI withdrew the concentration limit for G-Secs under the General Route (5 Jun 2026), SEBI dispensed with investor group details for FPIs investing only in Government Securities (7 Sep 2026).",
     "no": [
-      null,
       "The requirement has been dispensed with.",
       "No threshold applies to such FPIs.",
-      "It is not needed at continuance either."
+      "It is not needed at continuance either.",
+      null
     ],
     "cite": "SEBI circular 7 Sep 2026 (GS-FPIs), HO/(485)2026-AFD-POD2/I/20296/2026",
     "status": "live",
@@ -8655,18 +8655,18 @@
     ],
     "q": "May the abridged form be used?",
     "opts": [
+      "Only if no change since last filing, no consent needed",
       "Yes. Only unique fields are filled; the rest are auto-populated with consent",
       "No. The full CAF is always required",
-      "Only for Category I FPIs",
-      "Only if no change since last filing, no consent needed"
+      "Only for Category I FPIs"
     ],
-    "ans": 0,
+    "ans": 1,
     "why": "DDPs allow certain applicants to fill an abridged CAF with only the fields unique to them; the rest are auto-populated or disabled, with explicit consent and confirmation that other details are unchanged.",
     "no": [
+      "Explicit consent is mandatory.",
       null,
       "An abridged option exists.",
-      "It is not limited to Category I.",
-      "Explicit consent is mandatory."
+      "It is not limited to Category I."
     ],
     "cite": "SEBI circular 12 Nov 2024, SEBI/HO/AFD/AFD-PoD-3/P/CIR/2024/156",
     "status": "live",
@@ -8701,18 +8701,18 @@
     ],
     "q": "What is required?",
     "opts": [
-      "Pay the fee at least 15 days before validity ends. No change report needed",
-      "Pay the fee and a no-change declaration",
       "File a fresh application",
-      "Report changes within seven working days"
+      "Report changes within seven working days",
+      "Pay the fee at least 15 days before validity ends. No change report needed",
+      "Pay the fee and a no-change declaration"
     ],
-    "ans": 0,
+    "ans": 2,
     "why": "From 1 Dec 2026 FPIs only pay the continuance fee to the DDP at least 15 days before validity ends; the change-intimation and no-change declaration requirements were dispensed with.",
     "no": [
-      null,
-      "The no-change declaration was dropped.",
       "Continuance is by fee.",
-      "No change report at continuance."
+      "No change report at continuance.",
+      null,
+      "The no-change declaration was dropped."
     ],
     "cite": "SEBI circular 30 Oct 2026 (KYC review and continuance; in force 1 Dec 2026)",
     "status": "live",
@@ -8747,18 +8747,18 @@
     ],
     "q": "Does the fund keep its exemption?",
     "opts": [
-      "Yes. Any listed holding is fine for an IFSC fund",
-      "No. At most 20% of the corpus may sit in one listed entity, and it has three months to fix it at registration",
       "No. The limit is 10% and there is no cure period",
-      "Yes, because the limit counts only unlisted companies"
+      "Yes, because the limit counts only unlisted companies",
+      "Yes. Any listed holding is fine for an IFSC fund",
+      "No. At most 20% of the corpus may sit in one listed entity, and it has three months to fix it at registration"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The IFSC exemption from NRI/OCI/RI constituent requirements needs diversification of investments: at most 20% of the corpus in the equity of one Indian listed entity. An applicant that misses it at registration has three months to comply. Here 30% breaches the 20% limit.",
     "no": [
-      "The 20% single-company limit applies to every fund using the exemption.",
-      null,
       "The limit is 20%, and the cure period is three months from registration.",
-      "The limit applies to equity of an Indian listed entity."
+      "The limit applies to equity of an Indian listed entity.",
+      "The 20% single-company limit applies to every fund using the exemption.",
+      null
     ],
     "cite": "SEBI circular 27 Jun 2024, SEBI/HO/AFD/AFD-POD-2/P/CIR/2024/89, IFSC conditions",
     "status": "live",
@@ -8793,18 +8793,18 @@
     ],
     "q": "Does it meet the diversification-of-investors condition?",
     "opts": [
-      "Yes. Twelve investors is enough",
       "No. It needs at least 20 investors, none above 25% of the corpus",
       "Yes, if the largest investor is an NRI",
-      "No. It needs at least 50 investors"
+      "No. It needs at least 50 investors",
+      "Yes. Twelve investors is enough"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The IFSC exemption needs at least 20 investors, each contributing no more than 25% of the corpus. With 12 investors and a 30% holder, both limbs fail. An applicant must comply within three months of registration.",
     "no": [
-      "The minimum is 20 investors.",
       null,
       "The 25% cap applies to every investor.",
-      "The minimum is 20, not 50."
+      "The minimum is 20, not 50.",
+      "The minimum is 20 investors."
     ],
     "cite": "SEBI circular 27 Jun 2024, SEBI/HO/AFD/AFD-POD-2/P/CIR/2024/89, IFSC conditions",
     "status": "live",
@@ -8885,18 +8885,18 @@
     ],
     "q": "How much?",
     "opts": [
-      "₹2,30,000 for each three-year block",
-      "₹23,000 for each three-year block",
       "US$2,500 for each three-year block",
-      "₹90,000 for each three-year block"
+      "₹90,000 for each three-year block",
+      "₹2,30,000 for each three-year block",
+      "₹23,000 for each three-year block"
     ],
-    "ans": 0,
+    "ans": 2,
     "why": "From 3 January 2027 a Category I FPI pays ₹2,30,000 for each three-year block (US$2,500 earlier). ₹23,000 is Category II, and ₹90,000 is the Reg 43B relaxation application fee.",
     "no": [
-      null,
-      "That is the Category II amount.",
       "US$ amounts applied only until 2 January 2027.",
-      "That is the fee for applying for relaxation under Reg 43B."
+      "That is the fee for applying for relaxation under Reg 43B.",
+      null,
+      "That is the Category II amount."
     ],
     "cite": "FPI Regs 2019, Second Schedule Part A(1)–(2), as amended w.e.f. 3 Jan 2027",
     "status": "live",
@@ -8931,18 +8931,18 @@
     ],
     "q": "What is the per-day late fee?",
     "opts": [
-      "₹4,500",
-      "₹500",
       "₹90,000",
-      "No late fee within 30 days"
+      "No late fee within 30 days",
+      "₹4,500",
+      "₹500"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "Registration fee is treated as paid in time if paid with the late fee within 30 days of the expiry. The late fee from 3 January 2027 is ₹4,500 a day for Category I and ₹500 a day for Category II (earlier US$50 and US$5).",
     "no": [
-      "₹4,500 a day is the Category I rate.",
-      null,
       "₹90,000 is the Reg 43B relaxation fee.",
-      "The 30 days is the window to pay fee plus late fee, not a free period."
+      "The 30 days is the window to pay fee plus late fee, not a free period.",
+      "₹4,500 a day is the Category I rate.",
+      null
     ],
     "cite": "FPI Regs 2019, Second Schedule Part A(4), as amended w.e.f. 3 Jan 2027",
     "status": "live",
@@ -8977,18 +8977,18 @@
     ],
     "q": "What is required before trading?",
     "opts": [
-      "Nothing; FPIs trade like any client",
       "A tripartite agreement with the Clearing Member and Trading Member",
       "A bipartite agreement with SEBI",
-      "A fresh FPI registration"
+      "A fresh FPI registration",
+      "Nothing; FPIs trade like any client"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "The FPI must sign a tripartite agreement with the Clearing Member and Trading Member (or a bipartite one with a Trading cum Clearing Member). The TM/TCM becomes the designated TM/TCM for devolvement. The Clearing Member informs the exchange and clearing corporation before the FPI trades.",
     "no": [
-      "An agreement is mandatory before trading.",
       null,
       "The agreement is with the members, not SEBI.",
-      "No new registration; only the agreement is needed."
+      "No new registration; only the agreement is needed.",
+      "An agreement is mandatory before trading."
     ],
     "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, effective 1 Jun 2027",
     "status": "live",
@@ -9069,18 +9069,18 @@
     ],
     "q": "Can the FPI add?",
     "opts": [
+      "No. FPIs may not hold commodity futures at all",
       "Yes, until T-1",
       "No. Three trading days before tender, no fresh positions that increase the FPI position are allowed",
-      "Yes, with prior exchange approval",
-      "No. FPIs may not hold commodity futures at all"
+      "Yes, with prior exchange approval"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Three trading days before the tender period starts, no fresh position that increases the FPI existing position in the expiring contract is allowed. Positions arising from devolvement of options on futures on expiry are not treated as fresh positions.",
     "no": [
+      "FPIs may participate until the tender period starts.",
       "The bar starts three trading days before.",
       null,
-      "No approval route exists.",
-      "FPIs may participate until the tender period starts."
+      "No approval route exists."
     ],
     "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, effective 1 Jun 2027",
     "status": "live",
@@ -9115,18 +9115,18 @@
     ],
     "q": "What did SEBI permit?",
     "opts": [
-      "Nothing changed; settlement stays gross",
-      "Net settlement of funds for outright cash-market transactions",
       "Intraday square-off for FPIs",
-      "Net settlement for all derivatives"
+      "Net settlement for all derivatives",
+      "Nothing changed; settlement stays gross",
+      "Net settlement of funds for outright cash-market transactions"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "SEBI permitted net settlement of funds for outright transactions by FPIs in the cash market to cut liquidity and funding costs. Day trading (intraday square-off) is still not allowed for institutional investors.",
     "no": [
-      "The circular permits net settlement of funds.",
-      null,
       "No intraday square-off is allowed for institutions.",
-      "The circular covers cash-market outright transactions only."
+      "The circular covers cash-market outright transactions only.",
+      "The circular permits net settlement of funds.",
+      null
     ],
     "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, FPI cash market)",
     "status": "live",
@@ -9161,18 +9161,18 @@
     ],
     "q": "How must the ODI be hedged?",
     "opts": [
-      "With index futures on the exchange",
       "One-to-one with the same securities, throughout the ODI tenure",
       "Not at all",
-      "Half with securities, half with futures"
+      "Half with securities, half with futures",
+      "With index futures on the exchange"
     ],
-    "ans": 1,
+    "ans": 0,
     "why": "ODIs may only have securities (other than derivatives) as underlying and must be fully hedged with the same securities, one-to-one, for the whole tenure. Hedging ODIs with derivative positions on Indian exchanges is not allowed.",
     "no": [
-      "Derivative hedges are barred.",
       null,
       "ODIs must be fully hedged.",
-      "Hedging must be fully with securities."
+      "Hedging must be fully with securities.",
+      "Derivative hedges are barred."
     ],
     "cite": "SEBI circular 17 Dec 2024 (ODIs), SEBI/HO/AFD/AFD-POD-3/P/CIR/2024/176, Part D para 1",
     "status": "live",
@@ -9207,18 +9207,18 @@
     ],
     "q": "Is the route right?",
     "opts": [
-      "Yes. SEBI accepts applications directly",
-      "Yes, through the RBI as the exchange-control authority",
       "No. It must go through the stock exchange",
-      "No. The application goes to SEBI through the depository the applicant has an agreement with"
+      "No. The application goes to SEBI through the depository the applicant has an agreement with",
+      "Yes. SEBI accepts applications directly",
+      "Yes, through the RBI as the exchange-control authority"
     ],
-    "ans": 3,
+    "ans": 1,
     "why": "The application is made to SEBI through a depository with which the applicant has an agreement to act as a participant, with the application fee in Part B of the Second Schedule.",
     "no": [
-      "Reg 10(2) routes the application through a depository.",
-      "RBI is not in the route.",
       "The depository, not an exchange, forwards it.",
-      null
+      null,
+      "Reg 10(2) routes the application through a depository.",
+      "RBI is not in the route."
     ],
     "cite": "FPI Regs 2019, Reg 10(2)",
     "status": "live",
@@ -9253,18 +9253,18 @@
     ],
     "q": "Is it late?",
     "opts": [
-      "Yes. It must forward within thirty days of receipt, with recommendations and a compliance certification",
-      "No. There is no deadline for depositories",
       "No. The depository has 60 days",
-      "Yes, but only if SEBI sends a reminder"
+      "Yes, but only if SEBI sends a reminder",
+      "Yes. It must forward within thirty days of receipt, with recommendations and a compliance certification",
+      "No. There is no deadline for depositories"
     ],
-    "ans": 0,
+    "ans": 2,
     "why": "The depository forwards the application as early as possible, but not later than thirty days from receipt, with its recommendations and after certifying that the participant meets the eligibility criteria.",
     "no": [
-      null,
-      "Reg 10(3) sets thirty days.",
       "The limit is thirty days, not sixty.",
-      "The deadline runs from receipt, with no reminder needed."
+      "The deadline runs from receipt, with no reminder needed.",
+      null,
+      "Reg 10(3) sets thirty days."
     ],
     "cite": "FPI Regs 2019, Reg 10(3)",
     "status": "live",
@@ -9299,18 +9299,18 @@
     ],
     "q": "Does it meet Reg 11(1)?",
     "opts": [
-      "Yes. DP registration and an AD-1 licence are enough",
-      "No. It must also be a registered custodian",
       "Yes, because it has overseas branches",
-      "No. It must be a stock broker instead"
+      "No. It must be a stock broker instead",
+      "Yes. DP registration and an AD-1 licence are enough",
+      "No. It must also be a registered custodian"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "The applicant must be a registered depository participant and a registered custodian, among other conditions including AD-1 status and a multinational presence.",
     "no": [
-      "Reg 11(1)(b) also requires custodian registration.",
-      null,
       "Overseas presence is one condition among several.",
-      "A stockbroker registration is not required."
+      "A stockbroker registration is not required.",
+      "Reg 11(1)(b) also requires custodian registration.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 11(1)(a)–(d)",
     "status": "live",
@@ -9345,18 +9345,18 @@
     ],
     "q": "Can SEBI consider it?",
     "opts": [
-      "No. Only Indian AD-1 banks can be DDPs",
-      "Yes, automatically, without any satisfaction test",
       "Yes. Reg 11(2) lets SEBI consider such an entity if satisfied of its custodial experience and the public interest",
-      "No. A tie-up with an AD-1 bank is not acceptable"
+      "No. A tie-up with an AD-1 bank is not acceptable",
+      "No. Only Indian AD-1 banks can be DDPs",
+      "Yes, automatically, without any satisfaction test"
     ],
-    "ans": 2,
+    "ans": 0,
     "why": "SEBI may consider an entity regulated in India or in its home jurisdiction if satisfied it has sufficient experience in providing custodial services and approval is in the interest of securities-market development. The entity must be registered as participant and custodian and have an AD-1 bank tie-up.",
     "no": [
-      "Reg 11(2) is an exception to Reg 11(1).",
-      "SEBI must be satisfied; the route is not automatic.",
       null,
-      "The tie-up is exactly what the proviso requires."
+      "The tie-up is exactly what the proviso requires.",
+      "Reg 11(2) is an exception to Reg 11(1).",
+      "SEBI must be satisfied; the route is not automatic."
     ],
     "cite": "FPI Regs 2019, Reg 11(2)",
     "status": "live",
@@ -9391,18 +9391,18 @@
     ],
     "q": "Must the applicant appear?",
     "opts": [
-      "No. Written replies are always enough",
-      "Only if the depository agrees",
       "Only after the application is rejected",
-      "Yes, if SEBI requires it"
+      "Yes, if SEBI requires it",
+      "No. Written replies are always enough",
+      "Only if the depository agrees"
     ],
-    "ans": 3,
+    "ans": 1,
     "why": "SEBI may require the applicant or its depository to furnish further information, and the applicant or its representative must appear before SEBI if required.",
     "no": [
-      "Reg 12(2) lets SEBI require a personal representation.",
-      "The depository has no say.",
       "Appearance is part of the grant process, not only rejection.",
-      null
+      null,
+      "Reg 12(2) lets SEBI require a personal representation.",
+      "The depository has no say."
     ],
     "cite": "FPI Regs 2019, Reg 12(1)–(2)",
     "status": "live",
@@ -9437,18 +9437,18 @@
     ],
     "q": "Is the request in time?",
     "opts": [
-      "Yes. The thirty days run from receipt of the written decision on 5 March, so 3 April is in time",
-      "No. It had to be filed within seven days",
       "No. There is no reconsideration route",
-      "Yes, but only before an appeal to the SAT"
+      "Yes, but only before an appeal to the SAT",
+      "Yes. The thirty days run from receipt of the written decision on 5 March, so 3 April is in time",
+      "No. It had to be filed within seven days"
     ],
-    "ans": 0,
+    "ans": 2,
     "why": "An aggrieved applicant may apply for reconsideration within thirty days of receiving the written decision. SEBI decides as soon as possible after hearing the applicant.",
     "no": [
-      null,
-      "The window is thirty days.",
       "Reg 15(3) gives a reconsideration right.",
-      "Reconsideration is separate from any appeal."
+      "Reconsideration is separate from any appeal.",
+      null,
+      "The window is thirty days."
     ],
     "cite": "FPI Regs 2019, Reg 15(2)–(4)",
     "status": "live",
@@ -9575,18 +9575,18 @@
     ],
     "q": "Can SEBI add conditions?",
     "opts": [
+      "Only conditions agreed by the depository",
       "Yes. SEBI may impose conditions for investor and client protection and the DDP must comply",
       "No. Surrender is unconditional",
-      "Only if a court orders it",
-      "Only conditions agreed by the depository"
+      "Only if a court orders it"
     ],
-    "ans": 0,
+    "ans": 1,
     "why": "While accepting a surrender SEBI may impose conditions it deems fit for protection of investors, the DDP clients or the market, and the DDP shall comply.",
     "no": [
+      "SEBI sets conditions as it deems fit.",
       null,
       "Reg 18(2) allows conditions.",
-      "No court order is needed.",
-      "SEBI sets conditions as it deems fit."
+      "No court order is needed."
     ],
     "cite": "FPI Regs 2019, Reg 18(2)",
     "status": "live",
@@ -9621,18 +9621,18 @@
     ],
     "q": "Is a direct property purchase an FPI investment?",
     "opts": [
-      "Yes. Any asset is fine if bought with FPI funds",
       "Yes, if held for more than a year",
       "Yes, if SEBI is informed within seven days",
-      "No. Reg 20(1) lists the securities an FPI may buy; real estate is not among them"
+      "No. Reg 20(1) lists the securities an FPI may buy; real estate is not among them",
+      "Yes. Any asset is fine if bought with FPI funds"
     ],
-    "ans": 3,
+    "ans": 2,
     "why": "An FPI may invest only in the securities listed in Reg 20(1): listed shares, debentures and warrants, mutual fund units, derivatives on a recognised exchange, REIT/InvIT/Category III AIF units, IDRs, RBI-permitted debt and instruments the Board specifies. Direct property is not on the list; REIT units are.",
     "no": [
-      "Reg 20(1) is a closed list of securities.",
       "Holding period does not widen the list.",
       "Informing SEBI cannot add an asset class to the list.",
-      null
+      null,
+      "Reg 20(1) is a closed list of securities."
     ],
     "cite": "FPI Regs 2019, Reg 20(1)",
     "status": "live",
@@ -9667,18 +9667,18 @@
     ],
     "q": "Is it allowed?",
     "opts": [
+      "Yes, if the broker allows it",
       "Yes. FPIs may square off intraday freely",
       "Yes, but only on days the market is volatile",
-      "No. In the secondary market an FPI must take and give delivery, with limited exceptions such as exchange-traded derivatives",
-      "Yes, if the broker allows it"
+      "No. In the secondary market an FPI must take and give delivery, with limited exceptions such as exchange-traded derivatives"
     ],
-    "ans": 2,
+    "ans": 3,
     "why": "FPIs transact in securities only by taking and giving delivery. The exceptions are listed in Reg 20(4)(b): derivatives on a recognised exchange, short selling under the Board framework, market-making or underwriting agreements, and others the Board specifies.",
     "no": [
+      "A broker cannot waive the regulation.",
       "Reg 20(4)(a) requires delivery-based transactions.",
       "Volatility is irrelevant.",
-      null,
-      "A broker cannot waive the regulation."
+      null
     ],
     "cite": "FPI Regs 2019, Reg 20(4)(a)–(b)",
     "status": "live",
@@ -9805,18 +9805,18 @@
     ],
     "q": "Can it hold the paper shares?",
     "opts": [
-      "No. New holdings must be in dematerialised form; only pre-regulation physical shares that cannot be dematerialised are saved",
-      "Yes. Physical holding is always allowed",
       "Yes, for a year after purchase",
-      "Yes, if the custodian vouches for them"
+      "Yes, if the custodian vouches for them",
+      "No. New holdings must be in dematerialised form; only pre-regulation physical shares that cannot be dematerialised are saved",
+      "Yes. Physical holding is always allowed"
     ],
-    "ans": 0,
+    "ans": 2,
     "why": "An FPI holds and delivers securities only in dematerialised form. A proviso saves shares held physically before the regulations if they cannot be dematerialised, and Rights Entitlements may be held or transferred in non-dematerialised form.",
     "no": [
-      null,
-      "Reg 20(4)(e) requires demat form.",
       "There is no one-year grace period.",
-      "Custodian confirmation does not change the rule."
+      "Custodian confirmation does not change the rule.",
+      null,
+      "Reg 20(4)(e) requires demat form."
     ],
     "cite": "FPI Regs 2019, Reg 20(4)(e)",
     "status": "live",
@@ -9851,18 +9851,18 @@
     ],
     "q": "Can the manager be the registered holder?",
     "opts": [
-      "No. Securities are registered in the FPI name as beneficial owner unless the Board approves otherwise",
       "Yes. Managers can hold on behalf of FPIs",
       "Yes, if both sign a letter",
-      "Yes, if the manager is also an FPI"
+      "Yes, if the manager is also an FPI",
+      "No. Securities are registered in the FPI name as beneficial owner unless the Board approves otherwise"
     ],
-    "ans": 0,
+    "ans": 3,
     "why": "Unless the Board approves otherwise, securities are registered in the name of the FPI as beneficial owner under the Depositories Act, 1996.",
     "no": [
-      null,
       "Reg 20(6) fixes the FPI as beneficial owner.",
       "A private letter cannot override the regulation.",
-      "The rule does not turn on the manager’s status."
+      "The rule does not turn on the manager’s status.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 20(6)",
     "status": "live",
@@ -9897,18 +9897,18 @@
     ],
     "q": "What is required?",
     "opts": [
+      "Divest the excess within five trading days of settlement of the trades that caused the breach",
       "Nothing. Ten per cent is only a guideline",
       "Divest within thirty days",
-      "Report it at the next continuance",
-      "Divest the excess within five trading days of settlement of the trades that caused the breach"
+      "Report it at the next continuance"
     ],
-    "ans": 3,
+    "ans": 0,
     "why": "A single FPI including its investor group must stay below ten per cent of the paid-up equity of a company on a fully diluted basis. If it crosses, it must divest within five trading days from settlement of the trades causing the breach.",
     "no": [
+      null,
       "Reg 20(7) sets a firm limit of below ten per cent.",
       "The window is five trading days.",
-      "Waiting for continuance is far too late.",
-      null
+      "Waiting for continuance is far too late."
     ],
     "cite": "FPI Regs 2019, Reg 20(7)",
     "status": "live",
@@ -9943,18 +9943,18 @@
     ],
     "q": "What follows?",
     "opts": [
+      "Nothing, the excess may stay for 90 days",
       "The whole holding of the group in that company is treated as FDI and the group cannot make further portfolio investment in it",
       "Only the excess 0.4% is reclassified",
-      "The FPI registration is cancelled automatically",
-      "Nothing, the excess may stay for 90 days"
+      "The FPI registration is cancelled automatically"
     ],
-    "ans": 0,
+    "ans": 1,
     "why": "If the excess is not divested, the entire investment in the company by the FPI and its investor group is treated as FDI under the Board procedure, and the FPI and group may make no further portfolio investment in that company.",
     "no": [
+      "No 90-day grace exists.",
       null,
       "The entire investment, not just the excess, becomes FDI.",
-      "The consequence is reclassification and a bar, not automatic cancellation.",
-      "No 90-day grace exists."
+      "The consequence is reclassification and a bar, not automatic cancellation."
     ],
     "cite": "FPI Regs 2019, Reg 20(7) second proviso",
     "status": "live",
@@ -9989,18 +9989,18 @@
     ],
     "q": "Does a lock-in apply?",
     "opts": [
+      "No, FPIs are exempt from all lock-ins",
       "No. Listed shares are free",
       "Yes. The shares carry the same lock-in as applies to a foreign direct investor in a similar position, if any",
-      "Yes, always a fixed 12 months",
-      "No, FPIs are exempt from all lock-ins"
+      "Yes, always a fixed 12 months"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Where an FPI held equity in an unlisted company before the regulations and keeps it after the IPO and listing, the shares are subject to the same lock-in as applies to a foreign direct investor in a similar position under FDI policy.",
     "no": [
+      "No such exemption exists.",
       "Reg 20(2) imports the FDI lock-in.",
       null,
-      "The period follows FDI policy, not a fixed year.",
-      "No such exemption exists."
+      "The period follows FDI policy, not a fixed year."
     ],
     "cite": "FPI Regs 2019, Reg 20(2)",
     "status": "live",
@@ -10035,18 +10035,18 @@
     ],
     "q": "How are the unlisted holdings treated?",
     "opts": [
+      "They are void",
       "They must be sold the next day",
       "They stay as portfolio investment",
-      "They may be received, held and sold, and are treated as Foreign Direct Investment",
-      "They are void"
+      "They may be received, held and sold, and are treated as Foreign Direct Investment"
     ],
-    "ans": 2,
+    "ans": 3,
     "why": "Reg 20(4)(d)(x) lets an FPI receive, hold and sell unlisted securities from involuntary corporate actions such as an approved merger or demerger or an IBC resolution plan. The proviso treats such unlisted holdings as FDI.",
     "no": [
+      "They are not void; the FPI may receive, hold and sell.",
       "No forced next-day sale is required.",
       "The proviso treats them as FDI.",
-      null,
-      "They are not void; the FPI may receive, hold and sell."
+      null
     ],
     "cite": "FPI Regs 2019, Reg 20(4)(d)(x)",
     "status": "live",
@@ -10081,18 +10081,18 @@
     ],
     "q": "Is the transfer allowed?",
     "opts": [
+      "Yes. Transactions between FPIs of the same beneficial owner in an MIM structure with a common PAN are excluded from the broker rule",
       "No. Off-market transfers are always banned",
       "Yes, but only if SEBI approves each time",
-      "No. Separate FPIs can never trade with each other",
-      "Yes. Transactions between FPIs of the same beneficial owner in an MIM structure with a common PAN are excluded from the broker rule"
+      "No. Separate FPIs can never trade with each other"
     ],
-    "ans": 3,
+    "ans": 0,
     "why": "Reg 20(4)(d)(xiii) excludes transactions between registered FPIs that are multi-investment-manager structures of the same beneficial owner with a common PAN from the registered-broker requirement.",
     "no": [
+      null,
       "Reg 20(4)(d)(xiii) carves out this case.",
       "No per-deal SEBI approval is mentioned.",
-      "The carve-out expressly covers such transfers.",
-      null
+      "The carve-out expressly covers such transfers."
     ],
     "cite": "FPI Regs 2019, Reg 20(4)(d)(xiii)",
     "status": "live",
@@ -10127,18 +10127,18 @@
     ],
     "q": "May it hold or transfer them?",
     "opts": [
-      "No. They must be converted to demat first",
       "Yes, but only on the issue day",
       "Yes. Rights Entitlements may be held or transferred in non-dematerialised form",
-      "No. FPIs cannot take rights issues"
+      "No. FPIs cannot take rights issues",
+      "No. They must be converted to demat first"
     ],
-    "ans": 2,
+    "ans": 1,
     "why": "The second proviso to Reg 20(4)(e) states that all Rights Entitlements may be held or transferred in non-dematerialised form, an exception to the demat rule.",
     "no": [
-      "The second proviso to Reg 20(4)(e) allows non-demat Rights Entitlements.",
       "There is no issue-day limit.",
       null,
-      "FPIs may participate in rights issues."
+      "FPIs may participate in rights issues.",
+      "The second proviso to Reg 20(4)(e) allows non-demat Rights Entitlements."
     ],
     "cite": "FPI Regs 2019, Reg 20(4)(e) second proviso",
     "status": "live",
@@ -10173,18 +10173,18 @@
     ],
     "q": "What applies to debt investments?",
     "opts": [
-      "The FPI follows terms and directions of both SEBI and RBI, in addition to the regulations",
-      "Only RBI terms apply",
       "Only the FPI regulations apply",
-      "None, debt is outside the FPI regime"
+      "None, debt is outside the FPI regime",
+      "The FPI follows terms and directions of both SEBI and RBI, in addition to the regulations",
+      "Only RBI terms apply"
     ],
-    "ans": 0,
+    "ans": 2,
     "why": "For debt securities an FPI must also comply with terms, conditions or directions of SEBI or RBI, in addition to the other conditions in the regulations.",
     "no": [
-      null,
-      "Reg 20(5) requires both.",
       "The regulations also apply.",
-      "Debt investment is inside the regime."
+      "Debt investment is inside the regime.",
+      null,
+      "Reg 20(5) requires both."
     ],
     "cite": "FPI Regs 2019, Reg 20(5)",
     "status": "live",
@@ -10219,18 +10219,18 @@
     ],
     "q": "What must it do?",
     "opts": [
-      "Nothing; the DDP gives one automatically",
-      "Obtain a Permanent Account Number from the Income Tax Department",
       "Use the PAN of its custodian bank",
-      "Wait for SEBI to issue a PAN"
+      "Wait for SEBI to issue a PAN",
+      "Nothing; the DDP gives one automatically",
+      "Obtain a Permanent Account Number from the Income Tax Department"
     ],
-    "ans": 1,
+    "ans": 3,
     "why": "An FPI must obtain a PAN from the Income Tax Department. The duty is the FPI, not its custodian or SEBI.",
     "no": [
-      "Reg 22(1)(f) puts the duty on the FPI.",
-      null,
       "A custodian PAN cannot stand in.",
-      "The Income Tax Department issues PAN, not SEBI."
+      "The Income Tax Department issues PAN, not SEBI.",
+      "Reg 22(1)(f) puts the duty on the FPI.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(f)",
     "status": "live",
@@ -10265,18 +10265,18 @@
     ],
     "q": "Which obligation is in doubt?",
     "opts": [
-      "The duty to hold a PAN",
-      "The duty to keep securities free of encumbrances",
       "The duty to remain a fit and proper person under Schedule II of the Intermediaries Regulations, 2008",
-      "The duty to engage a DDP"
+      "The duty to engage a DDP",
+      "The duty to hold a PAN",
+      "The duty to keep securities free of encumbrances"
     ],
-    "ans": 2,
+    "ans": 0,
     "why": "Reg 22(1)(h) requires the FPI to be a fit and proper person on the criteria in Schedule II of the SEBI (Intermediaries) Regulations, 2008.",
     "no": [
-      "A bar is not about the PAN.",
-      "Encumbrances relate to securities, not people.",
       null,
-      "Engaging a DDP is a different duty."
+      "Engaging a DDP is a different duty.",
+      "A bar is not about the PAN.",
+      "Encumbrances relate to securities, not people."
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(h)",
     "status": "live",
@@ -10311,18 +10311,18 @@
     ],
     "q": "Who is responsible for KYC on the fund investors?",
     "opts": [
-      "The DDP, for every investor",
-      "SEBI directly",
       "The depository",
-      "The FPI, under the rules applicable to it in the jurisdiction where it is organised"
+      "The FPI, under the rules applicable to it in the jurisdiction where it is organised",
+      "The DDP, for every investor",
+      "SEBI directly"
     ],
-    "ans": 3,
+    "ans": 1,
     "why": "The FPI must undertake necessary KYC on its shareholders or investors in line with the rules of the jurisdiction where it is organised.",
     "no": [
-      "The DDP does KYC on the FPI, not the FPI’s investors.",
-      "SEBI does not do investor KYC.",
       "Depositories do not do investor KYC.",
-      null
+      null,
+      "The DDP does KYC on the FPI, not the FPI’s investors.",
+      "SEBI does not do investor KYC."
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(i)",
     "status": "live",
@@ -10357,18 +10357,18 @@
     ],
     "q": "Is the pledge allowed?",
     "opts": [
-      "Yes. Any pledge is allowed with DDP consent",
       "Yes, if less than half the portfolio is pledged",
       "Yes, if disclosed in the annual return",
-      "No. Securities must be free of encumbrances; only encumbrances created to meet statutory or regulatory requirements are excluded"
+      "No. Securities must be free of encumbrances; only encumbrances created to meet statutory or regulatory requirements are excluded",
+      "Yes. Any pledge is allowed with DDP consent"
     ],
-    "ans": 3,
+    "ans": 2,
     "why": "Securities held by FPIs must be free from all encumbrances, but an encumbrance created to meet a statutory or regulatory requirement is not counted.",
     "no": [
-      "Reg 22(1)(k) bars encumbrances.",
       "There is no half-portfolio allowance.",
       "Disclosure does not cure a barred pledge.",
-      null
+      null,
+      "Reg 22(1)(k) bars encumbrances."
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(k)",
     "status": "live",
@@ -10403,18 +10403,18 @@
     ],
     "q": "Is it a breach?",
     "opts": [
-      "No. An encumbrance created to meet a statutory or regulatory requirement does not count",
       "Yes, every encumbrance is a breach",
       "Yes, unless SEBI approves each margin call",
-      "No, because margin is not a form of encumbrance"
+      "No, because margin is not a form of encumbrance",
+      "No. An encumbrance created to meet a statutory or regulatory requirement does not count"
     ],
-    "ans": 0,
+    "ans": 3,
     "why": "The Explanation to Reg 22(1)(k) provides that an encumbrance created to meet statutory or regulatory requirements is not considered under the clause.",
     "no": [
-      null,
       "The Explanation carves out regulatory encumbrances.",
       "No per-call approval is mentioned.",
-      "Margin pledge is an encumbrance; it is excluded by the Explanation."
+      "Margin pledge is an encumbrance; it is excluded by the Explanation.",
+      null
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(k) Explanation",
     "status": "live",
@@ -10495,18 +10495,18 @@
     ],
     "q": "What is the correct position?",
     "opts": [
+      "Indian law only if it is a Category I FPI",
       "It must at all times subject itself to the extant Indian laws, rules, regulations, guidelines and circulars for its FPI activities",
       "Only its home-country law",
-      "Only SEBI circulars",
-      "Indian law only if it is a Category I FPI"
+      "Only SEBI circulars"
     ],
-    "ans": 0,
+    "ans": 1,
     "why": "In relation to its FPI activities the FPI must at all times subject itself to the extant Indian laws, rules, regulations, guidelines and circulars.",
     "no": [
+      "The duty applies to every category.",
       null,
       "Reg 22(1)(g) requires submission to Indian law.",
-      "Indian laws, rules and regulations apply too.",
-      "The duty applies to every category."
+      "Indian laws, rules and regulations apply too."
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(g)",
     "status": "live",
@@ -10541,18 +10541,18 @@
     ],
     "q": "Must the FPI give the details?",
     "opts": [
-      "No. Client data is protected by home law",
       "Only if SEBI itself asks",
       "Only for Category II FPIs",
-      "Yes. It must provide additional information or documents, including beneficial ownership of its clients, when required by the DDP, SEBI or an enforcement agency"
+      "Yes. It must provide additional information or documents, including beneficial ownership of its clients, when required by the DDP, SEBI or an enforcement agency",
+      "No. Client data is protected by home law"
     ],
-    "ans": 3,
+    "ans": 2,
     "why": "The FPI must provide additional information or documents, including beneficial ownership details of its clients, as required by the DDP, the Board or an enforcement agency to ensure compliance with the PMLA, FATF standards and SEBI circulars.",
     "no": [
-      "Reg 22(1)(j) overrides home confidentiality for this purpose.",
       "The DDP may also require it.",
       "The duty applies across categories.",
-      null
+      null,
+      "Reg 22(1)(j) overrides home confidentiality for this purpose."
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(j)",
     "status": "live",
@@ -10587,18 +10587,18 @@
     ],
     "q": "Does it have to report?",
     "opts": [
+      "Only at continuance",
       "No. Foreign penalties are not an Indian matter",
       "Only if the fine is above a threshold",
-      "Yes. It must inform SEBI and its DDP of penalties, litigation, inspection findings or investigations by an overseas regulator, as SEBI specifies",
-      "Only at continuance"
+      "Yes. It must inform SEBI and its DDP of penalties, litigation, inspection findings or investigations by an overseas regulator, as SEBI specifies"
     ],
-    "ans": 2,
+    "ans": 3,
     "why": "The FPI must inform the Board and the DDP of any penalty, pending litigation or proceedings, findings of inspections or investigations by an overseas regulator; the timeline is as specified by SEBI (Master Circular Part A para 14).",
     "no": [
+      "The duty is event-driven, not tied to continuance.",
       "Reg 22(1)(e) covers overseas-regulator action.",
       "The text sets no monetary threshold.",
-      null,
-      "The duty is event-driven, not tied to continuance."
+      null
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(e)",
     "status": "live",
@@ -10633,18 +10633,18 @@
     ],
     "q": "Is the account valid?",
     "opts": [
+      "No. Each joint holder must meet the FPI requirements and each is deemed to hold a depository account as an FPI",
       "Yes. One compliant holder is enough",
       "Yes, if the compliant holder is the first named",
-      "Yes, if both pay the fee jointly",
-      "No. Each joint holder must meet the FPI requirements and each is deemed to hold a depository account as an FPI"
+      "Yes, if both pay the fee jointly"
     ],
-    "ans": 3,
+    "ans": 0,
     "why": "For jointly held depository accounts, each joint holder must meet the requirements specified for an FPI and is deemed to hold a depository account as an FPI.",
     "no": [
+      null,
       "Reg 22(2) tests each holder.",
       "Order of names is irrelevant.",
-      "Fee payment does not fix eligibility.",
-      null
+      "Fee payment does not fix eligibility."
     ],
     "cite": "FPI Regs 2019, Reg 22(2)",
     "status": "live",
@@ -10679,18 +10679,18 @@
     ],
     "q": "How are the two funds treated?",
     "opts": [
+      "As one group only if both hold the same securities",
       "As one investor group; their investment limits are clubbed at the limit for a single FPI",
       "Separately, each with its own limit",
-      "As one group only if both are Category I",
-      "As one group only if both hold the same securities"
+      "As one group only if both are Category I"
     ],
-    "ans": 0,
+    "ans": 1,
     "why": "FPIs with directly or indirectly common ownership of more than fifty per cent or common control form the same investor group and their limits are clubbed as for a single FPI.",
     "no": [
+      "Holding the same securities is not the test.",
       null,
       "Common ownership above fifty per cent clubs them.",
-      "The test is ownership or control, not category.",
-      "Holding the same securities is not the test."
+      "The test is ownership or control, not category."
     ],
     "cite": "FPI Regs 2019, Reg 22(3)",
     "status": "live",
@@ -10725,18 +10725,18 @@
     ],
     "q": "Are their limits clubbed?",
     "opts": [
+      "No, but only if both are insurance companies",
       "Yes. Common control always clubs",
       "No. Clubbing does not apply to appropriately regulated public retail funds",
-      "Yes, but only above ten per cent",
-      "No, but only if both are insurance companies"
+      "Yes, but only above ten per cent"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "Reg 22(4) disapplies clubbing where the FPIs are appropriately regulated public retail funds, or majority-owned by one on a look-through basis, or public retail funds with appropriately regulated investment managers.",
     "no": [
+      "Mutual funds and pension funds also count as public retail funds.",
       "Reg 22(4) carves out appropriately regulated public retail funds.",
       null,
-      "The carve-out is not tied to ten per cent.",
-      "Mutual funds and pension funds also count as public retail funds."
+      "The carve-out is not tied to ten per cent."
     ],
     "cite": "FPI Regs 2019, Reg 22(4)",
     "status": "live",
@@ -10771,18 +10771,18 @@
     ],
     "q": "Does it qualify?",
     "opts": [
+      "No, because insurers can never qualify",
       "Yes. All insurers qualify",
       "Yes, if the insurer is regulated at home",
-      "No. An insurance company qualifies only where a segregated portfolio with one-to-one correlation to a single investor is not maintained",
-      "No, because insurers can never qualify"
+      "No. An insurance company qualifies only where a segregated portfolio with one-to-one correlation to a single investor is not maintained"
     ],
-    "ans": 2,
+    "ans": 3,
     "why": "Public retail funds are open-to-retail mutual funds or unit trusts without accredited-investor requirements, insurers that do not keep single-investor segregated portfolios, and pension funds.",
     "no": [
+      "Insurers qualify when no such portfolio is kept.",
       "The Explanation excludes one-to-one segregated portfolios.",
       "Regulation at home is not the test for this limb.",
-      null,
-      "Insurers qualify when no such portfolio is kept."
+      null
     ],
     "cite": "FPI Regs 2019, Reg 22(4) Explanation",
     "status": "live",
@@ -10817,18 +10817,18 @@
     ],
     "q": "Must it provide the details?",
     "opts": [
-      "No. Disclosure is voluntary",
-      "Only if a DDP requests it",
       "Yes. An FPI meeting the criteria set by the Board must provide information or documents on persons with ownership, economic interest or control",
-      "Only for new registrations"
+      "Only for new registrations",
+      "No. Disclosure is voluntary",
+      "Only if a DDP requests it"
     ],
-    "ans": 2,
+    "ans": 0,
     "why": "An FPI that fulfils the criteria specified by the Board shall provide information or documents in relation to the persons with any ownership, economic interest or control in it, in the manner the Board specifies.",
     "no": [
-      "Reg 22(6) is mandatory for qualifying FPIs.",
-      "The duty arises from the criteria, not a DDP request.",
       null,
-      "It applies to existing FPIs meeting the criteria."
+      "It applies to existing FPIs meeting the criteria.",
+      "Reg 22(6) is mandatory for qualifying FPIs.",
+      "The duty arises from the criteria, not a DDP request."
     ],
     "cite": "FPI Regs 2019, Reg 22(6)–(7)",
     "status": "live",
@@ -10863,18 +10863,18 @@
     ],
     "q": "Is the split allowed?",
     "opts": [
-      "Yes. They may differ if both are SEBI-registered",
-      "Yes, for the first block only",
       "Yes, with RBI approval",
-      "No. The DDP and the custodian of the FPI must at all times be the same entity"
+      "No. The DDP and the custodian of the FPI must at all times be the same entity",
+      "Yes. They may differ if both are SEBI-registered",
+      "Yes, for the first block only"
     ],
-    "ans": 3,
+    "ans": 1,
     "why": "An applicant must engage a DDP, and at all times the DDP and the custodian of the FPI must be the same entity.",
     "no": [
-      "Reg 24 requires the same entity.",
-      "No first-block exception exists.",
       "RBI approval is not a route.",
-      null
+      null,
+      "Reg 24 requires the same entity.",
+      "No first-block exception exists."
     ],
     "cite": "FPI Regs 2019, Reg 24",
     "status": "live",
@@ -10909,18 +10909,18 @@
     ],
     "q": "What does the regulation require?",
     "opts": [
+      "Keep them only with SEBI, not the DDP",
       "Update the details at each continuance",
       "Ensure that accurate details of its investor group are maintained with its DDP at all times",
-      "Update them when SEBI asks",
-      "Keep them only with SEBI, not the DDP"
+      "Update them when SEBI asks"
     ],
-    "ans": 1,
+    "ans": 2,
     "why": "The FPI must ensure that accurate details regarding its investor group are maintained with its DDP at all times. A proviso exempts FPIs investing only in Government Securities.",
     "no": [
+      "The details are held with the DDP.",
       "The duty is at all times.",
       null,
-      "It does not wait for a request.",
-      "The details are held with the DDP."
+      "It does not wait for a request."
     ],
     "cite": "FPI Regs 2019, Reg 22(1)(l)",
     "status": "live",
