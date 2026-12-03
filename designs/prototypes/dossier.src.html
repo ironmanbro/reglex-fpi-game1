@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reglex · Tactile Physical Dossier (prototype)</title>
+<link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Merriweather:wght@400;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{desk:"#18181B",paper:"#F7F3E8",ink:"#2a2118",stampred:"#B3261E",stampgreen:"#1F6B3A"},fontFamily:{type:["'Courier Prime'","monospace"],serif:["Merriweather","serif"]}}}}</script>
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+body{background:radial-gradient(ellipse at 50% 0%,#2a1f1a 0%,#18181B 55%);min-height:100vh;color:#e8dfc8}
+.paper{background:#F7F3E8;background-image:repeating-linear-gradient(0deg,transparent 0 27px,rgba(120,90,50,.07) 27px 28px);box-shadow:0 1px 0 #fff8 inset,0 18px 40px rgba(0,0,0,.55),0 2px 0 #cdbf9c,0 4px 0 #e9e0c8,0 6px 0 #cdbf9c;color:#2a2118}
+.tab{clip-path:polygon(8% 0,92% 0,100% 100%,0 100%);transition:transform .15s}
+.tab:hover{transform:translateY(-2px)}
+.mark{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;font-family:'Courier Prime',monospace;font-weight:700;font-size:clamp(22px,4.6vw,44px);color:#B3261E;opacity:.1;transform:rotate(-18deg);letter-spacing:.06em;text-align:center;line-height:1.2}
+.clip{position:absolute;top:-14px;right:36px;width:26px;height:78px;border:4px solid #8f9aa6;border-radius:14px;transform:rotate(6deg);box-shadow:1px 2px 2px rgba(0,0,0,.35)}
+.clip::after{content:"";position:absolute;left:3px;top:14px;width:12px;height:52px;border:3px solid #8f9aa6;border-radius:10px}
+.staple{position:absolute;top:10px;left:26px;width:34px;height:6px;background:linear-gradient(#aab4bf,#6c7681);border-radius:2px;transform:rotate(-4deg)}
+@keyframes slam{0%{transform:rotate(-14deg) scale(3.2);opacity:0}55%{transform:rotate(-14deg) scale(.94);opacity:1}70%{transform:rotate(-14deg) scale(1.03)}100%{transform:rotate(-12deg) scale(1);opacity:.92}}
+.stamp{position:absolute;right:6%;bottom:8%;padding:.15em .6em;border:6px solid currentColor;border-radius:8px;font-family:'Courier Prime',monospace;font-weight:700;font-size:clamp(24px,5vw,44px);letter-spacing:.1em;animation:slam .45s cubic-bezier(.2,1.4,.4,1) both;filter:url(#ink);background:transparent;pointer-events:none}
+@keyframes thud{0%,100%{transform:none}20%{transform:translate(0,5px)}40%{transform:translate(-3px,-2px)}60%{transform:translate(3px,2px)}80%{transform:translate(-1px,0)}}
+.thud{animation:thud .35s ease-out}
+.hl{background:linear-gradient(transparent 8%,#fde047 8% 92%,transparent 92%);padding:0 2px;box-decoration-break:clone}
+.opt{transition:transform .12s,box-shadow .12s}.opt:hover:not(:disabled){transform:translate(-2px,-2px);box-shadow:3px 3px 0 #2a2118}
+.card{background:#fffdf4;background-image:repeating-linear-gradient(0deg,transparent 0 23px,#7aa7d655 23px 24px);box-shadow:-10px 0 30px rgba(0,0,0,.5)}
+@media (prefers-reduced-motion:reduce){.stamp,.thud{animation:none}}
+</style></head>
+<body>
+<svg width="0" height="0" style="position:absolute"><filter id="ink"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="3"/></filter></svg>
+<div id="root"></div>
+<script type="text/babel">
+/*DATA*/
+/*ENGINE*/
+const Folder=({tabs,tab,setTab,children,mark=true})=>(
+  <div className="relative">
+    <div className="flex gap-1 pl-4 -mb-px relative z-10">{tabs.map(t=>(
+      <button key={t} onClick={()=>setTab(t)} className={"tab font-type text-sm px-6 pt-2 pb-1.5 "+(tab===t?"bg-paper text-ink font-bold":"bg-[#d8ccaa] text-[#6b5a3c] hover:bg-[#e6dcc0]")}>[{t}]</button>))}</div>
+    <div className="paper relative rounded-sm p-6 sm:p-8 overflow-hidden">
+      <span className="staple"/><span className="clip"/>
+      {mark&&<div className="mark">CONFIDENTIAL // SEBI FPI DESK</div>}
+      <div className="relative">{children}</div>
+    </div>
+  </div>);
+function Landing({go,begin}){
+  const [pin,setPin]=useState("");const [mp,setMp]=useState(false);
+  return (<div className="max-w-3xl mx-auto px-4 py-10">
+    <p className="font-type text-amber-200/70 tracking-[.3em] text-xs">SEBI FPI DESK · CASE ROOM</p>
+    <h1 className="font-serif font-black text-5xl sm:text-6xl text-paper mb-2">REGLEX</h1>
+    <p className="font-type text-stone-300 mb-8">Every file hides a breach. Find it before compliance does.</p>
+    <Folder tabs={["Solo","Multiplayer"]} tab={mp?"Multiplayer":"Solo"} setTab={t=>setMp(t!=="Solo")}>
+      {!mp?(<div>
+        <h2 className="font-serif font-bold text-xl mb-3">Open a file — choose your rank</h2>
+        <div className="grid sm:grid-cols-3 gap-3">{[1,2,3].map(t=>(
+          <button key={t} onClick={()=>begin(t)} className="opt text-left border-2 border-ink/70 bg-[#fffaf0] p-4">
+            <div className="font-type font-bold text-lg">{TIERS[t]}</div>
+            <div className="font-type text-xs text-stone-600">{["Straight reads of the rules","Two rules colliding","The fine print"][t-1]}</div>
+            <div className="mt-2 font-type text-xs text-stampred">+{100*t} PTS / file</div></button>))}</div>
+      </div>):(<div>
+        <h2 className="font-serif font-bold text-xl mb-3">Multiplayer (simulated in this prototype)</h2>
+        <div className="grid sm:grid-cols-2 gap-4">
+          <button onClick={()=>go("lobby-host")} className="opt border-2 border-ink/70 p-4 text-left bg-[#fffaf0]"><b className="font-type">HOST A ROOM</b><div className="font-type text-xs text-stone-600">Get a 6-digit room PIN and run the desk.</div></button>
+          <div className="border-2 border-ink/70 p-4 bg-[#fffaf0]"><b className="font-type">JOIN A ROOM</b>
+            <div className="flex gap-2 mt-2"><input value={pin} onChange={e=>setPin(e.target.value.replace(/\D/g,"").slice(0,6))} placeholder="6-digit PIN" className="font-type w-full border-b-2 border-ink bg-transparent outline-none"/>
+            <button onClick={()=>go("lobby-join")} className="font-type border-2 border-ink px-3 hover:bg-ink hover:text-paper">GO</button></div></div>
+        </div></div>)}
+    </Folder></div>);
+}
+function Lobby({host,go,begin}){
+  const pin=useMemo(pin6,[]);const [n,setN]=useState(1);
+  useEffect(()=>{const t=setInterval(()=>setN(x=>Math.min(x+1,5)),1200);return()=>clearInterval(t);},[]);
+  return (<div className="max-w-2xl mx-auto px-4 py-10"><Folder tabs={["Briefing Room"]} tab="Briefing Room" setTab={()=>{}}>
+    <p className="font-type text-xs text-stone-600">{host?"YOU ARE HOSTING":"JOINED ROOM"}</p>
+    <div className="font-type font-bold text-5xl tracking-[.3em] my-2">{pin}</div>
+    <p className="font-serif text-sm mb-4">Share this PIN. Colleagues arrive on the desk below.</p>
+    <ul className="font-type text-sm divide-y divide-ink/20 mb-4">{["YOU",...BOTS.slice(0,n)].map((p,i)=><li key={p} className="py-1.5 flex justify-between"><span>{p}</span><span className="text-stampgreen">{i===0?"HOST":"SEATED"}</span></li>)}</ul>
+    <div className="flex gap-3"><button onClick={()=>begin(2,"multi")} className="opt font-type font-bold border-2 border-ink px-4 py-2 bg-[#fffaf0]">START ROUND</button><button onClick={()=>go("landing")} className="font-type underline">back</button></div>
+  </Folder></div>);
+}
+function Drawer({open,close,cur}){
+  const [q,setQ]=useState("");const rs=q.trim()?DATA.filter(c=>c.ref!==cur&&(c.title+c.why+c.q1).toLowerCase().includes(q.toLowerCase())):[];
+  return (<aside className={"fixed top-0 right-0 h-full w-[min(380px,92vw)] card z-40 p-5 transition-transform duration-300 "+(open?"translate-x-0":"translate-x-full")} aria-hidden={!open}>
+    <div className="flex justify-between"><h3 className="font-type font-bold text-ink">SEBI RULEBOOK · INDEX CARDS</h3><button onClick={close} className="font-type text-ink">✕</button></div>
+    <input value={q} onChange={e=>setQ(e.target.value)} placeholder="search: KYC, ODI, fee…" className="font-type w-full mt-3 bg-transparent border-b-2 border-ink outline-none text-ink"/>
+    <div className="mt-3 overflow-auto h-[78vh] pr-1 text-ink">{!q&&<p className="font-type text-xs text-stone-600">Type a keyword. This file is left out.</p>}
+      {rs.map(c=><div key={c.ref} className="mb-3 font-serif text-sm"><b>{c.title}</b><div>{c.why}</div><div className="font-type text-xs text-stampred">{c.cite}</div></div>)}</div></aside>);
+}
+function Play({game}){
+  const {g,cur,pick,next}=game;const {c,perm}=cur;const done=g.picked!==null;const right=done&&g.picked===c.ans;
+  const [tab,setTab]=useState("Case Brief");const [book,setBook]=useState(false);const [thud,setThud]=useState(false);
+  useEffect(()=>{setTab("Case Brief");},[g.i]);
+  useEffect(()=>{if(done){setThud(true);const t=setTimeout(()=>setThud(false),400);return()=>clearTimeout(t);}},[done]);
+  return (<div className={"max-w-3xl mx-auto px-4 py-6 "+(thud?"thud":"")}>
+    <div className="flex justify-between font-type text-sm text-stone-300 mb-3"><span>FILE {g.i+1}/{g.cases.length} · {TIERS[c.d].toUpperCase()}</span><span>REP {g.score}</span><button onClick={()=>setBook(true)} className="underline">📇 RULEBOOK</button></div>
+    <Folder tabs={["Case Brief","BO Structure","SWAGAT-FI Filing"]} tab={tab} setTab={setTab}>
+      <h2 className="font-serif font-black text-2xl mb-3">{c.title}</h2>
+      {tab==="Case Brief"&&<dl className="font-type text-[15px] grid grid-cols-[auto_1fr] gap-x-4 gap-y-1.5">{c.facts.map(([k,v])=><React.Fragment key={k}><dt className="text-stone-500 uppercase text-xs pt-1">{k}</dt><dd>{v}</dd></React.Fragment>)}</dl>}
+      {tab==="BO Structure"&&<ul className="font-type text-sm">{c.facts.map(([k,v])=><li key={k} className="border-l-4 border-ink/40 pl-3 my-2">{k} <span className="text-stone-500">→</span> {v.split(/[,;.]/)[0]}</li>)}<li className="text-xs text-stone-500 mt-2">Ownership chain drawn from the facts on file.</li></ul>}
+      {tab==="SWAGAT-FI Filing"&&<div className="font-type text-sm space-y-1"><div>FILE REF: {c.ref}</div><div>CHAPTER: {c.ch}</div><div>RANK: {TIERS[c.d]}</div><div className="text-stone-500">Filing status: {done?"CLOSED":"OPEN — awaiting your call"}</div></div>}
+      {done&&<div className={"stamp "+(right?"text-stampgreen":"text-stampred")}>{g.picked<0?"ESCALATED":right?"CLEARED":"ESCALATED"}</div>}
+    </Folder>
+    <p className="font-serif font-bold text-xl text-paper mt-6 mb-3">{c.q}</p>
+    <div className="grid gap-2">{perm.map((k,j)=>{const st=done?(k===c.ans?"bg-[#d7ecd3] border-stampgreen":k===g.picked?"bg-[#f3d4cf] border-stampred":"opacity-50"):"bg-[#fffaf0]";
+      return <button key={k} disabled={done} onClick={()=>pick(j)} className={"opt paper !shadow-none text-left border-2 border-ink/70 px-4 py-3 font-type "+st}><b>{j+1}.</b> {c.opts[k]}</button>;})}
+      {!done&&<button onClick={()=>pick(-1)} className="font-type text-stone-400 text-sm underline justify-self-start">[ESCALATE — I can’t tell]</button>}</div>
+    {done&&<div className="mt-5 paper p-5 rounded-sm"><p className="font-serif text-sm"><b>{right?"Cleared.":"Escalated."}</b> {c.why}</p>
+      <button onClick={next} className="opt mt-3 font-type font-bold border-2 border-ink px-4 py-2 bg-[#fffaf0]">{g.i+1>=g.cases.length?"FILE THE ROUND REPORT":"NEXT FILE →"}</button></div>}
+    <Drawer open={book} close={()=>setBook(false)} cur={c.ref}/>
+  </div>);
+}
+function Results({game}){
+  const {g,go}=game;
+  return (<div className="max-w-3xl mx-auto px-4 py-8"><Folder tabs={["Round Report","Trap Sentences"]} tab="Round Report" setTab={()=>{}}>
+    <h2 className="font-serif font-black text-3xl">{g.score} reputation</h2>
+    <p className="font-type text-sm mb-4">{g.hist.filter(h=>h.ok).length}/{g.hist.length} cleared · {gridOf(g.hist)}</p>
+    {g.hist.map((h,i)=>(<div key={i} className="mb-5 border-t-2 border-ink/30 pt-3"><div className="flex justify-between font-type text-sm"><b>{h.c.title}</b><span className={h.ok?"text-stampgreen":"text-stampred"}>{h.ok?"CLEARED":"ESCALATED"}</span></div>
+      <p className="font-serif text-sm my-2">{h.c.why}</p>
+      <p className="font-serif italic text-sm">The trap sentence: <span className="hl">{hlOf(h.c)}</span></p><p className="font-type text-xs text-stone-500 mt-1">{h.c.q1s||h.c.cite}</p></div>))}
+    <button onClick={()=>go("landing")} className="opt font-type font-bold border-2 border-ink px-4 py-2 bg-[#fffaf0]">NEW CASE ROOM</button>
+  </Folder></div>);
+}
+function App(){
+  const game=useGame();const {g,begin,go}=game;
+  if(g.screen==="landing")return <Landing go={go} begin={begin}/>;
+  if(g.screen==="lobby-host"||g.screen==="lobby-join")return <Lobby host={g.screen==="lobby-host"} go={go} begin={begin}/>;
+  if(g.screen==="play")return <Play game={game}/>;
+  return <Results game={game}/>;
+}
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script></body></html>

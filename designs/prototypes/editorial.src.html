@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reglex · Minimalist Editorial Legal (prototype)</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{bg:"#FFFDF9",bg2:"#F8F5F0",ink:"#111827",line:"#E5E7EB",gold:"#A8801F",burg:"#7A1F2B"},fontFamily:{serif:["'Playfair Display'","Georgia","serif"],sans:["Inter","system-ui","sans-serif"]}}}}</script>
+<script src="https://unpkg.com/react@18/umd/react.production.min.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.production.min.js"></script>
+<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+<style>
+body{background:linear-gradient(#FFFDF9,#F8F5F0);min-height:100vh;color:#111827;font-family:Inter,system-ui,sans-serif}
+@keyframes flipin{from{transform:perspective(1200px) rotateY(-80deg);opacity:0}to{transform:perspective(1200px) rotateY(0);opacity:1}}
+.flipin{animation:flipin .55s cubic-bezier(.2,.8,.2,1) both;transform-origin:left center}
+.pillopt{transition:transform .15s,box-shadow .15s,border-color .15s}.pillopt:hover:not(:disabled){transform:translateY(-2px);box-shadow:0 10px 24px -12px rgba(17,24,39,.35);border-color:#A8801F}
+.acc{display:grid;grid-template-rows:0fr;transition:grid-template-rows .25s}.acc.open{grid-template-rows:1fr}.acc>div{overflow:hidden}
+mark{background:linear-gradient(transparent 10%,#f5e3a1 10% 90%,transparent 90%);color:inherit}
+@media (prefers-reduced-motion:reduce){.flipin{animation:none}.acc{transition:none}}
+</style></head>
+<body><div id="root"></div>
+<script type="text/babel">
+/*DATA*/
+/*ENGINE*/
+const Card=({children,className=""})=>(<div className={"bg-white border border-line rounded-3xl shadow-[0_1px_0_#fff,0_24px_48px_-28px_rgba(17,24,39,.25)] "+className}>{children}</div>);
+const Kicker=({children})=><p className="text-[11px] tracking-[.28em] uppercase text-gold font-medium">{children}</p>;
+function Room({close}){const pin=useMemo(pin6,[]);const [n,setN]=useState(1);
+  useEffect(()=>{const t=setInterval(()=>setN(x=>Math.min(x+1,5)),1200);return()=>clearInterval(t);},[]);
+  return (<div className="fixed inset-0 bg-ink/30 grid place-items-center p-4 z-50" onClick={close}><Card className="p-8 max-w-md w-full" ><div onClick={e=>e.stopPropagation()}>
+    <Kicker>Live room · simulated</Kicker><div className="font-serif text-5xl tracking-[.18em] my-3">{pin}</div>
+    <p className="text-sm text-gray-500 mb-4">Share this PIN. In this prototype other readers are simulated.</p>
+    <ul className="text-sm divide-y divide-line mb-5">{["You (host)",...BOTS.slice(0,n)].map(p=><li key={p} className="py-2 flex justify-between"><span>{p}</span><span className="text-gold">seated</span></li>)}</ul>
+    <button onClick={close} className="text-sm underline text-gray-500">Close</button></div></Card></div>);}
+function Landing({begin}){const [room,setRoom]=useState(false);
+  return (<div className="max-w-2xl mx-auto px-5 py-16"><Kicker>The FPI regulation game</Kicker>
+    <h1 className="font-serif font-extrabold text-6xl sm:text-7xl leading-[1.02] mt-3">Every file hides a breach.</h1>
+    <p className="font-serif italic text-xl text-gray-600 mt-3 mb-10">Find it before compliance does.</p>
+    <div className="space-y-3">{[1,2,3].map(t=>(<button key={t} onClick={()=>begin(t)} className="pillopt w-full text-left bg-white border border-line rounded-full px-7 py-4 flex items-center justify-between">
+      <span><span className="font-serif font-bold text-xl">{TIERS[t]}</span><span className="text-sm text-gray-500 ml-3">{["Straight reads of the rules","Two rules colliding","The fine print"][t-1]}</span></span><span className="text-xs text-gold">+{100*t} per file</span></button>))}</div>
+    <div className="mt-8 flex items-center gap-4"><button onClick={()=>setRoom(true)} className="rounded-full bg-ink text-white px-6 py-3 text-sm hover:bg-burg transition-colors">Host a live room</button><span className="text-sm text-gray-500">Share a PIN. Read together.</span></div>
+    {room&&<Room close={()=>setRoom(false)}/>}</div>);}
+function Acc({title,children,open:o=false}){const [open,setOpen]=useState(o);
+  return (<div className="border-t border-line"><button onClick={()=>setOpen(!open)} className="w-full flex justify-between items-center py-3 text-left"><span className="font-serif font-bold">{title}</span><span className="text-gold text-xl leading-none">{open?"–":"+"}</span></button>
+    <div className={"acc "+(open?"open":"")}><div><div className="pb-4 text-[15px] leading-relaxed text-gray-700">{children}</div></div></div></div>);}
+function Play({game}){
+  const {g,cur,pick,next}=game;const {c,perm}=cur;const done=g.picked!==null;const right=done&&g.picked===c.ans;
+  return (<div className="max-w-2xl mx-auto px-5 py-8">
+    <div className="h-1 bg-line rounded-full overflow-hidden mb-2"><div className="h-full bg-gold transition-all duration-500" style={{width:((g.i+(done?1:0))/g.cases.length*100)+"%"}}/></div>
+    <div className="flex justify-between text-xs text-gray-500 mb-6"><span>File {g.i+1} of {g.cases.length} · {TIERS[c.d]}</span><span>Reputation {g.score}</span></div>
+    <Card key={g.i} className="flipin p-8 sm:p-10">
+      <Kicker>{c.ref}</Kicker><h2 className="font-serif font-extrabold text-3xl mt-2 mb-5">{c.title}</h2>
+      <dl className="divide-y divide-line border-y border-line mb-6">{c.facts.map(([k,v])=><div key={k} className="py-2.5 grid grid-cols-[8rem_1fr] gap-3 text-[15px]"><dt className="text-gray-400 text-xs uppercase tracking-wider pt-1">{k}</dt><dd>{v}</dd></div>)}</dl>
+      <p className="font-serif text-xl font-bold mb-4">{c.q}</p>
+      <div className="space-y-2.5">{perm.map((k,j)=>{const st=done?(k===c.ans?"border-emerald-600 bg-emerald-50":k===g.picked?"border-burg bg-rose-50":"opacity-45"):"bg-white border-line";
+        return <button key={k} disabled={done} onClick={()=>pick(j)} className={"pillopt w-full text-left border rounded-2xl px-5 py-3.5 text-[15px] "+st}><span className="text-gold font-semibold mr-2">{"ABCD"[j]}</span>{c.opts[k]}</button>;})}</div>
+      {done&&<div className="mt-7"><p className={"font-serif font-bold text-lg mb-1 "+(right?"text-emerald-700":"text-burg")}>{right?"Cleared.":"Escalated."}</p>
+        <p className="text-xs uppercase tracking-[.2em] text-gray-400 mb-1">Clause-by-clause legal breakdown</p>
+        <Acc title="The ruling" open>{c.why}</Acc>
+        <Acc title="The regulation says"><p className="text-xs text-gold mb-1">{c.q1s}</p><mark>{c.q1}</mark></Acc>
+        <Acc title="Why the other options fail">{perm.filter(k=>k!==c.ans).map(k=><p key={k} className="mb-2"><b>{c.opts[k]}</b> — {c.no[k]}</p>)}</Acc>
+        <Acc title="Citation">{c.cite}</Acc>
+        <button onClick={next} className="mt-4 rounded-full bg-ink text-white px-6 py-2.5 text-sm hover:bg-burg transition-colors">{g.i+1>=g.cases.length?"See the scorecard":"Next file →"}</button></div>}
+    </Card></div>);}
+function Results({game}){const {g,go}=game;const [copied,setCopied]=useState(false);
+  const txt="Reglex · "+TIERS[g.tier]+"\n"+gridOf(g.hist)+"\n"+g.hist.filter(h=>h.ok).length+"/"+g.hist.length+" cleared · "+g.score+" reputation";
+  return (<div className="fixed inset-0 grid place-items-center p-4 bg-ink/20 z-40"><Card className="p-9 max-w-sm w-full text-center">
+    <Kicker>Round scorecard</Kicker><div className="font-serif font-extrabold text-6xl my-3">{g.score}</div>
+    <div className="text-3xl tracking-[.25em] my-4" aria-label="Your results">{gridOf(g.hist)}</div>
+    <p className="text-sm text-gray-500 mb-5">{g.hist.filter(h=>h.ok).length} of {g.hist.length} cleared · {TIERS[g.tier]}</p>
+    <div className="flex gap-3 justify-center"><button onClick={()=>{navigator.clipboard&&navigator.clipboard.writeText(txt);setCopied(true);}} className="rounded-full bg-ink text-white px-5 py-2.5 text-sm hover:bg-burg transition-colors">{copied?"Copied":"Copy scorecard"}</button>
+      <button onClick={()=>go("landing")} className="rounded-full border border-line px-5 py-2.5 text-sm hover:border-gold">Play again</button></div></Card></div>);}
+function App(){const game=useGame();const {g,begin}=game;
+  if(g.screen==="landing")return <Landing begin={begin}/>;
+  if(g.screen==="play")return <Play game={game}/>;return <Results game={game}/>;}
+ReactDOM.createRoot(document.getElementById("root")).render(<App/>);
+</script></body></html>
