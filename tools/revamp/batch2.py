@@ -1,0 +1,96 @@
+import sys; sys.path.insert(0, "revamp")
+from batch import *
+R = lambda a, b=None: ext('REGS', a, b)
+C4 = 'FPI Regs 2019, Reg '
+add('INV/ELG/440', 'IV', 1, 'The FPI who wanted a house',
+ [['FPI', 'Zephyr Global Fund'], ['Idea', 'Buy an apartment block in Mumbai directly'], ['Route', 'Through its FPI account'], ['Question', 'Can an FPI hold it?']],
+ 'Is a direct property purchase an FPI investment?', 'No. Reg 20(1) lists the securities an FPI may buy; real estate is not among them',
+ ['Yes. Any asset is fine if bought with FPI funds', 'Yes, if held for more than a year', 'Yes, if SEBI is informed within seven days'],
+ ['Reg 20(1) is a closed list of securities.', 'Holding period does not widen the list.', 'Informing SEBI cannot add an asset class to the list.'],
+ 'An FPI may invest only in the securities listed in Reg 20(1): listed shares, debentures and warrants, mutual fund units, derivatives on a recognised exchange, REIT/InvIT/Category III AIF units, IDRs, RBI-permitted debt and instruments the Board specifies. Direct property is not on the list; REIT units are.',
+ C4 + '20(1)', RGN + ', Regulation 20(1)', R('20. (1) A foreign portfolio investor shall invest only in the following securities, namely-', '(h) such other instruments as specified by the Board from time to time.'))
+add('INV/DLV/441', 'IV', 1, 'Day trader in the wrong place',
+ [['FPI', 'Brightwater Fund'], ['Plan', 'Buy and sell the same shares within the day, never taking delivery'], ['Instrument', 'Cash-market equity shares'], ['Question', 'Allowed?']],
+ 'Is it allowed?', 'No. In the secondary market an FPI must take and give delivery, with limited exceptions such as exchange-traded derivatives',
+ ['Yes. FPIs may square off intraday freely', 'Yes, but only on days the market is volatile', 'Yes, if the broker allows it'],
+ ['Reg 20(4)(a) requires delivery-based transactions.', 'Volatility is irrelevant.', 'A broker cannot waive the regulation.'],
+ 'FPIs transact in securities only by taking and giving delivery. The exceptions are listed in Reg 20(4)(b): derivatives on a recognised exchange, short selling under the Board framework, market-making or underwriting agreements, and others the Board specifies.',
+ C4 + '20(4)(a)–(b)', RGN + ', Regulation 20(4)(a)–(b)', R('(a) A foreign portfolio investor shall transact in the securities in India only on the basis of taking and giving delivery of securities purchased or sold;', 'any other transaction specified by the Board;'))
+add('INV/BRK/442', 'IV', 1, 'Buying through a friend with no licence',
+ [['FPI', 'Marlowe Capital'], ['Plan', 'Buy listed shares through an unregistered dealer'], ['Dealer', 'Not registered with SEBI'], ['Question', 'Is that okay?']],
+ 'Is the route valid?', 'No. Dealing in securities must be only through stock brokers registered with SEBI',
+ ['Yes. Any dealer will do if shares are delivered', 'Yes, if the dealer is foreign-regulated', 'Yes, if the custodian agrees'],
+ ['Reg 20(4)(c) requires a registered stock broker.', 'Foreign regulation does not substitute SEBI registration.', 'A custodian cannot waive the broker rule.'],
+ 'Transactions by an FPI must be through stock brokers registered with the Board. The exceptions in Reg 20(4)(d) include Government securities under the RBI manner, takeover tenders, delisting offers, buy-backs and corporate bonds.',
+ C4 + '20(4)(c)–(d)', RGN + ', Regulation 20(4)(c)', R('(c) The transaction involving dealing in securities by a foreign portfolio investor shall be only through stock brokers registered with the Board;'))
+add('INV/BRK/443', 'IV', 2, 'The bond buyer skips the broker',
+ [['FPI', 'Harbour Debt Fund'], ['Deal', 'Buys corporate bonds directly'], ['Broker', 'None used'], ['Question', 'Does Reg 20(4)(c) bite?']],
+ 'Is the missing broker a problem?', 'No. Transactions in corporate bonds are an exception to the registered-broker rule',
+ ['Yes. Every FPI trade needs a registered broker', 'Yes, but only for bonds above a threshold', 'No, because bonds are exempt from all FPI rules'],
+ ['Reg 20(4)(d)(viii) exempts corporate bonds.', 'There is no threshold in the exception.', 'Bonds remain subject to RBI debt conditions and the other FPI rules.'],
+ 'Reg 20(4)(d)(viii) excludes transactions in corporate bonds from the registered-broker requirement. Debt investments still follow the terms set by SEBI and RBI under Reg 20(5).',
+ C4 + '20(4)(d)(viii), 20(5)', RGN + ', Regulation 20(4)(d)(viii)', R('(viii) transactions in corporate bonds by foreign portfolio investors;'))
+add('INV/DMT/444', 'IV', 1, 'Paper shares',
+ [['FPI', 'Old Harbour Trust'], ['Holding', 'Physical share certificates bought last month'], ['Rule', 'Securities only in demat form'], ['Question', 'Can it keep them?']],
+ 'Can it hold the paper shares?', 'No. New holdings must be in dematerialised form; only pre-regulation physical shares that cannot be dematerialised are saved',
+ ['Yes. Physical holding is always allowed', 'Yes, for a year after purchase', 'Yes, if the custodian vouches for them'],
+ ['Reg 20(4)(e) requires demat form.', 'There is no one-year grace period.', 'Custodian confirmation does not change the rule.'],
+ 'An FPI holds and delivers securities only in dematerialised form. A proviso saves shares held physically before the regulations if they cannot be dematerialised, and Rights Entitlements may be held or transferred in non-dematerialised form.',
+ C4 + '20(4)(e)', RGN + ', Regulation 20(4)(e)', R('(e) A foreign portfolio investor shall hold, deliver or cause to be delivered securities only in the dematerialized form', 'dematerialized form.').replace('non- ', 'non-'))
+add('INV/OWN/445', 'IV', 2, 'Holding in the wrong name',
+ [['FPI', 'Aspen Fund'], ['Request', 'Register shares in the name of its fund manager'], ['Approval', 'None from SEBI'], ['Question', 'Allowed?']],
+ 'Can the manager be the registered holder?', 'No. Securities are registered in the FPI name as beneficial owner unless the Board approves otherwise',
+ ['Yes. Managers can hold on behalf of FPIs', 'Yes, if both sign a letter', 'Yes, if the manager is also an FPI'],
+ ['Reg 20(6) fixes the FPI as beneficial owner.', 'A private letter cannot override the regulation.', 'The rule does not turn on the manager’s status.'],
+ 'Unless the Board approves otherwise, securities are registered in the name of the FPI as beneficial owner under the Depositories Act, 1996.',
+ C4 + '20(6)', RGN + ', Regulation 20(6)', R('(6) Unless otherwise approved by the Board, securities shall be registered in the name of the foreign portfolio investor', 'Depositories Act, 1996.'))
+add('INV/LIM/446', 'IV', 2, 'Crossing the ten per cent line',
+ [['FPI group', 'Pinnacle Fund and a sister fund'], ['Company', 'Indian listed company'], ['Combined stake', '10.4% on a fully diluted basis after a trade settled on Monday'], ['Question', 'What must they do?']],
+ 'What is required?', 'Divest the excess within five trading days of settlement of the trades that caused the breach',
+ ['Nothing. Ten per cent is only a guideline', 'Divest within thirty days', 'Report it at the next continuance'],
+ ['Reg 20(7) sets a firm limit of below ten per cent.', 'The window is five trading days.', 'Waiting for continuance is far too late.'],
+ 'A single FPI including its investor group must stay below ten per cent of the paid-up equity of a company on a fully diluted basis. If it crosses, it must divest within five trading days from settlement of the trades causing the breach.',
+ C4 + '20(7)', RGN + ', Regulation 20(7)', R('(7) The purchase of equity shares of each company by a single foreign portfolio investor including its investor group shall be below ten per cent', 'resulting in the breach:'))
+add('INV/LIM/447', 'IV', 3, 'Missing the five-day window',
+ [['FPI group', 'Pinnacle Fund and a sister fund'], ['Stake', '10.4%, excess not sold in five trading days'], ['Consequence', 'Question'], ['Question', 'What now?']],
+ 'What follows?', 'The whole holding of the group in that company is treated as FDI and the group cannot make further portfolio investment in it',
+ ['Only the excess 0.4% is reclassified', 'The FPI registration is cancelled automatically', 'Nothing, the excess may stay for 90 days'],
+ ['The entire investment, not just the excess, becomes FDI.', 'The consequence is reclassification and a bar, not automatic cancellation.', 'No 90-day grace exists.'],
+ 'If the excess is not divested, the entire investment in the company by the FPI and its investor group is treated as FDI under the Board procedure, and the FPI and group may make no further portfolio investment in that company.',
+ C4 + '20(7) second proviso', RGN + ', Regulation 20(7) second proviso', R('Provided further that in case the foreign portfolio investor fails to divest the excess holding', 'under these regulations,'))
+add('INV/LOK/448', 'IV', 3, 'Shares from before listing',
+ [['FPI', 'Held unlisted shares before the regulations'], ['Event', 'Company listed through an IPO'], ['Lock-in', 'Applies to foreign direct investors in similar position'], ['Question', 'Does the FPI face lock-in?']],
+ 'Does a lock-in apply?', 'Yes. The shares carry the same lock-in as applies to a foreign direct investor in a similar position, if any',
+ ['No. Listed shares are free', 'Yes, always a fixed 12 months', 'No, FPIs are exempt from all lock-ins'],
+ ['Reg 20(2) imports the FDI lock-in.', 'The period follows FDI policy, not a fixed year.', 'No such exemption exists.'],
+ 'Where an FPI held equity in an unlisted company before the regulations and keeps it after the IPO and listing, the shares are subject to the same lock-in as applies to a foreign direct investor in a similar position under FDI policy.',
+ C4 + '20(2)', RGN + ', Regulation 20(2)', R('(2) Where a foreign portfolio investor, prior to commencement of these regulations, holds equity shares', 'foreign direct investment for the time being in force.'))
+add('INV/MRG/449', 'IV', 3, 'Unlisted shares from a merger',
+ [['FPI', 'Holds a listed company'], ['Event', 'Merger approved under the Companies Act gives it unlisted shares of the merged entity'], ['Question', 'What is their status?'], ['Treatment', 'Asked by compliance']],
+ 'How are the unlisted holdings treated?', 'They may be received, held and sold, and are treated as Foreign Direct Investment',
+ ['They must be sold the next day', 'They stay as portfolio investment', 'They are void'],
+ ['No forced next-day sale is required.', 'The proviso treats them as FDI.', 'They are not void; the FPI may receive, hold and sell.'],
+ 'Reg 20(4)(d)(x) lets an FPI receive, hold and sell unlisted securities from involuntary corporate actions such as an approved merger or demerger or an IBC resolution plan. The proviso treats such unlisted holdings as FDI.',
+ C4 + '20(4)(d)(x)', RGN + ', Regulation 20(4)(d)(x)', R('(x) transactions to receive, hold and sell unlisted securities as referred at regulation 20(2)', 'treated as Foreign Direct Investment;'))
+add('INV/MIM/450', 'IV', 2, 'Two arms of one owner swap shares',
+ [['FPIs', 'Two FPIs of the same beneficial owner under a multi-investment-manager structure'], ['PAN', 'Same PAN'], ['Deal', 'One transfers listed shares to the other off the exchange'], ['Question', 'Is it covered?']],
+ 'Is the transfer allowed?', 'Yes. Transactions between FPIs of the same beneficial owner in an MIM structure with a common PAN are excluded from the broker rule',
+ ['No. Off-market transfers are always banned', 'Yes, but only if SEBI approves each time', 'No. Separate FPIs can never trade with each other'],
+ ['Reg 20(4)(d)(xiii) carves out this case.', 'No per-deal SEBI approval is mentioned.', 'The carve-out expressly covers such transfers.'],
+ 'Reg 20(4)(d)(xiii) excludes transactions between registered FPIs that are multi-investment-manager structures of the same beneficial owner with a common PAN from the registered-broker requirement.',
+ C4 + '20(4)(d)(xiii)', RGN + ', Regulation 20(4)(d)(xiii)', R('(xiii) transactions between registered foreign portfolio investors, who are multi investment manager structure of the same beneficial owner', 'common Permanent Account Number;'))
+add('INV/RGT/451', 'IV', 1, 'Rights entitlements',
+ [['FPI', 'Shareholder in an Indian company'], ['Event', 'Rights issue'], ['Rights Entitlements', 'Credited in non-demat form'], ['Question', 'Can it hold or transfer them?']],
+ 'May it hold or transfer them?', 'Yes. Rights Entitlements may be held or transferred in non-dematerialised form',
+ ['No. They must be converted to demat first', 'Yes, but only on the issue day', 'No. FPIs cannot take rights issues'],
+ ['The second proviso to Reg 20(4)(e) allows non-demat Rights Entitlements.', 'There is no issue-day limit.', 'FPIs may participate in rights issues.'],
+ 'The second proviso to Reg 20(4)(e) states that all Rights Entitlements may be held or transferred in non-dematerialised form, an exception to the demat rule.',
+ C4 + '20(4)(e) second proviso', RGN + ', Regulation 20(4)(e) second proviso', R('Provided further that all the Rights Entitlements may be held or transferred in non- dematerialized form.').replace('non- ', 'non-'))
+add('INV/DBT/452', 'IV', 2, 'Debt rules beyond SEBI',
+ [['FPI', 'Buys Indian government bonds'], ['Regulator', 'RBI sets debt terms'], ['Question', 'Does SEBI’s regulation also apply?'], ['Other conditions', 'RBI directions']],
+ 'What applies to debt investments?', 'The FPI follows terms and directions of both SEBI and RBI, in addition to the regulations',
+ ['Only RBI terms apply', 'Only the FPI regulations apply', 'None, debt is outside the FPI regime'],
+ ['Reg 20(5) requires both.', 'The regulations also apply.', 'Debt investment is inside the regime.'],
+ 'For debt securities an FPI must also comply with terms, conditions or directions of SEBI or RBI, in addition to the other conditions in the regulations.',
+ C4 + '20(5)', RGN + ', Regulation 20(5)', R('(5) In respect of investments in the debt securities, the foreign portfolio investors shall also comply with terms, conditions or directions', 'in these regulations.'))
+finish()

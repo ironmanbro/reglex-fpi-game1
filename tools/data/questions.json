@@ -9595,5 +9595,603 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/ELG/440",
+    "title": "The FPI who wanted a house",
+    "facts": [
+      [
+        "FPI",
+        "Zephyr Global Fund"
+      ],
+      [
+        "Idea",
+        "Buy an apartment block in Mumbai directly"
+      ],
+      [
+        "Route",
+        "Through its FPI account"
+      ],
+      [
+        "Question",
+        "Can an FPI hold it?"
+      ]
+    ],
+    "q": "Is a direct property purchase an FPI investment?",
+    "opts": [
+      "Yes. Any asset is fine if bought with FPI funds",
+      "Yes, if held for more than a year",
+      "Yes, if SEBI is informed within seven days",
+      "No. Reg 20(1) lists the securities an FPI may buy; real estate is not among them"
+    ],
+    "ans": 3,
+    "why": "An FPI may invest only in the securities listed in Reg 20(1): listed shares, debentures and warrants, mutual fund units, derivatives on a recognised exchange, REIT/InvIT/Category III AIF units, IDRs, RBI-permitted debt and instruments the Board specifies. Direct property is not on the list; REIT units are.",
+    "no": [
+      "Reg 20(1) is a closed list of securities.",
+      "Holding period does not widen the list.",
+      "Informing SEBI cannot add an asset class to the list.",
+      null
+    ],
+    "cite": "FPI Regs 2019, Reg 20(1)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(1)",
+    "q1": "20. (1) A foreign portfolio investor shall invest only in the following securities, namely- (a) shares, debentures and warrants issued by a body corporate; listed or to be listed on a recognized stock exchange in India; (b) units of schemes launched by mutual funds under Chapter V, VI-A and VI-B of the Securities and Exchange Board of India (Mutual Fund) Regulations, 1996; (c) units of schemes floated by a Collective Investment Scheme in accordance with the Securities and Exchange Board of India (Collective Investment Schemes) Regulations, 1999; (d) derivatives traded on a recognized stock exchange; (e) units of real estate investment trusts, infrastructure investment trusts and units of Category III Alternative Investment Funds registered with the Board; (f) Indian Depository Receipts; (g) any debt securities or other instruments as permitted by the Reserve Bank of India for foreign portfolio investors to invest in from time to time; and (h) such other instruments as specified by the Board from time to time.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/DLV/441",
+    "title": "Day trader in the wrong place",
+    "facts": [
+      [
+        "FPI",
+        "Brightwater Fund"
+      ],
+      [
+        "Plan",
+        "Buy and sell the same shares within the day, never taking delivery"
+      ],
+      [
+        "Instrument",
+        "Cash-market equity shares"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ]
+    ],
+    "q": "Is it allowed?",
+    "opts": [
+      "Yes. FPIs may square off intraday freely",
+      "Yes, but only on days the market is volatile",
+      "No. In the secondary market an FPI must take and give delivery, with limited exceptions such as exchange-traded derivatives",
+      "Yes, if the broker allows it"
+    ],
+    "ans": 2,
+    "why": "FPIs transact in securities only by taking and giving delivery. The exceptions are listed in Reg 20(4)(b): derivatives on a recognised exchange, short selling under the Board framework, market-making or underwriting agreements, and others the Board specifies.",
+    "no": [
+      "Reg 20(4)(a) requires delivery-based transactions.",
+      "Volatility is irrelevant.",
+      null,
+      "A broker cannot waive the regulation."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(4)(a)–(b)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(4)(a)–(b)",
+    "q1": "(a) A foreign portfolio investor shall transact in the securities in India only on the basis of taking and giving delivery of securities purchased or sold; (b) Nothing contained in clause (a) shall apply to – (i) any transactions in derivatives on a recognized stock exchange; (ii) short selling transactions in accordance with the framework specified by the Board; (iii) any transaction in securities pursuant to an agreement entered into with the merchant banker in the process of market making or subscribing to unsubscribed portion of the issue in accordance with Chapter IX of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018; (iv) any other transaction specified by the Board;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/BRK/442",
+    "title": "Buying through a friend with no licence",
+    "facts": [
+      [
+        "FPI",
+        "Marlowe Capital"
+      ],
+      [
+        "Plan",
+        "Buy listed shares through an unregistered dealer"
+      ],
+      [
+        "Dealer",
+        "Not registered with SEBI"
+      ],
+      [
+        "Question",
+        "Is that okay?"
+      ]
+    ],
+    "q": "Is the route valid?",
+    "opts": [
+      "No. Dealing in securities must be only through stock brokers registered with SEBI",
+      "Yes. Any dealer will do if shares are delivered",
+      "Yes, if the dealer is foreign-regulated",
+      "Yes, if the custodian agrees"
+    ],
+    "ans": 0,
+    "why": "Transactions by an FPI must be through stock brokers registered with the Board. The exceptions in Reg 20(4)(d) include Government securities under the RBI manner, takeover tenders, delisting offers, buy-backs and corporate bonds.",
+    "no": [
+      null,
+      "Reg 20(4)(c) requires a registered stock broker.",
+      "Foreign regulation does not substitute SEBI registration.",
+      "A custodian cannot waive the broker rule."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(4)(c)–(d)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(4)(c)",
+    "q1": "(c) The transaction involving dealing in securities by a foreign portfolio investor shall be only through stock brokers registered with the Board;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/BRK/443",
+    "title": "The bond buyer skips the broker",
+    "facts": [
+      [
+        "FPI",
+        "Harbour Debt Fund"
+      ],
+      [
+        "Deal",
+        "Buys corporate bonds directly"
+      ],
+      [
+        "Broker",
+        "None used"
+      ],
+      [
+        "Question",
+        "Does Reg 20(4)(c) bite?"
+      ]
+    ],
+    "q": "Is the missing broker a problem?",
+    "opts": [
+      "Yes. Every FPI trade needs a registered broker",
+      "No. Transactions in corporate bonds are an exception to the registered-broker rule",
+      "Yes, but only for bonds above a threshold",
+      "No, because bonds are exempt from all FPI rules"
+    ],
+    "ans": 1,
+    "why": "Reg 20(4)(d)(viii) excludes transactions in corporate bonds from the registered-broker requirement. Debt investments still follow the terms set by SEBI and RBI under Reg 20(5).",
+    "no": [
+      "Reg 20(4)(d)(viii) exempts corporate bonds.",
+      null,
+      "There is no threshold in the exception.",
+      "Bonds remain subject to RBI debt conditions and the other FPI rules."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(4)(d)(viii), 20(5)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(4)(d)(viii)",
+    "q1": "(viii) transactions in corporate bonds by foreign portfolio investors;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/DMT/444",
+    "title": "Paper shares",
+    "facts": [
+      [
+        "FPI",
+        "Old Harbour Trust"
+      ],
+      [
+        "Holding",
+        "Physical share certificates bought last month"
+      ],
+      [
+        "Rule",
+        "Securities only in demat form"
+      ],
+      [
+        "Question",
+        "Can it keep them?"
+      ]
+    ],
+    "q": "Can it hold the paper shares?",
+    "opts": [
+      "No. New holdings must be in dematerialised form; only pre-regulation physical shares that cannot be dematerialised are saved",
+      "Yes. Physical holding is always allowed",
+      "Yes, for a year after purchase",
+      "Yes, if the custodian vouches for them"
+    ],
+    "ans": 0,
+    "why": "An FPI holds and delivers securities only in dematerialised form. A proviso saves shares held physically before the regulations if they cannot be dematerialised, and Rights Entitlements may be held or transferred in non-dematerialised form.",
+    "no": [
+      null,
+      "Reg 20(4)(e) requires demat form.",
+      "There is no one-year grace period.",
+      "Custodian confirmation does not change the rule."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(4)(e)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(4)(e)",
+    "q1": "(e) A foreign portfolio investor shall hold, deliver or cause to be delivered securities only in the dematerialized form: Provided that any shares held in the physical form, before the commencement of these regulations, may continue to be held in the physical form, if such shares cannot be dematerialised: Provided further that all the Rights Entitlements may be held or transferred in non-dematerialized form.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/OWN/445",
+    "title": "Holding in the wrong name",
+    "facts": [
+      [
+        "FPI",
+        "Aspen Fund"
+      ],
+      [
+        "Request",
+        "Register shares in the name of its fund manager"
+      ],
+      [
+        "Approval",
+        "None from SEBI"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ]
+    ],
+    "q": "Can the manager be the registered holder?",
+    "opts": [
+      "No. Securities are registered in the FPI name as beneficial owner unless the Board approves otherwise",
+      "Yes. Managers can hold on behalf of FPIs",
+      "Yes, if both sign a letter",
+      "Yes, if the manager is also an FPI"
+    ],
+    "ans": 0,
+    "why": "Unless the Board approves otherwise, securities are registered in the name of the FPI as beneficial owner under the Depositories Act, 1996.",
+    "no": [
+      null,
+      "Reg 20(6) fixes the FPI as beneficial owner.",
+      "A private letter cannot override the regulation.",
+      "The rule does not turn on the manager’s status."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(6)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(6)",
+    "q1": "(6) Unless otherwise approved by the Board, securities shall be registered in the name of the foreign portfolio investor as a beneficial owner as defined in clause (a) of sub-section (1) of section 2 of the Depositories Act, 1996.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/LIM/446",
+    "title": "Crossing the ten per cent line",
+    "facts": [
+      [
+        "FPI group",
+        "Pinnacle Fund and a sister fund"
+      ],
+      [
+        "Company",
+        "Indian listed company"
+      ],
+      [
+        "Combined stake",
+        "10.4% on a fully diluted basis after a trade settled on Monday"
+      ],
+      [
+        "Question",
+        "What must they do?"
+      ]
+    ],
+    "q": "What is required?",
+    "opts": [
+      "Nothing. Ten per cent is only a guideline",
+      "Divest within thirty days",
+      "Report it at the next continuance",
+      "Divest the excess within five trading days of settlement of the trades that caused the breach"
+    ],
+    "ans": 3,
+    "why": "A single FPI including its investor group must stay below ten per cent of the paid-up equity of a company on a fully diluted basis. If it crosses, it must divest within five trading days from settlement of the trades causing the breach.",
+    "no": [
+      "Reg 20(7) sets a firm limit of below ten per cent.",
+      "The window is five trading days.",
+      "Waiting for continuance is far too late.",
+      null
+    ],
+    "cite": "FPI Regs 2019, Reg 20(7)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(7)",
+    "q1": "(7) The purchase of equity shares of each company by a single foreign portfolio investor including its investor group shall be below ten per cent of the total paid-up equity capital on a fully diluted basis of the company: Provided that where the total investment under these regulations by a foreign portfolio investor including its investor group exceeds the threshold of below ten per cent of the total paid up equity capital in a listed or to be listed company on a fully diluted basis, the foreign portfolio investor shall divest the excess holding within five trading days from the date of settlement of the trades resulting in the breach:",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/LIM/447",
+    "title": "Missing the five-day window",
+    "facts": [
+      [
+        "FPI group",
+        "Pinnacle Fund and a sister fund"
+      ],
+      [
+        "Stake",
+        "10.4% of the company"
+      ],
+      [
+        "Excess",
+        "Not sold within five trading days"
+      ],
+      [
+        "Question",
+        "What follows?"
+      ]
+    ],
+    "q": "What follows?",
+    "opts": [
+      "The whole holding of the group in that company is treated as FDI and the group cannot make further portfolio investment in it",
+      "Only the excess 0.4% is reclassified",
+      "The FPI registration is cancelled automatically",
+      "Nothing, the excess may stay for 90 days"
+    ],
+    "ans": 0,
+    "why": "If the excess is not divested, the entire investment in the company by the FPI and its investor group is treated as FDI under the Board procedure, and the FPI and group may make no further portfolio investment in that company.",
+    "no": [
+      null,
+      "The entire investment, not just the excess, becomes FDI.",
+      "The consequence is reclassification and a bar, not automatic cancellation.",
+      "No 90-day grace exists."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(7) second proviso",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(7) second proviso",
+    "q1": "Provided further that in case the foreign portfolio investor fails to divest the excess holding, the entire investment in the company by such foreign portfolio investor including its investor group shall be considered as investment under the Foreign Direct Investment, as per the procedure specified by the Board and the foreign portfolio investor and its investor group shall not make further portfolio investment in that company under these regulations,",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/LOK/448",
+    "title": "Shares from before listing",
+    "facts": [
+      [
+        "FPI",
+        "Held unlisted shares before the regulations"
+      ],
+      [
+        "Event",
+        "Company listed through an IPO"
+      ],
+      [
+        "Lock-in",
+        "Applies to foreign direct investors in a similar position"
+      ],
+      [
+        "Question",
+        "Does the FPI face a lock-in?"
+      ]
+    ],
+    "q": "Does a lock-in apply?",
+    "opts": [
+      "No. Listed shares are free",
+      "Yes. The shares carry the same lock-in as applies to a foreign direct investor in a similar position, if any",
+      "Yes, always a fixed 12 months",
+      "No, FPIs are exempt from all lock-ins"
+    ],
+    "ans": 1,
+    "why": "Where an FPI held equity in an unlisted company before the regulations and keeps it after the IPO and listing, the shares are subject to the same lock-in as applies to a foreign direct investor in a similar position under FDI policy.",
+    "no": [
+      "Reg 20(2) imports the FDI lock-in.",
+      null,
+      "The period follows FDI policy, not a fixed year.",
+      "No such exemption exists."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(2)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(2)",
+    "q1": "(2) Where a foreign portfolio investor, prior to commencement of these regulations, holds equity shares in a company whose shares are not listed on any recognised stock exchange, and continues to hold such shares after the initial public offering and listing thereof, such shares shall be subject to lock-in for the same period, if any, as is applicable to shares held by a foreign direct investor placed in similar position, under the policy of the Government of India relating to foreign direct investment for the time being in force.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/MRG/449",
+    "title": "Unlisted shares from a merger",
+    "facts": [
+      [
+        "FPI",
+        "Holds shares of a listed company"
+      ],
+      [
+        "Event",
+        "Merger approved under the Companies Act"
+      ],
+      [
+        "Result",
+        "FPI receives unlisted shares of the merged entity"
+      ],
+      [
+        "Question",
+        "How are they treated?"
+      ]
+    ],
+    "q": "How are the unlisted holdings treated?",
+    "opts": [
+      "They must be sold the next day",
+      "They stay as portfolio investment",
+      "They may be received, held and sold, and are treated as Foreign Direct Investment",
+      "They are void"
+    ],
+    "ans": 2,
+    "why": "Reg 20(4)(d)(x) lets an FPI receive, hold and sell unlisted securities from involuntary corporate actions such as an approved merger or demerger or an IBC resolution plan. The proviso treats such unlisted holdings as FDI.",
+    "no": [
+      "No forced next-day sale is required.",
+      "The proviso treats them as FDI.",
+      null,
+      "They are not void; the FPI may receive, hold and sell."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(4)(d)(x)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(4)(d)(x)",
+    "q1": "(x) transactions to receive, hold and sell unlisted securities as referred at regulation 20(2) and transactions in unlisted securities received through involuntary corporate actions including a scheme of a merger or demerger approved in accordance with the provisions of the Companies Act, 2013 as well as the applicable guidelines issued by the Board or pursuant to implementation of any resolution plan approved under the Insolvency and Bankruptcy Code, 2016 or in accordance with the guidelines issued by the Government of India or the Reserve Bank of India or any other regulator for a scheme of debt resolution: Provided that such unlisted holdings of the foreign portfolio investor shall be treated as Foreign Direct Investment;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/MIM/450",
+    "title": "Two arms of one owner swap shares",
+    "facts": [
+      [
+        "FPIs",
+        "Two FPIs of the same beneficial owner under a multi-investment-manager structure"
+      ],
+      [
+        "PAN",
+        "Same PAN"
+      ],
+      [
+        "Deal",
+        "One transfers listed shares to the other off the exchange"
+      ],
+      [
+        "Question",
+        "Is it covered?"
+      ]
+    ],
+    "q": "Is the transfer allowed?",
+    "opts": [
+      "No. Off-market transfers are always banned",
+      "Yes, but only if SEBI approves each time",
+      "No. Separate FPIs can never trade with each other",
+      "Yes. Transactions between FPIs of the same beneficial owner in an MIM structure with a common PAN are excluded from the broker rule"
+    ],
+    "ans": 3,
+    "why": "Reg 20(4)(d)(xiii) excludes transactions between registered FPIs that are multi-investment-manager structures of the same beneficial owner with a common PAN from the registered-broker requirement.",
+    "no": [
+      "Reg 20(4)(d)(xiii) carves out this case.",
+      "No per-deal SEBI approval is mentioned.",
+      "The carve-out expressly covers such transfers.",
+      null
+    ],
+    "cite": "FPI Regs 2019, Reg 20(4)(d)(xiii)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(4)(d)(xiii)",
+    "q1": "(xiii) transactions between registered foreign portfolio investors, who are multi investment manager structure of the same beneficial owner and have common Permanent Account Number;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/RGT/451",
+    "title": "Rights entitlements",
+    "facts": [
+      [
+        "FPI",
+        "Shareholder in an Indian company"
+      ],
+      [
+        "Event",
+        "Rights issue"
+      ],
+      [
+        "Rights Entitlements",
+        "Credited in non-demat form"
+      ],
+      [
+        "Question",
+        "Can it hold or transfer them?"
+      ]
+    ],
+    "q": "May it hold or transfer them?",
+    "opts": [
+      "No. They must be converted to demat first",
+      "Yes, but only on the issue day",
+      "Yes. Rights Entitlements may be held or transferred in non-dematerialised form",
+      "No. FPIs cannot take rights issues"
+    ],
+    "ans": 2,
+    "why": "The second proviso to Reg 20(4)(e) states that all Rights Entitlements may be held or transferred in non-dematerialised form, an exception to the demat rule.",
+    "no": [
+      "The second proviso to Reg 20(4)(e) allows non-demat Rights Entitlements.",
+      "There is no issue-day limit.",
+      null,
+      "FPIs may participate in rights issues."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(4)(e) second proviso",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(4)(e) second proviso",
+    "q1": "Provided further that all the Rights Entitlements may be held or transferred in non-dematerialized form.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/DBT/452",
+    "title": "Debt rules beyond SEBI",
+    "facts": [
+      [
+        "FPI",
+        "Buys Indian government bonds"
+      ],
+      [
+        "Regulator",
+        "RBI sets debt terms"
+      ],
+      [
+        "Question",
+        "Does SEBI’s regulation also apply?"
+      ],
+      [
+        "Other conditions",
+        "RBI directions"
+      ]
+    ],
+    "q": "What applies to debt investments?",
+    "opts": [
+      "The FPI follows terms and directions of both SEBI and RBI, in addition to the regulations",
+      "Only RBI terms apply",
+      "Only the FPI regulations apply",
+      "None, debt is outside the FPI regime"
+    ],
+    "ans": 0,
+    "why": "For debt securities an FPI must also comply with terms, conditions or directions of SEBI or RBI, in addition to the other conditions in the regulations.",
+    "no": [
+      null,
+      "Reg 20(5) requires both.",
+      "The regulations also apply.",
+      "Debt investment is inside the regime."
+    ],
+    "cite": "FPI Regs 2019, Reg 20(5)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 20(5)",
+    "q1": "(5) In respect of investments in the debt securities, the foreign portfolio investors shall also comply with terms, conditions or directions, specified or issued by the Board or Reserve Bank of India, from time to time, in addition to other conditions specified in these regulations.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]

@@ -388,26 +388,62 @@ function start(){
   if(!LENGTHS.includes(S.len))S.len=10;
   render();
 }
+/* ---- question picker ----
+   Weighted random draw over unused cases. Weight = difficulty fit x topic spacing x chapter spread
+   x freshness (cases this browser has not shown before) x revisit boost (topics the player got wrong).
+   Topic = first two parts of the ref (e.g. INV/LIM). Memory lives in localStorage only. */
+function topicOf(c){return c.ref.split("/").slice(0,2).join("/");}
+function memGet(){try{return JSON.parse(lsGet("cdl-mem")||"{}");}catch(e){return {};}}
+function memSet(m){lsSet("cdl-mem",JSON.stringify(m));}
+function weightOf(k,mem){
+  const c=CASES[k],t=topicOf(c),off=Math.abs(c.d-S.level);
+  let w=off===0?1:off===1?0.35:0.08;
+  const recent=S.used.slice(-4).map(i=>topicOf(CASES[i]));
+  const gap=recent.length-1-recent.lastIndexOf(t);              /* 0 = asked last turn */
+  if(recent.includes(t))w*=gap<=1?0.01:0.08;                    /* same topic within the last 4 draws */
+  const lastCh=S.used.length?CASES[S.used[S.used.length-1]].ch:null;
+  if(c.ch===lastCh)w*=0.6;
+  const chSeen=S.used.filter(i=>CASES[i].ch===c.ch).length;
+  w/=1+0.5*chSeen;                                              /* spread the round across chapters */
+  const seen=(mem.seen||{})[c.ref]||0;
+  w/=Math.pow(1+seen,1.5);                                      /* prefer files not shown before */
+  const miss=Math.min(2,((mem.miss||{})[t]||0));
+  w*=1+0.5*miss;                                                /* revisit topics previously missed */
+  return w;
+}
 function drawNext(){
   const avail=CASES.map((c,k)=>k).filter(k=>!S.used.includes(k));
-  for(const off of [0,1,-1,2,-2]){const pool=avail.filter(k=>CASES[k].d===S.level+off);if(pool.length)return pool[Math.floor(Math.random()*pool.length)];}
-  return avail[0];
+  if(!avail.length)return 0;
+  const mem=memGet(),ws=avail.map(k=>weightOf(k,mem));
+  let r=Math.random()*ws.reduce((a,b)=>a+b,0);
+  for(let i=0;i<avail.length;i++){r-=ws[i];if(r<=0)return avail[i];}
+  return avail[avail.length-1];
 }
-function draw(){S.cur=drawNext();S.used.push(S.cur);S.perm=shuffle([0,1,2,3]);S.picked=null;}
+function draw(){S.cur=drawNext();S.used.push(S.cur);{const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=shuffle([0,1,2,3]);S.picked=null;}
 function begin(){
   applyBank();
   const lens=LENGTHS.filter(n=>n<=CASES.length);if(!lens.includes(S.len))S.len=Math.max(...lens);
   const v=($("name")?.value||"").trim().slice(0,24);
   if(!v){$("nameErr").textContent="Sign the duty roster first: enter your name.";$("name").focus();return;}
   S.name=v;lsSet("cdl-name",v);lsSet("cdl-len",String(S.len));
-  Object.assign(S,{screen:"play",level:2,used:[],score:0,correct:0,hist:[],view:null,rid:newId()});
+  Object.assign(S,{screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId()});
   draw();render();window.scrollTo({top:0});
 }
+function bonusStreakOf(pts,d){return pts-PTS[d];}
 function pick(j){
   if(S.view!==null||S.picked!==null)return;
   const c=CASES[S.cur],k=S.perm[j];S.picked=k;
-  const ok=k===c.ans;S.hist.push({k:S.cur,ok,d:c.d,picked:k,perm:S.perm.slice()});
-  if(ok){S.score+=PTS[c.d];S.correct++;S.level=Math.min(3,S.level+1);}else S.level=Math.max(1,S.level-1);
+  const ok=k===c.ans;let pts=0;
+  const m=memGet(),t=topicOf(c);m.miss=m.miss||{};m.won=m.won||{};
+  if(ok){
+    const bonusStreak=Math.min(100,25*(S.streak||0));            /* +25 per correct answer in a row, max +100 */
+    const bonusNew=m.won[t]?0:25;                                /* first clear of a topic on this browser */
+    pts=PTS[c.d]+bonusStreak+bonusNew;
+    S.streak=(S.streak||0)+1;m.won[t]=1;m.miss[t]=Math.max(0,(m.miss[t]||0)-1);
+    S.score+=pts;S.correct++;S.level=Math.min(3,S.level+1);
+  }else{S.streak=0;m.miss[t]=(m.miss[t]||0)+1;S.level=Math.max(1,S.level-1);}
+  memSet(m);
+  S.hist.push({k:S.cur,ok,d:c.d,picked:k,perm:S.perm.slice(),pts,bonus:ok?{streak:bonusStreakOf(pts,c.d)}:null});
   saveRound();render();
   const d=document.querySelector(".debrief");if(d)d.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
 }
@@ -496,7 +532,7 @@ function renderCase(){
     <div class="opts">${perm.map((k,j)=>{let cls="opt";if(done)cls+=k===c.ans?" right":k===S.picked?" wrong":" dim";
       return `<button class="${cls}" id="opt${j}" data-j="${j}" ${done?"disabled":""}><kbd>${j+1}</kbd><span>${esc(c.opts[k])}</span></button>`;}).join("")}</div>
     ${done?`<section class="debrief ${right?"ok":"bad"}">
-      <h3>${right?"Cleared. +"+PTS[c.d]+" reputation":"Escalated. No points this time"}</h3>
+      <h3>${right?"Cleared. +"+(S.hist[S.hist.length-1].pts||PTS[c.d])+" reputation"+((S.hist[S.hist.length-1].pts||PTS[c.d])>PTS[c.d]?" (base "+PTS[c.d]+" + bonus "+((S.hist[S.hist.length-1].pts||PTS[c.d])-PTS[c.d])+")":""):"Escalated. No points this time"}</h3>
       ${notesHTML(c,perm,S.picked,"your call")}
       <div><button class="btn" id="next">${S.hist.length>=S.len?"File the round report":"Next file"}</button></div>
     </section>`:""}`;
@@ -516,7 +552,7 @@ function renderLocked(){
     <div class="opts">${perm.map((k,j)=>{const cls="opt locked"+(k===c.ans?" right":k===h.picked?" wrong":" dim");
       return `<button class="${cls}" disabled aria-disabled="true"><kbd>${j+1}</kbd><span>${esc(c.opts[k])}${k===h.picked?' <em class="yours">Your call</em>':""}</span></button>`;}).join("")}</div>
     <section class="debrief ${h.ok?"ok":"bad"}">
-      <h3>${h.ok?"Cleared. +"+PTS[c.d]+" reputation":"Escalated. No points"}</h3>
+      <h3>${h.ok?"Cleared. +"+(h.pts||PTS[c.d])+" reputation":"Escalated. No points"}</h3>
       ${notesHTML(c,perm,h.picked,"your call")}
       <div><button class="btn" id="revBack2">Back to the open file</button></div>
     </section>`;
