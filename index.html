@@ -539,7 +539,7 @@ function renderIntro(){
         <div><span class="lab" id="lenLabel">Files this round</span>
           <div class="lens" role="radiogroup" aria-labelledby="lenLabel" ${S.mode==="daily"?'style="opacity:.4;pointer-events:none"':""}>${lens.map(n=>`<button class="len" role="radio" aria-checked="${n===S.len}" data-n="${n}">${n}</button>`).join("")}</div></div>
       </div>
-      <div><span class="lab" id="modeLabel">Mode</span>
+      <div style="margin-top:18px"><span class="lab" id="modeLabel">Mode</span>
         <div class="modes" role="radiogroup" aria-labelledby="modeLabel">
           <button class="mode" role="radio" aria-checked="${S.mode==="classic"}" data-m="classic">Classic<small>Take your time</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="blitz"}" data-m="blitz">Market-open blitz<small>60 seconds a file, speed bonus</small></button>
