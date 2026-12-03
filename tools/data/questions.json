@@ -2563,22 +2563,22 @@
   "facts": [
    [
     "FPI",
-    "Newly registered Category II fund"
+    "Cedarline Opportunities Fund, newly registered Category II"
    ],
    [
     "Done",
-    "Registration, custody agreement, PAN"
+    "Registration, custody agreement and PAN are in place"
    ],
    [
     "Not done",
-    "Bank accounts"
+    "No bank accounts opened yet"
    ],
    [
     "Plan",
-    "Buy shares tomorrow"
+    "Its manager wants to buy shares tomorrow morning"
    ]
   ],
-  "q": "What's missing?",
+  "q": "What is still missing before Cedarline can buy?",
   "opts": [
    "Nothing. It can start trading tomorrow",
    "Foreign currency and SNRR bank accounts",
@@ -6167,18 +6167,22 @@
   "facts": [
    [
     "FPI",
-    "Regulated asset manager, Category I"
+    "Vantage Asset Managers, a regulated Category I FPI"
    ],
    [
     "Practice",
-    "Holds its own and clients' securities in one pool"
+    "Holds its own securities and its clients' securities in one pool"
    ],
    [
     "Reason",
-    "Operational simplicity"
+    "The operations head says it keeps the back office simple"
+   ],
+   [
+    "Review",
+    "Internal audit has flagged the pool"
    ]
   ],
-  "q": "Is it allowed?",
+  "q": "Can Vantage keep the pool?",
   "opts": [
    "Only if clients consent",
    "Yes, if records are kept",
@@ -6211,18 +6215,22 @@
   "facts": [
    [
     "FPI",
-    "Category II fund"
+    "Orchid Bay Fund, Category II"
    ],
    [
     "Event",
-    "A director's relative trades on unpublished price-sensitive information"
+    "A director's cousin buys shares ahead of an unpublished results announcement the director knew about"
    ],
    [
     "Director",
-    "Says the relative isn't the FPI"
+    "Says the cousin is not the FPI and the trade is a family matter"
+   ],
+   [
+    "Source",
+    "Trade records show the order came after a board call"
    ]
   ],
-  "q": "Is this a breach?",
+  "q": "Is this a breach for Orchid Bay's Code of Conduct?",
   "opts": [
    "Only if the FPI profited",
    "Only if SEBI files charges",
@@ -8172,18 +8180,22 @@
   "facts": [
    [
     "FPI",
-    "GS-FPI"
+    "Silverline Sovereign Bond Fund, a GS-FPI"
    ],
    [
     "Event",
-    "Change of a director (Type II change)"
+    "Replaces one of its directors (a Type II change)"
    ],
    [
     "Date",
-    "After 8 Feb 2026"
+    "The change took effect on 10 March 2026"
+   ],
+   [
+    "Status",
+    "Registration is valid; renewal is not due"
    ]
   ],
-  "q": "What's the deadline?",
+  "q": "By when must Silverline inform its DDP and give documents?",
   "opts": [
    "At the next continuance",
    "No reporting needed",
@@ -14472,14 +14484,22 @@
   "facts": [
    [
     "FPI",
-    "Appointed a global custodian by PoA"
+    "Brightwater Global Equity Fund"
    ],
    [
-    "Rule",
-    "Part B para 8(vi)"
+    "Arrangement",
+    "Appointed a global custodian by power of attorney"
+   ],
+   [
+    "Task",
+    "The Common Application Form must be filled and signed"
+   ],
+   [
+    "Question from custodian",
+    "Can it do this for the FPI?"
    ]
   ],
-  "q": "May the custodian fill it?",
+  "q": "May the custodian fill the form on the FPI's behalf?",
   "opts": [
    "No, only the FPI",
    "Only a lawyer",
@@ -14738,14 +14758,22 @@
   "facts": [
    [
     "FPI",
-    "Identity proof already shows a valid address"
+    "Lakehurst Pension Plan"
    ],
    [
-    "Rule",
-    "Part B para 9"
+    "Identity proof",
+    "Its identity document already shows a valid address"
+   ],
+   [
+    "DDP",
+    "Asks for a separate address proof as well"
+   ],
+   [
+    "Registration",
+    "Application is complete otherwise"
    ]
   ],
-  "q": "Is it needed?",
+  "q": "Is a separate address proof needed?",
   "opts": [
    "Yes always",
    "No. Address proof is needed only if the identity proof has no address or the address is invalid or not in force",
@@ -18364,18 +18392,22 @@
   "facts": [
    [
     "Subscriber",
-    "University endowment eligible as Category I FPI"
+    "Eastbridge University Endowment, eligible as a Category I FPI"
    ],
    [
-    "Indian equity ODI positions",
-    "20% of global AUM"
+    "Position",
+    "Indian equity ODI positions are 20% of its global AUM"
    ],
    [
-    "Global AUM",
-    "Above INR 10,000 crore equivalent"
+    "Size",
+    "Global AUM is above INR 10,000 crore equivalent"
+   ],
+   [
+    "Issuer",
+    "Its ODI issuer is preparing the disclosure list"
    ]
   ],
-  "q": "Is it exempt?",
+  "q": "Is Eastbridge exempt from the additional ODI subscriber disclosure?",
   "opts": [
    "No, universities are never exempt",
    "Yes with no conditions",
@@ -18406,14 +18438,22 @@
   "facts": [
    [
     "Subscriber",
-    "Cannot liquidate excess positions"
+    "Marlow Credit Partners holds ODI positions above a threshold"
    ],
    [
     "Reason",
-    "Regulatory freeze order"
+    "A regulatory freeze order stops it selling the excess positions"
+   ],
+   [
+    "Issuer",
+    "The issuer asks it to disclose its ownership now"
+   ],
+   [
+    "Status",
+    "The freeze is still in force"
    ]
   ],
-  "q": "Must it disclose now?",
+  "q": "Must Marlow make the additional disclosure while the freeze lasts?",
   "opts": [
    "Yes at once",
    "Yes in 10 days",
@@ -18444,14 +18484,22 @@
   "facts": [
    [
     "Subscriber",
-    "Regulated pooled vehicle"
+    "Pinecrest Growth Fund, a regulated pooled vehicle"
    ],
    [
-    "Equity ODIs on one corporate group",
-    "20% of global AUM at scheme level"
+    "Position",
+    "At scheme level, 20% of its global AUM sits in equity ODIs on one Indian corporate group"
+   ],
+   [
+    "Issuer",
+    "Its ODI issuing FPI has validated the position"
+   ],
+   [
+    "Question",
+    "Does it avoid the concentration limb?"
    ]
   ],
-  "q": "Does it avoid it?",
+  "q": "Does Pinecrest avoid the concentration limb of the disclosure rule?",
   "opts": [
    "Yes. Pooled vehicles with under 25% of global AUM in equity ODIs on a single group are exempt, subject to validation by the issuing FPI",
    "No",
@@ -18481,15 +18529,23 @@
   "title": "Daily tracking of the 3% pool",
   "facts": [
    [
-    "Who",
+    "Apex company",
+    "An Indian company with no identified promoter"
+   ],
+   [
+    "Pool",
+    "Subscribers share a 3% limit through ODIs"
+   ],
+   [
+    "Who watches",
     "ODI issuing FPIs and depositories"
    ],
    [
-    "Rule",
-    "Para 4(vii)"
+    "Today",
+    "Compliance team is setting up its monitoring calendar"
    ]
   ],
-  "q": "How often?",
+  "q": "How often must the 3% limit be tracked?",
   "opts": [
    "Weekly",
    "At the end of each day",
@@ -18520,14 +18576,22 @@
   "facts": [
    [
     "Subscriber",
-    "55% of its equity ODI positions on one corporate group"
+    "Harbourlight Fund holds equity ODIs through two issuers"
    ],
    [
-    "Rule",
-    "Para 4(ix)(a)"
+    "Position",
+    "55% of its equity ODI positions are on one Indian corporate group"
+   ],
+   [
+    "Date",
+    "The breach is first seen on 2 March"
+   ],
+   [
+    "Issuer",
+    "Asks how long it has"
    ]
   ],
-  "q": "What are the timeline and the bar?",
+  "q": "What timeline applies to Harbourlight, and what is barred meanwhile?",
   "opts": [
    "90 days; none",
    "30 days; none",
@@ -18558,14 +18622,22 @@
   "facts": [
    [
     "Subscriber",
-    "Exceeds the equity position size criterion"
+    "Cobalt Macro Fund"
    ],
    [
-    "Rule",
-    "Para 4(ix)(b)"
+    "Position",
+    "Its equity holdings plus ODIs now exceed the size criterion"
+   ],
+   [
+    "Concentration",
+    "No single group exceeds 50%"
+   ],
+   [
+    "Issuer",
+    "Wants to give the fund a realignment date"
    ]
   ],
-  "q": "How long?",
+  "q": "How long does Cobalt have to realign?",
   "opts": [
    "10 trading days",
    "30 calendar days",
@@ -18596,14 +18668,22 @@
   "facts": [
    [
     "Subscriber",
-    "Realigned within the window"
+    "Redfern Strategies"
+   ],
+   [
+    "History",
+    "Realigned within the window in March"
    ],
    [
     "Later",
-    "Positions exceed the threshold again"
+    "Positions exceed the threshold again in June"
+   ],
+   [
+    "Issuer",
+    "Asks if the old window still counts"
    ]
   ],
-  "q": "What happens to it?",
+  "q": "What happens to the timeline after the new breach?",
   "opts": [
    "It restarts from the subsequent date",
    "It continues",
@@ -18634,14 +18714,22 @@
   "facts": [
    [
     "Subscriber",
-    "Still above the threshold after the window"
+    "Tanglewood Capital stayed above the threshold after the window ended"
    ],
    [
-    "Rule",
-    "Para 4(xi)"
+    "Window",
+    "Expired on 1 April"
+   ],
+   [
+    "Issuer",
+    "Must now collect the additional disclosures"
+   ],
+   [
+    "Today",
+    "2 April"
    ]
   ],
-  "q": "By when?",
+  "q": "By when must the issuer collect Tanglewood's disclosures?",
   "opts": [
    "10 trading days",
    "Within 30 trading days from the expiry of the timelines",
@@ -18672,14 +18760,22 @@
   "facts": [
    [
     "ODI issuer",
-    "Received a subscriber’s disclosure"
+    "Larkspur Securities (FPI)"
    ],
    [
-    "Rule",
-    "Para 4(xi)"
+    "Event",
+    "Received a full disclosure from a subscriber on a Monday"
+   ],
+   [
+    "Next step",
+    "Pass it to the depositories"
+   ],
+   [
+    "Question",
+    "Larkspur's compliance asks about its deadline"
    ]
   ],
-  "q": "By when?",
+  "q": "By when must Larkspur send the disclosure to the depositories?",
   "opts": [
    "Within 30 days",
    "Within the month",
@@ -18710,14 +18806,22 @@
   "facts": [
    [
     "Subscriber",
-    "Refuses the required disclosure"
+    "Windmere Partners refuses to give the required disclosure"
    ],
    [
     "Effect",
-    "Ineligible to hold any ODI"
+    "It becomes ineligible to hold ODI positions through any issuer"
+   ],
+   [
+    "Issuer",
+    "Holds ODIs worth several crore for it"
+   ],
+   [
+    "Question",
+    "Issuer asks how long it has to exit"
    ]
   ],
-  "q": "What must they do?",
+  "q": "What must issuers do about Windmere's ODI positions, and by when?",
   "opts": [
    "Redeem within 30 days",
    "Let it hold",
@@ -18748,14 +18852,22 @@
   "facts": [
    [
     "ODI subscriber",
-    "Changes its ownership"
+    "Grayhaven Fund changes its beneficial ownership in May"
    ],
    [
-    "Rule",
-    "Para 4(xii)"
+    "Issuer",
+    "Holds Grayhaven's earlier disclosure on file"
+   ],
+   [
+    "Depositories",
+    "Hold the old details"
+   ],
+   [
+    "Question",
+    "Issuer asks about the update deadline"
    ]
   ],
-  "q": "By when?",
+  "q": "By when must the issuer update the depositories?",
   "opts": [
    "Within 5 days",
    "Within a quarter",
@@ -18786,14 +18898,22 @@
   "facts": [
    [
     "Subscriber",
-    "ODI positions and the issuer’s hedge holdings relate to the same shares"
+    "Stonebridge Fund holds ODIs referenced to Indian shares"
    ],
    [
-    "Rule",
-    "Para 4(i) Notes"
+    "Issuer",
+    "Holds the same shares to hedge those ODIs"
+   ],
+   [
+    "Count",
+    "Compliance is adding up positions for the thresholds"
+   ],
+   [
+    "Question",
+    "Do both lots count?"
    ]
   ],
-  "q": "How are they counted?",
+  "q": "How are the ODI positions and the issuer's hedge shares counted?",
   "opts": [
    "Twice",
    "Neither",
@@ -18824,14 +18944,22 @@
   "facts": [
    [
     "Depositories",
-    "Monitor ODI subscriber positions"
+    "Monitor ODI subscribers' positions"
    ],
    [
     "Event",
-    "A subscriber breaches the thresholds"
+    "Ashgrove Fund crosses a threshold"
+   ],
+   [
+    "Next step",
+    "Someone must be told"
+   ],
+   [
+    "Question",
+    "Who gets the notice?"
    ]
   ],
-  "q": "Who?",
+  "q": "Who do the depositories notify when Ashgrove breaches?",
   "opts": [
    "The ODI issuing FPI(s) of that subscriber",
    "The subscriber only",
@@ -18862,14 +18990,22 @@
   "facts": [
    [
     "Entity",
-    "Holds equity as an FPI and ODI positions as a subscriber"
+    "Kingfisher Fund holds Indian equity directly as an FPI"
    ],
    [
-    "Rule",
-    "Para 2.3 of the circular"
+    "Also",
+    "It holds equity ODI positions as a subscriber through an issuer"
+   ],
+   [
+    "Test",
+    "Compliance is checking the size criterion"
+   ],
+   [
+    "Question",
+    "Are both counted?"
    ]
   ],
-  "q": "Are both counted?",
+  "q": "For the size test, are Kingfisher's direct FPI holdings and ODI positions both counted?",
   "opts": [
    "No, FPI only",
    "Yes. Holdings include equity holdings as FPI and equity ODI positions taken as an ODI subscriber",
@@ -18899,15 +19035,23 @@
   "title": "What counts as outright",
   "facts": [
    [
-    "FPI trade",
-    "Bought shares of Stock X today, no sale of X"
+    "FPI",
+    "Aurora Fund trades on one settlement day"
    ],
    [
-    "Cycle",
-    "Same settlement cycle"
+    "Trade",
+    "Bought shares of Stock X; no sale of X that day"
+   ],
+   [
+    "Other trades",
+    "Stock Y bought and sold in the same cycle"
+   ],
+   [
+    "Question",
+    "The custodian is classifying trades"
    ]
   ],
-  "q": "Is X outright?",
+  "q": "Is Aurora's trade in Stock X outright?",
   "opts": [
    "Yes. Outright means only a purchase or only a sale in that security in the cycle",
    "No, outright needs a purchase and a sale",
@@ -18938,18 +19082,22 @@
   "facts": [
    [
     "FPI",
-    "Buys and sells Stock B in the same cycle"
+    "Aurora Fund"
    ],
    [
     "Stock A",
-    "Outright buy"
+    "Outright buy worth INR 1,000"
+   ],
+   [
+    "Stock B",
+    "Bought INR 1,000 and sold INR 2,000 in the same cycle"
    ],
    [
     "Stock C",
-    "Outright sell"
+    "Outright sell worth INR 2,000"
    ]
   ],
-  "q": "How is B settled?",
+  "q": "How is Stock B settled under the new framework?",
   "opts": [
    "Netted with A and C",
    "Gross, as now. It is left out of netting",
@@ -18979,6 +19127,10 @@
   "title": "Excess outright sale",
   "facts": [
    [
+    "FPI",
+    "Delta Fund"
+   ],
+   [
     "Outright sales",
     "INR 3,000"
    ],
@@ -18988,10 +19140,10 @@
    ],
    [
     "Non-outright purchase obligation",
-    "INR 500"
+    "INR 500, in a stock it also sold"
    ]
   ],
-  "q": "Can it cover it?",
+  "q": "Can the INR 2,000 excess outright sale cover the INR 500?",
   "opts": [
    "Yes in full",
    "Yes up to INR 1,000",
@@ -19021,6 +19173,10 @@
   "title": "Shortfall in outright sales",
   "facts": [
    [
+    "FPI",
+    "Echo Fund"
+   ],
+   [
     "Outright sales",
     "INR 1,000"
    ],
@@ -19033,7 +19189,7 @@
     "INR 700"
    ]
   ],
-  "q": "What must it fund?",
+  "q": "What must Echo fund with the custodian?",
   "opts": [
    "Only INR 1,500",
    "Only INR 700",
@@ -19064,10 +19220,22 @@
   "facts": [
    [
     "FPI",
-    "Wants netting of funds"
+    "Fjord Fund opts for net settlement of funds"
+   ],
+   [
+    "Custodian",
+    "Asks about the securities leg"
+   ],
+   [
+    "Trades",
+    "Outright buys and sells only"
+   ],
+   [
+    "Question",
+    "Does the securities leg change?"
    ]
   ],
-  "q": "How do they settle?",
+  "q": "How do securities settle between Fjord and its custodian?",
   "opts": [
    "Still on gross basis; only funds are netted",
    "Net basis",
@@ -19098,10 +19266,22 @@
   "facts": [
    [
     "FPI",
-    "Net settles outright trades"
+    "Granite Fund net settles its outright trades"
+   ],
+   [
+    "Trades",
+    "Buys INR 5,000 and sells INR 5,000 in different stocks"
+   ],
+   [
+    "Tax team",
+    "Asks what STT is charged on"
+   ],
+   [
+    "Settlement",
+    "Funds are netted, securities delivered gross"
    ]
   ],
-  "q": "On what basis?",
+  "q": "On what basis are STT and stamp duty charged?",
   "opts": [
    "On the net amount",
    "Delivery basis, as before",
@@ -19132,14 +19312,22 @@
   "facts": [
    [
     "Market concern",
-    "Extra liquidity, forex slippage, operational burden"
+    "Extra liquidity and forex slippage when funds settle gross"
    ],
    [
     "Peak days",
-    "Index rebalancing"
+    "Index rebalancing days hurt most"
+   ],
+   [
+    "Participants",
+    "Custodians and FPIs wrote to SEBI"
+   ],
+   [
+    "Circular",
+    "24 April 2026"
    ]
   ],
-  "q": "What is the stated aim?",
+  "q": "What aim does the circular give for allowing net settlement?",
   "opts": [
    "Cutting FPI limits",
    "Raising STT",
@@ -19170,10 +19358,22 @@
   "facts": [
    [
     "Circular",
-    "Needs implementation standards"
+    "24 April 2026 on net settlement of funds"
+   ],
+   [
+    "Gap",
+    "Operational details are not in the circular"
+   ],
+   [
+    "Industry",
+    "Custodians ask who will write them"
+   ],
+   [
+    "Deadline",
+    "Implementation by 31 December 2026"
    ]
   ],
-  "q": "Who does it?",
+  "q": "Who formulates the implementation standards?",
   "opts": [
    "Each FPI separately",
    "The RBI alone",
@@ -19203,11 +19403,23 @@
   "title": "Deadline for netting",
   "facts": [
    [
-    "Circular date",
-    "24 April 2026"
+    "Circular",
+    "24 April 2026, net settlement of FPI funds in cash market"
+   ],
+   [
+    "Custodian",
+    "Planning its systems work"
+   ],
+   [
+    "Question",
+    "The project plan needs an end date"
+   ],
+   [
+    "Status",
+    "Circular is in force"
    ]
   ],
-  "q": "By when?",
+  "q": "By when must the framework be implemented?",
   "opts": [
    "On or before 31 December 2026",
    "1 April 2026",
@@ -19238,14 +19450,22 @@
   "facts": [
    [
     "Rule",
-    "Institutional investors cannot day trade"
+    "Institutional investors cannot square off intraday"
    ],
    [
     "Effect",
-    "FPI trades grossed at custodian level"
+    "FPI trades are grossed at custodian level"
+   ],
+   [
+    "Custodian",
+    "Also settles with the clearing corporation"
+   ],
+   [
+    "Question",
+    "On what basis does it do so?"
    ]
   ],
-  "q": "How?",
+  "q": "How does the custodian settle with the clearing corporation?",
   "opts": [
    "Gross",
    "On a net basis",
@@ -19276,14 +19496,22 @@
   "facts": [
    [
     "FPI",
-    "Wants to trade physically settled futures"
+    "Juniper Commodities Fund wants physically settled futures"
    ],
    [
     "Commodity",
     "Non-agricultural"
+   ],
+   [
+    "Also wants",
+    "An index of non-agricultural commodities and options in goods"
+   ],
+   [
+    "Date",
+    "After the circular takes effect"
    ]
   ],
-  "q": "What stays barred?",
+  "q": "What stays barred for Juniper?",
   "opts": [
    "All non-agricultural futures",
    "Only index contracts",
@@ -19314,10 +19542,22 @@
   "facts": [
    [
     "FPI",
-    "Has several trading members"
+    "Kestrel Fund trades physically settled commodity futures"
+   ],
+   [
+    "Members",
+    "Uses three trading members"
+   ],
+   [
+    "Agreement",
+    "Needs a designated TM/TCM for devolvement"
+   ],
+   [
+    "Question",
+    "How many may it appoint?"
    ]
   ],
-  "q": "How many?",
+  "q": "How many designated TM/TCMs may Kestrel have?",
   "opts": [
    "One per contract",
    "Any number",
@@ -19348,10 +19588,22 @@
   "facts": [
    [
     "FPI",
-    "Plans its first deliverable commodity trade"
+    "Lumen Fund plans its first deliverable commodity trade"
+   ],
+   [
+    "Exchange",
+    "Needs confirmation before allowing trading"
+   ],
+   [
+    "Agreement",
+    "Signed with its clearing member and designated TM"
+   ],
+   [
+    "Question",
+    "When may trading start?"
    ]
   ],
-  "q": "When?",
+  "q": "When may the exchange allow Lumen to trade?",
   "opts": [
    "Only after the clearing member confirms the agreement to the clearing corporation",
    "Any time",
@@ -19381,15 +19633,23 @@
   "title": "Informing the designated member of devolution",
   "facts": [
    [
-    "Open position",
-    "Not squared off"
+    "FPI",
+    "Meridian Fund has an open deliverable futures position"
    ],
    [
-    "Today",
-    "Day T-2"
+    "Day",
+    "T-2; the tender period starts on T"
+   ],
+   [
+    "Position",
+    "Not yet squared off or rolled over"
+   ],
+   [
+    "Designated TM",
+    "Needs time to arrange margins"
    ]
   ],
-  "q": "Who and by when?",
+  "q": "Who must inform the designated TM about Meridian's position, and by when?",
   "opts": [
    "The FPI, on T-1",
    "The FPI’s clearing member, by end of day on T-2",
@@ -19420,10 +19680,22 @@
   "facts": [
    [
     "FPI",
-    "Failed to square off by T-1"
+    "Nimbus Fund failed to square off by T-1"
+   ],
+   [
+    "Position",
+    "Open at the close of T-1"
+   ],
+   [
+    "Designated TM",
+    "Takes over the position"
+   ],
+   [
+    "Question",
+    "What price is used?"
    ]
   ],
-  "q": "At what price?",
+  "q": "At what price is Nimbus's position devolved?",
   "opts": [
    "The previous day’s price",
    "A negotiated price",
@@ -19454,10 +19726,22 @@
   "facts": [
    [
     "FPI",
-    "Position devolved to designated TM"
+    "Orion Fund's open position devolved to its designated TM at T-1"
+   ],
+   [
+    "Day",
+    "Tender period begins the next day"
+   ],
+   [
+    "Fund",
+    "Asks if it must still deliver"
+   ],
+   [
+    "Question",
+    "What rights remain with the FPI?"
    ]
   ],
-  "q": "What rights?",
+  "q": "What rights and obligations does Orion keep over the devolved position?",
   "opts": [
    "It keeps delivery rights",
    "It keeps price risk",
@@ -19488,14 +19772,22 @@
   "facts": [
    [
     "Day",
-    "T-3"
+    "T-3 before the tender period"
    ],
    [
     "FPI",
-    "Tries to add to near-month deliverable futures"
+    "Pioneer Fund tries to add to its near-month deliverable futures"
+   ],
+   [
+    "Clearing member",
+    "Gets the order"
+   ],
+   [
+    "Margin",
+    "Pioneer offers extra margin"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must the clearing member do with Pioneer's order?",
   "opts": [
    "Not accept or clear any trade that increases the FPI’s open position",
    "Accept the trade",
@@ -19526,10 +19818,22 @@
   "facts": [
    [
     "FPI",
-    "Devolved position to designated TM"
+    "Quasar Fund's position devolved to its designated TM"
+   ],
+   [
+    "Compliance",
+    "Asks if it is an OTC deal or an off-market transfer"
+   ],
+   [
+    "Levies",
+    "The exchange charges statutory levies"
+   ],
+   [
+    "Basis",
+    "Done under the special arrangement"
    ]
   ],
-  "q": "How is it treated?",
+  "q": "How is the devolvement treated?",
   "opts": [
    "As an OTC derivative",
    "As a trade with applicable statutory levies, not as an OTC derivative or off-market transfer",
@@ -19560,10 +19864,22 @@
   "facts": [
    [
     "Designated TM",
-    "Proprietary account breaches position limit because of devolved FPI positions"
+    "Rivermead Securities"
+   ],
+   [
+    "Event",
+    "Quasar Fund's devolved positions push its proprietary account over the position limit"
+   ],
+   [
+    "Cause",
+    "Only the safeguard mechanism"
+   ],
+   [
+    "Exchange",
+    "Asks when it must be back within limits"
    ]
   ],
-  "q": "How long?",
+  "q": "How long does Rivermead have to reduce the position without penal action?",
   "opts": [
    "Same day",
    "Five trading days",
@@ -19594,14 +19910,22 @@
   "facts": [
    [
     "FPI",
-    "Failed to square off by T-1"
+    "Sable Fund failed to square off by T-1"
    ],
    [
     "Agreement",
-    "Includes a pre-agreed charge"
+    "Includes a pre-agreed Risk Absorption Charge"
+   ],
+   [
+    "Designated TM",
+    "Absorbs margin and position-limit burden"
+   ],
+   [
+    "Question",
+    "What must be true of the charge?"
    ]
   ],
-  "q": "What must be true?",
+  "q": "What must be true of the Risk Absorption Charge for it to apply to Sable?",
   "opts": [
    "Set by the exchange later",
    "Not disclosed",
@@ -19631,11 +19955,23 @@
   "title": "When it starts",
   "facts": [
    [
-    "Circular date",
-    "27 Nov 2026"
+    "Circular",
+    "27 November 2026 on FPIs in non-cash settled commodity derivatives"
+   ],
+   [
+    "Exchange",
+    "Prepares systems and bye-laws"
+   ],
+   [
+    "Clearing corporations",
+    "Must put systems in place"
+   ],
+   [
+    "Question",
+    "When do the changes take effect?"
    ]
   ],
-  "q": "When?",
+  "q": "From when do the changes apply?",
   "opts": [
    "1 Dec 2026",
    "1 Jan 2027",
@@ -19666,7 +20002,11 @@
   "facts": [
    [
     "FPI",
-    "Existing regular FPI holding equity and G-Secs"
+    "Thornfield Fund, an existing regular FPI"
+   ],
+   [
+    "Holdings",
+    "Listed equity and Government Securities"
    ],
    [
     "Wish",
@@ -19674,10 +20014,10 @@
    ],
    [
     "DDP check",
-    "Required"
+    "Required before the change"
    ]
   ],
-  "q": "What must the DDP ensure?",
+  "q": "What must the DDP ensure before Thornfield becomes a GS-FPI?",
   "opts": [
    "Only that fees are paid",
    "That equity is held below 10%",
@@ -19707,11 +20047,23 @@
   "title": "G-Sec fund becomes a regular FPI",
   "facts": [
    [
-    "GS-FPI",
-    "Wants to buy equity"
+    "FPI",
+    "Upland Gilt Fund, a GS-FPI"
+   ],
+   [
+    "Plan",
+    "Wants to buy listed equity"
+   ],
+   [
+    "DDP",
+    "Asks what it must give"
+   ],
+   [
+    "Status",
+    "Registered and in good standing"
    ]
   ],
-  "q": "What must it give?",
+  "q": "What must Upland give its DDP to become a regular FPI?",
   "opts": [
    "Only a declaration",
    "Nothing; it can buy now",
@@ -19742,10 +20094,22 @@
   "facts": [
    [
     "Applicant",
-    "New FPI, only Government Securities"
+    "Valemont Bond Fund, a new FPI applicant"
+   ],
+   [
+    "Plan",
+    "Invests only in Government Securities"
+   ],
+   [
+    "DDP",
+    "Handling onboarding"
+   ],
+   [
+    "Question",
+    "How does it identify as a GS-FPI?"
    ]
   ],
-  "q": "How?",
+  "q": "How does Valemont identify itself as a GS-FPI?",
   "opts": [
    "By a declaration to its DDP at onboarding",
    "By a letter to SEBI",
@@ -19775,11 +20139,23 @@
   "title": "Change at a G-Sec-only FPI",
   "facts": [
    [
-    "GS-FPI",
-    "Material change (Type I or II)"
+    "FPI",
+    "Westmoor Gilt Fund, a GS-FPI"
+   ],
+   [
+    "Event",
+    "A material change, Type I or II"
+   ],
+   [
+    "DDP",
+    "Asks when it must report"
+   ],
+   [
+    "Date",
+    "Change effective 1 April 2026"
    ]
   ],
-  "q": "By when?",
+  "q": "By when must Westmoor inform its DDP and give documents?",
   "opts": [
    "Within 7 days",
    "At next renewal",
@@ -19810,10 +20186,22 @@
   "facts": [
    [
     "FPI",
-    "GS-FPI"
+    "Yarrow Gilt Fund, a GS-FPI"
+   ],
+   [
+    "Custodian",
+    "Plans its KYC review calendar"
+   ],
+   [
+    "Bank",
+    "The fund's bank account has its own review cycle"
+   ],
+   [
+    "Question",
+    "What sets the review period?"
    ]
   ],
-  "q": "What sets it?",
+  "q": "What sets the periodicity of Yarrow's KYC review?",
   "opts": [
    "A fixed 2 years",
    "It follows the periodicity applicable to its bank accounts as prescribed by RBI",
@@ -19844,10 +20232,22 @@
   "facts": [
    [
     "Circular",
-    "10 Sep 2025"
+    "10 September 2025 on GS-FPIs"
+   ],
+   [
+    "DDP",
+    "Planning system changes"
+   ],
+   [
+    "Question",
+    "The project plan needs a start date"
+   ],
+   [
+    "Status",
+    "Circular is published"
    ]
   ],
-  "q": "From when?",
+  "q": "From when did the GS-FPI relief apply?",
   "opts": [
    "8 February 2026",
    "10 Sep 2025",
@@ -19878,10 +20278,22 @@
   "facts": [
    [
     "Circular",
-    "Needs a standard operating procedure"
+    "10 September 2025 on GS-FPIs"
+   ],
+   [
+    "Gap",
+    "Needs an operating procedure"
+   ],
+   [
+    "Industry",
+    "Custodians and DDPs ask who drafts it"
+   ],
+   [
+    "Question",
+    "Who writes the SOP?"
    ]
   ],
-  "q": "Who?",
+  "q": "Who formulates the standard operating procedure?",
   "opts": [
    "Each DDP",
    "Each depository",
@@ -19953,11 +20365,23 @@
   "title": "Residents in a G-Sec fund",
   "facts": [
    [
-    "GS-FPI",
-    "Has resident Indian contributors"
+    "FPI",
+    "Zephyr Gilt Fund, a GS-FPI"
+   ],
+   [
+    "Contributors",
+    "Includes resident Indian individuals"
+   ],
+   [
+    "Route",
+    "They want to invest through the fund"
+   ],
+   [
+    "Fund",
+    "Global fund with Indian exposure below 50%"
    ]
   ],
-  "q": "What condition applies?",
+  "q": "What condition applies to the residents' contributions?",
   "opts": [
    "No condition",
    "Only above INR 1 crore",
@@ -19987,15 +20411,23 @@
   "title": "Extension of ODI disclosure start",
   "facts": [
    [
-    "Original date",
-    "5 months after 17 Dec 2024"
+    "Dec 2024 circular",
+    "ODI disclosure provisions were due 5 months after issue"
    ],
    [
-    "Revised date",
-    "?"
+    "Industry",
+    "Asked for more time"
+   ],
+   [
+    "Circular",
+    "16 May 2025 extended the date"
+   ],
+   [
+    "Question",
+    "What is the new date?"
    ]
   ],
-  "q": "To when?",
+  "q": "To what date was the ODI disclosure timeline extended?",
   "opts": [
    "17 November 2025",
    "17 May 2025",
@@ -20025,11 +20457,23 @@
   "title": "What did the extension cover",
   "facts": [
    [
-    "ODI rules",
-    "Paras 2.2 to 2.7 of the Dec 2024 circular"
+    "Dec 2024 circular",
+    "Paras 2.2 to 2.7 got an extension"
+   ],
+   [
+    "Circular",
+    "16 May 2025"
+   ],
+   [
+    "Industry",
+    "Wants to know what the delayed rules cover"
+   ],
+   [
+    "Question",
+    "What do they cover?"
    ]
   ],
-  "q": "What do they cover?",
+  "q": "What do the extended paras cover?",
   "opts": [
    "Fee changes",
    "Additional disclosures by ODI subscribers and FPIs with segregated portfolios",
@@ -20060,10 +20504,22 @@
   "facts": [
    [
     "FPI",
-    "Executes PoA with a digital signature under the IT Act, 2000"
+    "Amberley Fund"
+   ],
+   [
+    "PoA",
+    "Signed with a digital signature under the IT Act, 2000"
+   ],
+   [
+    "Custodian",
+    "Receives it during onboarding"
+   ],
+   [
+    "Question",
+    "Is notarisation or apostille still needed?"
    ]
   ],
-  "q": "Is it needed?",
+  "q": "Is notarisation, apostille or consularisation still needed for Amberley's PoA?",
   "opts": [
    "Yes, notarisation",
    "Yes, apostille",
@@ -20094,10 +20550,22 @@
   "facts": [
    [
     "Circular",
-    "20 Aug 2026"
+    "20 August 2026 on digitally signed PoA"
+   ],
+   [
+    "DDP",
+    "Receives a digitally signed PoA on 25 August"
+   ],
+   [
+    "Question",
+    "Is it accepted?"
+   ],
+   [
+    "Status",
+    "Circular in force"
    ]
   ],
-  "q": "From when?",
+  "q": "From what date can a digitally signed PoA be accepted?",
   "opts": [
    "From 1 Jan 2027",
    "From 1 Dec 2026",
@@ -20128,10 +20596,22 @@
   "facts": [
    [
     "Client",
-    "NRI trading exchange traded derivatives"
+    "An NRI trading exchange traded derivatives"
+   ],
+   [
+    "CP code",
+    "None assigned"
+   ],
+   [
+    "Exchange",
+    "Monitors position limits"
+   ],
+   [
+    "Question",
+    "How are the limits set and monitored?"
    ]
   ],
-  "q": "How?",
+  "q": "How are this NRI's position limits monitored without a CP code?",
   "opts": [
    "Under a separate NRI cap",
    "Not monitored",
@@ -20163,9 +20643,21 @@
    [
     "NRI",
     "Holds a CP code"
+   ],
+   [
+    "Broker",
+    "Offers an exit option"
+   ],
+   [
+    "Circular",
+    "29 July 2025"
+   ],
+   [
+    "Question",
+    "Within how many days of issuance could it ask to exit?"
    ]
   ],
-  "q": "Within how many days?",
+  "q": "Within how many days could existing NRI clients ask to exit CP code?",
   "opts": [
    "Within 90 days of issuance, by email request",
    "7 days",
@@ -20196,10 +20688,22 @@
   "facts": [
    [
     "FPI",
-    "Loses a case before the SEBI Ombudsman"
+    "Bluebell Fund loses a case before the SEBI Ombudsman"
+   ],
+   [
+    "Award",
+    "Orders it to pay a refund"
+   ],
+   [
+    "Manager",
+    "Says awards are only advisory"
+   ],
+   [
+    "Question",
+    "Must it comply?"
    ]
   ],
-  "q": "Must it comply?",
+  "q": "Must Bluebell comply with the Ombudsman award?",
   "opts": [
    "No, awards are advisory",
    "Only if it is Category II",
@@ -20230,10 +20734,22 @@
   "facts": [
    [
     "FPI",
-    "Leaves out a material fact in a document to the DDP"
+    "Cormorant Fund"
+   ],
+   [
+    "Filing",
+    "Leaves out a material fact in a document to its DDP"
+   ],
+   [
+    "DDP",
+    "Later finds the gap"
+   ],
+   [
+    "Question",
+    "Which Code of Conduct rule is breached?"
    ]
   ],
-  "q": "Which rule?",
+  "q": "Which Code of Conduct rule does Cormorant's omission break?",
   "opts": [
    "Confidentiality of trades",
    "Segregation of client money",
@@ -20264,10 +20780,22 @@
   "facts": [
    [
     "FPI",
-    "Manages money for clients"
+    "Driftwood Capital manages money for several clients"
+   ],
+   [
+    "Request",
+    "A journalist asks about a client's recent trades"
+   ],
+   [
+    "Staff",
+    "Wonders what it may share"
+   ],
+   [
+    "Question",
+    "What does the code require?"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Driftwood do about trades done for itself and its clients?",
   "opts": [
    "Keep trades done for itself or its clients confidential",
    "Publish them monthly",
@@ -20298,10 +20826,22 @@
   "facts": [
    [
     "FPI group",
-    "Also runs an advisory business"
+    "Evergreen Group runs the FPI and an advisory arm"
+   ],
+   [
+    "Overlap",
+    "Shared staff and shared offices"
+   ],
+   [
+    "Compliance",
+    "Reviews the structure"
+   ],
+   [
+    "Question",
+    "What relationship must the fund business keep?"
    ]
   ],
-  "q": "What must it keep?",
+  "q": "What relationship must Evergreen's fund business keep with its advisory arm?",
   "opts": [
    "A joint account",
    "An arm’s length relationship",
@@ -20332,10 +20872,22 @@
   "facts": [
    [
     "FPI",
-    "Wants to know its governance duty"
+    "Foxglove Fund"
+   ],
+   [
+    "Board",
+    "Has no written policies"
+   ],
+   [
+    "DDP",
+    "Reviews its Code of Conduct compliance"
+   ],
+   [
+    "Question",
+    "What does the code require?"
    ]
   ],
-  "q": "What does it require?",
+  "q": "What does the Code of Conduct require of Foxglove on governance?",
   "opts": [
    "None",
    "Only a board of three",
@@ -20366,10 +20918,22 @@
   "facts": [
    [
     "FPI",
-    "Sells to a friend to move the price"
+    "Gannet Fund"
+   ],
+   [
+    "Trade",
+    "Sells to a friend's account to move the price of a listed stock"
+   ],
+   [
+    "Exchange",
+    "Spots a pattern"
+   ],
+   [
+    "Question",
+    "Which conduct does the code bar?"
    ]
   ],
-  "q": "Which is barred?",
+  "q": "Which Code of Conduct bar does Gannet's trade breach?",
   "opts": [
    "Any sale",
    "Any trade with a friend",
@@ -20400,10 +20964,22 @@
   "facts": [
    [
     "FPI",
-    "Tells a broker about an upcoming results"
+    "Heron Fund"
+   ],
+   [
+    "Event",
+    "Tells a broker about an upcoming results announcement before it is public"
+   ],
+   [
+    "Broker",
+    "Passes it to clients"
+   ],
+   [
+    "Question",
+    "Which limb of the code is breached?"
    ]
   ],
-  "q": "Which limb?",
+  "q": "Which limb of the Code of Conduct does Heron's tip breach?",
   "opts": [
    "Being party to the passing of price sensitive information to any person or intermediary",
    "False market creation",
@@ -20434,10 +21010,22 @@
   "facts": [
    [
     "FPI",
-    "Wants to know the service standard"
+    "Ibis Fund"
+   ],
+   [
+    "Pressure",
+    "Clients push for a quick trade on a rumour"
+   ],
+   [
+    "Manager",
+    "Wants to follow the majority"
+   ],
+   [
+    "Question",
+    "What does the code require?"
    ]
   ],
-  "q": "What does it require?",
+  "q": "What does the code require of Ibis in how it serves clients?",
   "opts": [
    "Lowest cost",
    "High standards of service, due diligence and independent professional judgment",
@@ -20468,10 +21056,22 @@
   "facts": [
    [
     "FPI",
-    "Operates in India"
+    "Jasper Fund operates in India from abroad"
+   ],
+   [
+    "Staff",
+    "Follow only home-country rules"
+   ],
+   [
+    "Compliance",
+    "Asks what knowledge is required"
+   ],
+   [
+    "Question",
+    "Which rules must it know?"
    ]
   ],
-  "q": "What knowledge?",
+  "q": "What knowledge must Jasper maintain about Indian rules?",
   "opts": [
    "Only the regulations",
    "Only circulars",
@@ -20502,14 +21102,22 @@
   "facts": [
    [
     "Body",
-    "A designated depository participant"
+    "Kestrel Custody Bank, a designated depository participant"
    ],
    [
     "Approval",
-    "Granted by SEBI"
+    "Granted by SEBI in 2020"
+   ],
+   [
+    "Management",
+    "Asks if it must renew every few years"
+   ],
+   [
+    "Question",
+    "How long is it valid?"
    ]
   ],
-  "q": "How long?",
+  "q": "How long is Kestrel Custody's DDP approval valid?",
   "opts": [
    "5 years",
    "3 years renewable",
@@ -20540,10 +21148,22 @@
   "facts": [
    [
     "DDP",
-    "Contravenes circulars issued under the securities laws"
+    "Lanark Custody breaches circulars issued under the securities laws"
+   ],
+   [
+    "SEBI",
+    "Considers suspending its approval"
+   ],
+   [
+    "Lanark",
+    "Asks about its rights"
+   ],
+   [
+    "Question",
+    "What must SEBI give first?"
    ]
   ],
-  "q": "What must SEBI give?",
+  "q": "What must SEBI give Lanark before suspending or withdrawing approval?",
   "opts": [
    "A reasonable opportunity of being heard",
    "Six months’ notice",
@@ -20574,10 +21194,22 @@
   "facts": [
    [
     "DDP",
-    "Wants to surrender approval"
+    "Mallow Custody wants to surrender its approval"
+   ],
+   [
+    "SEBI",
+    "Reviews the request"
+   ],
+   [
+    "Clients",
+    "Many FPI clients still hold accounts"
+   ],
+   [
+    "Question",
+    "Can SEBI attach conditions?"
    ]
   ],
-  "q": "Can SEBI attach conditions?",
+  "q": "Can SEBI attach conditions when accepting Mallow's surrender?",
   "opts": [
    "No, surrender is automatic",
    "Yes, such conditions as it deems fit to protect investors, clients or the market",
@@ -20608,10 +21240,22 @@
   "facts": [
    [
     "FPI",
-    "Registered; wants to buy shares"
+    "Nettlefold Fund is registered"
+   ],
+   [
+    "Plan",
+    "Wants to buy shares next week"
+   ],
+   [
+    "Bank",
+    "Has not appointed a bank branch"
+   ],
+   [
+    "Question",
+    "What must it do first?"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Nettlefold do with a bank before its first investment?",
   "opts": [
    "Appoint an RBI-authorised bank branch for a foreign currency account and a special non-resident rupee account",
    "Open an NRE account",
@@ -20642,10 +21286,22 @@
   "facts": [
    [
     "Compliance officer",
-    "Finds a non-compliance"
+    "Oakhurst Fund's compliance officer finds a non-compliance"
+   ],
+   [
+    "Management",
+    "Asks to wait until year end"
+   ],
+   [
+    "Report",
+    "Someone must be told"
+   ],
+   [
+    "Question",
+    "How and to whom?"
    ]
   ],
-  "q": "How?",
+  "q": "How must the compliance officer report the non-compliance?",
   "opts": [
    "At year end",
    "To the board only",
@@ -20676,10 +21332,22 @@
   "facts": [
    [
     "FPI",
-    "An individual"
+    "An individual investor registered as an FPI"
+   ],
+   [
+    "Officer",
+    "Has no separate compliance officer"
+   ],
+   [
+    "DDP",
+    "Asks who monitors compliance"
+   ],
+   [
+    "Question",
+    "Who is responsible?"
    ]
   ],
-  "q": "Who monitors?",
+  "q": "Who monitors compliance for an individual FPI?",
   "opts": [
    "An appointed officer only",
    "The custodian",
@@ -20710,10 +21378,22 @@
   "facts": [
    [
     "Employee",
-    "Advises on a stock on a public channel"
+    "An analyst at Quillon Fund"
+   ],
+   [
+    "Event",
+    "Gives stock views on a public news channel"
+   ],
+   [
+    "Disclosure",
+    "Mentions her own holdings only"
+   ],
+   [
+    "Family",
+    "Her spouse and her employer also hold the stock"
    ]
   ],
-  "q": "Whose?",
+  "q": "Whose interests must she disclose besides her own?",
   "opts": [
    "Friends",
    "Clients only",
@@ -20744,10 +21424,22 @@
   "facts": [
    [
     "FPI",
-    "Wants to know what to keep"
+    "Redpath Fund"
+   ],
+   [
+    "Audit",
+    "The DDP asks for its records"
+   ],
+   [
+    "Items",
+    "Contract notes, staff diaries, social media posts, broker brochures"
+   ],
+   [
+    "Question",
+    "Which must it keep?"
    ]
   ],
-  "q": "Which is listed?",
+  "q": "Which of these records must Redpath keep under the regulations?",
   "opts": [
    "Social media posts",
    "Employee diaries",
@@ -20778,10 +21470,22 @@
   "facts": [
    [
     "FPI",
-    "Gives stock views on a public channel"
+    "Sandpiper Fund"
+   ],
+   [
+    "Event",
+    "Its manager gives stock views on a public channel"
+   ],
+   [
+    "Interest",
+    "Fund holds a long position in the stock"
+   ],
+   [
+    "Question",
+    "What must come with the advice?"
    ]
   ],
-  "q": "What must come with it?",
+  "q": "What must accompany Sandpiper's stock views on the channel?",
   "opts": [
    "A disclaimer on returns",
    "A disclosure of its interest, including any long or short position",
