@@ -18749,5 +18749,971 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/REI/440",
+    "title": "Stake in a Category III AIF",
+    "facts": [
+      [
+        "FPI",
+        "Wants a 30% stake in a Category III AIF"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ],
+      [
+        "Rule",
+        "Part C para 15(ii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Is it allowed?",
+    "opts": [
+      "Yes up to 49%",
+      "Yes up to 10%",
+      "Yes at any level",
+      "No. An FPI shall not hold more than 25% of a Category III AIF"
+    ],
+    "ans": 3,
+    "why": "An FPI shall not hold more than twenty-five percent stake in a Category III AIF.",
+    "no": [
+      "The cap is 25%.",
+      "The cap is 25%, not 10%.",
+      "A cap applies.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 15",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 15",
+    "q1": "A FPI shall not hold more than twenty five percent stake in a category III AIF.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 1,
+    "ref": "INV/REI/441",
+    "title": "REIT units in the data",
+    "facts": [
+      [
+        "FPI",
+        "Invests in REIT units"
+      ],
+      [
+        "Question",
+        "Under which category is the investment captured?"
+      ],
+      [
+        "Rule",
+        "Part C para 15(iii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Under which category?",
+    "opts": [
+      "“Hybrid Security”",
+      "Equity",
+      "Debt",
+      "Derivatives"
+    ],
+    "ans": 0,
+    "why": "Investments in REITs and InvITs are captured under the category “Hybrid Security” for FPI investment data.",
+    "no": [
+      null,
+      "Not equity.",
+      "Not debt.",
+      "Not derivatives."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 15",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 15",
+    "q1": "Investments in REITs and InvITs shall be captured under the category “Hybrid Security” for the purpose of capturing and disseminating FPI investment data.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/DFL/442",
+    "title": "Buying defaulted bonds",
+    "facts": [
+      [
+        "FPI",
+        "Wants to buy NCDs in default on principal"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ],
+      [
+        "Rule",
+        "Part C para 16(i)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Is it allowed?",
+    "opts": [
+      "No, never",
+      "Only below default of 10%",
+      "Only with SEBI approval",
+      "Yes. FPIs may acquire NCDs or bonds under default, fully or partly, in principal repayment"
+    ],
+    "ans": 3,
+    "why": "FPIs are permitted to acquire NCDs or bonds under default, fully or partly, in repayment of principal on maturity or principal instalment of an amortising bond.",
+    "no": [
+      "Allowed.",
+      "No percentage test.",
+      "No approval needed.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 16",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 16",
+    "q1": "FPIs are permitted to acquire NCDs/bonds, which are under default, either fully or partly, in the repayment of principal on maturity or principal instalment in the case of an amortising bond.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/DFL/443",
+    "title": "Offer terms for defaulted bonds",
+    "facts": [
+      [
+        "FPI",
+        "Wants to buy defaulted bonds from holders"
+      ],
+      [
+        "Question",
+        "What must it disclose?"
+      ],
+      [
+        "To",
+        "Debenture Trustees"
+      ],
+      [
+        "Rule",
+        "Part C para 16(iii)"
+      ]
+    ],
+    "q": "What must it disclose?",
+    "opts": [
+      "The terms of its offer to existing holders it proposes to acquire from",
+      "Nothing",
+      "Only its name",
+      "Its tax status"
+    ],
+    "ans": 0,
+    "why": "The FPI discloses to the Debenture Trustees the terms of its offer to the existing debenture holders or beneficial owners from whom it proposes to acquire.",
+    "no": [
+      null,
+      "Disclosure is required.",
+      "Terms, not just a name.",
+      "Tax status is not the test."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 16",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 16",
+    "q1": "The FPIs shall disclose to the Debenture Trustees, the terms of their offer to the existing debenture holders/beneficial owners of such NCDs/bonds under default",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/DFL/444",
+    "title": "Defaulted bonds and the debt limit",
+    "facts": [
+      [
+        "FPI",
+        "Bought defaulted bonds"
+      ],
+      [
+        "Question",
+        "Against which limit are they reckoned?"
+      ],
+      [
+        "Rule",
+        "Part C para 16(iv)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Against which limit?",
+    "opts": [
+      "None",
+      "The prevalent corporate debt limit",
+      "The equity limit",
+      "The G-Sec limit"
+    ],
+    "ans": 1,
+    "why": "All FPI investments in such bonds are reckoned against the prevalent corporate debt limit.",
+    "no": [
+      "They are counted.",
+      null,
+      "Not equity.",
+      "Not G-Sec."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 16",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 16",
+    "q1": "All investments by FPIs in such bonds shall be reckoned against the prevalent corporate debt limit.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/FDI/445",
+    "title": "Choosing FDI over divestment",
+    "facts": [
+      [
+        "FPI group",
+        "Reaches 10% of a company"
+      ],
+      [
+        "Choice",
+        "Treat the whole investment as FDI"
+      ],
+      [
+        "Question",
+        "What follows?"
+      ],
+      [
+        "Rule",
+        "Part C para 17"
+      ]
+    ],
+    "q": "What follows?",
+    "opts": [
+      "Nothing changes",
+      "The FPI may continue to buy as an FPI",
+      "The FPI loses its registration",
+      "No further portfolio investment in that company under the Regulations; the custodian reports the choice to SEBI, depositories and the issuer"
+    ],
+    "ans": 3,
+    "why": "If the FPI and group opt to treat their entire investment in a company as FDI under Regulation 22(3), they make no further portfolio investment there; they inform custodians, who report to SEBI, depositories and the issuer.",
+    "no": [
+      "The group is barred from further portfolio investment.",
+      "It may not continue as an FPI there.",
+      "The registration stays.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 17",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 17",
+    "q1": "If such FPI and its investor group opt to treat their entire investment into a company as FDI under Regulation 22(3), such FPI including its investor group shall not make further portfolio investment in that company under the Regulations.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/FDI/446",
+    "title": "Selling FDI-marked shares",
+    "facts": [
+      [
+        "FPI group",
+        "Reclassified its holding as FDI"
+      ],
+      [
+        "Question",
+        "How may it sell the shares?"
+      ],
+      [
+        "Reporting",
+        "LEC reporting by the custodian"
+      ],
+      [
+        "Rule",
+        "Part C para 17"
+      ]
+    ],
+    "q": "How may it sell?",
+    "opts": [
+      "Only through the route by which they were acquired",
+      "Any route",
+      "Only off-market",
+      "Only to the issuer"
+    ],
+    "ans": 0,
+    "why": "Such an FPI and its group can sell the securities only through the route in which they were acquired, with appropriate (LEC) reporting by the custodian.",
+    "no": [
+      null,
+      "The same route is required.",
+      "Not any route.",
+      "Not only the issuer."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 17",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 17",
+    "q1": "However, FPI and its investor group will be able to sell these securities only through the route as they were acquired",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/WRO/447",
+    "title": "Writing off stuck securities",
+    "facts": [
+      [
+        "FPI",
+        "Registration invalid; cannot sell its shares"
+      ],
+      [
+        "Question",
+        "What may it do?"
+      ],
+      [
+        "Rule",
+        "Part C para 18"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What may it do?",
+    "opts": [
+      "Write off at will",
+      "Donate them",
+      "Write off the securities, only if its registration is not valid or it intends to surrender",
+      "Sell them off-market always"
+    ],
+    "ans": 2,
+    "why": "Where an FPI cannot sell shares and debt securities, it may write them off, only for FPIs whose registration is not valid or who intend to surrender.",
+    "no": [
+      "Only in those cases.",
+      "No donation route.",
+      null,
+      "Not always possible."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 18",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 18",
+    "q1": "Where an FPI is not able to sell shares and debt securities for any reason, they can write-off such securities as per below process",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/WRO/448",
+    "title": "What the FPI gives up on write-off",
+    "facts": [
+      [
+        "FPI",
+        "Writes off its securities"
+      ],
+      [
+        "Question",
+        "What undertaking is needed?"
+      ],
+      [
+        "Rule",
+        "Part C para 18(i)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What undertaking?",
+    "opts": [
+      "That it will repurchase",
+      "That it will sue",
+      "None",
+      "That it gives away all its rights as beneficial owner of the securities"
+    ],
+    "ans": 3,
+    "why": "The custodian obtains authorisation, and the FPI also gives an undertaking that it is giving away all its rights as beneficial owner of the securities.",
+    "no": [
+      "It surrenders rights.",
+      "No repurchase promise.",
+      "An undertaking is needed.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 18",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 18",
+    "q1": "The FPI should also provide undertaking that it is giving away all its rights as the beneficial owner of the security(ies).",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 3,
+    "ref": "INV/WRO/449",
+    "title": "Dividends after write-off",
+    "facts": [
+      [
+        "Custodian",
+        "Receives monetary corporate benefits"
+      ],
+      [
+        "Question",
+        "Where do they go?"
+      ],
+      [
+        "Deadline",
+        "30 days"
+      ],
+      [
+        "Rule",
+        "Part C para 18(v)"
+      ]
+    ],
+    "q": "Where do they go?",
+    "opts": [
+      "To SEBI’s Investor Protection and Education Fund within 30 days of receipt",
+      "To the FPI",
+      "To the issuer",
+      "To the DDP"
+    ],
+    "ans": 0,
+    "why": "Monetary corporate benefits received by the custodian are credited to the Investors Protection and Education Fund of SEBI not later than 30 days from receipt.",
+    "no": [
+      null,
+      "Not to the FPI.",
+      "Not back to the issuer.",
+      "Not to the DDP."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 18",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 18",
+    "q1": "Monetary corporate benefits if received by the custodians shall be credited to the Investors Protection and Education Fund of SEBI not later than 30 days from the date of receipt of the same.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "IV",
+    "d": 2,
+    "ref": "INV/WRO/450",
+    "title": "Frozen demat after write-off",
+    "facts": [
+      [
+        "Custodian",
+        "Cannot extinguish electronic securities"
+      ],
+      [
+        "Question",
+        "What must it do?"
+      ],
+      [
+        "Rule",
+        "Part C para 18(iii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What must it do?",
+    "opts": [
+      "Freeze the depository account with the reason “Write off securities as per client request” and inform the depositories",
+      "Delete the account",
+      "Sell the securities",
+      "Do nothing"
+    ],
+    "ans": 0,
+    "why": "Because electronic securities cannot be extinguished, the custodian freezes the depository account with the reason “Write off securities as per client request” and informs the depositories.",
+    "no": [
+      null,
+      "It freezes, not deletes.",
+      "No sale.",
+      "Action is needed."
+    ],
+    "cite": "Master Circular (30 May 2024) Part C para 18",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 18",
+    "q1": "custodian shall freeze depository account with reason being ‘Write off securities as per client request’ in the depository system and intimate such action to Depositories.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODI/460",
+    "title": "Index ODIs and the 20% rule",
+    "facts": [
+      [
+        "ODI",
+        "Issued on a global index"
+      ],
+      [
+        "Indian weight",
+        "15% of the index"
+      ],
+      [
+        "Hedged",
+        "Onshore in India"
+      ],
+      [
+        "Question",
+        "Is it an ODI?"
+      ]
+    ],
+    "q": "Is it an ODI?",
+    "opts": [
+      "Yes always",
+      "No. Where the Indian underlying is under 20% of a non-proprietary index, it is not regarded as an ODI even if hedged onshore",
+      "Yes if hedged",
+      "Yes above 10%"
+    ],
+    "ans": 1,
+    "why": "For non-proprietary indices such as MSCI World, trades where the Indian underlying is less than 20% of the index are not ODIs even if hedged onshore.",
+    "no": [
+      "The 20% threshold applies.",
+      null,
+      "Hedging does not change it.",
+      "The test is 20%, not 10%."
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 1(iv)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 1(iv)",
+    "q1": "In determining whether a derivative instrument issued is an ODI or not, the threshold for trades with non-proprietary indices (e.g. MSCI World or MSCI EM Asia) as underlying shall be taken as 20%",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 2,
+    "ref": "INV/ODI/461",
+    "title": "Synthetic shorts",
+    "facts": [
+      [
+        "Issuer",
+        "FPI"
+      ],
+      [
+        "Product",
+        "ODI giving the client a short on an Indian stock"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ],
+      [
+        "Rule",
+        "Part D para 1(v)"
+      ]
+    ],
+    "q": "Is it allowed?",
+    "opts": [
+      "Yes if hedged",
+      "Yes for Category I",
+      "No. Synthetic short activities remain prohibited for FPIs",
+      "Yes for 30 days"
+    ],
+    "ans": 2,
+    "why": "Synthetic short activities, where ODIs have the effect of a short sale in Indian securities, continue to be prohibited for FPIs.",
+    "no": [
+      "Hedging does not cure it.",
+      "Category is not the test.",
+      null,
+      "No time-limited exception."
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 1(v)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 1(v)",
+    "q1": "Synthetic short activities, where ODI are issued which has the effect of short sale in the Indian securities, continue to be prohibited for FPIs.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "INV/ODI/462",
+    "title": "Subscriber and its manager",
+    "facts": [
+      [
+        "ODI issuer",
+        "Subscriber acts through an investment manager from a FATF member country"
+      ],
+      [
+        "Question",
+        "What must the issuer ensure?"
+      ],
+      [
+        "Rule",
+        "Part D para 1(vi)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What must it ensure?",
+    "opts": [
+      "Nothing",
+      "That the manager is a bank",
+      "That SEBI has approved",
+      "That it has collected documents or information enough to satisfy itself about the subscriber and manager relationship"
+    ],
+    "ans": 3,
+    "why": "The ODI issuer must collect documents or information sufficient to satisfy itself about the relationship between the subscriber and its investment manager from a FATF member country.",
+    "no": [
+      "Documentation is required.",
+      "Not necessarily a bank.",
+      "No approval needed.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 1(vi)",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 1(vi)",
+    "q1": "ODI issuer shall ensure that it has collected documents/ information enough to satisfy itself with regard to the relationship between the ODI subscriber and its Investment Manager",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 2,
+    "ref": "KYC/ODI/463",
+    "title": "ODI KYC records",
+    "facts": [
+      [
+        "ODI issuing FPI",
+        "Holds subscriber KYC"
+      ],
+      [
+        "Question",
+        "What must it do?"
+      ],
+      [
+        "Rule",
+        "Part D para 2(ii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What must it do?",
+    "opts": [
+      "Delete them after a year",
+      "Send them to SEBI monthly",
+      "Maintain the KYC documents at all times and make them available to SEBI on demand",
+      "Keep them only with the custodian"
+    ],
+    "ans": 2,
+    "why": "ODI issuing FPIs maintain KYC documents on ODI subscribers at all times and make them available to SEBI on demand.",
+    "no": [
+      "It keeps them.",
+      "On demand, not monthly.",
+      null,
+      "The issuer keeps them."
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 2",
+    "q1": "The ODI issuing FPIs shall maintain with them at all times the KYC documents regarding ODI subscribers and should be made available to SEBI on demand.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "KYC/ODI/464",
+    "title": "High-risk ODI subscribers",
+    "facts": [
+      [
+        "ODI subscriber",
+        "High-risk"
+      ],
+      [
+        "Question",
+        "How often is KYC reviewed?"
+      ],
+      [
+        "Others",
+        "Every three years"
+      ],
+      [
+        "Rule",
+        "Part D para 2(v)"
+      ]
+    ],
+    "q": "How often?",
+    "opts": [
+      "Every three years",
+      "Every five years",
+      "Every eight years",
+      "Yearly"
+    ],
+    "ans": 3,
+    "why": "KYC review of ODI subscribers follows risk criteria set by the issuer: yearly for high-risk subscribers and once every three years for others.",
+    "no": [
+      "That is for other subscribers.",
+      "Too long.",
+      "Too long.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 2",
+    "q1": "a) In case of high risk ODI subscribers, on yearly basis",
+    "q2s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 2",
+    "q2": "b) In case of all other ODI subscribers, once every three years.",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 2,
+    "ref": "KYC/ODI/465",
+    "title": "Suspicious ODI activity",
+    "facts": [
+      [
+        "ODI issuer",
+        "Notices suspicious subscriber activity"
+      ],
+      [
+        "Question",
+        "Where is a report filed?"
+      ],
+      [
+        "Rule",
+        "Part D para 2(vi)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Where?",
+    "opts": [
+      "With the Indian Financial Intelligence Unit",
+      "With the stock exchange",
+      "With RBI",
+      "With the depository"
+    ],
+    "ans": 0,
+    "why": "ODI issuing FPIs file suspicious transaction reports, if any, with the Indian Financial Intelligence Unit in relation to ODIs issued by them.",
+    "no": [
+      null,
+      "FIU-IND receives it.",
+      "Not RBI.",
+      "Not the depository."
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 2",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 2",
+    "q1": "ODI issuing FPIs shall file suspicious transaction reports, if any, with the Indian Financial Intelligence Unit, in relation to the ODIs issued by it.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 2,
+    "ref": "OBL/ODI/466",
+    "title": "Reporting ODI transfers",
+    "facts": [
+      [
+        "ODI issuer",
+        "Files monthly ODI reports"
+      ],
+      [
+        "Question",
+        "What must the monthly report now include?"
+      ],
+      [
+        "Rule",
+        "Part D para 3(i)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "What must it include?",
+    "opts": [
+      "Only the final holder",
+      "Only new issuances",
+      "Nothing more",
+      "All intermediate transfers during the month"
+    ],
+    "ans": 3,
+    "why": "Monthly ODI reports must also include all the intermediate transfers during the month.",
+    "no": [
+      "Intermediate transfers are included.",
+      "Not only the final holder.",
+      "More is required.",
+      null
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 3",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 3",
+    "q1": "The Board decided that in the monthly reports on ODIs all the intermediate transfers during the month would also be required to be reported.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 2,
+    "ref": "OBL/ODI/467",
+    "title": "Reconfirming ODI positions",
+    "facts": [
+      [
+        "ODI issuer",
+        "Holds outstanding ODI positions"
+      ],
+      [
+        "Question",
+        "How often must it reconfirm positions?"
+      ],
+      [
+        "Rule",
+        "Part D para 3(ii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "How often?",
+    "opts": [
+      "On a semi-annual basis",
+      "Monthly",
+      "Annually",
+      "Never"
+    ],
+    "ans": 0,
+    "why": "ODI issuers reconfirm ODI positions semi-annually and report any divergence from monthly data to SEBI.",
+    "no": [
+      null,
+      "Not monthly.",
+      "Not annually.",
+      "It is required."
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 3",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 3",
+    "q1": "ODI Issuers shall be required to carry out reconfirmation of the ODI positions on a semiannual basis.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 3,
+    "ref": "OBL/ODI/468",
+    "title": "CEO certificate on ODI controls",
+    "facts": [
+      [
+        "ODI issuer",
+        "Calendar year just ended"
+      ],
+      [
+        "Question",
+        "Who signs the periodic evaluation certificate, and by when?"
+      ],
+      [
+        "Rule",
+        "Part D para 3(iii)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "Who and when?",
+    "opts": [
+      "The compliance officer, within a year",
+      "The Chief Executive Officer or equivalent, within one month of the end of every calendar year",
+      "The custodian, within a month",
+      "The CEO, within three months"
+    ],
+    "ans": 1,
+    "why": "ODI issuers review controls, systems and procedures periodically; a certificate is submitted annually to SEBI by the CEO or equivalent within one month from the close of every calendar year.",
+    "no": [
+      "The CEO signs.",
+      null,
+      "The CEO signs.",
+      "The window is one month."
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 3",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 3",
+    "q1": "A certificate in this regard should be submitted on an annual basis to SEBI by the Chief Executive Officer or equivalent of the ODI Issuer. The said certificate should be filed within one month from the close of every calendar year.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "V",
+    "d": 2,
+    "ref": "OBL/ODI/469",
+    "title": "Monthly ODI reports",
+    "facts": [
+      [
+        "ODI issuer",
+        "Report for December"
+      ],
+      [
+        "Question",
+        "By when?"
+      ],
+      [
+        "Rule",
+        "Part D para 3(iv)"
+      ],
+      [
+        "Date",
+        "Today"
+      ]
+    ],
+    "q": "By when?",
+    "opts": [
+      "By the end of the month",
+      "By the 25th",
+      "By the 10th of the following month",
+      "Within a quarter"
+    ],
+    "ans": 2,
+    "why": "Reports must be submitted by the 10th of every month for the previous month in the format specified by SEBI.",
+    "no": [
+      "The deadline is the 10th.",
+      "The deadline is the 10th.",
+      null,
+      "Monthly, not quarterly."
+    ],
+    "cite": "Master Circular (30 May 2024) Part D para 3",
+    "status": "live",
+    "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part D para 3",
+    "q1": "Following reports need to be submitted by the 10th of every month for the previous month in the format specified by SEBI",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
