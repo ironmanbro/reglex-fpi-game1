@@ -6226,8 +6226,8 @@
     "Says the cousin is not the FPI and the trade is a family matter"
    ],
    [
-    "Source",
-    "Trade records show the order came after a board call"
+    "Records",
+    "The order was placed after a board call"
    ]
   ],
   "q": "Is this a breach for Orchid Bay's Code of Conduct?",
@@ -9384,14 +9384,22 @@
   "facts": [
    [
     "FPI",
-    "Old Harbour Trust"
+    "Old Harbour Trust, a registered Category II FPI"
    ],
    [
     "Holding",
-    "Physical share certificates bought last month"
+    "Bought physical share certificates last month in a private deal"
+   ],
+   [
+    "Custodian",
+    "Refuses to book them"
+   ],
+   [
+    "Manager",
+    "Says paper shares are fine because they are listed"
    ]
   ],
-  "q": "Can it hold the paper shares?",
+  "q": "Can Old Harbour Trust hold the paper shares?",
   "opts": [
    "Yes, for a year after purchase",
    "Yes, if the custodian vouches for them",
@@ -9842,14 +9850,22 @@
   "facts": [
    [
     "FPI",
-    "Open-ended fund from Luxembourg"
+    "Rhine Valley Open-Ended Fund, organised in Luxembourg"
    ],
    [
-    "DDP role",
-    "Checks the FPI itself"
+    "Investors",
+    "4,000 retail unit holders across Europe"
+   ],
+   [
+    "DDP",
+    "Does due diligence on the fund itself"
+   ],
+   [
+    "Question from DDP",
+    "Who must KYC the unit holders?"
    ]
   ],
-  "q": "Who is responsible for KYC on the fund investors?",
+  "q": "Who is responsible for KYC on Rhine Valley's investors?",
   "opts": [
    "The depository",
    "The FPI, under the rules applicable to it in the jurisdiction where it is organised",
@@ -10174,14 +10190,22 @@
   "facts": [
    [
     "FPI A",
-    "Registered fund, 60% owned by a parent"
+    "Alder Fund, 60% owned by Ridgeway Holdings"
    ],
    [
     "FPI B",
-    "Registered fund, also 60% owned by the same parent"
+    "Birch Fund, also 60% owned by Ridgeway Holdings"
+   ],
+   [
+    "Holdings",
+    "Each holds 6% of an Indian company"
+   ],
+   [
+    "Custodian",
+    "Tests each fund against the single-FPI limit"
    ]
   ],
-  "q": "How are the two funds treated?",
+  "q": "How are Alder and Birch treated for the investment limit?",
   "opts": [
    "As one group only if both hold the same securities",
    "As one investor group; their investment limits are clubbed at the limit for a single FPI",
@@ -10212,14 +10236,22 @@
   "facts": [
    [
     "FPIs",
-    "Two public retail funds under common control"
+    "Two open-ended public retail funds run by one asset manager"
    ],
    [
-    "Type",
-    "Open-ended mutual funds appropriately regulated"
+    "Control",
+    "Both under common control of the manager"
+   ],
+   [
+    "Regulation",
+    "Each is appropriately regulated in its home country"
+   ],
+   [
+    "Holdings",
+    "Each holds 6% of an Indian company"
    ]
   ],
-  "q": "Are their limits clubbed?",
+  "q": "Are the two funds' holdings clubbed for the single-FPI limit?",
   "opts": [
    "No, but only if both are insurance companies",
    "Yes. Common control always clubs",
@@ -10250,18 +10282,22 @@
   "facts": [
    [
     "Vehicle",
-    "A segregated insurance portfolio linked to one investor"
+    "A segregated insurance portfolio set up for one investor"
    ],
    [
     "Claim",
-    "Treated as a public retail fund"
+    "The insurer calls it a public retail fund to avoid clubbing"
    ],
    [
-    "Source",
-    "Explanation to Reg 22(4)"
+    "Structure",
+    "One investor, no pooling with others"
+   ],
+   [
+    "Custodian",
+    "Tests the Reg 22(4) exception"
    ]
   ],
-  "q": "Does it qualify?",
+  "q": "Does the vehicle qualify as a public retail fund?",
   "opts": [
    "No, because insurers can never qualify",
    "Yes. All insurers qualify",
@@ -10418,18 +10454,22 @@
   "facts": [
    [
     "DDP",
-    "Opens a joint account for two entities"
+    "Harbour Custody Bank opens a joint account for two funds"
    ],
    [
-    "Check",
-    "KYC done on the first holder only"
+    "KYC done",
+    "On the first holder only"
    ],
    [
-    "Reg",
-    "31(1)(f)"
+    "Second holder",
+    "Not yet verified"
+   ],
+   [
+    "Compliance",
+    "Asks if one KYC is enough"
    ]
   ],
-  "q": "Is KYC on one holder enough?",
+  "q": "Is KYC on one holder enough for Harbour Custody?",
   "opts": [
    "Yes. The first named holder is enough",
    "No. The DDP needs systems to ensure each joint holder meets FPI requirements and must do KYC due diligence on each",
@@ -10460,14 +10500,22 @@
   "facts": [
    [
     "DDP",
-    "Asked to let an unregistered fund invest"
+    "Harbour Custody Bank"
+   ],
+   [
+    "Fund",
+    "Starlit Fund wants to invest this week"
    ],
    [
     "Status",
-    "Registration pending"
+    "Its FPI registration is pending"
+   ],
+   [
+    "Sales team",
+    "Says the DDP can allow trading first"
    ]
   ],
-  "q": "May the DDP allow it to invest?",
+  "q": "May the DDP let Starlit invest while its registration is pending?",
   "opts": [
    "No. The DDP must ensure only registered FPIs are allowed to invest in the securities market",
    "Yes, pending registration",
@@ -10498,18 +10546,22 @@
   "facts": [
    [
     "DDP",
-    "Registers a new fund"
+    "Harbour Custody Bank registers a new fund"
    ],
    [
-    "Fact",
-    "Fund is 70% owned by an existing FPI"
+    "Applicant",
+    "Tern Fund, 70% owned by an existing FPI"
    ],
    [
-    "Reg",
-    "31(2)(a)"
+    "Check",
+    "Group membership not yet looked at"
+   ],
+   [
+    "Staff",
+    "Believe the group check is for renewals only"
    ]
   ],
-  "q": "What must the DDP check?",
+  "q": "What must the DDP check about Tern?",
   "opts": [
    "Whether the applicant forms part of any investor group, at registration and whenever applicable",
    "Only the applicant PAN",
@@ -10540,18 +10592,22 @@
   "facts": [
    [
     "DDP",
-    "Wants to open the demat account first"
+    "Harbour Custody Bank"
    ],
    [
-    "AML checks",
-    "To follow later"
+    "Applicant",
+    "Crest Fund has its certificate"
    ],
    [
-    "Reg",
-    "31(2)(b)"
+    "Plan",
+    "Open the demat account first, run AML checks later"
+   ],
+   [
+    "Risk team",
+    "Objects"
    ]
   ],
-  "q": "Can the demat account be opened first?",
+  "q": "Can the DDP open Crest's demat account before the AML checks?",
   "opts": [
    "Yes, if the checks follow in 30 days",
    "Yes, for Category I FPIs",
@@ -10624,18 +10680,22 @@
   "facts": [
    [
     "FPI",
-    "Holds a general FPI depository account"
+    "Linden Fund holds a general FPI depository account"
    ],
    [
     "Plan",
-    "Opens a separate account for VRR securities"
+    "Open a separate account to hold VRR securities"
    ],
    [
-    "Reg",
-    "31(2)(c) proviso"
+    "Custodian",
+    "Asks if a second account is a breach"
+   ],
+   [
+    "Scheme",
+    "Voluntary Retention Route"
    ]
   ],
-  "q": "Is it a breach?",
+  "q": "Is a separate depository account for VRR securities a breach?",
   "opts": [
    "Yes, one account only",
    "No. A proviso lets an FPI open separate depository accounts for the Voluntary Retention Route or other schemes specified by RBI or SEBI",
@@ -10666,18 +10726,22 @@
   "facts": [
    [
     "FPI",
-    "Reports a change in common ownership"
+    "Mistral Fund reports a change in its common ownership"
    ],
    [
     "DDP",
-    "Files the paper"
+    "Files the paper and moves on"
    ],
    [
-    "Reg",
-    "31(2)(e)"
+    "New owner",
+    "Holds 55% through an offshore parent"
+   ],
+   [
+    "Risk team",
+    "Asks what the DDP should do"
    ]
   ],
-  "q": "What must the DDP do?",
+  "q": "What must the DDP do on Mistral's ownership change?",
   "opts": [
    "Nothing; just record it",
    "Re-assess the eligibility of the FPI",
@@ -10708,18 +10772,22 @@
   "facts": [
    [
     "DDP",
-    "Also sells custody and trading services"
+    "Capstone Custody also sells trading services"
    ],
    [
     "Concern",
-    "Registration decisions might favour its clients"
+    "Registration decisions might favour its own clients"
    ],
    [
-    "Reg",
-    "31(3)"
+    "Regulator",
+    "Asks how it manages the overlap"
+   ],
+   [
+    "Board",
+    "Proposes a shared compliance desk"
    ]
   ],
-  "q": "What must the DDP maintain?",
+  "q": "What must Capstone maintain between registering FPIs and its other business?",
   "opts": [
    "Nothing; conflicts are fine",
    "A fee waiver for related clients",
@@ -10750,18 +10818,22 @@
   "facts": [
    [
     "DDP",
-    "Last reviewed its controls three years ago"
+    "Capstone Custody last reviewed its controls three years ago"
    ],
    [
     "Scope",
-    "Systems, procedures, controls"
+    "Systems, procedures and controls"
    ],
    [
-    "Reg",
-    "31(5)"
+    "Reviewer",
+    "Its own internal team"
+   ],
+   [
+    "Board",
+    "Wants to wait another two years"
    ]
   ],
-  "q": "How often?",
+  "q": "How often must a DDP review its systems and controls, and by whom?",
   "opts": [
    "Every two years",
    "Every five years",
@@ -10792,18 +10864,22 @@
   "facts": [
    [
     "DDP",
-    "Calendar year 2026 audit report on internal control"
+    "Capstone Custody"
    ],
    [
-    "Action Taken Report",
-    "Also due"
+    "Report",
+    "Audit report on internal control for calendar year 2026"
    ],
    [
-    "Reg",
-    "31(6)–(7)"
+    "Also due",
+    "An Action Taken Report on any findings"
+   ],
+   [
+    "Compliance head",
+    "Plans to file it in August 2027"
    ]
   ],
-  "q": "When is the annual audit report due?",
+  "q": "When is the annual audit report due and how often are Action Taken Reports filed?",
   "opts": [
    "Within ninety days of the next calendar year, with Action Taken Reports quarterly",
    "By 31 March of the next year only",
@@ -10834,14 +10910,22 @@
   "facts": [
    [
     "DDP",
-    "Ignores the Investor Charter"
+    "Capstone Custody ignores the Investor Charter"
    ],
    [
-    "Date",
-    "In force from February 2025"
+    "In force",
+    "Since February 2025"
+   ],
+   [
+    "Staff",
+    "Say it is only guidance"
+   ],
+   [
+    "SEBI",
+    "Raises it in an inspection"
    ]
   ],
-  "q": "What does Reg 31A require?",
+  "q": "What does Reg 31A require of a DDP about the Investor Charter?",
   "opts": [
    "The DDP must ensure compliance with the Investor Charter specified by SEBI from time to time",
    "The DDP may adopt its own charter",
@@ -10872,18 +10956,22 @@
   "facts": [
    [
     "DDP",
-    "Moves its FPI files to a new office"
+    "Capstone Custody moves its FPI files to a new office"
    ],
    [
     "Records",
-    "Registration records"
+    "Registration records and supporting documents"
    ],
    [
-    "Reg",
-    "32(2)"
+    "Move date",
+    "Next month"
+   ],
+   [
+    "Compliance",
+    "Asks whether SEBI needs to know"
    ]
   ],
-  "q": "Must SEBI be told?",
+  "q": "Must Capstone tell SEBI where the records now sit?",
   "opts": [
    "No. Location is the DDP business",
    "Yes. The DDP must intimate SEBI in writing of the location where books, records and documents are maintained",
@@ -10914,15 +11002,19 @@
   "facts": [
    [
     "DDP",
-    "Compliance officer finds a non-compliance"
+    "Capstone Custody"
+   ],
+   [
+    "Event",
+    "Its compliance officer finds a non-compliance in FPI onboarding"
    ],
    [
     "Management",
-    "Wants to handle it quietly"
+    "Wants to fix it quietly first"
    ],
    [
-    "Reg",
-    "33"
+    "Timeline",
+    "Found on a Monday"
    ]
   ],
   "q": "What must the compliance officer do?",
@@ -10956,18 +11048,22 @@
   "facts": [
    [
     "Employee",
-    "DDP employee gives a stock tip on TV"
+    "A Capstone Custody employee on a business channel"
+   ],
+   [
+    "Event",
+    "Gives a stock tip on TV"
    ],
    [
     "Interest",
-    "She holds a long position, undisclosed"
+    "She holds a long position, not disclosed"
    ],
    [
-    "Reg",
-    "35"
+    "Employer",
+    "Capstone also holds the stock"
    ]
   ],
-  "q": "Is the tip allowed?",
+  "q": "Is the tip allowed as given?",
   "opts": [
    "No. Investment advice in public media needs disclosure of long or short positions, including those of dependent family and the employer",
    "Yes, advice is always allowed",
@@ -10998,18 +11094,22 @@
   "facts": [
    [
     "SEBI",
-    "Plans an inspection of a DDP"
+    "Plans an inspection of Capstone Custody"
    ],
    [
     "Notice",
     "Seven days"
    ],
    [
-    "Reg",
-    "37"
+    "DDP",
+    "Complains the notice is unfair"
+   ],
+   [
+    "Order",
+    "No written direction to waive notice"
    ]
   ],
-  "q": "Is seven days enough?",
+  "q": "Is seven days' notice enough?",
   "opts": [
    "No. SEBI must give not less than ten days’ notice unless it directs in writing that none should be given in the interest of investors",
    "Yes, seven days is the rule",
@@ -11040,15 +11140,19 @@
   "facts": [
    [
     "SEBI",
-    "Receives a complaint about a DDP"
+    "Receives a complaint about Capstone Custody"
    ],
    [
     "Concern",
     "Records may be destroyed if notice is given"
    ],
    [
-    "Reg",
-    "37(1) proviso"
+    "Officer",
+    "Wants to arrive unannounced"
+   ],
+   [
+    "Order",
+    "SEBI is satisfied it is in the interest of investors"
    ]
   ],
   "q": "Can SEBI inspect without notice?",
@@ -11082,15 +11186,19 @@
   "facts": [
    [
     "DDP",
-    "Refuses to give access to premises and computer data"
+    "Capstone Custody refuses access to premises and computer data"
    ],
    [
     "Officer",
     "Needs copies of relevant documents"
    ],
    [
-    "Reg",
-    "38"
+    "Staff",
+    "Say the files are confidential"
+   ],
+   [
+    "SEBI",
+    "Has issued the inspection order"
    ]
   ],
   "q": "Is refusal allowed?",
@@ -11124,18 +11232,22 @@
   "facts": [
    [
     "Officer",
-    "Wants to record a statement from a DDP director"
+    "Inspecting officer for SEBI"
+   ],
+   [
+    "Wish",
+    "Record a statement from a Capstone director"
    ],
    [
     "DDP",
-    "Objects"
+    "Objects, saying a statement is not required"
    ],
    [
-    "Reg",
-    "38(3)"
+    "Inspection",
+    "Order is valid"
    ]
   ],
-  "q": "Can the officer record the statement?",
+  "q": "Can the officer record the director's statement?",
   "opts": [
    "No, only the compliance officer may speak",
    "Only with the DDP’s permission",
@@ -11165,19 +11277,23 @@
   "title": "Interim findings",
   "facts": [
    [
-    "Officer",
-    "Inspection is ongoing"
+    "Inspecting officer",
+    "Examining Harbour Custody for SEBI"
+   ],
+   [
+    "Status",
+    "Inspection is ongoing, three weeks in"
    ],
    [
     "SEBI",
     "Wants a progress report"
    ],
    [
-    "Reg",
-    "39"
+    "Question",
+    "Can an interim report be sent?"
    ]
   ],
-  "q": "Can an interim report be sent?",
+  "q": "Can the inspecting officer send an interim report to SEBI?",
   "opts": [
    "Yes, if SEBI directs; the final report goes as soon as possible on completion",
    "No, only a final report",
@@ -11208,18 +11324,22 @@
   "facts": [
    [
     "SEBI",
-    "Has the inspection report"
+    "Has the inspection report on Harbour Custody"
    ],
    [
     "Findings",
-    "Serious lapses at the DDP"
+    "Serious lapses in FPI KYC"
    ],
    [
-    "Reg",
-    "40"
+    "DDP",
+    "Asks what SEBI may do"
+   ],
+   [
+    "Board",
+    "Fears only a warning"
    ]
   ],
-  "q": "What can SEBI do?",
+  "q": "What can SEBI do after the adverse report?",
   "opts": [
    "Nothing without a court order",
    "Take such action as it deems fit, including action under Chapter V of the SEBI (Intermediaries) Regulations, 2008",
@@ -11250,18 +11370,22 @@
   "facts": [
    [
     "SEBI",
-    "Wants a forensic review of a DDP"
+    "Wants a forensic review of Harbour Custody"
    ],
    [
     "Tool",
-    "Appoint an auditor"
+    "Appoint an outside auditor"
    ],
    [
-    "Reg",
-    "41"
+    "Auditor",
+    "Asks if it needs SEBI's own officers alongside it"
+   ],
+   [
+    "DDP",
+    "Asks about its duties"
    ]
   ],
-  "q": "Does the auditor have the same powers?",
+  "q": "Does the appointed auditor have the same powers as an inspecting officer?",
   "opts": [
    "No, the auditor may only read reports",
    "Yes. The auditor has the same powers as the inspecting officer and the DDP owes the same obligations",
@@ -11334,18 +11458,22 @@
   "facts": [
    [
     "DDP",
-    "Processing a CAF-portal application"
+    "Harbour Custody processes a CAF-portal application"
    ],
    [
     "PAN",
     "Reflected in the CAF module"
    ],
    [
-    "Source",
-    "Automated feed from the Income Tax department"
+    "Feed",
+    "Comes automatically from the Income Tax department"
+   ],
+   [
+    "Staff",
+    "Ask whether to ask for a PAN card copy"
    ]
   ],
-  "q": "What may the DDP do?",
+  "q": "What may the DDP do about the PAN?",
   "opts": [
    "Ask for a notarised PAN card",
    "Wait 30 days for SEBI confirmation",
@@ -11502,14 +11630,22 @@
   "facts": [
    [
     "FPI",
-    "Registered address in Singapore"
+    "Tern Fund"
    ],
    [
-    "Check",
-    "DDP due diligence"
+    "Registered address",
+    "Singapore"
+   ],
+   [
+    "Manager",
+    "Based in London"
+   ],
+   [
+    "DDP",
+    "Does due diligence and reads the registration number"
    ]
   ],
-  "q": "What does the code show?",
+  "q": "What does the country code in Tern's registration number show?",
   "opts": [
    "The country of its fund manager",
    "The country of its registered or residence address",
@@ -11666,14 +11802,22 @@
   "facts": [
    [
     "Applicant",
-    "Fund controlled by NRIs"
+    "Zenith Opportunities Fund"
+   ],
+   [
+    "Control",
+    "Controlled by NRIs through its investment manager"
    ],
    [
     "Manager",
     "Indian-incorporated and registered with SEBI"
+   ],
+   [
+    "DDP",
+    "Asks if NRI control is a bar"
    ]
   ],
-  "q": "Is control by NRIs a problem?",
+  "q": "Is control by NRIs a problem for Zenith?",
   "opts": [
    "Yes, never allowed",
    "Yes, unless the NRIs are below 10%",
@@ -11703,15 +11847,23 @@
   "title": "Non-investing FPIs",
   "facts": [
    [
-    "Applicant",
-    "Non-investing FPI"
+    "Applicant A",
+    "A non-investing FPI"
    ],
    [
-    "Other case",
-    "Invests only in Indian mutual fund units"
+    "Applicant B",
+    "An FPI that invests only in Indian mutual fund units"
+   ],
+   [
+    "NRI holding",
+    "Both have NRI contributors above the usual limits"
+   ],
+   [
+    "DDP",
+    "Tests the NRI/OCI/RI limits"
    ]
   ],
-  "q": "Do the limits apply?",
+  "q": "Do the NRI/OCI/RI limits apply to them?",
   "opts": [
    "Yes, always",
    "Yes, but at double the cap",
@@ -11868,14 +12020,22 @@
   "facts": [
    [
     "FPI",
-    "Umbrella fund"
+    "Pinewood Umbrella Fund"
    ],
    [
     "Plan",
-    "Add investment manager name as a suffix"
+    "Add its investment manager's name as a suffix"
+   ],
+   [
+    "Registered name",
+    "Pinewood Umbrella Fund"
+   ],
+   [
+    "DDP",
+    "Asks if the new name needs approval"
    ]
   ],
-  "q": "May it do that?",
+  "q": "May Pinewood add the manager's name as a suffix?",
   "opts": [
    "No, names are fixed",
    "Yes. It may add the name of its investment manager, umbrella fund or trustee as a suffix",
@@ -11948,14 +12108,22 @@
   "facts": [
    [
     "Applicant",
-    "Non-individual FPI applicant"
+    "Quartz Fund, a non-individual applicant"
    ],
    [
     "LEI",
     "Not available yet"
+   ],
+   [
+    "DDP",
+    "Has the rest of the form"
+   ],
+   [
+    "Fund",
+    "Wants registration this week"
    ]
   ],
-  "q": "Can it be registered?",
+  "q": "Can Quartz be registered without its LEI?",
   "opts": [
    "Yes, LEI can follow",
    "No. Fresh registrations are carried out only on receipt of the LEI details",
@@ -12028,14 +12196,22 @@
   "facts": [
    [
     "FPI",
-    "Bank FPI with a branch in India"
+    "Great Plains Bank, an FPI with a branch in India"
+   ],
+   [
+    "Earlier step",
+    "Had to refer to SEBI/RBI at the first registration"
    ],
    [
     "Event",
-    "Continuance of registration"
+    "Its three-year block ends"
+   ],
+   [
+    "DDP",
+    "Asks if referral is needed again"
    ]
   ],
-  "q": "Is referral needed again?",
+  "q": "Is a fresh reference to SEBI or RBI needed when Great Plains continues its registration?",
   "opts": [
    "No. No reference to SEBI or RBI is required for continuance",
    "Yes, every block",
@@ -12066,14 +12242,22 @@
   "facts": [
    [
     "Applicant",
-    "Insurance company"
+    "Brightmoor Insurance"
    ],
    [
-    "Regulation",
-    "Regulated in its home country, but in a different capacity"
+    "Home regulator",
+    "Regulates it as a bank holding company, not as an insurer"
+   ],
+   [
+    "Plan",
+    "Invest as an insurer"
+   ],
+   [
+    "DDP",
+    "Asks if it is appropriately regulated"
    ]
   ],
-  "q": "Is it appropriately regulated?",
+  "q": "Is Brightmoor appropriately regulated as an insurer?",
   "opts": [
    "Only if regulated in the same capacity in which it proposes to invest in India",
    "Yes, any regulation is enough",
@@ -12104,14 +12288,22 @@
   "facts": [
    [
     "Applicant",
-    "Superannuation scheme"
+    "Greenfield Employees Superannuation Scheme"
    ],
    [
     "Benefit",
     "Retirement benefits to employees"
+   ],
+   [
+    "Home regulator",
+    "Regulated as a pension-type scheme"
+   ],
+   [
+    "DDP",
+    "Asks if it counts as a pension fund"
    ]
   ],
-  "q": "Is it a pension fund?",
+  "q": "Is Greenfield a pension fund for FPI purposes?",
   "opts": [
    "No, pension funds are only government plans",
    "Yes. Pension funds include superannuation or similar schemes providing retirement benefits to employees or contributors",
@@ -12142,14 +12334,22 @@
   "facts": [
    [
     "Manager",
-    "Regulated asset manager, Category II FPI on behalf of clients"
+    "Westgate Asset Managers, regulated Category II FPI investing for clients"
    ],
    [
-    "Clients",
-    "A listed company and a family office"
+    "Client 1",
+    "A listed company"
+   ],
+   [
+    "Client 2",
+    "A family office"
+   ],
+   [
+    "DDP",
+    "Reviews the client roster"
    ]
   ],
-  "q": "Is the roster allowed?",
+  "q": "Is Westgate's client roster allowed?",
   "opts": [
    "Yes, any clients",
    "Yes, if each client is regulated",
@@ -12221,15 +12421,23 @@
   "title": "Clients and the 50% stake",
   "facts": [
    [
+    "Manager",
+    "Westgate Asset Managers"
+   ],
+   [
     "Client",
     "Holds more than 50% in the FPI"
    ],
    [
-    "Client also",
+    "Also",
     "Invests directly as an FPI"
+   ],
+   [
+    "Compliance",
+    "Tests the investment limits"
    ]
   ],
-  "q": "How are the investments treated?",
+  "q": "How are the client's direct investments treated?",
   "opts": [
    "They are clubbed with the client’s investments made through the regulated FPI",
    "Kept separate",
@@ -12260,14 +12468,22 @@
   "facts": [
    [
     "FPI",
-    "Asset manager from a non-FATF country"
+    "Seabright Asset Manager"
+   ],
+   [
+    "Home country",
+    "Not a FATF member"
    ],
    [
     "Clients",
     "Family offices"
+   ],
+   [
+    "DDP",
+    "Asks which KYC standard applies"
    ]
   ],
-  "q": "Which standard applies?",
+  "q": "Which KYC standard applies to Seabright's clients?",
   "opts": [
    "Indian KYC requirements, including identification and verification of beneficial owners",
    "Its home-country standard",
@@ -12298,14 +12514,22 @@
   "facts": [
    [
     "Applicant",
-    "Set up in GIFT IFSC"
+    "Crescent Fund, set up in GIFT IFSC"
    ],
    [
     "Regime",
-    "SEBI IFSC guidelines"
+    "Authorised under SEBI IFSC guidelines"
+   ],
+   [
+    "Home regulator",
+    "Not an IOSCO MMoU signatory"
+   ],
+   [
+    "DDP",
+    "Checks the Reg 4 proviso"
    ]
   ],
-  "q": "Does the proviso apply?",
+  "q": "Does the Reg 4 proviso for IFSC applicants cover Crescent?",
   "opts": [
    "Yes, to applicants incorporated or established in an IFSC under SEBI’s IFSC guidelines and rules",
    "No, IFSCs are excluded",
@@ -12378,14 +12602,22 @@
   "facts": [
    [
     "Structure",
-    "MIM structure with three registrations"
+    "Multi-investment manager structure"
    ],
    [
-    "Rule",
-    "Part A 3(ii)"
+    "Registrations",
+    "Three registrations under one umbrella"
+   ],
+   [
+    "Tax team",
+    "Wants separate PANs"
+   ],
+   [
+    "DDP",
+    "Asks about PAN rules"
    ]
   ],
-  "q": "How many PANs?",
+  "q": "How many PANs may the three MIM registrations use?",
   "opts": [
    "A new PAN for each",
    "A PAN only for the first",
@@ -12416,14 +12648,22 @@
   "facts": [
    [
     "FPI",
-    "Last fee paid up to 31 March"
+    "Nordic Equity Fund"
    ],
    [
-    "Event",
-    "No fee after that"
+    "Last fee",
+    "Paid for the block ending 31 March"
+   ],
+   [
+    "After",
+    "No fee paid"
+   ],
+   [
+    "Custodian",
+    "Asks about its registration status"
    ]
   ],
-  "q": "What happens to the registration?",
+  "q": "What happens to Nordic's registration after 31 March with no fee?",
   "opts": [
    "It continues for another year",
    "It is suspended for 90 days",
@@ -12454,14 +12694,22 @@
   "facts": [
    [
     "FPI",
-    "Registration expired two weeks ago"
+    "Aspen Fund"
+   ],
+   [
+    "Registration",
+    "Expired two weeks ago"
    ],
    [
     "Plan",
     "Apply for continuance"
+   ],
+   [
+    "DDP",
+    "Asks what route is open"
    ]
   ],
-  "q": "Can it apply for continuance?",
+  "q": "Can Aspen still apply for continuance?",
   "opts": [
    "Yes, with a late fee",
    "Yes, within 30 days",
@@ -12534,14 +12782,22 @@
   "facts": [
    [
     "DDP",
-    "Grants a certificate of registration"
+    "Capstone Custody grants a certificate of registration"
    ],
    [
-    "Source",
-    "Master Circular"
+    "Fund",
+    "Pearl Fund"
+   ],
+   [
+    "Number",
+    "Needs to appear on the certificate"
+   ],
+   [
+    "Question",
+    "Who generates it?"
    ]
   ],
-  "q": "Who generates the number?",
+  "q": "Who generates Pearl's registration number?",
   "opts": [
    "The DDP",
    "SEBI generates it; the DDP grants the certificate bearing it",
@@ -12614,14 +12870,22 @@
   "facts": [
    [
     "DDP",
-    "Rejects an application"
+    "Capstone Custody rejects an application"
+   ],
+   [
+    "Applicant",
+    "Onyx Fund, missing KYC"
    ],
    [
     "Database",
     "Maintained by NSDL and CDSL"
+   ],
+   [
+    "Question",
+    "What must the DDP record?"
    ]
   ],
-  "q": "What must it record?",
+  "q": "What must the DDP record about the rejection?",
   "opts": [
    "Nothing",
    "Only the applicant name",
@@ -12652,14 +12916,22 @@
   "facts": [
    [
     "DDP",
-    "Handles hundreds of FPIs"
+    "Capstone Custody handles hundreds of FPIs"
+   ],
+   [
+    "Staff",
+    "Rely on experience and verbal training"
    ],
    [
     "Content",
-    "Systems and procedures"
+    "Systems and procedures for DDP functions"
+   ],
+   [
+    "SEBI",
+    "Asks to see the manual"
    ]
   ],
-  "q": "Does it need a manual?",
+  "q": "Does Capstone need a written manual?",
   "opts": [
    "No, practice is enough",
    "Only if SEBI inspects",
@@ -12690,14 +12962,22 @@
   "facts": [
    [
     "DDP",
-    "Applications received in March"
+    "Capstone Custody"
+   ],
+   [
+    "Applications",
+    "Received in March"
    ],
    [
     "Report",
     "Annexure C format"
+   ],
+   [
+    "Compliance",
+    "Asks the due date"
    ]
   ],
-  "q": "When is the March report due?",
+  "q": "When is the March application report due?",
   "opts": [
    "By 30 April",
    "By the 10th of April",
@@ -12728,14 +13008,22 @@
   "facts": [
    [
     "Body",
-    "Depository or DDP"
+    "A depository acting as DDP"
    ],
    [
     "Content",
-    "Fees collected for all registered FPIs"
+    "Fees collected for all FPIs it registered"
+   ],
+   [
+    "Format",
+    "Annexure D"
+   ],
+   [
+    "Finance",
+    "Asks about the reporting frequency"
    ]
   ],
-  "q": "How often?",
+  "q": "How often is the fee report filed?",
   "opts": [
    "Annually",
    "Quarterly",
@@ -12766,14 +13054,22 @@
   "facts": [
    [
     "FPI",
-    "Changes its name"
+    "Quill Fund asks to change its name"
    ],
    [
     "Reality",
-    "The beneficial owner also changes"
+    "Its beneficial owner is also changing"
+   ],
+   [
+    "Plan",
+    "Describe it as a mere name change"
+   ],
+   [
+    "DDP",
+    "Reviews the undertaking"
    ]
   ],
-  "q": "Is it a mere name change?",
+  "q": "Can Quill call this a mere name change?",
   "opts": [
    "Yes, any name change qualifies",
    "No. The undertaking must state it is a mere name change with no change in beneficial ownership, category or structure",
@@ -12804,14 +13100,22 @@
   "facts": [
    [
     "FPI",
-    "Changed its name"
+    "Quill Fund changed its name last week"
    ],
    [
     "PAN records",
     "Still show the old name"
+   ],
+   [
+    "DDP",
+    "Asks when the PAN must be updated"
+   ],
+   [
+    "Tax team",
+    "Plans to wait for the next return"
    ]
   ],
-  "q": "By when?",
+  "q": "By when must Quill apply to change its name in PAN records?",
   "opts": [
    "Within 90 days",
    "At the next continuance",
@@ -12842,14 +13146,22 @@
   "facts": [
    [
     "DDP",
-    "Issues a fresh certificate after a name change"
+    "Issues a fresh certificate after Quill's name change"
    ],
    [
     "Statement",
-    "Name change granted without prejudice to tax"
+    "Name change granted without prejudice to tax liability"
+   ],
+   [
+    "Fund",
+    "Asks what the statement means"
+   ],
+   [
+    "Tax team",
+    "Hopes it clears old liabilities"
    ]
   ],
-  "q": "What does the statement mean?",
+  "q": "What does the \"without prejudice to tax\" statement mean for Quill?",
   "opts": [
    "SEBI waives tax",
    "The DDP guarantees tax",
@@ -12880,14 +13192,22 @@
   "facts": [
    [
     "FPI",
-    "Wants to surrender its registration"
+    "Raven Fund wants to surrender its registration"
    ],
    [
     "Holdings",
     "Still has securities and an open derivative"
+   ],
+   [
+    "DDP",
+    "Considers seeking the SEBI NOC"
+   ],
+   [
+    "Manager",
+    "Wants it processed this week"
    ]
   ],
-  "q": "Can the DDP seek the NOC?",
+  "q": "Can the DDP seek the SEBI NOC for Raven now?",
   "opts": [
    "Yes, anytime",
    "Yes, if holdings are under 5%",
@@ -12918,14 +13238,22 @@
   "facts": [
    [
     "DDP",
-    "Received SEBI NOC"
+    "Received SEBI's NOC for Raven Fund's surrender"
+   ],
+   [
+    "Accounts",
+    "Demat and bank accounts open"
    ],
    [
     "CP code",
     "Active"
+   ],
+   [
+    "Question",
+    "What is the deadline to close them?"
    ]
   ],
-  "q": "By when?",
+  "q": "By when must the DDP close Raven's accounts and deactivate the CP code?",
   "opts": [
    "Within 30 days",
    "Within the same day",
@@ -12956,14 +13284,22 @@
   "facts": [
    [
     "FPI",
-    "Wants to surrender"
+    "Raven Fund wants to surrender"
+   ],
+   [
+    "Accounts",
+    "Nil balance"
    ],
    [
     "Dues",
-    "SEBI fees pending"
+    "SEBI fees still pending"
+   ],
+   [
+    "DDP",
+    "Considers seeking the NOC"
    ]
   ],
-  "q": "Can the NOC be sought?",
+  "q": "Can the DDP seek the NOC while SEBI dues are pending?",
   "opts": [
    "Yes, dues can be settled later",
    "Yes, with a bank guarantee",
@@ -12994,14 +13330,22 @@
   "facts": [
    [
     "FPI",
-    "Approved to move custodian"
+    "Sable Fund approved to change custodian"
    ],
    [
-    "Time",
-    "Thirty days"
+    "Time given",
+    "30 days to move accounts and assets"
+   ],
+   [
+    "Status",
+    "Transfer incomplete on day 28"
+   ],
+   [
+    "Reason",
+    "Settlement of a large block is delayed"
    ]
   ],
-  "q": "What may it do?",
+  "q": "What may Sable do if it cannot finish in 30 days?",
   "opts": [
    "Give reasons and seek an extension of a further 30 days from the DDP",
    "Nothing; the move lapses",
@@ -13032,14 +13376,22 @@
   "facts": [
    [
     "Global custodian",
-    "Wants to change the local custodian for its FPI clients"
+    "Atlas Global Custody"
+   ],
+   [
+    "Wish",
+    "Change the local custodian for its FPI clients"
    ],
    [
     "Authority",
     "Clients have not explicitly authorised it"
+   ],
+   [
+    "Local custodian",
+    "Waits for the request"
    ]
   ],
-  "q": "Can it request the change?",
+  "q": "Can Atlas request the change without explicit client authorisation?",
   "opts": [
    "Yes, global custodians may always act",
    "No. It needs explicit authorisation from the client",
@@ -13070,14 +13422,22 @@
   "facts": [
    [
     "New DDP",
-    "Takes over an FPI"
+    "Harbour Custody takes over Tundra Fund"
    ],
    [
     "Old DDP",
     "Carried out full due diligence"
+   ],
+   [
+    "Fund",
+    "Continuance is next year"
+   ],
+   [
+    "Compliance",
+    "Asks how much it may rely on the old work"
    ]
   ],
-  "q": "May it rely on it?",
+  "q": "May Harbour rely on the old DDP's due diligence?",
   "opts": [
    "No, it must redo everything",
    "Yes, with no further checks ever",
@@ -13108,14 +13468,22 @@
   "facts": [
    [
     "FPI",
-    "Umbrella fund adds a new sub-fund investing in India"
+    "Kestrel Umbrella Fund"
    ],
    [
-    "Rule",
-    "Part A 12(i)"
+    "Event",
+    "Adds a new sub-fund that will invest in India"
+   ],
+   [
+    "BO data",
+    "Not yet provided for the sub-fund"
+   ],
+   [
+    "Plan",
+    "First India trade next week"
    ]
   ],
-  "q": "When is BO information due?",
+  "q": "When is beneficial owner information due for the new sub-fund?",
   "opts": [
    "After the first trade",
    "At the next continuance",
@@ -13146,14 +13514,22 @@
   "facts": [
    [
     "FPI",
-    "Has segregated portfolios"
+    "Kestrel Umbrella Fund, with segregated portfolios"
    ],
    [
     "Event",
-    "Did not provide BO details at continuance"
+    "Missed the timeline to give BO details at continuance"
+   ],
+   [
+    "Custodian",
+    "Asks what restriction applies"
+   ],
+   [
+    "Fund",
+    "Wants to buy more shares"
    ]
   ],
-  "q": "What is the consequence?",
+  "q": "What is the consequence of not submitting BO details on time?",
   "opts": [
    "No fresh purchases until it is compliant",
    "A small fine",
@@ -13184,14 +13560,22 @@
   "facts": [
    [
     "FPI",
-    "Category I, no longer meets the criteria"
+    "Delmar Fund, registered as Category I"
    ],
    [
-    "Block",
-    "Fresh purchases"
+    "Event",
+    "No longer meets the Category I criteria"
+   ],
+   [
+    "DDP",
+    "Has been told"
+   ],
+   [
+    "Fund",
+    "Wants to buy shares tomorrow"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Delmar do, and what is blocked?",
   "opts": [
    "Wait for SEBI to notice",
    "Continue until continuance",
@@ -13222,14 +13606,22 @@
   "facts": [
    [
     "FPI",
-    "Reclassification pending; fresh purchases blocked"
+    "Delmar Fund, reclassification pending"
+   ],
+   [
+    "Block",
+    "Fresh purchases blocked"
    ],
    [
     "Holding",
-    "Still holds securities after 180 days"
+    "Still holds securities 180 days after the block"
+   ],
+   [
+    "Fund",
+    "Has not sold"
    ]
   ],
-  "q": "What happens next?",
+  "q": "What happens to Delmar after 180 days?",
   "opts": [
    "The DDP cancels the registration",
    "Nothing; holdings may stay",
@@ -13260,14 +13652,22 @@
   "facts": [
    [
     "FPI",
-    "Moves its seat from one country to another"
+    "Orchard Fund moves its seat to another country"
    ],
    [
     "DDP",
     "Asked to update the jurisdiction"
+   ],
+   [
+    "Fund",
+    "Wants to keep its registration"
+   ],
+   [
+    "Risk team",
+    "Treats it as a routine change"
    ]
   ],
-  "q": "Can the DDP process the change?",
+  "q": "Can the DDP process Orchard's change of jurisdiction?",
   "opts": [
    "Yes, with a fee",
    "Yes, within 30 days",
@@ -13298,14 +13698,22 @@
   "facts": [
    [
     "DDP",
-    "Learns of a late change of senior managing official"
+    "Learns of a late change in a fund's senior managing official"
    ],
    [
-    "Excluded",
-    "Name, SMO, BO not changing investor grouping"
+    "Question",
+    "Does it trigger the quick email for delayed changes?"
+   ],
+   [
+    "Exclusions",
+    "Name, SMO and BO changes that do not alter grouping"
+   ],
+   [
+    "Compliance",
+    "Checks the list"
    ]
   ],
-  "q": "Does the quick email apply?",
+  "q": "Does the quick email requirement apply to a late SMO change?",
   "opts": [
    "Yes, all late changes",
    "Yes, but within 10 days",
@@ -13336,14 +13744,22 @@
   "facts": [
    [
     "FPI",
-    "Registered when its country was compliant"
+    "Juniper Fund, registered when its country was compliant"
    ],
    [
     "Event",
-    "Country ceases to be a member of the IOSCO MMoU"
+    "The country ceases to be an IOSCO MMoU member"
+   ],
+   [
+    "Custodian",
+    "Must act on it"
+   ],
+   [
+    "Fund",
+    "Holds shares and wants to buy more"
    ]
   ],
-  "q": "What may it do?",
+  "q": "What may Juniper do now?",
   "opts": [
    "Sell or hold existing securities, but not make fresh purchases until the jurisdiction complies",
    "Nothing; it must liquidate at once",
@@ -13374,11 +13790,19 @@
   "facts": [
    [
     "FPI",
+    "Vega Fund"
+   ],
+   [
+    "Event",
     "An underlying investor with 30% of the corpus appears on the UNSC Sanctions List"
    ],
    [
-    "Timeline",
-    "Notify SEBI"
+    "Custodian",
+    "Learns of it today"
+   ],
+   [
+    "SEBI",
+    "Must be informed"
    ]
   ],
   "q": "What must the custodian do?",
@@ -13412,14 +13836,22 @@
   "facts": [
    [
     "FPI",
-    "Changes its Compliance Officer"
+    "Hartwell Fund changes its Compliance Officer"
    ],
    [
-    "Contact",
-    "Also a new address"
+    "Also",
+    "New contact details and address"
+   ],
+   [
+    "DDP",
+    "Receives the intimation"
+   ],
+   [
+    "Risk team",
+    "Asks if reassessment is needed"
    ]
   ],
-  "q": "What does the DDP do?",
+  "q": "What does the DDP do on Hartwell's change?",
   "opts": [
    "Takes note and updates the records",
    "Re-register the FPI",
@@ -13450,14 +13882,22 @@
   "facts": [
    [
     "FPI",
-    "Category I from a high-risk jurisdiction, not under Reg 5(a)(i)"
+    "Category I fund from a high-risk jurisdiction"
    ],
    [
-    "Rule",
-    "Part B para 1 note ii"
+    "Route",
+    "Not under Reg 5(a)(i)"
+   ],
+   [
+    "DDP",
+    "Collects KYC"
+   ],
+   [
+    "Question",
+    "Which KYC set applies?"
    ]
   ],
-  "q": "Which KYC set applies?",
+  "q": "Which KYC documentation set applies to this Category I fund?",
   "opts": [
    "Category I documentation",
    "A reduced set",
@@ -13488,14 +13928,22 @@
   "facts": [
    [
     "FPI",
-    "Category II registered under Reg 5(b)(i)"
+    "Category II fund registered under Reg 5(b)(i)"
    ],
    [
-    "Extra",
-    "BO format"
+    "Documents",
+    "Offered Category II set"
+   ],
+   [
+    "Custodian",
+    "Asks about the BO format"
+   ],
+   [
+    "Question",
+    "Which set applies?"
    ]
   ],
-  "q": "Which KYC set applies?",
+  "q": "Which KYC documentation set applies to this Category II fund?",
   "opts": [
    "Category II documentation",
    "Half of Category I",
@@ -13568,14 +14016,22 @@
   "facts": [
    [
     "FPI",
-    "Fund with no formal constitutive document"
+    "Ember Fund, a young vehicle"
+   ],
+   [
+    "Missing",
+    "No formal constitutive document"
    ],
    [
     "Offered",
-    "Prospectus"
+    "A prospectus"
+   ],
+   [
+    "DDP",
+    "Asks if it will do"
    ]
   ],
-  "q": "Is the prospectus acceptable?",
+  "q": "Is Ember's prospectus acceptable instead of a constitutive document?",
   "opts": [
    "No, only MoA",
    "Only if notarised",
@@ -13606,14 +14062,22 @@
   "facts": [
    [
     "FPI",
-    "Opening a demat account"
+    "Silverton Fund is opening a demat account"
    ],
    [
     "Document",
     "FATCA/CRS form"
+   ],
+   [
+    "Plan",
+    "Submit it after the first trade"
+   ],
+   [
+    "DDP",
+    "Asks when it is due"
    ]
   ],
-  "q": "When is it needed?",
+  "q": "When must Silverton submit valid FATCA/CRS documentation?",
   "opts": [
    "After the first year",
    "At the time of account opening",
@@ -13644,14 +14108,22 @@
   "facts": [
    [
     "FPI",
-    "Fund with foreign authorised signatories"
+    "Topaz Fund with foreign authorised signatories"
    ],
    [
     "Request",
-    "Intermediary asks for PAN of each signatory and UBO"
+    "Intermediary asks for a PAN for each signatory and UBO"
+   ],
+   [
+    "Signatories",
+    "None has an Indian PAN"
+   ],
+   [
+    "DDP",
+    "Asks if PAN is mandatory"
    ]
   ],
-  "q": "Is PAN mandatory?",
+  "q": "Is a PAN mandatory for Topaz's UBOs, senior management and signatories?",
   "opts": [
    "Yes, for all",
    "Yes, for UBOs only",
@@ -13682,14 +14154,22 @@
   "facts": [
    [
     "FPI",
-    "Submits a PAN copy"
+    "Umber Fund submits a copy of its PAN"
    ],
    [
     "Intermediary",
     "Wants it certified"
+   ],
+   [
+    "Online",
+    "PAN can be verified on the Income Tax site"
+   ],
+   [
+    "Fund",
+    "Asks if certification is needed"
    ]
   ],
-  "q": "Is certification needed?",
+  "q": "Is certification of the PAN document needed?",
   "opts": [
    "Yes, notarised",
    "Yes, apostilled",
@@ -13720,14 +14200,22 @@
   "facts": [
    [
     "Entity",
-    "Multilateral agency exempt from Indian tax"
+    "A multilateral agency exempt from Indian tax"
    ],
    [
-    "Source",
-    "KYC note viii"
+    "Status",
+    "Does not file returns in India"
+   ],
+   [
+    "Intermediary",
+    "Asks for PAN"
+   ],
+   [
+    "Question",
+    "Is PAN mandatory?"
    ]
   ],
-  "q": "Is PAN mandatory?",
+  "q": "Is PAN mandatory for this agency?",
   "opts": [
    "No. PAN is not mandatory for UN entities and multilateral agencies exempt from paying taxes or filing returns in India",
    "Yes",
@@ -13758,14 +14246,22 @@
   "facts": [
    [
     "FPI",
-    "Investment manager from a FATF member country"
+    "Valley Investment Manager from a FATF member country"
    ],
    [
     "Interaction",
     "No exchange of physically signed documents with the local broker"
+   ],
+   [
+    "Broker",
+    "Asks for a Board Resolution"
+   ],
+   [
+    "Question",
+    "Are they needed?"
    ]
   ],
-  "q": "Are they needed?",
+  "q": "Are a Board Resolution and authorised signatory list needed?",
   "opts": [
    "Yes always",
    "Yes for Category II",
@@ -13796,14 +14292,22 @@
   "facts": [
    [
     "FPI",
-    "KYC Form Part I and II details are all in the main form"
+    "Wren Fund"
    ],
    [
-    "Rule",
-    "Part B para 1 note xi"
+    "Form",
+    "All KYC Form Part I and II details are in the main form"
+   ],
+   [
+    "Intermediary",
+    "Asks for a separate KYC Form too"
+   ],
+   [
+    "Question",
+    "Is it needed?"
    ]
   ],
-  "q": "Is a separate form needed?",
+  "q": "Is a separate KYC Form needed?",
   "opts": [
    "No. If all information is in the form itself, no separate KYC Form is required",
    "Yes always",
@@ -13834,14 +14338,22 @@
   "facts": [
    [
     "Intermediary",
-    "Holds an FPI’s KYC"
+    "Holds Xanthe Fund's KYC"
    ],
    [
     "Bank",
-    "Needs it for the FPI bank account"
+    "Needs it to open the FPI bank account"
+   ],
+   [
+    "Fund",
+    "Has authorised the bank"
+   ],
+   [
+    "Question",
+    "May the intermediary share it?"
    ]
   ],
-  "q": "May it share?",
+  "q": "May the intermediary share the KYC with the bank?",
   "opts": [
    "No, KYC is confidential",
    "Yes, without any authorisation",
@@ -13872,14 +14384,22 @@
   "facts": [
    [
     "FPI",
-    "Holds demat accounts at NSDL and CDSL"
+    "Yew Fund"
+   ],
+   [
+    "Accounts",
+    "Holds demat accounts at both NSDL and CDSL"
    ],
    [
     "Plan",
     "Appoint a different custodian for each"
+   ],
+   [
+    "Question",
+    "Is it allowed?"
    ]
   ],
-  "q": "Is it allowed?",
+  "q": "May Yew appoint a different custodian for each depository account?",
   "opts": [
    "Yes, one per depository",
    "Yes, with SEBI approval",
@@ -13909,15 +14429,23 @@
   "title": "Who is a beneficial owner",
   "facts": [
    [
-    "Term",
-    "Beneficial Owner"
+    "FPI",
+    "Zinc Fund is filing its KYC"
    ],
    [
-    "Source",
-    "Rule 9 of the PMLA Rules"
+    "Candidates",
+    "A parent company, a fund manager, a natural person"
+   ],
+   [
+    "DDP",
+    "Asks who counts as the beneficial owner"
+   ],
+   [
+    "Template",
+    "Asks for a name and PAN"
    ]
   ],
-  "q": "What is a beneficial owner?",
+  "q": "What is a beneficial owner for Zinc's KYC?",
   "opts": [
    "Any shareholder",
    "The fund manager",
@@ -13948,14 +14476,22 @@
   "facts": [
    [
     "FPI",
-    "Category I under Reg 5(a)(i)"
+    "A foreign central bank registered as Category I under Reg 5(a)(i)"
    ],
    [
-    "Rule",
-    "Part B para 4(ii)"
+    "DDP",
+    "Asks for BO details"
+   ],
+   [
+    "Fund",
+    "Objects"
+   ],
+   [
+    "Question",
+    "Must it give them?"
    ]
   ],
-  "q": "Must it?",
+  "q": "Must this Category I FPI give beneficial owner details?",
   "opts": [
    "Yes",
    "Only above 10%",
@@ -13986,14 +14522,22 @@
   "facts": [
    [
     "FPI",
-    "Category II from a high-risk jurisdiction"
+    "Cadmium Fund, Category II, from a high-risk jurisdiction"
    ],
    [
-    "Rule",
-    "Part B para 4(iii)"
+    "Owner",
+    "An individual holds 18% through a trust"
+   ],
+   [
+    "DDP",
+    "Applies the usual 25% test"
+   ],
+   [
+    "Question",
+    "What threshold may apply?"
    ]
   ],
-  "q": "What threshold may apply?",
+  "q": "What materiality threshold may apply to Cadmium?",
   "opts": [
    "A lower materiality threshold of 10%",
    "25%",
@@ -14024,14 +14568,22 @@
   "facts": [
    [
     "FPI",
+    "Nickel Fund"
+   ],
+   [
+    "Owner",
     "Owned by an entity eligible as a Category I FPI under Reg 5(a)(i)"
    ],
    [
-    "Rule",
-    "Part B para 4(iv)"
+    "DDP",
+    "Wants to look through that entity too"
+   ],
+   [
+    "Question",
+    "Must it continue?"
    ]
   ],
-  "q": "Must it continue?",
+  "q": "Must the DDP continue BO identification beyond that intermediate owner?",
   "opts": [
    "Yes, to the natural person",
    "No. No further BO identification is needed for such an intermediate owner",
@@ -14061,15 +14613,23 @@
   "title": "Senior managing official",
   "facts": [
    [
-    "Term",
-    "SMO"
+    "FPI",
+    "Cobalt Fund with no BO above the threshold"
    ],
    [
-    "Use",
-    "BO identification"
+    "Fallback",
+    "Identify a senior managing official"
+   ],
+   [
+    "Candidates",
+    "Chief investment officer, a nominee director, an outsourced administrator"
+   ],
+   [
+    "Question",
+    "Who is an SMO?"
    ]
   ],
-  "q": "Who is an SMO?",
+  "q": "Who is a senior managing official for Cobalt?",
   "opts": [
    "An individual designated by the FPI who holds a senior management position and makes key decisions",
    "Any employee",
@@ -14100,14 +14660,22 @@
   "facts": [
    [
     "Applicant",
-    "Foreign company"
+    "Argon Holdings, a foreign company"
    ],
    [
     "Claim",
     "Exemption from BO rules under Rule 9(3)(f) of the PMLA Rules"
+   ],
+   [
+    "DDP",
+    "Asks if it is entitled"
+   ],
+   [
+    "Reason",
+    "It is listed abroad"
    ]
   ],
-  "q": "Is it entitled?",
+  "q": "Is Argon entitled to that exemption?",
   "opts": [
    "Yes if listed",
    "Yes if Category I",
@@ -14138,14 +14706,22 @@
   "facts": [
    [
     "FPI",
-    "Owned through a nominee shareholder"
+    "Neon Fund is owned through a nominee shareholder"
    ],
    [
-    "Rule",
-    "Part B para 4(vii)"
+    "Nominee",
+    "Holds 40% on behalf of someone else"
+   ],
+   [
+    "DDP",
+    "Lists the nominee as BO"
+   ],
+   [
+    "Question",
+    "Can the nominee be the BO?"
    ]
   ],
-  "q": "Can the nominee be the BO?",
+  "q": "Can the nominee be recorded as the beneficial owner?",
   "opts": [
    "No. The BO should not be a nominee of another person; the real BO must be identified",
    "Yes, nominees may be BOs",
@@ -14176,14 +14752,22 @@
   "facts": [
    [
     "FPI",
-    "General Partner / Limited Partnership fund"
+    "Krypton GP/LP Fund"
    ],
    [
-    "Rule",
-    "Part B para 4"
+    "Structure",
+    "General partner and several limited partners"
+   ],
+   [
+    "DDP",
+    "Asks how to find BOs"
+   ],
+   [
+    "Question",
+    "Which basis applies?"
    ]
   ],
-  "q": "How are BOs identified?",
+  "q": "How are Krypton's BOs identified?",
   "opts": [
    "On ownership only",
    "On an ownership or entitlement basis and on a control basis",
@@ -14214,14 +14798,22 @@
   "facts": [
    [
     "Body",
-    "KYC Registration Agency"
+    "A KYC Registration Agency"
    ],
    [
     "Data",
-    "BO and SMO personal information"
+    "BO and SMO personal information from many FPIs"
+   ],
+   [
+    "Risk",
+    "A staff member asks to export it"
+   ],
+   [
+    "Question",
+    "What must the KRA do?"
    ]
   ],
-  "q": "What must the KRA do?",
+  "q": "What must the KRA do with BO and SMO personal data?",
   "opts": [
    "Publish it",
    "Secure the personal information of the BO including the SMO",
@@ -14294,14 +14886,22 @@
   "facts": [
    [
     "FPI",
-    "Ceased transactions six years ago"
+    "Xenon Fund ceased transactions six years ago"
    ],
    [
     "Dispute",
-    "Litigation pending"
+    "Litigation is pending over an old trade"
+   ],
+   [
+    "Records",
+    "Due for routine disposal"
+   ],
+   [
+    "Question",
+    "May it discard them?"
    ]
   ],
-  "q": "May it discard them?",
+  "q": "May Xenon discard its records now?",
   "opts": [
    "No. Records must be kept until the proceedings are complete",
    "Yes after five years",
@@ -14332,14 +14932,22 @@
   "facts": [
    [
     "FPI",
-    "Sends photocopies of constitutive documents"
+    "Radon Fund"
+   ],
+   [
+    "Documents",
+    "Photocopies of constitutive documents"
    ],
    [
     "Originals",
     "Not produced"
+   ],
+   [
+    "DDP",
+    "Asks what makes copies acceptable"
    ]
   ],
-  "q": "What makes them acceptable?",
+  "q": "What makes Radon's copies acceptable?",
   "opts": [
    "Nothing; copies are fine",
    "A self-certification",
@@ -14370,14 +14978,22 @@
   "facts": [
    [
     "FPI",
-    "Bank official certifies copies"
+    "Lithium Fund"
+   ],
+   [
+    "Certification",
+    "A bank official certifies copies"
    ],
    [
     "Channel",
     "SWIFT MT 599 free-format message"
+   ],
+   [
+    "DDP",
+    "Asks if this is accepted"
    ]
   ],
-  "q": "Is it accepted?",
+  "q": "Is certification through SWIFT accepted?",
   "opts": [
    "Yes, certification by authorised bank officials through SWIFT may be accepted in lieu of physical attestation",
    "No, only physical attestation",
@@ -14408,14 +15024,22 @@
   "facts": [
    [
     "FPI",
-    "Address proof in Japanese"
+    "Sodium Fund, from Japan"
    ],
    [
-    "Rule",
-    "Part B para 8(iii)"
+    "Address proof",
+    "Issued in Japanese"
+   ],
+   [
+    "DDP",
+    "Cannot read it"
+   ],
+   [
+    "Question",
+    "What is required?"
    ]
   ],
-  "q": "What is required?",
+  "q": "What must Sodium provide with the Japanese address proof?",
   "opts": [
    "Nothing",
    "A translation into English",
@@ -14446,14 +15070,22 @@
   "facts": [
    [
     "FPI",
-    "Form shows a slightly different address from the proof"
+    "Potassium Fund"
    ],
    [
-    "Rule",
-    "Part B para 8(iv)"
+    "Form",
+    "Shows Suite 400"
+   ],
+   [
+    "Proof",
+    "Shows Suite 4B"
+   ],
+   [
+    "DDP",
+    "Asks if a slight difference passes"
    ]
   ],
-  "q": "Does that pass?",
+  "q": "Does the slightly different address pass?",
   "opts": [
    "Yes, near matches pass",
    "No. Name and address on the Form must match the documentary proof",
@@ -14529,15 +15161,23 @@
   "title": "In-person verification",
   "facts": [
    [
-    "Client",
+    "Client A",
     "A non-individual FPI"
    ],
    [
-    "Other client",
-    "An individual FPI, verified by web camera"
+    "Client B",
+    "An individual FPI verified by web camera"
+   ],
+   [
+    "Intermediary",
+    "Asks whether in-person verification is mandatory"
+   ],
+   [
+    "Question",
+    "Is it needed?"
    ]
   ],
-  "q": "Is it needed?",
+  "q": "Is in-person verification needed for these FPIs?",
   "opts": [
    "Always in person",
    "Only for individuals in person",
@@ -14568,14 +15208,22 @@
   "facts": [
    [
     "Intermediary",
-    "Downloads regulator register page"
+    "Downloads a regulator register page for Calcium Fund"
    ],
    [
     "Attestation",
-    "Mentions source and signs"
+    "An authorised official mentions the source and signs"
+   ],
+   [
+    "Staff",
+    "Ask for more attestation"
+   ],
+   [
+    "Question",
+    "Is more needed?"
    ]
   ],
-  "q": "Is more attestation needed?",
+  "q": "Is more attestation needed on the downloaded register page?",
   "opts": [
    "No. Attestation by a duly authorised official mentioning the source and signing is enough",
    "Yes, notary too",
@@ -14606,14 +15254,22 @@
   "facts": [
    [
     "Document",
-    "Copy of a charter"
+    "Copy of Magnesium Fund's charter"
    ],
    [
     "Proposed attester",
     "A friend of the fund manager"
+   ],
+   [
+    "DDP",
+    "Asks if that is acceptable"
+   ],
+   [
+    "Alternative",
+    "A Notary Public is available"
    ]
   ],
-  "q": "Is it acceptable?",
+  "q": "Is the friend an acceptable attester?",
   "opts": [
    "Yes, any adult",
    "Yes, any lawyer",
@@ -14644,14 +15300,22 @@
   "facts": [
    [
     "FPI",
-    "Offers a gas bill"
+    "Boron Fund offers a gas bill as address proof"
    ],
    [
     "Age",
     "Three months old"
+   ],
+   [
+    "DDP",
+    "Checks the age limit"
+   ],
+   [
+    "Alternative",
+    "A recent bank statement is available"
    ]
   ],
-  "q": "Is it valid?",
+  "q": "Is the gas bill valid address proof?",
   "opts": [
    "Yes, any age",
    "Yes, up to 6 months",
@@ -14682,14 +15346,22 @@
   "facts": [
    [
     "FPI",
-    "Offers a bank statement"
+    "Carbon Fund offers a bank statement as address proof"
    ],
    [
     "Age",
     "Two months old"
+   ],
+   [
+    "DDP",
+    "Asks if a statement works"
+   ],
+   [
+    "Issuer",
+    "A well-known foreign bank"
    ]
   ],
-  "q": "Is it valid?",
+  "q": "Is the bank statement valid address proof?",
   "opts": [
    "No, never",
    "Only if 1 month old",
@@ -14720,14 +15392,22 @@
   "facts": [
    [
     "Entity",
-    "Multilateral organisation"
+    "A multilateral organisation applying as an FPI"
    ],
    [
-    "Rule",
-    "Part B para 9(B)(v)"
+    "Requirement",
+    "Proof of residency"
+   ],
+   [
+    "Intermediary",
+    "Asks what to rely on"
+   ],
+   [
+    "Statute",
+    "No separate residence certificate exists"
    ]
   ],
-  "q": "What may the intermediary rely on?",
+  "q": "What may the intermediary rely on for residency?",
   "opts": [
    "Only a utility bill",
    "A personal passport",
@@ -14804,14 +15484,22 @@
   "facts": [
    [
     "FPIs",
-    "Two group FPIs, different custodians"
+    "Atlas Fund and Beacon Fund in one investor group"
+   ],
+   [
+    "Custodians",
+    "Different custodians for each"
    ],
    [
     "Limit",
-    "Below 10%"
+    "Each holds 4%, group holds 8%, below 10%"
+   ],
+   [
+    "Question",
+    "Who consolidates the holdings?"
    ]
   ],
-  "q": "Who consolidates them?",
+  "q": "Who consolidates the group's holdings?",
   "opts": [
    "Nobody",
    "The FPIs themselves",
@@ -14842,14 +15530,22 @@
   "facts": [
    [
     "Body",
-    "Depositories"
+    "Depositories monitoring investor groups"
    ],
    [
     "Data",
-    "Demat holdings"
+    "Demat holdings of group FPIs"
+   ],
+   [
+    "Risk team",
+    "Asks how often"
+   ],
+   [
+    "Question",
+    "At what interval?"
    ]
   ],
-  "q": "How often?",
+  "q": "How often do depositories check group holdings?",
   "opts": [
    "Weekly",
    "Monthly",
@@ -14880,14 +15576,22 @@
   "facts": [
    [
     "Depository",
-    "Spots a group breach of the investment limit"
+    "Spots a breach of the investment limit by a group"
+   ],
+   [
+    "Group",
+    "Three FPIs in one investor group"
    ],
    [
     "Report",
-    "FPIs responsible"
+    "FPIs responsible must be told"
+   ],
+   [
+    "Clock",
+    "Starts today"
    ]
   ],
-  "q": "By when?",
+  "q": "By when must the depository report the breach to SEBI?",
   "opts": [
    "As soon as possible but not later than two working days",
    "Within 30 days",
@@ -14918,14 +15622,22 @@
   "facts": [
    [
     "FPI",
-    "Group member planning a purchase"
+    "Cedar Fund, a group member planning a purchase"
    ],
    [
-    "Rule",
-    "Part C para 1(vii)"
+    "Group",
+    "Has two other FPIs"
+   ],
+   [
+    "Custodian",
+    "Asks if it may ask beforehand"
+   ],
+   [
+    "Question",
+    "Can it ask for the group's aggregate holding?"
    ]
   ],
-  "q": "May it ask?",
+  "q": "May Cedar ask for its group's aggregate holding before buying?",
   "opts": [
    "No, data is confidential",
    "Yes, to get the aggregate percentage holding of its group entities in the scrip before investing",
@@ -14959,11 +15671,19 @@
     "IBRD, IDA, MIGA and IFC"
    ],
    [
-    "Source",
-    "Government letter 6 Jan 2016"
+    "Holdings",
+    "Together above 10% of one company"
+   ],
+   [
+    "Custodian",
+    "Asks if they are clubbed"
+   ],
+   [
+    "Background",
+    "A Government of India letter of 6 January 2016 addressed them"
    ]
   ],
-  "q": "Are they clubbed?",
+  "q": "Are the World Bank group entities clubbed for the below-10% limit?",
   "opts": [
    "Yes always",
    "Only IBRD",
@@ -14997,11 +15717,19 @@
     "Two provinces of a federal country"
    ],
    [
-    "BO",
-    "Different BOs under PMLA Rules"
+    "Ownership",
+    "Each has a different beneficial owner under PMLA Rules"
+   ],
+   [
+    "Holdings",
+    "Together 12% of one company"
+   ],
+   [
+    "Custodian",
+    "Asks if they are clubbed"
    ]
   ],
-  "q": "Are they clubbed?",
+  "q": "Are the two provinces clubbed?",
   "opts": [
    "Yes always",
    "Only if both are Category I",
@@ -15032,14 +15760,22 @@
   "facts": [
    [
     "Investors",
-    "Foreign government and its agency"
+    "A foreign government and its agency"
    ],
    [
     "Group",
     "They form part of an investor group"
+   ],
+   [
+    "Holdings",
+    "Together above 10%"
+   ],
+   [
+    "Question",
+    "Are they clubbed?"
    ]
   ],
-  "q": "Are they clubbed?",
+  "q": "Are the foreign government and its agency clubbed for the 10% limit?",
   "opts": [
    "Yes, for the 10% limit, unless exempted by treaty, agreement or Central Government order",
    "No, never",
@@ -15070,14 +15806,22 @@
   "facts": [
    [
     "FPI",
-    "Meets a disclosure criterion"
+    "Dune Fund meets a disclosure criterion"
+   ],
+   [
+    "DDP",
+    "Asks how far to look through"
    ],
    [
     "Threshold",
-    "None"
+    "No lower limit applies"
+   ],
+   [
+    "Question",
+    "How deep must the disclosure go?"
    ]
   ],
-  "q": "How deep?",
+  "q": "How deep must Dune's look-through disclosure go?",
   "opts": [
    "Only owners above 25%",
    "Only owners above 10%",
@@ -15108,14 +15852,22 @@
   "facts": [
    [
     "FPI",
-    "55% of its Indian equity AUM in one corporate group"
+    "Echo Fund"
    ],
    [
-    "Rule",
-    "Part C para 1(xiii)(a)"
+    "Position",
+    "55% of its Indian equity AUM sits in one corporate group"
+   ],
+   [
+    "Custodian",
+    "Reviews its disclosures"
+   ],
+   [
+    "Question",
+    "Must it make additional disclosures?"
    ]
   ],
-  "q": "Must it disclose?",
+  "q": "Must Echo make the additional disclosures?",
   "opts": [
    "No, the trigger is 75%",
    "No, it applies only to ODIs",
@@ -15146,18 +15898,22 @@
   "facts": [
    [
     "FPI",
-    "Equity AUM in India of INR 40,000 crore with its group"
+    "Flint Fund and its group"
+   ],
+   [
+    "Equity AUM",
+    "INR 40,000 crore in India"
    ],
    [
     "Date",
-    "After 9 Apr 2025"
+    "After 9 April 2025"
    ],
    [
-    "Source",
-    "Circular of 9 Apr 2025"
+    "Custodian",
+    "Checks the size test"
    ]
   ],
-  "q": "Does the size test trigger?",
+  "q": "Does the size test trigger for Flint?",
   "opts": [
    "No. The threshold was raised from INR 25,000 crore to INR 50,000 crore",
    "Yes, above INR 25,000 crore",
@@ -15187,15 +15943,23 @@
   "title": "Defining the interests",
   "facts": [
    [
+    "FPI",
+    "Gale Fund is filling the disclosure"
+   ],
+   [
     "Term",
     "Economic interest"
    ],
    [
-    "Rule",
-    "Part C para 1 Note"
+    "Staff",
+    "Disagree on what it covers"
+   ],
+   [
+    "Question",
+    "What is economic interest?"
    ]
   ],
-  "q": "What is economic interest?",
+  "q": "What is economic interest in this disclosure?",
   "opts": [
    "Returns from the investments made by the FPI",
    "Ownership of shares",
@@ -15226,14 +15990,22 @@
   "facts": [
    [
     "FPI",
-    "Government related investor under Reg 5(a)(i)"
+    "A foreign government fund registered under Reg 5(a)(i)"
    ],
    [
-    "Rule",
-    "Part C para 1(xiv)(a)"
+    "Holdings",
+    "60% of its Indian equity AUM in one group"
+   ],
+   [
+    "Custodian",
+    "Asks about disclosure"
+   ],
+   [
+    "Question",
+    "Must it disclose?"
    ]
   ],
-  "q": "Must it?",
+  "q": "Must this government-related investor make the additional disclosures?",
   "opts": [
    "Yes",
    "No. They are exempt from the additional disclosures",
@@ -15264,14 +16036,22 @@
   "facts": [
    [
     "FPI",
-    "Open-ended mutual fund"
+    "Harbor Open-Ended Mutual Fund"
+   ],
+   [
+    "Type",
+    "Public retail fund"
    ],
    [
     "Validation",
-    "DDP validates independently"
+    "The DDP validates independently"
+   ],
+   [
+    "Question",
+    "Must it make the additional disclosures?"
    ]
   ],
-  "q": "Must it?",
+  "q": "Must Harbor make the additional disclosures?",
   "opts": [
    "Yes",
    "Yes unless listed",
@@ -15302,14 +16082,22 @@
   "facts": [
    [
     "FPI",
-    "Registered last month"
+    "Iris Fund registered last month"
    ],
    [
-    "First equity trade",
-    "Settled 40 days ago"
+    "First trade",
+    "Equity settled 40 days ago"
+   ],
+   [
+    "Position",
+    "60% in one corporate group"
+   ],
+   [
+    "Question",
+    "Must it disclose yet?"
    ]
   ],
-  "q": "Must it disclose yet?",
+  "q": "Must Iris make the additional disclosures yet?",
   "opts": [
    "Yes",
    "Exempt for 30 days",
@@ -15340,14 +16128,22 @@
   "facts": [
    [
     "FPI",
-    "Anchor investor in an IPO"
+    "Jade Fund, an anchor investor in an IPO"
    ],
    [
     "Holding",
-    "Locked in; over the limit"
+    "Locked in; above the limit"
+   ],
+   [
+    "Reason",
+    "The excess comes only from the lock-in"
+   ],
+   [
+    "Question",
+    "Is it exempt?"
    ]
   ],
-  "q": "Is it exempt?",
+  "q": "Is Jade exempt while the lock-in lasts?",
   "opts": [
    "Yes, until the restriction ends",
    "No",
@@ -15378,14 +16174,22 @@
   "facts": [
    [
     "FPI",
-    "Told its DDP it will surrender"
+    "Karst Fund told its DDP it will surrender"
    ],
    [
     "Time",
-    "180 days"
+    "180 days given"
+   ],
+   [
+    "Holdings",
+    "Not nil at the end"
+   ],
+   [
+    "Question",
+    "What happens then?"
    ]
   ],
-  "q": "What happens if holdings are not nil?",
+  "q": "What happens to Karst if holdings are not nil after 180 days?",
   "opts": [
    "Nothing",
    "The account is blocked for purchase and sale and regulatory action may follow",
@@ -15416,14 +16220,22 @@
   "facts": [
    [
     "FPI",
-    "Pooled vehicle, regulated at home"
+    "Lark Pooled Fund, regulated at home"
    ],
    [
     "Indian equity AUM",
     "30% of global AUM at scheme level"
+   ],
+   [
+    "Group",
+    "45% of its Indian equity is in one group"
+   ],
+   [
+    "Question",
+    "Is it exempt?"
    ]
   ],
-  "q": "Is it exempt?",
+  "q": "Is Lark exempt from the additional disclosures?",
   "opts": [
    "No",
    "Only if below 10%",
@@ -15454,14 +16266,22 @@
   "facts": [
    [
     "FPI",
+    "Mica Fund"
+   ],
+   [
+    "Position",
     "60% of Indian equity AUM in one corporate group"
    ],
    [
     "Apex company",
     "Has no identified promoter"
+   ],
+   [
+    "Question",
+    "Can it avoid the disclosure?"
    ]
   ],
-  "q": "Can it avoid the disclosure?",
+  "q": "Can Mica avoid the disclosure because the apex company has no promoter?",
   "opts": [
    "Possibly. It is excused if all three conditions are met, the first being that the apex company has no identified promoter",
    "No, 50% always triggers",
@@ -15492,14 +16312,22 @@
   "facts": [
    [
     "FPI",
+    "Onyx Fund"
+   ],
+   [
+    "Position",
     "70% in a corporate group"
    ],
    [
     "Apex holding",
     "25% of its AUM sits in the apex company with no promoter"
+   ],
+   [
+    "Question",
+    "Is the condition met after excluding the apex company?"
    ]
   ],
-  "q": "Is the condition met?",
+  "q": "Is the exclusion condition met for Onyx?",
   "opts": [
    "No, 70% fails",
    "Yes. After disregarding the apex company holding, the group share is 45%, which is not more than 50%",
@@ -15535,9 +16363,17 @@
    [
     "FPIs",
     "Several concentrated FPIs hold 3.4% in aggregate"
+   ],
+   [
+    "Depositories",
+    "Track the pool"
+   ],
+   [
+    "Question",
+    "Is the condition met?"
    ]
   ],
-  "q": "Is the condition met?",
+  "q": "Is the 3% pool condition met?",
   "opts": [
    "Yes below 5%",
    "Yes below 10%",
@@ -15572,10 +16408,18 @@
    ],
    [
     "Event",
-    "3% limit is met"
+    "The 3% limit is met today"
+   ],
+   [
+    "Market",
+    "FPIs want to know"
+   ],
+   [
+    "Question",
+    "What must the depositories do?"
    ]
   ],
-  "q": "What must the depositories do?",
+  "q": "What must the depositories do once the 3% limit is met?",
   "opts": [
    "Wait for a month-end report",
    "Tell SEBI only",
@@ -15606,14 +16450,22 @@
   "facts": [
    [
     "FPI",
-    "Meets the 50% concentration criteria"
+    "Opal Fund meets the 50% concentration criteria"
    ],
    [
     "Plan",
     "Buy more of the apex company after the 3% pool is met"
+   ],
+   [
+    "Custodian",
+    "Asks what follows"
+   ],
+   [
+    "Question",
+    "What must it do?"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Opal do if it wants to buy more of the apex company?",
   "opts": [
    "Realign below the 50% threshold within 10 trading days or make the additional disclosures",
    "Nothing",
@@ -15644,14 +16496,22 @@
   "facts": [
    [
     "FPI",
-    "Crosses 50% of Indian equity AUM in a corporate group"
+    "Pearl Fund crosses 50% of Indian equity AUM in one group"
    ],
    [
-    "Meanwhile",
-    "Purchases of that group"
+    "Date",
+    "On 2 March"
+   ],
+   [
+    "Purchases",
+    "It wants to buy more of that group"
+   ],
+   [
+    "Question",
+    "How long to realign and what about purchases?"
    ]
   ],
-  "q": "How long to realign, and what about purchases?",
+  "q": "How long does Pearl have to realign, and what about fresh purchases?",
   "opts": [
    "10 trading days; no fresh purchases of that group’s shares for the next 30 calendar days",
    "90 days; no restriction",
@@ -15682,14 +16542,22 @@
   "facts": [
    [
     "FPI",
-    "Group exceeds the size criterion for equity AUM"
+    "Quartz Fund and its group"
    ],
    [
-    "If not",
+    "Event",
+    "Exceed the size criterion for equity AUM"
+   ],
+   [
+    "If not realigned",
     "Accounts are blocked for equity purchases"
+   ],
+   [
+    "Question",
+    "How long to realign?"
    ]
   ],
-  "q": "How long to realign?",
+  "q": "How long does Quartz have to realign after crossing the size criterion?",
   "opts": [
    "10 trading days",
    "90 calendar days from the date of exceeding the threshold",
@@ -15720,14 +16588,22 @@
   "facts": [
    [
     "FPI",
+    "Ruby Fund"
+   ],
+   [
+    "History",
     "Realigned within the window"
    ],
    [
     "Later",
     "Holdings exceed the threshold again"
+   ],
+   [
+    "Question",
+    "What happens to the timeline?"
    ]
   ],
-  "q": "What happens to the timeline?",
+  "q": "What happens to Ruby's realignment timeline after the new breach?",
   "opts": [
    "It carries on from the first breach",
    "No realignment right",
@@ -15758,14 +16634,22 @@
   "facts": [
    [
     "FPI",
-    "Still over the threshold after the realignment window"
+    "Sapphire Fund"
+   ],
+   [
+    "Status",
+    "Still over the threshold after the window"
    ],
    [
     "Disclosures",
-    "Para xiii"
+    "Required by the Master Circular"
+   ],
+   [
+    "Question",
+    "What must it do?"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Sapphire do after the realignment window expires?",
   "opts": [
    "Within 10 days",
    "Within 180 days",
@@ -15796,14 +16680,22 @@
   "facts": [
    [
     "FPI",
+    "Topaz Fund"
+   ],
+   [
+    "Event",
     "Fails to make the required disclosure"
    ],
    [
     "Effect",
-    "Registration invalid"
+    "Registration becomes invalid"
+   ],
+   [
+    "Question",
+    "What must it do?"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Topaz do after its registration becomes invalid?",
   "opts": [
    "Make no further purchases and liquidate and exit by surrendering the registration within 180 calendar days of invalidity",
    "Continue trading",
@@ -15834,14 +16726,22 @@
   "facts": [
    [
     "FPI",
-    "Registration invalid; in its 180-day exit period"
+    "Umber Fund, registration invalid"
    ],
    [
-    "Who acts",
-    "Investee companies"
+    "Status",
+    "In its 180-day exit period"
+   ],
+   [
+    "Investee companies",
+    "Count its votes"
+   ],
+   [
+    "Question",
+    "What limit applies to its votes?"
    ]
   ],
-  "q": "What limit applies to its votes?",
+  "q": "What limit applies to Umber's votes during the exit period?",
   "opts": [
    "The lower of its actual shareholding and the shareholding corresponding to 50% of its equity AUM at invalidity",
    "No limit",
@@ -15872,14 +16772,22 @@
   "facts": [
    [
     "FPI",
-    "Made a look-through disclosure"
+    "Vesper Fund made a look-through disclosure"
    ],
    [
     "Duration",
     "While holdings exceed the thresholds"
+   ],
+   [
+    "Compliance",
+    "Asks how it is treated"
+   ],
+   [
+    "Question",
+    "How is the disclosure treated?"
    ]
   ],
-  "q": "How is it treated?",
+  "q": "How is Vesper's disclosure treated?",
   "opts": [
    "As a routine filing",
    "As confidential only",
@@ -15910,14 +16818,22 @@
   "facts": [
    [
     "DDP",
-    "Granted exemptions to some FPIs"
+    "Capstone Custody granted exemptions to some FPIs"
    ],
    [
     "Where",
     "SEBI Intermediary Portal"
+   ],
+   [
+    "Compliance",
+    "Plans an annual report"
+   ],
+   [
+    "Question",
+    "How often must it report?"
    ]
   ],
-  "q": "How often?",
+  "q": "How often must the DDP report exemptions it granted?",
   "opts": [
    "Monthly",
    "Annually",
@@ -15948,14 +16864,22 @@
   "facts": [
    [
     "FPI",
+    "Wren Fund"
+   ],
+   [
+    "Owner",
     "Its owner is itself an exempt entity"
    ],
    [
-    "Rule",
-    "Part C para 1(xvi)"
+    "DDP",
+    "Wants to look further up"
+   ],
+   [
+    "Question",
+    "Must it look further?"
    ]
   ],
-  "q": "Must it look further?",
+  "q": "Must the DDP look further than Wren's exempt owner?",
   "opts": [
    "No. Further identification of owners of such an exempt entity is not required",
    "Yes, to natural persons",
@@ -15985,15 +16909,23 @@
   "title": "Where limits are monitored",
   "facts": [
    [
+    "Compliance",
+    "Zenith Securities wants to see FPI headroom for a company"
+   ],
+   [
     "System",
     "Foreign investment limit monitoring"
    ],
    [
-    "Rule",
-    "Part C para 2(A)"
+    "Tool",
+    "Used by custodians, DDPs and issuers"
+   ],
+   [
+    "Question",
+    "Who hosts it?"
    ]
   ],
-  "q": "Where is it housed?",
+  "q": "Where is the foreign investment limit monitoring system housed?",
   "opts": [
    "At the stock exchanges",
    "At RBI",
@@ -16024,14 +16956,22 @@
   "facts": [
    [
     "Company",
-    "Listed Indian company"
+    "Alder Industries, a listed Indian company"
    ],
    [
     "Role",
-    "Lead depository"
+    "Needs a lead depository for limit monitoring"
+   ],
+   [
+    "Depositories",
+    "NSDL and CDSL"
+   ],
+   [
+    "Board",
+    "Asks who chooses"
    ]
   ],
-  "q": "Who appoints it?",
+  "q": "Who appoints Alder's designated depository?",
   "opts": [
    "SEBI",
    "The exchange",
@@ -16062,14 +17002,22 @@
   "facts": [
    [
     "Company",
-    "Sectoral cap raised by the Government"
+    "Birch Foods, a listed Indian company"
    ],
    [
-    "To",
-    "Its Designated Depository"
+    "Event",
+    "Government raises its sectoral cap"
+   ],
+   [
+    "System",
+    "Still shows the old cap"
+   ],
+   [
+    "Company secretary",
+    "Asks what to do"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Birch do after the cap is raised?",
   "opts": [
    "Inform the Designated Depository of the change with supporting documentation",
    "Nothing",
@@ -16104,10 +17052,18 @@
    ],
    [
     "Use",
-    "Basis for FPI holdings data"
+    "Basis for FPI holdings data at depositories"
+   ],
+   [
+    "Operations head",
+    "Asks when the report is due"
+   ],
+   [
+    "Trade date",
+    "Monday"
    ]
   ],
-  "q": "When do they report?",
+  "q": "When must custodians report the confirmed trades?",
   "opts": [
    "Same day",
    "On a T+1 basis",
@@ -16138,14 +17094,22 @@
   "facts": [
    [
     "Investor",
-    "An NRI buying on a repatriable basis"
+    "An NRI buying shares on a repatriable basis"
    ],
    [
     "Guide",
     "RBI circulars"
+   ],
+   [
+    "Company",
+    "Cedar Textiles"
+   ],
+   [
+    "Depository",
+    "Needs the NRI data for the limit"
    ]
   ],
-  "q": "Who reports?",
+  "q": "Who reports the NRI's trades for limit monitoring?",
   "opts": [
    "Custodians",
    "Exchanges",
@@ -16176,14 +17140,22 @@
   "facts": [
    [
     "System",
-    "Monitors foreign investment limits"
+    "Monitors foreign investment limits for Dune Motors"
    ],
    [
-    "Rule",
-    "Part C para 2(J)"
+    "Capital",
+    "Includes outstanding convertibles"
+   ],
+   [
+    "Analyst",
+    "Asks which share capital figure the limit uses"
+   ],
+   [
+    "Options",
+    "Issued, paid-up, fully diluted"
    ]
   ],
-  "q": "Which figure is used?",
+  "q": "Which capital figure is used for the limit?",
   "opts": [
    "Market capitalisation",
    "Authorised capital",
@@ -16214,14 +17186,22 @@
   "facts": [
    [
     "Company",
-    "FPI headroom left is 2.5% of the aggregate limit"
+    "Ember Pharma"
    ],
    [
-    "Rule",
-    "Part C para 2(K)"
+    "Aggregate FPI limit",
+    "24%"
+   ],
+   [
+    "Headroom",
+    "2.5% of the aggregate limit left"
+   ],
+   [
+    "System",
+    "Checks daily"
    ]
   ],
-  "q": "What happens?",
+  "q": "What happens when headroom falls to 2.5% of the limit?",
   "opts": [
    "Nothing",
    "Purchases are halted",
@@ -16251,15 +17231,23 @@
   "title": "What the sectoral cap counts",
   "facts": [
    [
+    "Company",
+    "Flint Banks, with a sectoral cap"
+   ],
+   [
     "System",
     "Sectoral cap check"
    ],
    [
-    "Rule",
-    "Part C para 2(i)"
+    "Components",
+    "NRI, FPI and other foreign investment"
+   ],
+   [
+    "Analyst",
+    "Asks what is added up"
    ]
   ],
-  "q": "What is added?",
+  "q": "What is added when the sectoral cap is checked?",
   "opts": [
    "Aggregate NRI investment, aggregate FPI investment and other foreign investment from the company master",
    "FPI investment only",
@@ -16331,15 +17319,23 @@
   "title": "Who is halted",
   "facts": [
    [
-    "Event",
-    "The aggregate FPI limit of a company is breached"
+    "Company",
+    "Gale Logistics"
    ],
    [
-    "Rule",
-    "Part C para 2(M)"
+    "Event",
+    "The aggregate FPI limit is breached today"
+   ],
+   [
+    "Others",
+    "NRIs and other foreign investors also hold shares"
+   ],
+   [
+    "Depository",
+    "Asks who is halted"
    ]
   ],
-  "q": "Who is halted?",
+  "q": "Who is halted after the aggregate FPI limit is breached?",
   "opts": [
    "All foreign investors",
    "NRIs only",
@@ -16369,15 +17365,23 @@
   "title": "To whom may the excess be sold",
   "facts": [
    [
+    "Company",
+    "Heron Telecom"
+   ],
+   [
     "Breach",
     "Sectoral cap breached"
    ],
    [
     "Foreign investors",
     "Must divest the excess"
+   ],
+   [
+    "Broker",
+    "Asks to whom they may sell"
    ]
   ],
-  "q": "To whom?",
+  "q": "To whom may the excess be sold?",
   "opts": [
    "To other FPIs",
    "To NRIs",
@@ -16407,15 +17411,23 @@
   "title": "Who sells how much",
   "facts": [
    [
+    "Company",
+    "Iris Steel"
+   ],
+   [
     "Breach",
     "400 shares over the sectoral cap"
    ],
    [
     "Buyers",
     "Several foreign investors bought that day"
+   ],
+   [
+    "Depository",
+    "Asks how the excess is spread"
    ]
   ],
-  "q": "How is it spread?",
+  "q": "How is the 400-share excess spread among the foreign buyers?",
   "opts": [
    "Proportionately across all foreign investors that were net buyers on the day of the breach",
    "Only the last buyer sells",
@@ -16446,14 +17458,22 @@
   "facts": [
    [
     "FPI",
-    "Offshore fund relocating to an IFSC"
+    "Jade Offshore Fund relocating to GIFT City"
    ],
    [
     "Plan",
     "One-time off-market transfer of securities to the resultant fund"
+   ],
+   [
+    "Custodian",
+    "Needs an approval"
+   ],
+   [
+    "Manager",
+    "Asks who approves"
    ]
   ],
-  "q": "Who may approve?",
+  "q": "Who may approve Jade's off-market transfer?",
   "opts": [
    "The DDP, after appropriate due diligence",
    "SEBI only",
@@ -16484,14 +17504,22 @@
   "facts": [
    [
     "DDP",
-    "Approves an off-market transfer"
+    "Approves an off-market transfer for Jade Fund"
    ],
    [
-    "Rule",
-    "Part C para 3(ii)"
+    "Tax team",
+    "Assumes the approval clears tax"
+   ],
+   [
+    "Transfer",
+    "To the resultant fund"
+   ],
+   [
+    "Question",
+    "Does the approval affect tax?"
    ]
   ],
-  "q": "Does the approval affect tax?",
+  "q": "Does the DDP's approval affect Jade's tax position?",
   "opts": [
    "Yes, tax is waived",
    "No. Approval is without prejudice to the provisions of taxation",
@@ -16522,14 +17550,22 @@
   "facts": [
    [
     "FPI",
-    "Holds delisted shares"
+    "Kite Fund holds delisted shares"
    ],
    [
     "Plan",
     "Sell them off-market"
+   ],
+   [
+    "Buyer",
+    "An Indian resident"
+   ],
+   [
+    "Compliance",
+    "Asks which pricing rules apply"
    ]
   ],
-  "q": "Which pricing rules apply?",
+  "q": "Which pricing rules apply to Kite's off-market sale?",
   "opts": [
    "SEBI’s price band",
    "Any agreed price",
@@ -16560,14 +17596,22 @@
   "facts": [
    [
     "FPI",
-    "Applies in an IPO"
+    "Lark Fund applies in an IPO"
    ],
    [
-    "Also",
-    "FPO, rights, private placement, mergers"
+    "Also considers",
+    "FPO, rights issue, private placement and mergers"
+   ],
+   [
+    "Custodian",
+    "Asks if the shares not yet listed are allowed"
+   ],
+   [
+    "Status",
+    "Company will list within the issue timeline"
    ]
   ],
-  "q": "May it?",
+  "q": "May Lark acquire to-be-listed shares through these routes?",
   "opts": [
    "No, only listed shares",
    "Only IPOs",
@@ -16598,14 +17642,22 @@
   "facts": [
    [
     "FPI",
-    "Wants to short sell shares"
+    "Mica Fund wants to short sell shares"
    ],
    [
     "Route",
-    "No SLB framework"
+    "No SLB framework used"
+   ],
+   [
+    "Broker",
+    "Offers a naked short"
+   ],
+   [
+    "Compliance",
+    "Asks if it is allowed"
    ]
   ],
-  "q": "Is it allowed?",
+  "q": "Is Mica's short selling allowed?",
   "opts": [
    "No. Short selling is allowed only under SLB or another framework specified by SEBI",
    "Yes freely",
@@ -16636,14 +17688,22 @@
   "facts": [
    [
     "FPI",
-    "Bought shares today"
+    "Nova Fund bought shares today"
    ],
    [
     "Plan",
     "Sell them the same day"
+   ],
+   [
+    "Settlement",
+    "Not yet settled"
+   ],
+   [
+    "Broker",
+    "Asks if it is allowed"
    ]
   ],
-  "q": "Is it allowed?",
+  "q": "May Nova sell the shares before settlement?",
   "opts": [
    "Yes, same day",
    "No. Sales against open purchases are not permitted; it can sell only after settlement",
@@ -16674,14 +17734,22 @@
   "facts": [
    [
     "Issue",
-    "Primary market issue"
+    "Primary market issue by Opal Foods"
    ],
    [
-    "Who checks",
-    "Registrar and Transfer Agent"
+    "Check",
+    "10% single-FPI limit"
+   ],
+   [
+    "Registrar",
+    "Reviews bids"
+   ],
+   [
+    "Question",
+    "Which identifier is used?"
    ]
   ],
-  "q": "Which identifier?",
+  "q": "Which identifier does the Registrar use to check the ten per cent limit?",
   "opts": [
    "The LEI",
    "The CP code",
@@ -16712,14 +17780,22 @@
   "facts": [
    [
     "FPI",
-    "MIM structure with one PAN"
+    "Pearl MIM structure with one PAN"
    ],
    [
     "Bids",
-    "Different client IDs"
+    "Different client IDs for different sub-funds"
+   ],
+   [
+    "Registrar",
+    "Sees repeated PAN"
+   ],
+   [
+    "Question",
+    "Are they multiple bids?"
    ]
   ],
-  "q": "Are they multiple bids?",
+  "q": "Are the bids under different client IDs multiple bids?",
   "opts": [
    "Not necessarily. They may not be treated as multiple bids",
    "Yes, rejected",
@@ -16750,14 +17826,22 @@
   "facts": [
    [
     "FPI",
-    "Sells its rights entitlements"
+    "Quartz Fund sells its rights entitlements"
    ],
    [
     "Price",
     "Far below market"
+   ],
+   [
+    "Buyer",
+    "A related party"
+   ],
+   [
+    "Custodian",
+    "Asks if it is allowed"
    ]
   ],
-  "q": "Is it allowed?",
+  "q": "May Quartz sell the rights entitlements at that price?",
   "opts": [
    "Yes any price",
    "Yes if disclosed",
@@ -16788,14 +17872,22 @@
   "facts": [
    [
     "FPI",
-    "Category I institution"
+    "Ruby Capital, a Category I institution"
    ],
    [
-    "Rule",
-    "Part C para 8(i)"
+    "Trades",
+    "Exchange traded derivatives"
+   ],
+   [
+    "Clearing member",
+    "Asks how margin is collected"
+   ],
+   [
+    "Question",
+    "On what basis?"
    ]
   ],
-  "q": "How are they margined?",
+  "q": "How is Ruby Capital margined?",
   "opts": [
    "On a T+1 basis as specified by SEBI",
    "Upfront",
@@ -16826,14 +17918,22 @@
   "facts": [
    [
     "FPI",
-    "Category II family office"
+    "Sapphire Family Office, Category II"
    ],
    [
-    "Rule",
-    "Part C para 8(i)(b)"
+    "Trades",
+    "Exchange traded derivatives"
+   ],
+   [
+    "Clearing member",
+    "Asks how margin is collected"
+   ],
+   [
+    "Question",
+    "On what basis?"
    ]
   ],
-  "q": "How are they margined?",
+  "q": "How is Sapphire Family Office margined?",
   "opts": [
    "On an upfront basis as for non-institutional trades",
    "On a T+1 basis",
@@ -16864,14 +17964,22 @@
   "facts": [
    [
     "Entity",
-    "Trades for several related FPIs"
+    "Topaz Global Custody trades for several related FPIs"
    ],
    [
     "Plan",
     "Allocate the trade among them after execution"
+   ],
+   [
+    "Brokers",
+    "Each FPI has its own broker"
+   ],
+   [
+    "Question",
+    "What must it do first?"
    ]
   ],
-  "q": "What must it do first?",
+  "q": "What must Topaz do before it allocates trades among the related FPIs?",
   "opts": [
    "Nothing",
    "Tell SEBI",
@@ -16902,14 +18010,22 @@
   "facts": [
    [
     "Trade",
-    "Executed for related FPIs"
+    "Executed for three related FPIs"
    ],
    [
     "Plan",
-    "Allocate part to an unrelated FPI"
+    "Allocate part of it to an unrelated FPI"
+   ],
+   [
+    "Custodian",
+    "Asks if it can be permitted"
+   ],
+   [
+    "Reason",
+    "Better price for the unrelated fund"
    ]
   ],
-  "q": "Can it be permitted?",
+  "q": "Can part of the trade be allocated to the unrelated FPI?",
   "opts": [
    "No. Allocation is permitted only among such related FPIs",
    "Yes any FPI",
@@ -16940,14 +18056,22 @@
   "facts": [
    [
     "FPI",
-    "Bought a to-be-listed corporate bond"
+    "Umber Fund bought a to-be-listed corporate bond"
    ],
    [
     "Listing",
     "Does not happen within 30 days"
+   ],
+   [
+    "Custodian",
+    "Flags the position"
+   ],
+   [
+    "Question",
+    "What must it do?"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Umber do when the bond does not list within 30 days?",
   "opts": [
    "Hold it",
    "Wait 90 days",
@@ -16978,14 +18102,22 @@
   "facts": [
    [
     "FPI",
-    "Invests in a debt-oriented mutual fund scheme"
+    "Vesper Fund invests in a debt-oriented mutual fund scheme"
    ],
    [
-    "Rule",
-    "Part C para 9(v)"
+    "Custodian",
+    "Asks how it is counted against limits"
+   ],
+   [
+    "Options",
+    "Equity, government securities, corporate debt, not counted"
+   ],
+   [
+    "Question",
+    "How is it counted?"
    ]
   ],
-  "q": "How is it counted?",
+  "q": "How is Vesper's investment counted?",
   "opts": [
    "As investment in corporate debt",
    "As equity",
@@ -17016,14 +18148,22 @@
   "facts": [
    [
     "FPI",
-    "Invests in Central and State government securities"
+    "Wren Fund invests in Central and State government securities"
    ],
    [
-    "Rule",
-    "Part C para 9(i)"
+    "Limit",
+    "Compliance checks conditions"
+   ],
+   [
+    "Question",
+    "Whose directions guide the investments?"
+   ],
+   [
+    "Frequency",
+    "Directions change over time"
    ]
   ],
-  "q": "Whose directions guide it?",
+  "q": "Whose directions guide Wren's government securities investments?",
   "opts": [
    "SEBI only",
    "RBI, from time to time",
@@ -17054,14 +18194,22 @@
   "facts": [
    [
     "FPI",
-    "Wants a 30% stake in a Category III AIF"
+    "Xenon Fund wants a 30% stake in a Category III AIF"
    ],
    [
-    "Rule",
-    "Part C para 15(ii)"
+    "AIF",
+    "Registered with SEBI"
+   ],
+   [
+    "Custodian",
+    "Reviews the stake"
+   ],
+   [
+    "Manager",
+    "Argues it is a pooled vehicle"
    ]
   ],
-  "q": "Is it allowed?",
+  "q": "Is Xenon's 30% stake allowed?",
   "opts": [
    "Yes up to 49%",
    "Yes up to 10%",
@@ -17092,14 +18240,22 @@
   "facts": [
    [
     "FPI",
-    "Invests in REIT units"
+    "Yew Fund invests in REIT units"
    ],
    [
-    "Rule",
-    "Part C para 15(iii)"
+    "Data team",
+    "Maps holdings to categories in the limit system"
+   ],
+   [
+    "Options",
+    "Equity, debt, hybrid"
+   ],
+   [
+    "Question",
+    "Under which category?"
    ]
   ],
-  "q": "Under which category?",
+  "q": "Under which category are Yew's REIT units reported?",
   "opts": [
    "“Hybrid Security”",
    "Equity",
@@ -17130,14 +18286,22 @@
   "facts": [
    [
     "FPI",
-    "Wants to buy NCDs in default on principal"
+    "Zephyr Fund wants to buy NCDs in default on principal"
    ],
    [
-    "Rule",
-    "Part C para 16(i)"
+    "Default",
+    "Fully or partly"
+   ],
+   [
+    "Debenture trustee",
+    "Handles the process"
+   ],
+   [
+    "Question",
+    "Is it allowed?"
    ]
   ],
-  "q": "Is it allowed?",
+  "q": "May Zephyr buy these defaulted NCDs?",
   "opts": [
    "No, never",
    "Only below default of 10%",
@@ -17168,14 +18332,22 @@
   "facts": [
    [
     "FPI",
-    "Wants to buy defaulted bonds from holders"
+    "Zephyr Fund wants to buy defaulted bonds from existing holders"
    ],
    [
-    "To",
+    "Counterparty",
     "Debenture Trustees"
+   ],
+   [
+    "Plan",
+    "Quiet offer to selected holders"
+   ],
+   [
+    "Question",
+    "What must it disclose?"
    ]
   ],
-  "q": "What must it disclose?",
+  "q": "What must Zephyr disclose about its offer?",
   "opts": [
    "The terms of its offer to existing holders it proposes to acquire from",
    "Nothing",
@@ -17206,14 +18378,22 @@
   "facts": [
    [
     "FPI",
-    "Bought defaulted bonds"
+    "Zephyr Fund bought defaulted bonds"
    ],
    [
-    "Rule",
-    "Part C para 16(iv)"
+    "Custodian",
+    "Counts them toward limits"
+   ],
+   [
+    "Options",
+    "Corporate debt limit, a special limit, no limit"
+   ],
+   [
+    "Question",
+    "Against which limit?"
    ]
   ],
-  "q": "Against which limit?",
+  "q": "Against which limit do the defaulted bonds count?",
   "opts": [
    "None",
    "The prevalent corporate debt limit",
@@ -17244,14 +18424,22 @@
   "facts": [
    [
     "FPI group",
-    "Reaches 10% of a company"
+    "Atlas Funds reaches 10% of Beacon Ltd"
    ],
    [
     "Choice",
     "Treat the whole investment as FDI"
+   ],
+   [
+    "Custodian",
+    "Reports to the depositories"
+   ],
+   [
+    "Question",
+    "What follows?"
    ]
   ],
-  "q": "What follows?",
+  "q": "What follows if Atlas treats the whole investment as FDI?",
   "opts": [
    "Nothing changes",
    "The FPI may continue to buy as an FPI",
@@ -17282,14 +18470,22 @@
   "facts": [
    [
     "FPI group",
-    "Reclassified its holding as FDI"
+    "Atlas Funds reclassified its holding as FDI"
    ],
    [
-    "Reporting",
-    "LEC reporting by the custodian"
+    "Custodian",
+    "Reports through LEC"
+   ],
+   [
+    "Plan",
+    "Sell on the exchange"
+   ],
+   [
+    "Question",
+    "How may it sell?"
    ]
   ],
-  "q": "How may it sell?",
+  "q": "How may Atlas sell the FDI-marked shares?",
   "opts": [
    "Only through the route by which they were acquired",
    "Any route",
@@ -17320,14 +18516,22 @@
   "facts": [
    [
     "FPI",
-    "Registration invalid; cannot sell its shares"
+    "Cygnus Fund has an invalid registration"
    ],
    [
-    "Rule",
-    "Part C para 18"
+    "Shares",
+    "Cannot be sold; no buyer"
+   ],
+   [
+    "DDP",
+    "Asks about options"
+   ],
+   [
+    "Manager",
+    "Wants to write them off"
    ]
   ],
-  "q": "What may it do?",
+  "q": "What may Cygnus do with the stuck securities?",
   "opts": [
    "Write off at will",
    "Donate them",
@@ -17358,14 +18562,22 @@
   "facts": [
    [
     "FPI",
-    "Writes off its securities"
+    "Cygnus Fund writes off its securities"
    ],
    [
-    "Rule",
-    "Part C para 18(i)"
+    "Custodian",
+    "Asks for an undertaking"
+   ],
+   [
+    "Options",
+    "Keep economic rights, give up all rights, keep voting"
+   ],
+   [
+    "Question",
+    "What undertaking?"
    ]
   ],
-  "q": "What undertaking?",
+  "q": "What undertaking must Cygnus give on write-off?",
   "opts": [
    "That it will repurchase",
    "That it will sue",
@@ -17396,14 +18608,22 @@
   "facts": [
    [
     "Custodian",
-    "Receives monetary corporate benefits"
+    "Receives dividends on Cygnus's written-off securities"
    ],
    [
     "Deadline",
     "30 days"
+   ],
+   [
+    "Options",
+    "Return to FPI, keep, send elsewhere"
+   ],
+   [
+    "Question",
+    "Where do they go?"
    ]
   ],
-  "q": "Where do they go?",
+  "q": "Where must the custodian send monetary corporate benefits on written-off securities?",
   "opts": [
    "To SEBI’s Investor Protection and Education Fund within 30 days of receipt",
    "To the FPI",
@@ -17434,14 +18654,22 @@
   "facts": [
    [
     "Custodian",
-    "Cannot extinguish electronic securities"
+    "Cannot extinguish electronic securities after Cygnus's write-off"
    ],
    [
-    "Rule",
-    "Part C para 18(iii)"
+    "Account",
+    "Depository account remains open"
+   ],
+   [
+    "Process",
+    "Requires a freeze remark"
+   ],
+   [
+    "Question",
+    "What must it do?"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must the custodian do with the depository account?",
   "opts": [
    "Freeze the depository account with the reason “Write off securities as per client request” and inform the depositories",
    "Delete the account",
@@ -17514,14 +18742,22 @@
   "facts": [
    [
     "Issuer",
-    "FPI"
+    "An FPI asked for an ODI"
+   ],
+   [
+    "Client",
+    "Wants a short position on an Indian stock"
    ],
    [
     "Product",
-    "ODI giving the client a short on an Indian stock"
+    "Synthetic short"
+   ],
+   [
+    "Compliance",
+    "Asks if it is allowed"
    ]
   ],
-  "q": "Is it allowed?",
+  "q": "May an FPI issue an ODI giving the client a short position?",
   "opts": [
    "Yes if hedged",
    "Yes for Category I",
@@ -17552,14 +18788,22 @@
   "facts": [
    [
     "ODI issuer",
-    "Subscriber acts through an investment manager from a FATF member country"
+    "Delta FPI"
    ],
    [
-    "Rule",
-    "Part D para 1(vi)"
+    "Subscriber",
+    "Acts through an investment manager from a FATF member country"
+   ],
+   [
+    "Documents",
+    "Partial"
+   ],
+   [
+    "Compliance",
+    "Asks what it must ensure"
    ]
   ],
-  "q": "What must it ensure?",
+  "q": "What must Delta ensure about the subscriber and its manager?",
   "opts": [
    "Nothing",
    "That the manager is a bank",
@@ -17590,14 +18834,22 @@
   "facts": [
    [
     "ODI issuing FPI",
-    "Holds subscriber KYC"
+    "Echo FPI holds subscriber KYC"
    ],
    [
-    "Rule",
-    "Part D para 2(ii)"
+    "Request",
+    "SEBI asks for it"
+   ],
+   [
+    "Staff",
+    "Say the files can be returned to the subscriber after onboarding"
+   ],
+   [
+    "Question",
+    "What must it do?"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Echo do about subscriber KYC records?",
   "opts": [
    "Delete them after a year",
    "Send them to SEBI monthly",
@@ -17631,11 +18883,19 @@
     "High-risk"
    ],
    [
-    "Others",
-    "Every three years"
+    "Issuer",
+    "Reviews KYC every three years for others"
+   ],
+   [
+    "Compliance",
+    "Asks how often for this one"
+   ],
+   [
+    "Question",
+    "How often?"
    ]
   ],
-  "q": "How often?",
+  "q": "How often must the high-risk ODI subscriber's KYC be reviewed?",
   "opts": [
    "Every three years",
    "Every five years",
@@ -17666,14 +18926,22 @@
   "facts": [
    [
     "ODI issuer",
-    "Notices suspicious subscriber activity"
+    "Foxtrot FPI notices suspicious subscriber activity"
    ],
    [
-    "Rule",
-    "Part D para 2(vi)"
+    "Reporting",
+    "Must go to the right authority"
+   ],
+   [
+    "Options",
+    "SEBI, exchange, FIU-IND"
+   ],
+   [
+    "Question",
+    "Where?"
    ]
   ],
-  "q": "Where?",
+  "q": "Where must Foxtrot report suspicious activity?",
   "opts": [
    "With the Indian Financial Intelligence Unit",
    "With the stock exchange",
@@ -17704,14 +18972,22 @@
   "facts": [
    [
     "ODI issuer",
-    "Files monthly ODI reports"
+    "Golf FPI files monthly ODI reports"
    ],
    [
-    "Rule",
-    "Part D para 3(i)"
+    "Month",
+    "ODI positions moved among several holders"
+   ],
+   [
+    "Compliance",
+    "Asks what to include"
+   ],
+   [
+    "Question",
+    "What must it include?"
    ]
   ],
-  "q": "What must it include?",
+  "q": "What must Golf include about transfers in its monthly report?",
   "opts": [
    "Only the final holder",
    "Only new issuances",
@@ -17742,14 +19018,22 @@
   "facts": [
    [
     "ODI issuer",
-    "Holds outstanding ODI positions"
+    "Hotel FPI holds outstanding ODI positions"
    ],
    [
-    "Rule",
-    "Part D para 3(ii)"
+    "Positions",
+    "Some are old"
+   ],
+   [
+    "Compliance",
+    "Plans an annual check"
+   ],
+   [
+    "Question",
+    "How often must it reconfirm?"
    ]
   ],
-  "q": "How often?",
+  "q": "How often must the ODI issuer reconfirm outstanding positions?",
   "opts": [
    "On a semi-annual basis",
    "Monthly",
@@ -17780,14 +19064,22 @@
   "facts": [
    [
     "ODI issuer",
+    "India FPI"
+   ],
+   [
+    "Year",
     "Calendar year just ended"
    ],
    [
-    "Rule",
-    "Part D para 3(iii)"
+    "Certificate",
+    "On ODI controls, systems and procedures"
+   ],
+   [
+    "Question",
+    "Who gives it and when?"
    ]
   ],
-  "q": "Who and when?",
+  "q": "Who files the certificate on ODI controls, and by when?",
   "opts": [
    "The compliance officer, within a year",
    "The Chief Executive Officer or equivalent, within one month of the end of every calendar year",
@@ -17818,14 +19110,22 @@
   "facts": [
    [
     "ODI issuer",
-    "Report for December"
+    "Juliet FPI"
    ],
    [
-    "Rule",
-    "Part D para 3(iv)"
+    "Report",
+    "December monthly ODI report"
+   ],
+   [
+    "Compliance",
+    "Plans to file in the second week of January"
+   ],
+   [
+    "Question",
+    "By when?"
    ]
   ],
-  "q": "By when?",
+  "q": "By when is the December ODI report due?",
   "opts": [
    "By the end of the month",
    "By the 25th",
@@ -17856,14 +19156,22 @@
   "facts": [
    [
     "Investor",
-    "Eligible Foreign Investor operating in GIFT IFSC"
+    "An Eligible Foreign Investor operating in GIFT IFSC"
    ],
    [
     "Rule",
-    "Part E"
+    "Not an FPI"
+   ],
+   [
+    "DDP",
+    "Asks if it counts as SEBI-regulated"
+   ],
+   [
+    "Question",
+    "Is it SEBI-regulated?"
    ]
   ],
-  "q": "Is it SEBI-regulated?",
+  "q": "Is an EFI operating in an IFSC treated as a SEBI-regulated entity?",
   "opts": [
    "No. EFIs operating in an IFSC are not treated as entities regulated by SEBI",
    "Yes always",
@@ -17894,14 +19202,22 @@
   "facts": [
    [
     "FPI",
-    "SEBI-registered"
+    "Kilo Fund, SEBI-registered"
    ],
    [
     "Plan",
     "Operate in the IFSC as well"
+   ],
+   [
+    "DDP",
+    "Asks if extra approval is needed"
+   ],
+   [
+    "Documentation",
+    "Already filed for FPI registration"
    ]
   ],
-  "q": "What approval?",
+  "q": "What approval does Kilo need to operate in the IFSC?",
   "opts": [
    "SEBI prior approval",
    "None additional. It may operate without extra documentation or a prior approval process",
@@ -17936,10 +19252,18 @@
    ],
    [
     "Plan",
-    "Invest in IFSC as an EFI"
+    "Invest in the IFSC as an EFI"
+   ],
+   [
+    "DDP",
+    "Reviews eligibility"
+   ],
+   [
+    "Question",
+    "Is it eligible?"
    ]
   ],
-  "q": "Is it eligible?",
+  "q": "Is the resident person eligible as an EFI?",
   "opts": [
    "Yes",
    "Yes if Indian citizen abroad",
@@ -17970,14 +19294,22 @@
   "facts": [
    [
     "Investor",
-    "Resident in a country subject to FATF counter-measures"
+    "Lima Fund, resident in a country under FATF counter-measures"
    ],
    [
-    "Rule",
-    "Part E(i)(b)"
+    "Plan",
+    "Open an IFSC account"
+   ],
+   [
+    "Exchange",
+    "Reviews eligibility"
+   ],
+   [
+    "Question",
+    "Eligible?"
    ]
   ],
-  "q": "Eligible?",
+  "q": "Is Lima eligible as an EFI?",
   "opts": [
    "Yes",
    "Yes with enhanced KYC",
@@ -18008,14 +19340,22 @@
   "facts": [
    [
     "Investor",
+    "Mike Fund"
+   ],
+   [
+    "Status",
     "Barred by SEBI from dealing in the Indian securities market"
    ],
    [
-    "Rule",
-    "Part E(i)(c)"
+    "Plan",
+    "Invest in the IFSC"
+   ],
+   [
+    "Question",
+    "Eligible?"
    ]
   ],
-  "q": "Eligible?",
+  "q": "Is Mike eligible as an EFI?",
   "opts": [
    "No. An EFI must not be prohibited from dealing in the securities market in India",
    "Yes, IFSC is separate",
@@ -18046,14 +19386,22 @@
   "facts": [
    [
     "EFI",
-    "Not an FPI"
+    "November Fund, not an FPI"
    ],
    [
     "Intermediary",
-    "Trading member of an IFSC stock exchange"
+    "A trading member of an IFSC stock exchange"
+   ],
+   [
+    "Task",
+    "KYC due diligence"
+   ],
+   [
+    "Question",
+    "Whose due diligence may it use?"
    ]
   ],
-  "q": "Whose due diligence may it use?",
+  "q": "Whose due diligence may the trading member use for November?",
   "opts": [
    "Only SEBI’s",
    "Its own, or that of a bank permitted by RBI to operate in IFSC",
@@ -18084,14 +19432,22 @@
   "facts": [
    [
     "EFI",
-    "Not an FPI; no bank account in IFSC"
+    "Oscar Fund, not an FPI"
    ],
    [
-    "Rule",
-    "Part E(ii)(b)"
+    "Account",
+    "No bank account in the IFSC"
+   ],
+   [
+    "PAN",
+    "Not held"
+   ],
+   [
+    "Question",
+    "What KYC applies?"
    ]
   ],
-  "q": "What applies?",
+  "q": "What KYC applies to Oscar?",
   "opts": [
    "Category I KYC with PAN",
    "No KYC",
@@ -18122,14 +19478,22 @@
   "facts": [
    [
     "FPI",
-    "Registered; now participates in IFSC"
+    "Papa Fund is registered and now participates in the IFSC"
    ],
    [
-    "Rule",
-    "Part E(ii)(c)"
+    "Onboarding",
+    "Done in India by a SEBI-registered intermediary"
+   ],
+   [
+    "Intermediary",
+    "Asks whose onboarding it may rely on"
+   ],
+   [
+    "Question",
+    "Whose?"
    ]
   ],
-  "q": "Whose?",
+  "q": "Whose onboarding may the IFSC intermediary rely on for Papa?",
   "opts": [
    "None, redo all",
    "The IFSC authority’s only",
@@ -18160,14 +19524,22 @@
   "facts": [
    [
     "FPI",
-    "Operates in India and the IFSC"
+    "Quebec Fund operates in India and the IFSC"
    ],
    [
-    "Rule",
-    "Part E(iii)"
+    "Custodian",
+    "Needs to know about IFSC participation"
+   ],
+   [
+    "Compliance",
+    "Asks what to ensure"
+   ],
+   [
+    "Question",
+    "What must it ensure?"
    ]
   ],
-  "q": "What must it ensure?",
+  "q": "What must Quebec ensure about its Indian and IFSC activity?",
   "opts": [
    "Clear segregation of funds and securities, and keep its custodian informed of IFSC participation",
    "Nothing",
@@ -18198,14 +19570,22 @@
   "facts": [
    [
     "EFI",
-    "Wants to trade agricultural commodity derivatives on an IFSC exchange"
+    "Romeo Fund"
    ],
    [
-    "Rule",
-    "Part E(iv)"
+    "Plan",
+    "Trade agricultural commodity derivatives on an IFSC exchange"
+   ],
+   [
+    "Exchange",
+    "Offers the contract"
+   ],
+   [
+    "Question",
+    "Is it allowed?"
    ]
   ],
-  "q": "Is it allowed?",
+  "q": "May Romeo trade agricultural commodity derivatives on the IFSC exchange?",
   "opts": [
    "Yes any commodity",
    "Yes physically settled",
@@ -18236,14 +19616,22 @@
   "facts": [
    [
     "DDP",
-    "Has a charter in its drawer"
+    "Capstone Custody has an Investor Charter in its drawer"
    ],
    [
-    "Rule",
-    "Part F"
+    "Website",
+    "Does not show it"
+   ],
+   [
+    "Clients",
+    "Do not know it exists"
+   ],
+   [
+    "Question",
+    "What must it do?"
    ]
   ],
-  "q": "What must it do?",
+  "q": "What must Capstone do with its Investor Charter?",
   "opts": [
    "Keep it internal",
    "Send it to SEBI only",
@@ -18274,14 +19662,22 @@
   "facts": [
    [
     "DDP",
-    "Received complaints in the month"
+    "Capstone Custody received complaints in March"
    ],
    [
-    "Rule",
-    "Part F"
+    "Data",
+    "Needs to be reported"
+   ],
+   [
+    "Compliance",
+    "Plans to file in mid-April"
+   ],
+   [
+    "Question",
+    "By when?"
    ]
   ],
-  "q": "By when?",
+  "q": "By when must Capstone report March complaint data?",
   "opts": [
    "By the 10th",
    "By month-end",
@@ -18312,14 +19708,22 @@
   "facts": [
    [
     "DDP",
-    "Granted no registration or continuance last month"
+    "Capstone Custody granted no registration or continuance last month"
    ],
    [
-    "Rule",
-    "Annexure D"
+    "Report",
+    "Monthly Annexure D fee report"
+   ],
+   [
+    "Staff",
+    "Plan to skip it"
+   ],
+   [
+    "Question",
+    "Does it still file?"
    ]
   ],
-  "q": "Does it still file?",
+  "q": "Must Capstone still file the monthly report?",
   "opts": [
    "No report is needed",
    "Only a verbal note",
@@ -19461,8 +20865,8 @@
     "Also settles with the clearing corporation"
    ],
    [
-    "Question",
-    "On what basis does it do so?"
+    "Operations",
+    "Asks on what basis the custodian settles"
    ]
   ],
   "q": "How does the custodian settle with the clearing corporation?",
