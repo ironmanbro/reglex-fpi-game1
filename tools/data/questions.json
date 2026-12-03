@@ -10929,5 +10929,971 @@
     "q2s": "",
     "q2": "",
     "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/JNT/620",
+    "title": "Joint holders and the DDP",
+    "facts": [
+      [
+        "DDP",
+        "Opens a joint account for two entities"
+      ],
+      [
+        "Check",
+        "KYC done on the first holder only"
+      ],
+      [
+        "Question",
+        "Is that enough?"
+      ],
+      [
+        "Reg",
+        "31(1)(f)"
+      ]
+    ],
+    "q": "Is KYC on one holder enough?",
+    "opts": [
+      "Yes. The first named holder is enough",
+      "No. The DDP needs systems to ensure each joint holder meets FPI requirements and must do KYC due diligence on each",
+      "Yes, if the holders are related",
+      "Yes, if the account is under USD 1 million"
+    ],
+    "ans": 1,
+    "why": "A DDP must have systems to ensure each joint holder meets FPI requirements and perform KYC due diligence for each joint holder.",
+    "no": [
+      "Reg 31(1)(f) covers each joint holder.",
+      null,
+      "Relationship is not a test.",
+      "No account-size exception exists."
+    ],
+    "cite": "FPI Regs 2019, Reg 31(1)(f)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(1)(f)",
+    "q1": "(f) have adequate systems to ensure that in case of jointly held depository accounts, each of the joint holders meet the requirements specified for foreign portfolio investors and shall perform KYC due diligence for each of the joint holders;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 1,
+    "ref": "DDO/REG/621",
+    "title": "Only registered FPIs",
+    "facts": [
+      [
+        "DDP",
+        "Asked to let an unregistered fund invest"
+      ],
+      [
+        "Status",
+        "Registration pending"
+      ],
+      [
+        "Question",
+        "May it open the account?"
+      ],
+      [
+        "Rule",
+        "Reg 31(1)(e)"
+      ]
+    ],
+    "q": "May the DDP allow it to invest?",
+    "opts": [
+      "No. The DDP must ensure only registered FPIs are allowed to invest in the securities market",
+      "Yes, pending registration",
+      "Yes, with a bank guarantee",
+      "Yes, up to INR 1 crore"
+    ],
+    "ans": 0,
+    "why": "A DDP must ensure that only registered foreign portfolio investors are allowed to invest in securities market.",
+    "no": [
+      null,
+      "Reg 31(1)(e) requires registration first.",
+      "Guarantees do not replace registration.",
+      "No small-amount exception exists."
+    ],
+    "cite": "FPI Regs 2019, Reg 31(1)(e)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(1)(e)",
+    "q1": "(e) ensure that only registered foreign portfolio investors are allowed to invest in securities market;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/GRP/622",
+    "title": "Spotting the investor group",
+    "facts": [
+      [
+        "DDP",
+        "Registers a new fund"
+      ],
+      [
+        "Fact",
+        "Fund is 70% owned by an existing FPI"
+      ],
+      [
+        "Question",
+        "What must the DDP ascertain?"
+      ],
+      [
+        "Reg",
+        "31(2)(a)"
+      ]
+    ],
+    "q": "What must the DDP check?",
+    "opts": [
+      "Whether the applicant forms part of any investor group, at registration and whenever applicable",
+      "Only the applicant PAN",
+      "Only the custodian licence",
+      "Nothing; the FPI self-certifies"
+    ],
+    "ans": 0,
+    "why": "The DDP engaged by an applicant must ascertain at registration and whenever applicable whether the applicant forms part of any investor group.",
+    "no": [
+      null,
+      "PAN alone does not answer it.",
+      "Custodian status is not the test.",
+      "The DDP has to ascertain it."
+    ],
+    "cite": "FPI Regs 2019, Reg 31(2)(a)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(2)(a)",
+    "q1": "(a) ascertain at the time of granting registration and whenever applicable, whether the applicant forms part of any investor group;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/AML/623",
+    "title": "Demat account before AML checks",
+    "facts": [
+      [
+        "DDP",
+        "Wants to open the demat account first"
+      ],
+      [
+        "AML checks",
+        "To follow later"
+      ],
+      [
+        "Question",
+        "Allowed?"
+      ],
+      [
+        "Reg",
+        "31(2)(b)"
+      ]
+    ],
+    "q": "Can the demat account be opened first?",
+    "opts": [
+      "Yes, if the checks follow in 30 days",
+      "Yes, for Category I FPIs",
+      "No. Only after ensuring compliance with PMLA, FATF standards and SEBI circulars; and compliance must be ensured on an ongoing basis",
+      "Yes, with the depository’s consent"
+    ],
+    "ans": 2,
+    "why": "A DDP opens a dematerialised account only after ensuring compliance with PMLA, rules, FATF standards and SEBI circulars, and ensures FPIs comply on an ongoing basis.",
+    "no": [
+      "Reg 31(2)(b) says only after compliance.",
+      "No category exception exists.",
+      null,
+      "Depository consent does not substitute."
+    ],
+    "cite": "FPI Regs 2019, Reg 31(2)(b)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(2)(b)",
+    "q1": "(b) open a dematerialized account for the applicant only after ensuring compliance with all the requirements under Prevention of Money Laundering Act, 2002 and rules and regulations specified thereunder, Financial Action Task Force standards and circulars issued by the Board in this regard, from time to time and shall also ensure that foreign portfolio investors comply with all these requirements on an ongoing basis;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/ACC/624",
+    "title": "A second demat account",
+    "facts": [
+      [
+        "FPI",
+        "Already has a depository account"
+      ],
+      [
+        "Request",
+        "Open another account at the same depository"
+      ],
+      [
+        "Purpose",
+        "General trading"
+      ],
+      [
+        "Question",
+        "Can the DDP open it?"
+      ]
+    ],
+    "q": "Can it open a second account?",
+    "opts": [
+      "No. Only one depository account per depository is allowed, except separate accounts for VRR or other RBI or SEBI schemes",
+      "Yes, any number are fine",
+      "Yes, if it has two investment managers",
+      "Yes, with a higher fee"
+    ],
+    "ans": 0,
+    "why": "The DDP carries out due diligence that no other depository account per depository is held by the applicant as an FPI. A proviso allows separate accounts for the Voluntary Retention Route or other RBI or SEBI schemes.",
+    "no": [
+      null,
+      "Reg 31(2)(c) allows one per depository.",
+      "Manager count is not the test.",
+      "Fees do not unlock a second account."
+    ],
+    "cite": "FPI Regs 2019, Reg 31(2)(c)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(2)(c)",
+    "q1": "(c) carry out necessary due diligence to ensure that no other depository account per depository is held by any of the concerned applicant as a foreign portfolio investor, before opening a depository account Provided that a foreign portfolio investor can open separate depository accounts for holding securities under the Voluntary Retention Route or any other scheme as specified by the Reserve Bank of India or the Board;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "DDO/ACC/625",
+    "title": "Separate account for the Voluntary Retention Route",
+    "facts": [
+      [
+        "FPI",
+        "Holds a general FPI depository account"
+      ],
+      [
+        "Plan",
+        "Opens a separate account for VRR securities"
+      ],
+      [
+        "Question",
+        "Does that breach one-account-per-depository?"
+      ],
+      [
+        "Reg",
+        "31(2)(c) proviso"
+      ]
+    ],
+    "q": "Is it a breach?",
+    "opts": [
+      "Yes, one account only",
+      "No. A proviso lets an FPI open separate depository accounts for the Voluntary Retention Route or other schemes specified by RBI or SEBI",
+      "Yes, unless RBI approves each time",
+      "No, but only in a joint account"
+    ],
+    "ans": 1,
+    "why": "An FPI can open separate depository accounts for holding securities under the Voluntary Retention Route or any other scheme specified by RBI or SEBI.",
+    "no": [
+      "The proviso allows it.",
+      null,
+      "No per-time approval is mentioned.",
+      "Joint accounts are not needed."
+    ],
+    "cite": "FPI Regs 2019, Reg 31(2)(c) proviso",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(2)(c) proviso",
+    "q1": "Provided that a foreign portfolio investor can open separate depository accounts for holding securities under the Voluntary Retention Route or any other scheme as specified by the Reserve Bank of India or the Board;",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/RAS/626",
+    "title": "Ownership change reported",
+    "facts": [
+      [
+        "FPI",
+        "Reports a change in common ownership"
+      ],
+      [
+        "DDP",
+        "Files the paper"
+      ],
+      [
+        "Question",
+        "What must it do?"
+      ],
+      [
+        "Reg",
+        "31(2)(e)"
+      ]
+    ],
+    "q": "What must the DDP do?",
+    "opts": [
+      "Nothing; just record it",
+      "Re-assess the eligibility of the FPI",
+      "Cancel the registration",
+      "Refer it to the depository for approval"
+    ],
+    "ans": 1,
+    "why": "When an FPI reports a change in structure or constitution or direct or indirect change in common ownership or control, the DDP re-assesses its eligibility.",
+    "no": [
+      "Reg 31(2)(e) requires re-assessment.",
+      null,
+      "Cancellation is not the first step.",
+      "The DDP assesses, not the depository."
+    ],
+    "cite": "FPI Regs 2019, Reg 31(2)(e)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(2)(e)",
+    "q1": "(e) in case of change in structure or constitution or direct or indirect change in common ownership or control reported by the foreign portfolio investor, re-assess the eligibility of such foreign portfolio investor.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/CNF/627",
+    "title": "Wearing two hats",
+    "facts": [
+      [
+        "DDP",
+        "Also sells custody and trading services"
+      ],
+      [
+        "Concern",
+        "Registration decisions might favour its clients"
+      ],
+      [
+        "Question",
+        "What does the regulation require?"
+      ],
+      [
+        "Reg",
+        "31(3)"
+      ]
+    ],
+    "q": "What must the DDP maintain?",
+    "opts": [
+      "Nothing; conflicts are fine",
+      "A fee waiver for related clients",
+      "Approval from SEBI each time",
+      "Segregation of activities so there is no conflict of interest between registering FPIs as DDP and its other activities"
+    ],
+    "ans": 3,
+    "why": "A DDP must maintain segregation of activities so there is no conflict of interest between granting FPI registration as DDP and its other activities.",
+    "no": [
+      "Reg 31(3) requires segregation.",
+      "Waivers are unrelated.",
+      "The duty is continuous, not deal-by-deal.",
+      null
+    ],
+    "cite": "FPI Regs 2019, Reg 31(3)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(3)",
+    "q1": "(3) The designated depository participant shall maintain segregation of activities such that there is no conflict of interest between the activity of grant of registration to a foreign portfolio investor in the capacity of a designated depository participant and its other activities.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/AUD/628",
+    "title": "Annual health check",
+    "facts": [
+      [
+        "DDP",
+        "Last reviewed its controls three years ago"
+      ],
+      [
+        "Question",
+        "How often must an independent professional review?"
+      ],
+      [
+        "Scope",
+        "Systems, procedures, controls"
+      ],
+      [
+        "Reg",
+        "31(5)"
+      ]
+    ],
+    "q": "How often?",
+    "opts": [
+      "Every two years",
+      "Every five years",
+      "Only when SEBI asks",
+      "Annually, by an independent professional"
+    ],
+    "ans": 3,
+    "why": "A DDP must carry out an annual review of its systems, procedures and controls by an independent professional, covering obligations to clients, regulators and compliance with regulations and circulars.",
+    "no": [
+      "Reg 31(5) says annual.",
+      "Five years is too long.",
+      "The review is not request-driven.",
+      null
+    ],
+    "cite": "FPI Regs 2019, Reg 31(5)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(5)",
+    "q1": "(5) The designated depository participant shall carry out an annual review of its systems, procedures and controls by an independent professional.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "DDO/AUD/629",
+    "title": "Audit report timing",
+    "facts": [
+      [
+        "DDP",
+        "Calendar year 2026 audit report on internal control"
+      ],
+      [
+        "Question",
+        "By when to SEBI?"
+      ],
+      [
+        "Action Taken Report",
+        "Also due"
+      ],
+      [
+        "Reg",
+        "31(6)–(7)"
+      ]
+    ],
+    "q": "When is the annual audit report due?",
+    "opts": [
+      "Within ninety days of the next calendar year, with Action Taken Reports quarterly",
+      "By 31 March of the next year only",
+      "Within 30 days of the year-end",
+      "Within a year"
+    ],
+    "ans": 0,
+    "why": "A DDP furnishes annual audit reports on internal control for a calendar year within ninety days of the next calendar year, and submits any Action Taken Report on the audit quarterly.",
+    "no": [
+      null,
+      "The window is ninety days of the next calendar year.",
+      "Thirty days is shorter than the rule.",
+      "A year is too long."
+    ],
+    "cite": "FPI Regs 2019, Reg 31(6)–(7)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31(6)",
+    "q1": "(6) The designated depository participant shall furnish to the Board annual audit reports on its internal control for a particular calendar year within ninety days of the next calendar year.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 1,
+    "ref": "DDO/INC/630",
+    "title": "The investor charter",
+    "facts": [
+      [
+        "DDP",
+        "Ignores the Investor Charter"
+      ],
+      [
+        "Rule",
+        "Reg 31A"
+      ],
+      [
+        "Question",
+        "What does the regulation require?"
+      ],
+      [
+        "Date",
+        "In force from February 2025"
+      ]
+    ],
+    "q": "What does Reg 31A require?",
+    "opts": [
+      "The DDP must ensure compliance with the Investor Charter specified by SEBI from time to time",
+      "The DDP may adopt its own charter",
+      "Only exchanges follow the charter",
+      "Charter compliance is optional"
+    ],
+    "ans": 0,
+    "why": "The DDP shall ensure compliance with the Investor Charter specified by the Board from time to time.",
+    "no": [
+      null,
+      "SEBI specifies the charter.",
+      "DDPs are covered.",
+      "It is mandatory."
+    ],
+    "cite": "FPI Regs 2019, Reg 31A",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 31A",
+    "q1": "The designated depository participant shall ensure compliance with the Investor Charter specified by the Board from time to time.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 1,
+    "ref": "DDO/REC/631",
+    "title": "Where are the records?",
+    "facts": [
+      [
+        "DDP",
+        "Moves its FPI files to a new office"
+      ],
+      [
+        "Question",
+        "Must SEBI be told?"
+      ],
+      [
+        "Records",
+        "Registration records"
+      ],
+      [
+        "Reg",
+        "32(2)"
+      ]
+    ],
+    "q": "Must SEBI be told?",
+    "opts": [
+      "No. Location is the DDP business",
+      "Yes. The DDP must intimate SEBI in writing of the location where books, records and documents are maintained",
+      "Only if records are moved abroad",
+      "Only at the annual review"
+    ],
+    "ans": 1,
+    "why": "The DDP maintains true and fair records of FPI registrations and intimates SEBI in writing of the location where they are kept, preserving them at all times.",
+    "no": [
+      "Reg 32(2) requires intimation.",
+      null,
+      "The rule is not limited to moves abroad.",
+      "It is not tied to the annual review."
+    ],
+    "cite": "FPI Regs 2019, Reg 32(1)–(3)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 32(2)",
+    "q1": "(2) The designated depository participant shall intimate to the Board in writing the location where such books, records and documents shall be maintained.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/CO/632",
+    "title": "The compliance officer sees a breach",
+    "facts": [
+      [
+        "DDP",
+        "Compliance officer finds a non-compliance"
+      ],
+      [
+        "Management",
+        "Wants to handle it quietly"
+      ],
+      [
+        "Question",
+        "What must the officer do?"
+      ],
+      [
+        "Reg",
+        "33"
+      ]
+    ],
+    "q": "What must the compliance officer do?",
+    "opts": [
+      "Wait for the next audit",
+      "Report only to management",
+      "Immediately and independently report the non-compliance to SEBI",
+      "Report within a year"
+    ],
+    "ans": 2,
+    "why": "Every DDP appoints a compliance officer who monitors compliance, and the officer immediately and independently reports any non-compliance observed to SEBI.",
+    "no": [
+      "Reg 33(2) says immediately.",
+      "The report is independent of management.",
+      null,
+      "A year is far too late."
+    ],
+    "cite": "FPI Regs 2019, Reg 33(1)–(2)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 33(2)",
+    "q1": "(2) The compliance officer shall immediately and independently report any non-compliance observed by him to the Board.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/ADV/633",
+    "title": "The DDP analyst on television",
+    "facts": [
+      [
+        "Employee",
+        "DDP employee gives a stock tip on TV"
+      ],
+      [
+        "Interest",
+        "She holds a long position, undisclosed"
+      ],
+      [
+        "Question",
+        "Is it allowed?"
+      ],
+      [
+        "Reg",
+        "35"
+      ]
+    ],
+    "q": "Is the tip allowed?",
+    "opts": [
+      "No. Investment advice in public media needs disclosure of long or short positions, including those of dependent family and the employer",
+      "Yes, advice is always allowed",
+      "Yes, if given in her personal capacity",
+      "Yes, if it is general, not stock-specific"
+    ],
+    "ans": 0,
+    "why": "A DDP or its employees must not give investment advice on any security in publicly accessible media unless interests including long or short positions are disclosed; employees also disclose dependent family members’ and the employer’s positions.",
+    "no": [
+      null,
+      "Reg 35 requires disclosure.",
+      "Personal capacity does not exempt.",
+      "The rule covers securities named in advice."
+    ],
+    "cite": "FPI Regs 2019, Reg 35",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 35(1)–(2)",
+    "q1": "(1) A designated depository participant, or any of its employees shall not render directly or indirectly any investment advice about any security in the publicly accessible media, whether real-time or otherwise, unless a disclosure of its interest including long or short position in the said security has been made, while rendering such advice.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/INS/634",
+    "title": "Inspection notice",
+    "facts": [
+      [
+        "SEBI",
+        "Plans an inspection of a DDP"
+      ],
+      [
+        "Notice",
+        "Seven days"
+      ],
+      [
+        "Question",
+        "Is the notice enough?"
+      ],
+      [
+        "Reg",
+        "37"
+      ]
+    ],
+    "q": "Is seven days enough?",
+    "opts": [
+      "No. SEBI must give not less than ten days’ notice unless it directs in writing that none should be given in the interest of investors",
+      "Yes, seven days is the rule",
+      "Yes, notice is not required",
+      "No. Thirty days are required"
+    ],
+    "ans": 0,
+    "why": "Before inspecting, SEBI gives not less than ten days’ notice, but may order in writing that an inspection take place without notice where it is satisfied that no notice should be given in the interest of investors.",
+    "no": [
+      null,
+      "The minimum is ten days.",
+      "Notice is the rule, not the exception.",
+      "Ten days, not thirty."
+    ],
+    "cite": "FPI Regs 2019, Reg 37",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 37(1)",
+    "q1": "37. (1) Before undertaking an inspection under regulation 36, the Board shall give not less than ten days’ notice to the designated depository participants: Provided that where the Board is satisfied that, in the interest of the investors, no such notice should be given, it may, by an order in writing direct that such inspection be taken up without such notice.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "DDO/INS/635",
+    "title": "Surprise inspection",
+    "facts": [
+      [
+        "SEBI",
+        "Receives a complaint about a DDP"
+      ],
+      [
+        "Concern",
+        "Records may be destroyed if notice is given"
+      ],
+      [
+        "Question",
+        "Can it inspect without notice?"
+      ],
+      [
+        "Reg",
+        "37(1) proviso"
+      ]
+    ],
+    "q": "Can SEBI inspect without notice?",
+    "opts": [
+      "No, ten days’ notice is always needed",
+      "Yes. If satisfied in the interest of investors, SEBI may by written order direct an inspection without notice",
+      "Yes, orally",
+      "Only with RBI consent"
+    ],
+    "ans": 1,
+    "why": "The proviso allows SEBI to direct, by a written order, an inspection without notice where in the interest of investors no notice should be given.",
+    "no": [
+      "The proviso allows it.",
+      null,
+      "It needs a written order.",
+      "RBI consent is not required."
+    ],
+    "cite": "FPI Regs 2019, Reg 37(1) proviso",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 37(1) proviso",
+    "q1": "Provided that where the Board is satisfied that, in the interest of the investors, no such notice should be given, it may, by an order in writing direct that such inspection be taken up without such notice.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "DDO/INS/636",
+    "title": "Obstructing the inspecting officer",
+    "facts": [
+      [
+        "DDP",
+        "Refuses to give access to premises and computer data"
+      ],
+      [
+        "Officer",
+        "Needs copies of relevant documents"
+      ],
+      [
+        "Question",
+        "Is the DDP within its rights?"
+      ],
+      [
+        "Reg",
+        "38"
+      ]
+    ],
+    "q": "Is refusal allowed?",
+    "opts": [
+      "Yes, if the DDP has a legal view",
+      "Yes, for computer data",
+      "No. The DDP must allow reasonable access to premises and facilities to examine records and computer data, and provide copies the officer finds relevant",
+      "Yes, for premises of third parties"
+    ],
+    "ans": 2,
+    "why": "The DDP must allow reasonable access to premises used by it or on its behalf and extend facilities to examine books, records, documents and computer data, and provide copies the officer considers relevant.",
+    "no": [
+      "Reg 38(2) obliges access.",
+      "Computer data is expressly covered.",
+      null,
+      "Premises occupied by another person on its behalf are covered too."
+    ],
+    "cite": "FPI Regs 2019, Reg 38(2)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 38(2)",
+    "q1": "(2) The designated depository participants shall allow the inspecting officer to have reasonable access to the premises occupied by such designated depository participant or by any other person on its behalf and also extend reasonable facility for examining any books, records, documents and computer data in the possession of the designated depository participants or such other person and also provide copies of documents or other materials which in the opinion of the inspecting officer are relevant for the purposes of the inspection.",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/INS/637",
+    "title": "Talking to staff",
+    "facts": [
+      [
+        "Officer",
+        "Wants to record a statement from a DDP director"
+      ],
+      [
+        "DDP",
+        "Objects"
+      ],
+      [
+        "Question",
+        "Can the officer record it?"
+      ],
+      [
+        "Reg",
+        "38(3)"
+      ]
+    ],
+    "q": "Can the officer record the statement?",
+    "opts": [
+      "No, only the compliance officer may speak",
+      "Only with the DDP’s permission",
+      "Only after a hearing",
+      "Yes. The inspecting officer may examine or record statements of any director, officer or employee"
+    ],
+    "ans": 3,
+    "why": "In the course of inspection the officer is entitled to examine or record the statements of any director, officer or employee of the DDP; each must give all assistance reasonably required.",
+    "no": [
+      "Reg 38(3) allows it.",
+      "Permission is not required.",
+      "No hearing is needed.",
+      null
+    ],
+    "cite": "FPI Regs 2019, Reg 38(3)–(4)",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 38(3)",
+    "q1": "(3) The inspecting officer, in the course of inspection, shall be entitled to examine or to record the statements of any director, officer or employee",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/INS/638",
+    "title": "Interim findings",
+    "facts": [
+      [
+        "Officer",
+        "Inspection is ongoing"
+      ],
+      [
+        "SEBI",
+        "Wants a progress report"
+      ],
+      [
+        "Question",
+        "Can the officer submit an interim report?"
+      ],
+      [
+        "Reg",
+        "39"
+      ]
+    ],
+    "q": "Can an interim report be sent?",
+    "opts": [
+      "Yes, if SEBI directs; the final report goes as soon as possible on completion",
+      "No, only a final report",
+      "Only after thirty days",
+      "Only to the DDP"
+    ],
+    "ans": 0,
+    "why": "The inspecting officer submits a report to SEBI as soon as possible on completion; if SEBI directs, interim reports may be submitted.",
+    "no": [
+      null,
+      "The proviso allows interim reports on direction.",
+      "No thirty-day wait.",
+      "Reports go to SEBI."
+    ],
+    "cite": "FPI Regs 2019, Reg 39",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 39",
+    "q1": "39. The inspecting officer shall, as soon as possible, on completion of the inspection or investigation as the case may be, submit a report to the Board: Provided that if directed to do so by the Board, the inspecting officer may submit interim report(s).",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 3,
+    "ref": "DDO/INS/639",
+    "title": "What follows an adverse report",
+    "facts": [
+      [
+        "SEBI",
+        "Has the inspection report"
+      ],
+      [
+        "Findings",
+        "Serious lapses at the DDP"
+      ],
+      [
+        "Question",
+        "What action can SEBI take?"
+      ],
+      [
+        "Reg",
+        "40"
+      ]
+    ],
+    "q": "What can SEBI do?",
+    "opts": [
+      "Nothing without a court order",
+      "Take such action as it deems fit, including action under Chapter V of the SEBI (Intermediaries) Regulations, 2008",
+      "Only issue a warning",
+      "Only fine the depository"
+    ],
+    "ans": 1,
+    "why": "After considering the inspection report SEBI may take such action as it deems fit including action under Chapter V of the Intermediaries Regulations, 2008.",
+    "no": [
+      "SEBI may act directly.",
+      null,
+      "The action is not limited to warnings.",
+      "The DDP, not the depository, is the target."
+    ],
+    "cite": "FPI Regs 2019, Reg 40",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 40",
+    "q1": "40. The Board shall after consideration of the inspection report, take such action as it may deem fit",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
+  },
+  {
+    "ch": "VI",
+    "d": 2,
+    "ref": "DDO/INS/640",
+    "title": "An outside auditor",
+    "facts": [
+      [
+        "SEBI",
+        "Wants a forensic review of a DDP"
+      ],
+      [
+        "Tool",
+        "Appoint an auditor"
+      ],
+      [
+        "Question",
+        "Does the auditor have inspecting powers?"
+      ],
+      [
+        "Reg",
+        "41"
+      ]
+    ],
+    "q": "Does the auditor have the same powers?",
+    "opts": [
+      "No, the auditor may only read reports",
+      "Yes. The auditor has the same powers as the inspecting officer and the DDP owes the same obligations",
+      "Only with a court order",
+      "Only for the applicant, not for DDPs"
+    ],
+    "ans": 1,
+    "why": "SEBI may appoint an auditor to inspect or investigate the affairs of an applicant or DDP, and the auditor has the same powers as an inspecting officer.",
+    "no": [
+      "The proviso gives equal powers.",
+      null,
+      "No court order is needed.",
+      "It covers both applicants and DDPs."
+    ],
+    "cite": "FPI Regs 2019, Reg 41",
+    "status": "live",
+    "q1s": "SEBI (FPI) Regulations, 2019, Regulation 41",
+    "q1": "41. The Board shall have the power to appoint an auditor to inspect or investigate, as the case may be, into the books of account, records, documents, infrastructures, systems and procedures or affairs of the applicant or the designated depository participants, as the case may be: Provided that the auditors so appointed shall have the same powers as vested in the inspecting officer under regulation 36",
+    "q2s": "",
+    "q2": "",
+    "as_of": "Dec 2026"
   }
 ]
