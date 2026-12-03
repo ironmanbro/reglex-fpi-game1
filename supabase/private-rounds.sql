@@ -15,7 +15,7 @@ create table if not exists public.rounds (
   updated_at  timestamptz not null default now(),
   check (answered between 0 and total),
   check (correct between 0 and answered),
-  check (score between correct * 100 and correct * 425),  -- 300 base + 100 streak bonus + 25 first clear of a topic
+  check (score between correct * 100 and correct * 525),  -- 300 base + 100 streak + 25 first clear + 50 blitz speed + 50 no-peek
   check (jsonb_typeof(answers) = 'array' and jsonb_array_length(answers) <= 25)
 );
 create index if not exists rounds_updated_idx on public.rounds (updated_at desc);
