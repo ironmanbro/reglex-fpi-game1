@@ -10700,7 +10700,7 @@
    "Yes. An FPI may hold securities in one depository account only, whether under the Voluntary Retention Route or otherwise",
    "No. A proviso lets an FPI open separate depository accounts for the Voluntary Retention Route or other schemes specified by RBI or SEBI",
    "Yes, unless the RBI approves each separate depository account opened for the Voluntary Retention Route",
-   "No, but only in a joint account held with the custodian, which may be opened for other schemes specified by RBI or SEBI"
+   "Yes. An FPI may hold only one depository account, whether under the Voluntary Retention Route or any scheme specified by RBI or SEBI"
   ],
   "ans": 1,
   "why": "An FPI can open separate depository accounts for holding securities under the Voluntary Retention Route or any other scheme specified by RBI or SEBI.",
@@ -10708,7 +10708,7 @@
    "A proviso lets an FPI open separate depository accounts for the Voluntary Retention Route.",
    null,
    "No RBI approval is needed for each account under the proviso.",
-   "The proviso allows separate depository accounts, not only a joint account."
+   "The proviso allows separate depository accounts for the Voluntary Retention Route or other schemes specified by RBI or SEBI."
   ],
   "cite": "FPI Regs 2019, Reg 31(2)(c) proviso",
   "status": "live",
@@ -12048,7 +12048,7 @@
    "The applicant may add the name of its investment manager, umbrella fund or trustee as a suffix.",
    null,
    "No SEBI approval is mentioned. The suffix may be added.",
-   "The addition is permitted as a suffix, not a prefix."
+   "The rule permits the name to be added as a suffix. It does not provide for a prefix."
   ],
   "cite": "Master Circular (30 May 2024) Part A para 1",
   "status": "live",
@@ -13762,7 +13762,7 @@
   "q": "What may Juniper do now?",
   "opts": [
    "Sell or hold existing securities, but not make fresh purchases until the jurisdiction complies",
-   "Nothing; it must liquidate its holdings at once and make no purchases until the country complies",
+   "It must sell all its existing holdings and may make no purchases until the country complies",
    "Continue to buy for 90 days, after which it must sell or hold existing securities only",
    "Buy freely, since its registration was valid when the country was compliant"
   ],
@@ -14540,7 +14540,7 @@
   "q": "What materiality threshold may apply to Cadmium?",
   "opts": [
    "A lower materiality threshold of 10%",
-   "The usual materiality threshold of 25%",
+   "A lower materiality threshold of 15%",
    "A higher materiality threshold of 50%",
    "A lower materiality threshold of 5%"
   ],
@@ -14548,7 +14548,7 @@
   "why": "For FPIs from high-risk jurisdictions (other than Category I under Reg 5(a)(i)), intermediaries may apply a lower materiality threshold of 10% to identify BOs.",
   "no": [
    null,
-   "For a high-risk jurisdiction, a lower materiality threshold of 10% may apply.",
+   "The lower threshold is 10%, not 15%.",
    "For a high-risk jurisdiction the threshold may be lower, 10%, not higher.",
    "The lower threshold is 10%, not 5%."
   ],
@@ -16378,7 +16378,7 @@
    "Yes. The composite holdings must be less than 5% of the equity share capital of the apex company",
    "Yes. The composite holdings must be less than 10% of the equity share capital of the apex company",
    "No. The composite holdings must be less than 3% of the equity share capital of the apex company",
-   "Yes. The composite holdings must be less than 3% of the promoters' shareholding in the apex company"
+   "Yes. The composite holdings must be less than 3% of the free float of the apex company's equity shares"
   ],
   "ans": 2,
   "why": "The composite holdings of all such FPIs in the apex company must be less than 3% of its total equity share capital.",
@@ -16386,7 +16386,7 @@
    "The limit is 3%, and 3.4% is above it.",
    "The limit is 3%, not 10%. At 3.4% the condition is not met.",
    null,
-   "The 3% is of the total equity share capital of the apex company, not of the promoters' holding."
+   "The 3% is of the total equity share capital of the apex company, not of its free float."
   ],
   "cite": "Master Circular (30 May 2024) Part C para 1(xvii)",
   "status": "live",
@@ -17212,7 +17212,7 @@
   "why": "A red flag is activated whenever foreign investment is within 3% or less of the aggregate NRI or FPI limit or the sectoral cap.",
   "no": [
    "A red flag is activated at 3% or less headroom.",
-   "The red flag threshold is 3%, and a red flag is a warning that trading needs a conscious decision.",
+   "The red flag threshold is 3%, not 5%, and the rule does not say purchases are halted at once.",
    "The trigger is a red flag at 3% or less, not a watch list at 5%.",
    null
   ],
@@ -17258,7 +17258,7 @@
   "why": "For the sectoral cap the system adds aggregate NRI investment, aggregate FPI investment and other foreign investment as provided by the company in the company master.",
   "no": [
    null,
-   "NRI and other foreign investment are added too, and ODI positions are not part of the sum.",
+   "NRI investment and other foreign investment are added too. The sum is NRI, FPI and other foreign investment.",
    "FPI investment is part of the sum for the sectoral cap.",
    "Other foreign investment comes from the company master as provided by the company."
   ],
@@ -17624,7 +17624,7 @@
    "FPIs may acquire to-be-listed shares through IPO, FPO, rights issue, private placement or involuntary corporate actions.",
    "FPOs, rights issues, private placements and involuntary corporate actions are allowed too.",
    null,
-   "No SEBI approval is needed, and involuntary corporate actions such as mergers are covered too."
+   "The rule permits to-be-listed shares through IPO, FPO, rights issue, private placement or involuntary corporate actions, and mentions no SEBI approval condition."
   ],
   "cite": "Master Circular (30 May 2024) Part C para 4",
   "status": "live",
@@ -17944,8 +17944,8 @@
   "why": "Trades of Category II FPIs that are corporate bodies, individuals or family offices are margined upfront under the extant framework for non-institutional trades.",
   "no": [
    null,
-   "T+1 is for institutional trades. Family offices are margined upfront.",
-   "Corporate bodies, individuals and family offices in Category II are margined upfront, not on T+3.",
+   "The T+1 basis is the general FPI basis. Family offices in Category II are margined upfront.",
+   "Category II corporate bodies, individuals and family offices are margined upfront.",
    "Margin is collected, upfront as for non-institutional trades."
   ],
   "cite": "Master Circular (30 May 2024) Part C para 8",
@@ -18580,7 +18580,7 @@
   "q": "What undertaking must Cygnus give on write-off?",
   "opts": [
    "That it will repurchase the securities from the custodian once the registration is valid again",
-   "That it will not sue the issuer for any loss on the written-off securities",
+   "That it will keep its voting rights but give up its economic rights",
    "None. The custodian's authorisation alone is enough for a write-off",
    "That it gives away all its rights as beneficial owner of the securities"
   ],
@@ -18588,7 +18588,7 @@
   "why": "The custodian obtains authorisation, and the FPI also gives an undertaking that it is giving away all its rights as beneficial owner of the securities.",
   "no": [
    "It gives away all its rights as beneficial owner, so it cannot take them back.",
-   "The undertaking is about giving away its rights as beneficial owner.",
+   "The undertaking is that it gives away all its rights as beneficial owner, not just some of them.",
    "The FPI must also give an undertaking that it gives away all its rights as beneficial owner.",
    null
   ],
@@ -20328,7 +20328,7 @@
   "why": "ODI positions of subscribers and holdings of issuing FPIs corresponding to the same underlying shares may be counted only once to avoid double counting.",
   "no": [
    "The same underlying shares are counted only once, to avoid double counting.",
-   "Both lots are counted, but only once for the same underlying shares.",
+   "The ODI positions and the issuer's holdings in the same underlying shares are counted only once, so the hedge does not cancel the ODI.",
    "The position is counted once, whether through the ODI or the hedge, not as ODI only.",
    null
   ],
@@ -20963,16 +20963,16 @@
   ],
   "q": "How many designated TM/TCMs may Kestrel have?",
   "opts": [
-   "One for each contract the fund trades, with a fresh agreement signed at every contract expiry",
-   "Up to three, one for each trading member the fund uses, each acting for a separate set of contracts or exchanges",
+   "One for each contract expiry, with a fresh agreement signed with the clearing member each time",
+   "Three, one for every trading member it uses, whatever structure it picks, so each member can take devolvement",
    "None. The clearing member handles devolvement, so the FPI does not designate a trading member for it",
    "One, across all exchanges and commodities, or one per exchange, or one per commodity or group within an exchange"
   ],
   "ans": 3,
   "why": "The FPI may trade through multiple trading members but has only one designated TM/TCM under one of three structures.",
   "no": [
-   "There is only one designated TM/TCM, under one of three structures. It is not set per contract expiry.",
-   "The FPI may trade through several trading members but has only one designated TM/TCM.",
+   "The designated TM/TCM follows one of the three structures, not each expiry.",
+   "The designated TM/TCM is set by one of three structures (all, per exchange, or per commodity). It is not one per trading member.",
    "Physically settled contracts need one designated TM/TCM for devolvement.",
    null
   ],
@@ -22671,7 +22671,7 @@
   "no": [
    null,
    "The accounts must be opened with an RBI-authorised bank branch: a foreign currency account and a special non-resident rupee account.",
-   "The bank branch must be authorised by the RBI. A branch abroad does not qualify.",
+   "The bank branch must be authorised by the RBI.",
    "The bank must be appointed before making any investments."
   ],
   "cite": "FPI Regs 2019, Reg 26",
