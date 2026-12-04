@@ -30,6 +30,8 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 | `tools/` | Scripts that rebuild the workbook and CSV from `tools/data/questions.json`, and extract regulation quotes |
 | `tests/` | Playwright scripts used to test rounds, the answer review and locked review (reference) |
 
+**Where the right answer sits.** The position of the correct option (A to D) is planned for each round, not left to chance: never the same position three times in a row, no A,B,A,B pattern, no A,B,C staircase, and all four positions used about equally. Daily and room rounds plan it from the same seed, so everyone sees the same order.
+
 ## How cases are picked and scored
 
 **Picker** (`drawNext` in `index.html`): weighted random draw over cases not yet used in the round. A case's weight is
@@ -69,7 +71,7 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 
 - **Own pace:** everyone plays at their own speed; a live board shows progress and score.
 - **Host-paced:** the host reveals each answer and moves the room on. The reveal shows how many picked each option, who was right and the scoreboard, so the group can discuss before the next file.
-- Rooms have no topic choice. First-clear bonus is off in rooms; the no-peek bonus and the rulebook drawer apply to own-pace rooms only. Room scores do not change career rank.
+- The host can limit a room to chosen regulation chapters (default: all). The page shows how many files the selection holds and blocks a count the selection cannot fill. First-clear bonus is off in rooms; the no-peek bonus and the rulebook drawer apply to own-pace rooms only. Room scores do not change career rank.
 - Backend: `supabase/rooms.sql` (run once in the Supabase SQL editor). Tables are closed to visitors; the page calls functions only (`room_create`, `room_join`, `room_decide`, `room_start`, `room_answer`, `room_reveal`, `room_next`, `room_close`, `room_state`). The page polls `room_state` every 1.5 seconds. Rooms are deleted after 24 hours.
 - Limit: scores are counted in the browser. The server caps points per answer and enforces file order, but a player who reads the public CSV can answer perfectly. Fine for friends, a class or a team; not for prizes.
 - Design and plan: `docs/superpowers/specs/2026-12-04-rooms-design.md`, `docs/superpowers/plans/2026-12-04-rooms.md`.

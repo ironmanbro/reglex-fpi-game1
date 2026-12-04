@@ -10,6 +10,7 @@ create table if not exists public.rooms (
   mode        text not null check (mode in ('classic', 'blitz')),
   paced       boolean not null default false,
   host_plays  boolean not null default true,
+  chapters    text not null default '' check (chapters = '' or chapters ~ '^[A-Za-z]{1,4}(,[A-Za-z]{1,4}){0,7}$'),
   status      text not null default 'lobby' check (status in ('lobby', 'live', 'done', 'closed')),
   cur         int  not null default 0,
   phase       text not null default 'q' check (phase in ('q', 'reveal')),
@@ -42,6 +43,10 @@ create table if not exists public.room_answers (
   check ((not ok and pts = 0) or (ok and pick >= 0 and pts >= 100))
 );
 
+alter table public.rooms add column if not exists chapters text not null default ''
+  check (chapters = '' or chapters ~ '^[A-Za-z]{1,4}(,[A-Za-z]{1,4}){0,7}$');
+drop function if exists public.room_create(int, text, boolean, boolean, text, text);
+
 alter table public.rooms        enable row level security;
 alter table public.room_players enable row level security;
 alter table public.room_answers enable row level security;
@@ -63,14 +68,16 @@ begin
 end $$;
 
 create or replace function public.room_create(
-  p_n int, p_mode text, p_paced boolean, p_host_plays boolean, p_name text, p_bank text
+  p_n int, p_mode text, p_paced boolean, p_host_plays boolean, p_name text, p_bank text, p_chapters text default ''
 ) returns jsonb
 language plpgsql security definer set search_path = public as $$
 declare
   v_code text; v_ht text := gen_random_uuid()::text; v_pt text; v_pid uuid;
   i int := 0; k int; alpha text := 'BCDFGHJKLMNPQRSTVWXZ'; nm text := btrim(coalesce(p_name, ''));
+  chs text := coalesce(btrim(p_chapters), '');
 begin
   if p_n not in (5, 10, 15, 20) or p_mode not in ('classic', 'blitz') then raise exception 'bad_settings'; end if;
+  if chs <> '' and chs !~ '^[A-Za-z]{1,4}(,[A-Za-z]{1,4}){0,7}$' then raise exception 'bad_settings'; end if;
   if p_host_plays and not (char_length(nm) between 1 and 20) then raise exception 'bad_name'; end if;
   if char_length(coalesce(p_bank, '')) not between 1 and 40 then raise exception 'bad_settings'; end if;
   delete from public.rooms where created_at < now() - interval '24 hours';
@@ -81,8 +88,8 @@ begin
     exit when not exists (select 1 from public.rooms where code = v_code);
     i := i + 1; if i > 20 then raise exception 'busy'; end if;
   end loop;
-  insert into public.rooms (code, host_hash, bank, n, mode, paced, host_plays)
-    values (v_code, public._rhash(v_ht), p_bank, p_n, p_mode, coalesce(p_paced, false), coalesce(p_host_plays, true));
+  insert into public.rooms (code, host_hash, bank, n, mode, paced, host_plays, chapters)
+    values (v_code, public._rhash(v_ht), p_bank, p_n, p_mode, coalesce(p_paced, false), coalesce(p_host_plays, true), chs);
   if p_host_plays then
     v_pt := gen_random_uuid()::text;
     insert into public.room_players (code, name, token_hash, status, is_host)
@@ -220,7 +227,8 @@ begin
     if found and pl.token_hash = public._rhash(p_ptoken) then v_role := 'player'; end if;
   end if;
   if v_role = 'none' then
-    return jsonb_build_object('role', 'none', 'status', r.status, 'n', r.n, 'mode', r.mode, 'paced', r.paced, 'bank', r.bank);
+    return jsonb_build_object('role', 'none', 'status', r.status, 'n', r.n, 'mode', r.mode, 'paced', r.paced,
+                              'bank', r.bank, 'chapters', r.chapters);
   end if;
   if v_role = 'host' and r.host_plays then
     select * into pl from public.room_players where code = r.code and is_host;
@@ -256,13 +264,13 @@ begin
   end if;
   v_elapsed := floor(extract(epoch from (now() - r.q_started_at)) * 1000);
   return jsonb_build_object('role', v_role, 'code', r.code, 'status', r.status, 'n', r.n, 'mode', r.mode,
-    'paced', r.paced, 'host_plays', r.host_plays, 'bank', r.bank, 'cur', r.cur, 'phase', r.phase,
+    'paced', r.paced, 'host_plays', r.host_plays, 'bank', r.bank, 'chapters', r.chapters, 'cur', r.cur, 'phase', r.phase,
     'elapsed', v_elapsed, 'answered', v_answered, 'players', v_players, 'me', v_me, 'reveal', v_reveal);
 end $$;
 
 revoke all on function public._rhash(text), public._rhost(text, text) from public, anon, authenticated;
 grant execute on function
-  public.room_create(int, text, boolean, boolean, text, text),
+  public.room_create(int, text, boolean, boolean, text, text, text),
   public.room_join(text, text),
   public.room_decide(text, text, uuid, boolean),
   public.room_start(text, text),
