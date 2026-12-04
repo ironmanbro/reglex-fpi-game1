@@ -16,7 +16,7 @@ A host opens a room, shares a 5-letter code or link, approves who may join, and 
 
 ## Non-goals
 
-- Topic choice (host picks count only; topics stay picked by the existing picker rules).
+- Choosing individual topics below chapter level. (Added 2026-12-04: the host can choose regulation chapters; see `room_create` `p_chapters`.)
 - Accounts, passwords, email, saved room history, prizes.
 - Cheat-proof scoring (see Approaches).
 - Replacing solo modes. Solo play is untouched.
