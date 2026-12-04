@@ -63,6 +63,17 @@ The start screen shows how many live questions loaded and names any skipped rows
 
 Questions tagged **Verify** rely on secondary summaries (GS-FPI circulars of Sep 2025 / Sep 2026).
 
+## Rooms (host a mini competition)
+
+A host opens a room from the start screen and gets a 5-letter code and link. The host chooses the number of files (5, 10, 15, 20), the mode (classic or blitz), pacing (own pace or host-paced) and whether they play too. Players join with a name only, and the host accepts or rejects each one. Everyone gets the same files in the same order. No sign-in.
+
+- **Own pace:** everyone plays at their own speed; a live board shows progress and score.
+- **Host-paced:** the host reveals each answer and moves the room on. The reveal shows how many picked each option, who was right and the scoreboard, so the group can discuss before the next file.
+- Rooms have no topic choice. First-clear bonus is off in rooms; the no-peek bonus and the rulebook drawer apply to own-pace rooms only. Room scores do not change career rank.
+- Backend: `supabase/rooms.sql` (run once in the Supabase SQL editor). Tables are closed to visitors; the page calls functions only (`room_create`, `room_join`, `room_decide`, `room_start`, `room_answer`, `room_reveal`, `room_next`, `room_close`, `room_state`). The page polls `room_state` every 1.5 seconds. Rooms are deleted after 24 hours.
+- Limit: scores are counted in the browser. The server caps points per answer and enforces file order, but a player who reads the public CSV can answer perfectly. Fine for friends, a class or a team; not for prizes.
+- Design and plan: `docs/superpowers/specs/2026-12-04-rooms-design.md`, `docs/superpowers/plans/2026-12-04-rooms.md`.
+
 ## Fallback cases
 
 `index.html` embeds 60 current cases (20 per rank) that only show if `questions.csv` cannot load. After editing `tools/data/questions.json`, refresh them with `python3 -I tools/sync_fallback.py` and commit `index.html`.

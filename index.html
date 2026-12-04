@@ -645,11 +645,12 @@ function renderCase(){
       return `<button class="${cls}" id="opt${j}" data-j="${j}" ${done?"disabled":""}><kbd>${j+1}</kbd><span>${esc(c.opts[k])}</span></button>`;}).join("")}</div>
     ${RL&&RL.role==="host"&&!done?`<div class="row"><button class="btn ghost small" id="rrev">Reveal now</button></div>`:""}
     ${hold?`<section class="debrief wait"><h3>Locked in. Waiting for the others</h3><p class="note" id="rwait">${RL.st.answered} answered</p>${RL.role==="host"?`<div><button class="btn" id="rrev">Reveal now</button></div>`:""}</section>`:""}
+    ${show&&RL?roomRevealHTML(c,perm):""}
     ${show?`<section class="debrief ${right?"ok":"bad"}">
       <h3>${S.picked<0?"Time ran out. Escalated, no points":right?"Cleared. +"+(S.hist[S.hist.length-1].pts||PTS[c.d])+" reputation"+((S.hist[S.hist.length-1].pts||PTS[c.d])>PTS[c.d]?" (base "+PTS[c.d]+" + bonus "+((S.hist[S.hist.length-1].pts||PTS[c.d])-PTS[c.d])+")":""):"Escalated. No points this time"}</h3>
       ${notesHTML(c,perm,S.picked,"your call")}
       <div>${RL?(RL.role==="host"&&RL.st.host_plays?`<button class="btn" id="next">${RL.st.cur+1>=RL.st.n?"Final board":"Next file"}</button>`:`<p class="note" id="rwait">Waiting for the host to continue…</p>`):`<button class="btn" id="next">${S.hist.length>=S.len?"File the round report":"Next file"}</button>`}</div>
-    </section>${show&&RL?roomRevealHTML(c,perm):""}`:""}`;
+    </section>`:""}`;
   wireRoomBar();if($("rrev"))$("rrev").onclick=roomReveal;
   document.querySelectorAll(".opt:not(:disabled)").forEach(b=>b.onclick=()=>pick(+b.dataset.j));
   wireStrip();
@@ -865,7 +866,7 @@ function roomSync(st){
     if(R.cur!==st.cur){R.cur=st.cur;roomRestore(st);render();window.scrollTo({top:0});return;}
     if(st.phase==="reveal"&&S.picked===null&&S.screen==="play"){R.noSend=true;pick(-1);R.noSend=false;return;}
     if(finished){roomFinishLocal();return;}
-    if(changed)render();else roomPaintLive();
+    if(changed){render();if(st.phase==="reveal"){const r=document.querySelector(".rreveal");if(r)r.scrollIntoView({behavior:"auto",block:"start"});}}else roomPaintLive();
     return;
   }
   if(finished&&S.screen==="play"&&S.picked!==null&&S.hist.length>=S.len){roomPaintLive();return;}
