@@ -101,6 +101,9 @@ input[type=text]{width:100%;max-width:360px;font:inherit;font-family:var(--f-typ
 .chip.rk{color:var(--ink-soft)} .chip.ver{color:#8a5a00;background:rgba(224,166,63,.25)}
 .stamp{position:absolute;right:22px;bottom:22px;font-family:var(--f-display);font-weight:700;font-size:30px;letter-spacing:.12em;text-transform:uppercase;padding:4px 14px;border:4px solid currentColor;border-radius:4px;transform:rotate(-11deg);opacity:.85;mix-blend-mode:multiply;pointer-events:none}
 .stamp.ok{color:#2f5d1e} .stamp.bad{color:var(--blood)}
+.sndbtn{margin-left:auto;background:none;border:1px solid var(--rule);color:var(--ink-soft,#a99c85);font:inherit;font-size:12px;letter-spacing:.1em;text-transform:uppercase;padding:5px 10px;border-radius:3px;cursor:pointer}
+.sndbtn[aria-pressed="true"]{color:var(--amber);border-color:var(--amber)}
+@media (prefers-reduced-motion:no-preference){.folder:has(.stamp.bad){animation:shake .38s .12s}@keyframes shake{20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}}
 @media (prefers-reduced-motion:no-preference){.stamp{animation:thud .3s cubic-bezier(.2,1.7,.4,1)}@keyframes thud{from{transform:rotate(-11deg) scale(2.2);opacity:0}to{transform:rotate(-11deg) scale(1);opacity:.85}}}
 /* question + options */
 .q{font-family:var(--f-display);font-weight:500;font-size:22px;letter-spacing:.02em;line-height:1.3;margin:6px 0 0;text-wrap:balance}
@@ -346,6 +349,7 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
       <div class="eyebrow">The FPI regulation game</div>
       <h1>Reg<span>lex</span></h1>
     </div>
+    <button class="sndbtn" id="snd" type="button" aria-pressed="false" title="Sound effects"></button>
     <div class="meters" id="meters" hidden>
       <div class="meter rep"><span>Reputation</span><b id="score">0</b></div>
       <div class="meter"><span>Solved</span><b id="correct">0/0</b></div>
@@ -596,7 +600,7 @@ function pick(j){
   }else{S.streak=0;m.miss[t]=(m.miss[t]||0)+1;S.level=Math.max(1,S.level-1);}
   if(!RM)memSet(m);
   S.hist.push({k:S.cur,ok,d:c.d,picked:k,perm:S.perm.slice(),pts,bonus:ok?{streak:bonusStreakOf(pts,c.d),speed:spd,nopeek:nop}:null,timeout:j<0});
-  saveRound();if(RM&&!RM.noSend)roomSend({idx:RM.paced?RM.cur:S.used.length-1,pick:k,ok,pts,ms:Date.now()-(S.qStart||Date.now())});render();
+  sfx(ok?"ok":"bad");saveRound();if(RM&&!RM.noSend)roomSend({idx:RM.paced?RM.cur:S.used.length-1,pick:k,ok,pts,ms:Date.now()-(S.qStart||Date.now())});render();
   const d=document.querySelector(".debrief");if(d)d.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
 }
 function next(){if(S.room&&S.room.paced)return;S.view=null;if(S.hist.length>=S.len)return finish();draw();render();window.scrollTo({top:0});}
@@ -1238,10 +1242,25 @@ function podiumHTML(st){
     <p>${w.correct} of ${st.n} right${level?" · level on points, decided on most right, then fastest":""}</p></div>
     <ol class="podium" aria-label="Top ${top.length}">${order.map(i=>cell(top[i],i)).join("")}</ol></section>`;
 }
+/* sound effects: tiny synthesized tones (no audio files). Off by default; the header button turns them on. */
+let AC=null;const sndOn=()=>lsGet("cdl-snd")==="1";
+function sfx(kind){
+  if(!sndOn())return;
+  try{
+    AC=AC||new (window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();
+    const seq={ok:[[660,0,.11],[880,.1,.16]],bad:[[220,0,.16],[165,.14,.24]],win:[[523,0,.14],[659,.13,.14],[784,.26,.14],[1047,.39,.35]]}[kind]||[];
+    seq.forEach(([f,t,d])=>{const o=AC.createOscillator(),g=AC.createGain(),t0=AC.currentTime+t;
+      o.type=kind==="bad"?"triangle":"sine";o.frequency.value=f;g.gain.setValueAtTime(.0001,t0);g.gain.exponentialRampToValueAtTime(.12,t0+.02);g.gain.exponentialRampToValueAtTime(.0001,t0+d);
+      o.connect(g);g.connect(AC.destination);o.start(t0);o.stop(t0+d+.05);});
+  }catch(e){}
+}
+function sndPaint(){const b=$("snd");if(!b)return;const on=sndOn();b.textContent=on?"Sound on":"Sound off";b.setAttribute("aria-pressed",on?"true":"false");}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest("#snd");if(!b)return;lsSet("cdl-snd",sndOn()?"0":"1");sndPaint();sfx("ok");});
 function roomCelebrate(){
   const R=S.room;if(!R||R.celebrated)return;R.celebrated=true;
   const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
   const slot=$("rpodslot");if(slot)slot.scrollIntoView({behavior:"auto",block:"start"});
+  sfx("win");
   if(reduce)return;
   const w=document.querySelector("#rpodium .wscore");
   if(w){const to=+w.dataset.to;if(to>0){const t0=performance.now();w.textContent="0";(function f(t){const k=Math.min(1,(t-t0)/1500),e=1-Math.pow(1-k,3);w.textContent=Math.round(to*e);if(k<1)requestAnimationFrame(f);})(t0);}}
@@ -1285,7 +1304,7 @@ async function pubPoll(){
   S.pubT=setTimeout(pubPoll,6000);
 }
 
-start();BANK.ready=loadBank();roomBoot();
+sndPaint();start();BANK.ready=loadBank();roomBoot();
 </script>
 </body>
 </html>
