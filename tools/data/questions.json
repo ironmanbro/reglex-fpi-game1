@@ -16315,32 +16315,32 @@
     "Onyx Fund"
    ],
    [
-    "Position",
-    "70% in a corporate group"
+    "Group share, apex company included",
+    "70% of its Indian equity AUM"
    ],
    [
-    "Apex holding",
-    "25% of its AUM sits in the apex company with no promoter"
+    "Group share, apex company holding disregarded",
+    "45% of its Indian equity AUM"
    ],
    [
-    "Question",
-    "Is the condition met after excluding the apex company?"
+    "Apex company",
+    "Has no identified promoter"
    ]
   ],
-  "q": "Is the exclusion condition met for Onyx?",
+  "q": "Is the 50% condition in para 1(xvii)(ii) met for Onyx?",
   "opts": [
-   "No. The group share is 70% even after disregarding the apex company holding, which is more than 50%",
+   "No. The group share is 70% when the apex company holding is counted, which is more than 50%",
    "Yes. After disregarding the apex company holding, the group share is 45%, which is not more than 50%",
-   "No. The apex company holding of 25% must be added back, giving a group share above 50%",
+   "No. The apex company holding must be added back, giving a group share of 70%, above 50%",
    "No. After disregarding the apex company holding, the group share is 45%, which is more than the 25% limit"
   ],
   "ans": 1,
   "why": "The FPI must hold not more than 50% of its Indian equity AUM in the group after disregarding its holding in the apex company.",
   "no": [
-   "The apex company holding is disregarded, which brings the group share down to 45%.",
+   "The condition disregards the apex company holding, so 70% is not the test figure.",
    null,
    "The apex company holding is disregarded, not added back.",
-   "The limit is 50% of Indian equity AUM, not 25%, so 45% passes."
+   "There is no 25% limit here. The test is not more than 50%, so 45% passes."
   ],
   "cite": "Master Circular (30 May 2024) Part C para 1(xvii)",
   "status": "live",
