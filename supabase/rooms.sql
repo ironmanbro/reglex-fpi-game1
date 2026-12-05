@@ -46,6 +46,8 @@ create table if not exists public.room_answers (
 alter table public.rooms add column if not exists chapters text not null default ''
   check (chapters = '' or chapters ~ '^[A-Za-z]{1,4}(,[A-Za-z]{1,4}){0,7}$');
 drop function if exists public.room_create(int, text, boolean, boolean, text, text);
+alter table public.rooms add column if not exists is_public boolean not null default false;
+drop function if exists public.room_create(int, text, boolean, boolean, text, text, text);
 
 alter table public.rooms        enable row level security;
 alter table public.room_players enable row level security;
@@ -68,7 +70,7 @@ begin
 end $$;
 
 create or replace function public.room_create(
-  p_n int, p_mode text, p_paced boolean, p_host_plays boolean, p_name text, p_bank text, p_chapters text default ''
+  p_n int, p_mode text, p_paced boolean, p_host_plays boolean, p_name text, p_bank text, p_chapters text default '', p_public boolean default false
 ) returns jsonb
 language plpgsql security definer set search_path = public as $$
 declare
@@ -82,14 +84,15 @@ begin
   if char_length(coalesce(p_bank, '')) not between 1 and 40 then raise exception 'bad_settings'; end if;
   delete from public.rooms where created_at < now() - interval '24 hours';
   if (select count(*) from public.rooms where status in ('lobby', 'live')) >= 300 then raise exception 'busy'; end if;
+  if coalesce(p_public, false) and (select count(*) from public.rooms where is_public and status = 'lobby') >= 40 then raise exception 'busy'; end if;
   loop
     v_code := '';
     for k in 1..5 loop v_code := v_code || substr(alpha, 1 + floor(random() * 20)::int, 1); end loop;
     exit when not exists (select 1 from public.rooms where code = v_code);
     i := i + 1; if i > 20 then raise exception 'busy'; end if;
   end loop;
-  insert into public.rooms (code, host_hash, bank, n, mode, paced, host_plays, chapters)
-    values (v_code, public._rhash(v_ht), p_bank, p_n, p_mode, coalesce(p_paced, false), coalesce(p_host_plays, true), chs);
+  insert into public.rooms (code, host_hash, bank, n, mode, paced, host_plays, chapters, is_public)
+    values (v_code, public._rhash(v_ht), p_bank, p_n, p_mode, coalesce(p_paced, false), coalesce(p_host_plays, true), chs, coalesce(p_public, false));
   if p_host_plays then
     v_pt := gen_random_uuid()::text;
     insert into public.room_players (code, name, token_hash, status, is_host)
@@ -228,7 +231,7 @@ begin
   end if;
   if v_role = 'none' then
     return jsonb_build_object('role', 'none', 'status', r.status, 'n', r.n, 'mode', r.mode, 'paced', r.paced,
-                              'bank', r.bank, 'chapters', r.chapters);
+                              'bank', r.bank, 'chapters', r.chapters, 'public', r.is_public);
   end if;
   if v_role = 'host' and r.host_plays then
     select * into pl from public.room_players where code = r.code and is_host;
@@ -264,13 +267,63 @@ begin
   end if;
   v_elapsed := floor(extract(epoch from (now() - r.q_started_at)) * 1000);
   return jsonb_build_object('role', v_role, 'code', r.code, 'status', r.status, 'n', r.n, 'mode', r.mode,
-    'paced', r.paced, 'host_plays', r.host_plays, 'bank', r.bank, 'chapters', r.chapters, 'cur', r.cur, 'phase', r.phase,
+    'paced', r.paced, 'host_plays', r.host_plays, 'bank', r.bank, 'chapters', r.chapters, 'public', r.is_public, 'cur', r.cur, 'phase', r.phase,
     'elapsed', v_elapsed, 'answered', v_answered, 'players', v_players, 'me', v_me, 'reveal', v_reveal);
+end $$;
+
+
+-- Public rooms still in the lobby, newest first. Shows no tokens and no player list.
+create or replace function public.room_public_list() returns jsonb
+language sql security definer stable set search_path = public as $$
+  select coalesce(jsonb_agg(x order by (x->>'at') desc), '[]'::jsonb) from (
+    select jsonb_build_object('code', r.code, 'n', r.n, 'mode', r.mode, 'paced', r.paced, 'chapters', r.chapters,
+      'host', coalesce((select p.name from public.room_players p where p.code = r.code and p.is_host limit 1), 'A host'),
+      'players', (select count(*) from public.room_players p where p.code = r.code and p.status = 'accepted'),
+      'at', r.created_at) as x
+    from public.rooms r
+    where r.is_public and r.status = 'lobby' and r.updated_at > now() - interval '45 minutes'
+    order by r.created_at desc limit 12
+  ) s;
+$$;
+
+-- One player's answers, limited to what the asker may already see.
+-- Host-paced live: files before the current one, plus the current one once revealed.
+-- Own pace live: only files the asker has answered too. Finished room: everything.
+-- A host who is not playing sees everything.
+create or replace function public.room_player_log(
+  p_code text, p_pid uuid, p_ptoken text, p_host_token text, p_target uuid
+) returns jsonb
+language plpgsql security definer set search_path = public as $$
+declare
+  r public.rooms; pl public.room_players; t public.room_players; v_all boolean := false; v_lim int := 0; v_log jsonb;
+begin
+  select * into r from public.rooms where code = upper(btrim(coalesce(p_code, '')));
+  if not found then raise exception 'no_room'; end if;
+  if p_host_token is not null and r.host_hash = public._rhash(p_host_token) then
+    if not r.host_plays then v_all := true; end if;
+    select * into pl from public.room_players where code = r.code and is_host;
+  else
+    select * into pl from public.room_players where id = p_pid and code = r.code and status = 'accepted';
+    if not found or pl.token_hash <> public._rhash(p_ptoken) then raise exception 'not_player'; end if;
+  end if;
+  select * into t from public.room_players where id = p_target and code = r.code and status = 'accepted';
+  if not found then raise exception 'not_player'; end if;
+  if r.status in ('done', 'closed') then v_all := true; end if;
+  if not v_all then
+    if r.paced then
+      v_lim := r.cur + case when r.phase = 'reveal' then 1 else 0 end;
+    else
+      v_lim := coalesce((select count(*) from public.room_answers where pid = pl.id), 0);
+    end if;
+  end if;
+  select coalesce(jsonb_agg(jsonb_build_object('idx', a.idx, 'ok', a.ok, 'pts', a.pts) order by a.idx), '[]'::jsonb)
+    into v_log from public.room_answers a where a.pid = t.id and (v_all or a.idx < v_lim);
+  return jsonb_build_object('pid', t.id, 'name', t.name, 'n', r.n, 'all', v_all, 'log', v_log);
 end $$;
 
 revoke all on function public._rhash(text), public._rhost(text, text) from public, anon, authenticated;
 grant execute on function
-  public.room_create(int, text, boolean, boolean, text, text, text),
+  public.room_create(int, text, boolean, boolean, text, text, text, boolean),
   public.room_join(text, text),
   public.room_decide(text, text, uuid, boolean),
   public.room_start(text, text),
@@ -278,5 +331,7 @@ grant execute on function
   public.room_reveal(text, text),
   public.room_next(text, text),
   public.room_close(text, text),
-  public.room_state(text, uuid, text, text)
+  public.room_state(text, uuid, text, text),
+  public.room_public_list(),
+  public.room_player_log(text, uuid, text, text, uuid)
 to anon, authenticated;

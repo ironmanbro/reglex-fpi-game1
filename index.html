@@ -293,6 +293,49 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
 .rpick li.ok .lb{color:var(--moss)}
 .rpick b{font-family:var(--f-display);text-align:right}
 @media (max-width:520px){.bigcode{font-size:44px}.rpick li{grid-template-columns:1fr 70px 24px}}
+.codechip{font-family:var(--f-type);font-size:inherit;letter-spacing:.2em;font-weight:700;color:var(--amber);background:transparent;border:1px dashed var(--amber-dim);padding:1px 8px;cursor:pointer;border-radius:2px}
+.codechip:hover,.codechip:focus-visible{background:rgba(224,166,63,.14);outline:none}
+.pubwrap{margin-top:18px;border-top:1px solid var(--ink-soft);padding-top:12px}
+.pubwrap .eyebrow{color:var(--ink-soft)}
+.pubrow{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:9px 10px;border:1px solid var(--ink-soft);background:rgba(42,33,24,.07);color:var(--ink);margin:6px 0}
+.pubrow b{font-family:var(--f-display);font-size:18px;letter-spacing:.02em}
+.pubrow small{font-family:var(--f-type);color:var(--ink-soft);font-size:12.5px}
+.newtag{font-family:var(--f-type);font-size:11px;font-style:normal;color:var(--night);background:var(--amber);padding:0 6px;margin-left:6px}
+.board .nmb{all:unset;cursor:pointer;color:inherit;border-bottom:1px dotted var(--smoke);max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:inline-block;vertical-align:bottom}
+.board .nmb:hover,.board .nmb:focus-visible{color:var(--amber);border-bottom-color:var(--amber)}
+.plog{position:fixed;inset:0;z-index:60;background:rgba(5,4,3,.78);display:flex;align-items:center;justify-content:center;padding:16px}
+.plog>div{background:var(--desk-2);border:1px solid var(--amber-dim);max-width:460px;width:100%;max-height:90vh;overflow:auto;padding:18px 18px 14px}
+.plog h3{font-family:var(--f-display);font-size:26px;margin:0 0 2px;color:var(--bone)}
+.plog .sub{font-family:var(--f-type);color:var(--smoke);font-size:13px;margin:0 0 12px}
+.plog .stats{display:flex;gap:18px;margin:8px 0 12px}
+.plog .stats div{font-family:var(--f-type);font-size:12px;color:var(--smoke)}
+.plog .stats b{display:block;font-family:var(--f-display);font-size:26px;color:var(--amber);font-weight:600}
+.fchips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 10px;padding:0}
+.fchips li{width:38px;height:44px;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid var(--rule);font-family:var(--f-type);font-size:11px;color:var(--smoke)}
+.fchips li b{font-size:18px;line-height:1}
+.fchips li.ok{border-color:var(--moss);color:var(--moss)} .fchips li.bad{border-color:var(--blood);color:var(--blood)} .fchips li.hid{opacity:.45;border-style:dashed}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:70}
+.podiumwrap{text-align:center;overflow:hidden}
+.winner .crown{display:block;font-size:46px;color:var(--amber);line-height:1}
+.winner h2{font-size:clamp(34px,8vw,58px);margin:4px 0;color:var(--bone);text-shadow:0 0 22px rgba(224,166,63,.45)}
+.winner .wscore{font-family:var(--f-display);font-size:clamp(40px,10vw,72px);color:var(--amber);line-height:1}
+.winner p{font-family:var(--f-type);color:var(--smoke);margin:6px 0 0}
+.podium{list-style:none;display:flex;align-items:flex-end;justify-content:center;gap:8px;margin:18px auto 4px;padding:0;max-width:520px}
+.podium li{flex:1;min-width:0;padding:8px 6px 10px;border:1px solid var(--rule);background:var(--desk);display:flex;flex-direction:column;justify-content:flex-end}
+.podium li .pl{font-family:var(--f-display);font-size:30px;color:var(--smoke)}
+.podium li .pn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:15px}
+.podium li .ps{font-family:var(--f-display);color:var(--amber);font-size:20px}
+.podium li.p1{height:150px;border-color:var(--amber);background:rgba(224,166,63,.12)} .podium li.p1 .pl{color:var(--amber)}
+.podium li.p2{height:118px} .podium li.p3{height:96px}
+@media (prefers-reduced-motion:no-preference){
+  .podium li{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
+  .podium li.p2{animation-delay:.25s} .podium li.p1{animation-delay:.5s} .podium li.p3{animation-delay:.1s}
+  .winner h2{animation:pop .8s .6s cubic-bezier(.2,1.4,.4,1) both}
+  .winner .crown{animation:bob 2.4s ease-in-out infinite}
+  @keyframes rise{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
+  @keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+  @keyframes bob{50%{transform:translateY(-6px) rotate(-4deg)}}
+}
 </style>
 </head>
 <body>
@@ -608,6 +651,7 @@ function renderIntro(){
         </div></div>
       <div class="row"><button class="btn" id="go">Open the first file</button></div>
       <div class="row" style="margin-top:10px"><button class="btn ghost" id="hostRoom">Host a room</button><button class="btn ghost" id="joinRoom">Join a room</button></div>
+      <section class="pubwrap" aria-live="polite" aria-label="Open rooms"><div class="eyebrow">Open rooms <span id="pubcount"></span></div><div id="pubrooms"><p class="note">Looking for open rooms…</p></div></section>
       <p class="note">Rooms: play the same files with friends or colleagues and compete on a live board. No sign-in.</p>
       <p class="err" id="nameErr"></p>
       <p class="note">There's no league table: your score is shown only to you. Your name and answers are saved privately after each answer so the game's creator can improve the cases.</p>
@@ -620,6 +664,7 @@ function renderIntro(){
   $("hostRoom").onclick=()=>{S.name=$("name").value||S.name;S.screen="roomhost";render();window.scrollTo({top:0});};
   $("joinRoom").onclick=()=>{S.name=$("name").value||S.name;S.joinCode="";S.screen="roomjoin";render();window.scrollTo({top:0});};
   $("name").onkeydown=e=>{if(e.key==="Enter")begin();};
+  pubPoll();
 }
 function lawHTML(c){
   return (c.law||[]).length?c.law.map(([src,t])=>`<figure><figcaption>${esc(src)}</figcaption><blockquote>${esc(t)}</blockquote></figure>`).join(""):`<p class="none">The primary text for this file isn't quoted yet. See the citation below.</p>`;
@@ -830,7 +875,7 @@ const roomLink=code=>location.origin+location.pathname+"?room="+code;
 function roomSave(){const R=S.room;if(R)lsSet("cdl-room",JSON.stringify({code:R.code,role:R.role,pid:R.pid,ptoken:R.ptoken,htoken:R.htoken}));}
 function roomStop(){const R=S.room;if(R&&R.timer)clearInterval(R.timer);}
 function roomLeave(msg){
-  roomStop();S.room=null;lsSet("cdl-room","");
+  plogClose();roomStop();S.room=null;lsSet("cdl-room","");
   if(location.search.includes("room="))history.replaceState(null,"",location.pathname);
   S.screen="intro";S.mode=lsGet("cdl-mode")==="daily"?"classic":(lsGet("cdl-mode")||"classic");S.flags={};
   render();if(msg){const e=$("nameErr");if(e)e.textContent=msg;}window.scrollTo({top:0});
@@ -843,7 +888,7 @@ async function roomPoll(){
     const st=await RPC("room_state",{p_code:R.code,p_pid:R.pid||null,p_ptoken:R.ptoken||null,p_host_token:R.htoken||null});
     R.fail=0;if(S.room!==R)return;
     if(st.role==="none"){roomLeave("You are no longer in that room.");return;}
-    R.st=st;roomSync(st);
+    R.st=st;roomSync(st);if(S.plogPid)plogLoad();
   }catch(e){
     R.fail=(R.fail||0)+1;
     if(e.message==="no_room"){roomLeave("That room no longer exists.");}
@@ -946,7 +991,7 @@ async function roomCreate(){
     if(avail<rs.n){$("rmsg").textContent=rs.chs.length?"Not enough files in those chapters for "+rs.n+". Pick more chapters or fewer files.":"Pick at least one chapter.";return;}
     $("rmsg").textContent="Opening the room…";
     if(name)lsSet("cdl-name",name);
-    const j=await RPC("room_create",{p_n:rs.n,p_mode:rs.mode,p_paced:rs.paced,p_host_plays:rs.hostPlays,p_name:rs.hostPlays?name:"",p_bank:bankHash(),p_chapters:rs.chs.length===Object.keys(CH).length?"":Object.keys(CH).filter(k=>rs.chs.includes(k)).join(",")});
+    const j=await RPC("room_create",{p_n:rs.n,p_mode:rs.mode,p_paced:rs.paced,p_host_plays:rs.hostPlays,p_name:rs.hostPlays?name:"",p_bank:bankHash(),p_chapters:rs.chs.length===Object.keys(CH).length?"":Object.keys(CH).filter(k=>rs.chs.includes(k)).join(","),p_public:!!rs.pub});
     S.name=name||S.name;
     S.room={code:j.code,role:"host",pid:j.pid,ptoken:j.ptoken,htoken:j.host_token,outbox:[],st:null,plan:null,sig:""};
     roomSave();S.screen="roomlobby";render();roomStartPolling();
@@ -982,7 +1027,7 @@ async function roomBoot(){
 /* ---- screens ---- */
 function renderRoomHost(){
   applyBank();
-  const rs=S.rs=S.rs||{n:10,mode:"classic",paced:false,hostPlays:true};
+  const rs=S.rs=S.rs||{n:10,mode:"classic",paced:false,hostPlays:true,pub:false};
   if(!rs.chs)rs.chs=Object.keys(CH);
   const avail=CASES.filter(c=>rs.chs.includes(c.ch)).length;
   const seg=(label,id,items)=>`<div style="margin-top:18px"><span class="lab" id="${id}">${label}</span><div class="modes" role="radiogroup" aria-labelledby="${id}">${items.map(([v,t,sm,on])=>`<button class="mode" role="radio" aria-checked="${on}" data-k="${id}" data-v="${v}">${t}<small>${sm}</small></button>`).join("")}</div></div>`;
@@ -996,6 +1041,7 @@ function renderRoomHost(){
       <p class="note" id="rav">${avail} files in your selection${avail<rs.n?". Not enough for "+rs.n+": pick more chapters or fewer files.":"."}</p></div>
     ${seg("Mode","rmode",[["classic","Classic","Take your time",rs.mode==="classic"],["blitz","Market-open blitz","60 seconds a file, speed bonus",rs.mode==="blitz"]])}
     ${seg("Pacing","rpace",[["self","Own pace","Everyone moves at their own speed",!rs.paced],["host","Host-paced","You reveal each answer and move the room on",rs.paced]])}
+    ${seg("Who can find it","rpub",[["no","Private","Only people you give the code to",!rs.pub],["yes","Public","Listed on the home page for anyone to ask to join",!!rs.pub]])}
     ${seg("You","rplay",[["yes","I play too","Your score is on the board",rs.hostPlays],["no","I only run it","Host screen only",!rs.hostPlays]])}
     <div class="row"><button class="btn" id="rcreate">Open the room</button><button class="btn ghost" id="rback">Back</button></div>
     <p class="err" id="rmsg"></p>
@@ -1007,7 +1053,7 @@ function renderRoomHost(){
   $("rall").onclick=()=>{S.name=$("rname")?$("rname").value:S.name;rs.chs=rs.chs.length===Object.keys(CH).length?[]:Object.keys(CH);renderRoomHost();};
   document.querySelectorAll("#game .mode[data-k]").forEach(b=>b.onclick=()=>{
     S.name=$("rname")?$("rname").value:S.name;const k=b.dataset.k,v=b.dataset.v;
-    if(k==="rmode")rs.mode=v;else if(k==="rpace")rs.paced=v==="host";else rs.hostPlays=v==="yes";renderRoomHost();});
+    if(k==="rmode")rs.mode=v;else if(k==="rpace")rs.paced=v==="host";else if(k==="rpub")rs.pub=v==="yes";else rs.hostPlays=v==="yes";renderRoomHost();});
   $("rcreate").onclick=roomCreate;$("rback").onclick=()=>{S.screen="intro";render();};
 }
 function renderRoomJoin(){
@@ -1030,11 +1076,11 @@ function renderRoomErr(){
   $("reload").onclick=()=>location.reload();$("rleave").onclick=()=>roomLeave();
 }
 function renderRoomReject(){
-  $("game").innerHTML=`<section class="panel"><div class="eyebrow">Room ${esc(S.room.code)}</div><h2>Not this time</h2><p>The host did not accept your join request, or the round started before you were accepted.</p>
+  $("game").innerHTML=`<section class="panel"><div class="eyebrow">Room ${codeChip(S.room.code)}</div><h2>Not this time</h2><p>The host did not accept your join request, or the round started before you were accepted.</p>
     <div class="row"><button class="btn" id="rleave">Back to start</button></div></section>`;
   $("rleave").onclick=()=>roomLeave();
 }
-function rsetting(st){return st.n+" files · "+(st.mode==="blitz"?"blitz":"classic")+" · "+(st.paced?"host-paced":"own pace")+(st.chapters?" · chapters "+st.chapters.replace(/,/g,", "):"");}
+function rsetting(st){return st.n+" files · "+(st.mode==="blitz"?"blitz":"classic")+" · "+(st.paced?"host-paced":"own pace")+(st.public?" · public":"")+(st.chapters?" · chapters "+st.chapters.replace(/,/g,", "):"");}
 function renderRoomLobby(){
   const R=S.room,st=R.st;
   if(!st){$("game").innerHTML=`<section class="panel"><div class="eyebrow">Room ${esc(R.code)}</div><h2>Connecting…</h2></section>`;return;}
@@ -1056,7 +1102,7 @@ function renderRoomLobby(){
     return;
   }
   const me=st.me||{status:"pending"};
-  $("game").innerHTML=`<section class="panel lobby"><div class="eyebrow">Room ${esc(R.code)} · ${esc(rsetting(st))}</div>
+  $("game").innerHTML=`<section class="panel lobby"><div class="eyebrow">Room ${codeChip(R.code)} · ${esc(rsetting(st))}</div>
     <h2>${me.status==="accepted"?"You are in":"Waiting for the host"}</h2>
     <p>${me.status==="accepted"?"Stay on this page. The round starts when the host presses Start.":"The host has to accept you before you can play."}</p>
     <h3 class="rh">In the room (${acc.length})</h3><ul class="plist plain">${list}</ul>
@@ -1064,13 +1110,16 @@ function renderRoomLobby(){
   $("rleave").onclick=()=>roomLeave();
 }
 /* ---- boards ---- */
+const codeChip=c=>`<button class="codechip" data-copy="${esc(c)}" title="Copy the room code" aria-label="Room code ${esc(c.split("").join(" "))}. Press to copy.">${esc(c)}</button>`;
 function boardHTML(st,showProg){
   const R=S.room,rows=st.players.filter(p=>p.status==="accepted");
-  return `<ol class="board">${rows.map((p,i)=>`<li class="${R.pid&&p.pid===R.pid?"me":""}"><span class="rk">${i+1}</span><span class="nm">${esc(p.name)}${p.is_host?" <em>host</em>":""}</span><span class="pr">${showProg?p.answered+"/"+st.n+" · ":""}${p.correct} right</span><span class="sc">${p.score}</span></li>`).join("")||'<li class="none">Nobody yet.</li>'}</ol>`;
+  return `<ol class="board">${rows.map((p,i)=>`<li class="${R.pid&&p.pid===R.pid?"me":""}"><span class="rk">${i+1}</span><span class="nm"><button class="nmb" data-pid="${p.pid}" title="See ${esc(p.name)}'s answers">${esc(p.name)}</button>${p.is_host?" <em>host</em>":""}</span><span class="pr">${showProg?p.answered+"/"+st.n+" · ":""}${p.correct} right</span><span class="sc">${p.score}</span></li>`).join("")||'<li class="none">Nobody yet.</li>'}</ol>`;
 }
 function roomPaintLive(){
   const R=S.room;if(!R||!R.st)return;const st=R.st;
-  const b=$("rboard");if(b)b.innerHTML=boardHTML(st,!st.paced);
+  const b=$("rboard");if(b){const h=boardHTML(st,!st.paced);if(b.dataset.h!==h){b.innerHTML=h;b.dataset.h=h;}}
+  const slot=$("rpodslot");
+  if(slot&&(st.status==="done"||st.status==="closed")&&!slot.firstChild){const ph=podiumHTML(st);if(ph){slot.innerHTML=ph;roomCelebrate();}}
   const w=$("rwait");if(w)w.textContent=st.answered+" of "+st.players.filter(p=>p.status==="accepted").length+" answered";
   const f=$("rfin");if(f){const done=st.players.filter(p=>p.status==="accepted"&&p.answered>=st.n).length,tot=st.players.filter(p=>p.status==="accepted").length;
     f.textContent=st.status==="live"&&!st.paced?done+" of "+tot+" players have finished":"Room finished";}
@@ -1078,7 +1127,7 @@ function roomPaintLive(){
 function roomBarHTML(){
   const R=S.room,st=R.st;if(!st)return "";
   const live=st.status==="live";
-  return `<div class="roombar"><span>Room <b>${esc(R.code)}</b> · ${st.paced?"host-paced":"own pace"}${st.paced&&live?" · file "+(st.cur+1)+" of "+st.n:""}</span><button class="linkbtn" id="rleaveBar">Leave room</button></div>
+  return `<div class="roombar"><span>Room ${codeChip(R.code)} · ${st.paced?"host-paced":"own pace"}${st.paced&&live?" · file "+(st.cur+1)+" of "+st.n:""}</span><button class="linkbtn" id="rleaveBar">Leave room</button></div>
     <details class="rboardwrap" ${R.bo?"open":""} id="rbwrap"><summary>Live board</summary><div id="rboard">${boardHTML(st,!st.paced)}</div></details>`;
 }
 function wireRoomBar(){
@@ -1114,18 +1163,115 @@ function renderRoomConsole(){
   }else if(live){
     body=`<p id="rfin" class="note">Players are working through the files at their own pace.</p>`;
   }
-  $("game").innerHTML=`<div class="roombar"><span>Room <b>${esc(R.code)}</b> · ${esc(rsetting(st))}</span><button class="linkbtn" id="rleaveBar">Leave screen</button></div>
+  $("game").innerHTML=`<div class="roombar"><span>Room ${codeChip(R.code)} · ${esc(rsetting(st))}</span><button class="linkbtn" id="rleaveBar">Leave screen</button></div>
     ${body}
+    <div id="rpodslot"></div>
     <section class="panel"><div class="eyebrow">${fin?"Final board":"Live board"}</div><div id="rboard">${boardHTML(st,!st.paced)}</div>
       ${live?`<div class="row"><button class="btn ghost small" id="rclose">Close room</button></div>`:`<p class="note" id="rfin">Room finished</p>`}
       <p class="err" id="rmsg"></p></section>`;
   if($("rrev"))$("rrev").onclick=roomReveal;if($("rnext"))$("rnext").onclick=roomHostNext;if($("rclose"))$("rclose").onclick=roomCloseNow;
   $("rleaveBar").onclick=()=>{if(confirm("Leave this screen? The room keeps running for the players."))roomLeave();};
+  roomPaintLive();
 }
 function roomEndPanel(){
   const R=S.room,st=R.st;
-  return `<section class="panel"><div class="eyebrow">Room ${esc(R.code)} · final board</div><div id="rboard">${st?boardHTML(st,!st.paced):""}</div>
+  return `<div id="rpodslot"></div><section class="panel"><div class="eyebrow">Room ${codeChip(R.code)} · final board</div><div id="rboard">${st?boardHTML(st,!st.paced):""}</div>
     <p class="note" id="rfin"></p><div class="row"><button class="btn" id="rexit">Leave room</button></div></section>`;
+}
+
+/* ---- tap a name: that player's streak and ticks ---- */
+function streaks(log){let cur=0,best=0;log.forEach(a=>{if(a.ok){cur++;if(cur>best)best=cur;}else cur=0;});return{cur,best};}
+function plogClose(){S.plogPid=null;const o=$("plog");if(o)o.remove();}
+async function plogLoad(){
+  const R=S.room;if(!R||!S.plogPid)return;const pid=S.plogPid;
+  try{const j=await RPC("room_player_log",{p_code:R.code,p_pid:R.pid||null,p_ptoken:R.ptoken||null,p_host_token:R.htoken||null,p_target:pid});
+    if(S.plogPid===pid)plogPaint(j);}
+  catch(e){if(S.plogPid===pid)plogPaint(null,"Could not load their answers. Try again.");}
+}
+function plogPaint(j,err){
+  const R=S.room,st=R&&R.st;if(!st||!S.plogPid)return;
+  const rows=st.players.filter(p=>p.status==="accepted"),at=rows.findIndex(p=>p.pid===S.plogPid),p=rows[at];
+  let o=$("plog");
+  if(!o){o=document.createElement("div");o.id="plog";o.className="plog";document.body.appendChild(o);
+    o.addEventListener("click",e=>{if(e.target===o||e.target.closest("[data-close]"))plogClose();});}
+  const log=j?j.log:[],sk=streaks(log),by={};log.forEach(a=>by[a.idx]=a);
+  const chips=Array.from({length:st.n},(_,i)=>{const a=by[i];return a?`<li class="${a.ok?"ok":"bad"}" title="File ${i+1}: ${a.ok?"right, +"+a.pts:"wrong"}"><b>${a.ok?"✓":"✗"}</b>${i+1}</li>`:`<li class="hid" title="File ${i+1}: not shown yet"><b>·</b>${i+1}</li>`;}).join("");
+  const hidden=j&&!j.all&&log.length<st.n;
+  o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-label","Answers");
+  o.innerHTML=`<div><h3>${esc(p?p.name:(j?j.name:"Player"))}${p&&p.is_host?" <em style=\"font-size:12px\">host</em>":""}</h3>
+    <p class="sub">${p?"#"+(at+1)+" of "+rows.length+" · "+p.score+" points":""}${j&&j.all?" · final":""}</p>
+    ${err?`<p class="err">${esc(err)}</p>`:`<div class="stats"><div><b>${sk.cur}</b>streak now</div><div><b>${sk.best}</b>best streak</div><div><b>${log.filter(a=>a.ok).length}/${log.length}</b>right so far</div></div>
+    <ul class="fchips" aria-label="File by file">${chips}</ul>
+    ${hidden?`<p class="note">${st.paced?"Each file shows here once the host reveals it.":"Each file shows here once you have answered it too, so nobody can read the answers early."}</p>`:""}`}
+    <div class="row" style="margin-top:6px"><button class="btn ghost small" data-close="1" id="plogx">Close</button></div></div>`;
+  if(!o.dataset.f){o.dataset.f="1";$("plogx").focus({preventScroll:true});}
+}
+document.addEventListener("click",e=>{
+  const n=e.target.closest&&e.target.closest(".nmb[data-pid]");
+  if(n&&S.room){S.plogPid=n.dataset.pid;const o=$("plog");if(o)o.remove();plogPaint(null);plogLoad();return;}
+  const c=e.target.closest&&e.target.closest(".codechip");
+  if(c){const t=c.dataset.copy,old=c.textContent;
+    (navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(()=>{c.textContent="Copied";setTimeout(()=>{c.textContent=old;},1200);}).catch(()=>{});}
+});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&S.plogPid)plogClose();});
+
+/* ---- the winner ---- */
+function podiumHTML(st){
+  const rows=st.players.filter(p=>p.status==="accepted");
+  if(!rows.length||(rows[0].answered===0))return "";
+  const top=rows.slice(0,3),w=top[0],level=top.length>1&&top[1].score===w.score;
+  const cell=(p,i)=>`<li class="p${i+1}"><span class="pl">${i+1}</span><span class="pn">${esc(p.name)}</span><span class="ps">${p.score}</span></li>`;
+  const order=top.length===1?[0]:top.length===2?[1,0]:[1,0,2];
+  return `<section class="panel podiumwrap" id="rpodium"><div class="eyebrow">And the winner is</div>
+    <div class="winner"><span class="crown" aria-hidden="true">♛</span><h2>${esc(w.name)}</h2><div class="wscore" data-to="${w.score}">${w.score}</div>
+    <p>${w.correct} of ${st.n} right${level?" · level on points, decided on most right, then fastest":""}</p></div>
+    <ol class="podium" aria-label="Top ${top.length}">${order.map(i=>cell(top[i],i)).join("")}</ol></section>`;
+}
+function roomCelebrate(){
+  const R=S.room;if(!R||R.celebrated)return;R.celebrated=true;
+  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const slot=$("rpodslot");if(slot)slot.scrollIntoView({behavior:"auto",block:"start"});
+  if(reduce)return;
+  const w=document.querySelector("#rpodium .wscore");
+  if(w){const to=+w.dataset.to;if(to>0){const t0=performance.now();w.textContent="0";(function f(t){const k=Math.min(1,(t-t0)/1500),e=1-Math.pow(1-k,3);w.textContent=Math.round(to*e);if(k<1)requestAnimationFrame(f);})(t0);}}
+  confetti();
+}
+function confetti(){
+  const cv=document.createElement("canvas");cv.id="confetti";cv.setAttribute("aria-hidden","true");document.body.appendChild(cv);
+  const x=cv.getContext("2d"),dpr=Math.min(2,window.devicePixelRatio||1);
+  const fit=()=>{cv.width=innerWidth*dpr;cv.height=innerHeight*dpr;};fit();
+  const cols=["#e0a63f","#ece3d2","#93b86c","#c4432f","#e6d9bb"];
+  const ps=Array.from({length:150},()=>({x:Math.random()*cv.width,y:-Math.random()*cv.height*.6,vx:(Math.random()-.5)*4*dpr,vy:(2+Math.random()*4)*dpr,s:(5+Math.random()*7)*dpr,r:Math.random()*6,vr:(Math.random()-.5)*.35,c:cols[Math.floor(Math.random()*cols.length)]}));
+  const t0=performance.now();
+  (function step(t){
+    const age=t-t0;x.clearRect(0,0,cv.width,cv.height);
+    ps.forEach(p=>{p.x+=p.vx;p.y+=p.vy;p.vy+=.045*dpr;p.r+=p.vr;x.save();x.translate(p.x,p.y);x.rotate(p.r);x.fillStyle=p.c;x.globalAlpha=Math.max(0,1-(age-2600)/1400);x.fillRect(-p.s/2,-p.s/3,p.s,p.s*.6);x.restore();});
+    if(age<4000)requestAnimationFrame(step);else cv.remove();
+  })(t0);
+}
+
+/* ---- open public rooms on the home page ---- */
+function pubStop(){if(S.pubT){clearTimeout(S.pubT);S.pubT=null;}}
+function pubPaint(list){
+  const el=$("pubrooms");if(!el)return;
+  if($("pubcount"))$("pubcount").textContent=list.length?"("+list.length+")":"";
+  if(!list.length){el.innerHTML='<p class="note">No open rooms right now. Host one and choose Public to list it here.</p>';return;}
+  el.innerHTML=list.map(r=>`<div class="pubrow"><div><b>${esc(r.host)}</b>${S.pubFresh&&S.pubFresh.has(r.code)?' <em class="newtag">new</em>':""}<br><small>${r.n} files · ${r.mode==="blitz"?"blitz":"classic"} · ${r.paced?"host-paced":"own pace"} · ${r.players} in${r.chapters?" · "+r.chapters.split(",").length+" chapters":""}</small></div><button class="btn small" data-code="${esc(r.code)}">Ask to join</button></div>`).join("");
+  el.querySelectorAll("button[data-code]").forEach(b=>b.onclick=()=>{pubStop();S.name=($("name")&&$("name").value)||S.name;S.joinCode=b.dataset.code;S.screen="roomjoin";render();window.scrollTo({top:0});});
+}
+async function pubPoll(){
+  pubStop();
+  if(S.screen!=="intro"||!$("pubrooms"))return;
+  if(!document.hidden){
+    try{
+      const list=await RPC("room_public_list",{});
+      if(S.screen!=="intro"||!$("pubrooms"))return;
+      const seen=S.pubSeen||(S.pubSeen=new Set()),first=!S.pubInit;S.pubFresh=S.pubFresh||new Set();
+      list.forEach(r=>{if(!seen.has(r.code)){seen.add(r.code);if(!first)S.pubFresh.add(r.code);}});
+      S.pubInit=true;pubPaint(list);
+    }catch(e){if($("pubrooms")&&!$("pubrooms").querySelector(".pubrow"))$("pubrooms").innerHTML='<p class="note">Could not load open rooms. They will appear when the connection is back.</p>';}
+  }
+  S.pubT=setTimeout(pubPoll,6000);
 }
 
 start();BANK.ready=loadBank();roomBoot();

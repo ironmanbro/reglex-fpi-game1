@@ -72,7 +72,11 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 - **Own pace:** everyone plays at their own speed; a live board shows progress and score.
 - **Host-paced:** the host reveals each answer and moves the room on. The reveal shows how many picked each option, who was right and the scoreboard, so the group can discuss before the next file.
 - The host can limit a room to chosen regulation chapters (default: all). The page shows how many files the selection holds and blocks a count the selection cannot fill. First-clear bonus is off in rooms; the no-peek bonus and the rulebook drawer apply to own-pace rooms only. Room scores do not change career rank.
-- Backend: `supabase/rooms.sql` (run once in the Supabase SQL editor). Tables are closed to visitors; the page calls functions only (`room_create`, `room_join`, `room_decide`, `room_start`, `room_answer`, `room_reveal`, `room_next`, `room_close`, `room_state`). The page polls `room_state` every 1.5 seconds. Rooms are deleted after 24 hours.
+- **Public or private.** A host can list the room on the home page ("Open rooms", newest flagged "new"). Anyone can ask to join; the host still accepts or rejects each player. Private rooms are never listed. Listed rooms disappear once play starts. Cap: 40 listed rooms.
+- **Player streaks.** Tap any name on the board to see that player's current and best streak and a right/wrong tick for each file. Files nobody should see yet stay hidden (host-paced: unrevealed files; own pace: files you have not answered yet) until the room is finished.
+- **Winner.** When a room ends, the winner gets a podium, a score count-up and confetti (no animation if the device asks for reduced motion). Ties are decided on most right, then fastest.
+- The room code shows as a tap-to-copy chip on every room screen.
+- Backend: `supabase/rooms.sql` (run once in the Supabase SQL editor). Tables are closed to visitors; the page calls functions only (`room_create`, `room_join`, `room_decide`, `room_start`, `room_answer`, `room_reveal`, `room_next`, `room_close`, `room_state`, `room_public_list`, `room_player_log`). The page polls `room_state` every 1.5 seconds. Rooms are deleted after 24 hours.
 - Limit: scores are counted in the browser. The server caps points per answer and enforces file order, but a player who reads the public CSV can answer perfectly. Fine for friends, a class or a team; not for prizes.
 - Design and plan: `docs/superpowers/specs/2026-12-04-rooms-design.md`, `docs/superpowers/plans/2026-12-04-rooms.md`.
 

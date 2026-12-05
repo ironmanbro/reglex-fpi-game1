@@ -137,3 +137,10 @@ SQL for tables, RLS and RPC functions; exact copy and layout; code alphabet; cle
 3. UI screens and in-room play, self-paced first, then host-paced.
 4. Playwright multi-browser test on a local server; then live test after deploy; delete test rows.
 5. README section and "Rooms" note in the About footer.
+
+## Addendum 2026-12-05: public rooms, player log, winner show
+
+- `rooms.is_public` (default false). `room_public_list()` returns up to 12 lobby rooms active in the last 45 minutes; at most 40 public lobby rooms exist. Host approval of each player is unchanged, so listing does not bypass the host.
+- `room_player_log(...)` returns one player's per-file right/wrong. Leak guard: host-paced live rooms show files before the current one plus the current one after reveal; own-pace live rooms show only files the viewer has answered; finished rooms show everything; a non-playing host sees everything.
+- Winner podium and confetti are client-side only and skipped under `prefers-reduced-motion`.
+- Known limits: names and host names are not filtered and appear publicly on the home page for public rooms; scores are still computed in the browser.
