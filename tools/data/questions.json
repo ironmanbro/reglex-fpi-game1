@@ -44,7 +44,8 @@
   "q1": "(d) the applicant is a resident of the country whose securities market regulator is a signatory to the International Organization of Securities Commission's Multilateral Memorandum of Understanding (Appendix A Signatories) or a signatory to the bilateral Memorandum of Understanding with the Board: Provided that an applicant being Government or Government related investor shall be considered as eligible for registration, if such applicant is a resident in the country as may be approved by the Government of India;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -91,7 +92,8 @@
   "q1": "In case a bank FPI applicant is regulated by the banking sector regulator in its home jurisdiction, but the central bank of that country is not a member of BIS, the FPI can seek registration under Category II.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -138,7 +140,8 @@
   "q1": "In case an applicant/ its group entity is (i) bank or its subsidiary and has a bank branch/representative office in India or (ii) a central bank or its subsidiary, the respective DDP shall forward the application form to SEBI. SEBI would in turn request RBI to provide its comments. Based on the comments received from RBI, SEBI would notify the comments of RBI to DDP to consider while processing such applications.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -279,7 +282,8 @@
   "q1": "Where NRIs or OCI or RIs are constituents of the applicant – a. the contribution of a single NRI or OCI or RI shall be below twenty-five percent of the total contribution in the corpus of the applicant; 7 b. the aggregate contribution of NRIs, OCIs and RIs shall be below fifty percent of the total contribution in the corpus of the applicant. Explanation: The contribution of resident Indian individuals shall be made through the Liberalised Remittance Scheme (LRS) notified by Reserve Bank of India (RBI) and shall be in global funds whose Indian exposure is less than 50%. c. the NRIs, OCIs and RIs shall not be in control of the applicant.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "m": "Regular FPI",
@@ -326,7 +330,8 @@
   "q1": "In case of temporary breach of above investment limits, the foreign portfolio investor shall comply with the eligibility conditions within ninety days of its breach. In case the foreign portfolio investor remains non-compliant with the said requirement even after ninety days, then no fresh purchases shall be permitted and such FPI shall liquidate its existing position in Indian securities market within a period of the next one hundred and eighty days.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -373,7 +378,8 @@
   "q1": "(7) The purchase of equity shares of each company by a single foreign portfolio investor including its investor group shall be below ten per cent of the total paid-up equity capital on a fully diluted basis of the company: Provided that where the total investment under these regulations by a foreign portfolio investor including its investor group exceeds the threshold of below ten per cent of the total paid up equity capital in a listed or to be listed company on a fully diluted basis, the foreign portfolio investor shall divest the excess holding within five trading days from the date of settlement of the trades resulting in the breach: Provided further that in case the foreign portfolio investor fails to divest the excess holding, the entire investment in the company by such foreign portfolio investor including its investor group shall be considered as investment under the Foreign Direct Investment, as per the procedure specified by the Board and the foreign portfolio investor and its investor group shall not make further portfolio investment in that company under these regulations,",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "m": "Regular FPI",
@@ -420,7 +426,8 @@
   "q1": "(4) Notwithstanding anything contained in sub-regulation (3), the clubbing of investment limit of foreign portfolio investors having common control shall not be applicable where – (a) foreign portfolio investors are appropriately regulated public retail funds; or (b) the foreign portfolio investors are public retail funds where the majority is owned by appropriately regulated public retail fund on look through basis; or (c) foreign portfolio investors are public retail funds and investment managers of such foreign portfolio investors are appropriately regulated. Explanation - Public retail funds means (i) mutual funds or unit trusts which are open for subscription to retail investors and which do not have specific investor type requirements like accredited investors; (ii) insurance companies where segregated portfolio with one to one correlation with a single investor is not maintained; and (iii)pension funds.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "m": "Regular FPI",
@@ -514,7 +521,8 @@
   "q1": "The DDP shall examine all such material changes and re-assess the eligibility of the FPI including requiring FPIs to seek fresh registration. However, DDP shall not process any request for change in jurisdiction of the FPI and in such cases, FPI may apply for new FPI registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -561,7 +569,8 @@
   "q1": "Where the FPI has not paid fees for continuance of its registration, its FPI registration shall cease to be valid after the date, up to which, the last registration fees were duly paid by the FPI. vi. An FPI cannot apply for continuance after expiry of its registration. However, if such entity intends to have FPI registration, it will have to make a fresh application for registration after surrender of its earlier FPI registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -608,7 +617,8 @@
   "q1": "Where such entities are undertaking investments on behalf of their clients, Category II FPI registration shall be granted subject to following conditions: i. Clients of FPI can only be individuals and family offices.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "m": "Regular FPI",
@@ -655,7 +665,8 @@
   "q1": "Further, in case the FPI itself or its underlying investors contributing twenty-five percent or more in the corpus of the FPI or identified on the basis of control, come under the Sanctions List notified by the United Nations Security Council, custodian 18 shall not allow any further buy/sell in the account of such FPI and shall as soon as possible but not later than two working days notify such instances to SEBI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -702,7 +713,8 @@
   "q1": "If a jurisdiction, which was a compliant jurisdiction at the time of grant of registration to FPI, becomes non-compliant jurisdiction i.e. ceases to be member of IOSCO/ Bilateral Memorandum of Understanding with SEBI/ BIS or the concerned jurisdiction of FPI is listed in FATF public statement as \"high risk\" and \"non- cooperative\" jurisdiction or the concerned jurisdiction of FPI then concerned Custodian shall not allow such FPIs to make fresh purchases till the time the jurisdiction/FPI is compliant with the Regulations. However, the FPI shall be allowed to sell the securities or continue to hold the securities already purchased by it. The concerned DDP shall inform to SEBI details of such FPIs upon such change.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -749,7 +761,8 @@
   "q1": "(3) The applicant, who is aggrieved by the decision of the designated depository participant under sub-regulation (1) may, within a period of thirty days from the date of receipt of communication under sub-regulation (2), apply to the Board for reconsideration of the decision of the designated depository participant: Provided that such application for reconsideration shall not be considered by the Board where the rejection was on account of technical reasons such as non-submission of complete information, documents, including non-payment of specified fees.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -796,7 +809,8 @@
   "q1": "A FPI shall not hold more than twenty five percent stake in a category III AIF.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -843,7 +857,8 @@
   "q1": "(a) such offshore derivative instruments are issued only by persons registered as Category I foreign portfolio investor; (b) such offshore derivative instruments are issued only to persons eligible for registration as Category I foreign portfolio investors;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "m": "Regular FPI",
@@ -890,7 +905,8 @@
   "q1": "DDP shall seek a “No Objection Certificate” (NOC) from the Board to process such surrender after ensuring that the holdings of the concerned applicant in security account and bank account is nil and there are nil outstanding derivative positions.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "Regular FPI",
@@ -937,7 +953,8 @@
   "q1": "20. (1) A foreign portfolio investor shall invest only in the following securities, namely (a) shares, debentures and warrants issued by a body corporate; listed or to be listed on a recognized stock exchange in India;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "SWAGAT-FI",
@@ -984,7 +1001,8 @@
   "q1": "I. The following shall be eligible for registration as SWAGAT-FI FPI a. Government or Government related investor as provided under Regulation 5(a)(i) of the FPI Regulations, 2019; b. Appropriately regulated mutual fund or unit trust open for subscription to retail investors without any specific investor type requirements like accredited investors and complying with the following conditions: i. The applicant operates as a blind pool (i.e. common portfolio) with diversified investors and investments. ii. The contributors to the applicant do not have control over day-to-day operations of the applicant and the investment manager of the applicant is independent from such contributors;",
   "q2s": "SEBI circular, 16 Jan 2026 (SWAGAT-FI), para 3.2 (vi)(II)",
   "q2": "II. The applicant being a public retail fund is setup in identified jurisdiction and regulated by the identified statutory authority / regulatory body in such identified jurisdiction. The list of identified jurisdictions and identified statutory authority / regulatory body shall be spelt out in the Standard Operating Procedure framed and adopted by Custodians and Designated Depository Participants Standards Setting Forum (CDSSF) in consultation with SEBI.",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "SWAGAT-FI",
@@ -1032,7 +1050,8 @@
   "q2s": "",
   "q2": "",
   "t": "secondary",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "SWAGAT-FI",
@@ -1079,7 +1098,8 @@
   "q1": "c. Appropriately regulated insurance company investing its own funds and does not have segregated portfolios;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "SWAGAT-FI",
@@ -1217,7 +1237,8 @@
   "q1": "(1) Foreign portfolio investor belonging to Category I and II shall pay registration fees of Rs. 2,30,000 and Rs. 23,000 in eligible foreign exchange equivalent, respectively or any other amount specified by the Board from time to time prior to the grant of certificate of registration to the designated depository participant. (2) Foreign portfolio investor belonging to Category I and II shall pay registration fees for every block of three years, till the validity of its registration, Provided that a SWAGAT-FI shall pay registration fees for every block of ten years, till the validity of its registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "m": "SWAGAT-FI",
@@ -1264,7 +1285,8 @@
   "q1": "In case of SWAGAT-FI FPI, periodicity of KYC review by custodians shall be 10 years.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "SWAGAT-FI",
@@ -1311,7 +1333,8 @@
   "q1": "db. The provision mentioned at (b) above shall not apply to SWAGAT-FI FPI. However, it shall be subject to the provision that contribution of resident Indian individuals shall be made through the LRS notified by RBI and shall be in global funds whose Indian exposure is less than 50%.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "m": "SWAGAT-FI",
@@ -1358,7 +1381,8 @@
   "q1": "a. Indicative guidelines for qualifying as a SWAGAT-FI, wherever available under the applicable Acts/ Regulations and/ or on regulatory websites in the home jurisdiction of the funds, are provided in annexures to this SOP. Where such conditions are not evidenced in the above material, the FPI / FVCI should provide to their DDP the original or certified/ attested copy of the certificate/ document evidencing that the FPI/ FVCI meets the eligibility requirement, with the respective provisions clearly identified for verification by the DDP. Such certificate/ document shall be issued by the concerned regulator/ authority or shall form a part of constitutive documents of the FPI / FVCI (including the Prospectus / Information Memorandum (IM)/ Offer Document etc.). The DDP shall obtain sufficient supporting documentation in such cases and not rely on mere declaration by the FPI / FVCI, and the certification/ attestation shall be carried out as authorised in the Master Circular.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "m": "SWAGAT-FI",
@@ -1406,7 +1430,8 @@
   "q2s": "",
   "q2": "",
   "t": "secondary",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "m": "SWAGAT-FI",
@@ -1500,7 +1525,8 @@
   "q1": "i. FPI who wish to continue with their registration for the subsequent block of three years (10 years in case of SWAGAT- FI) shall pay the fees to their DDP.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "m": "GS-FPI",
@@ -1591,7 +1617,8 @@
   "q1": "",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "m": "GS-FPI",
@@ -1685,7 +1712,8 @@
   "q1": "Provided that clause (a), (d) and (e) shall not apply to an applicant incorporated or established in an International Financial Services Centre.",
   "q2s": "SEBI (FPI) Regulations, 2019, Explanation to Regulation 5",
   "q2": "Explanation: An applicant incorporated or established in an International Financial Services Centre shall be deemed to be appropriately regulated.",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "II",
@@ -1731,7 +1759,8 @@
   "q1": "Provided further that resident Indian, other than individuals, may also be constituents of the applicant, subject to the following conditions, namely – (i) the applicant is an Alternative Investment Fund or a Retail Scheme setup in the International Financial Services Centres and regulated by the International Financial Services Centres Authority; (ii) such resident Indian, other than individuals, is a fund management entity or its associate of the applicant; and (iii) the contribution of such resident Indian, other than individuals, shall be up to- (a) 10% of the corpus of the applicant in case the applicant is an Alternative Investment Fund; or (b) 10% of the Assets under Management in case the applicant is a Retail scheme;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -1777,7 +1806,8 @@
   "q1": "(i) Government and Government related investors such as central banks, sovereign wealth funds, international or multilateral organizations or agencies including entities controlled or at least 75% directly or indirectly owned by such Government and Government related investor(s);",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -1823,7 +1853,8 @@
   "q1": "(2) The designated depository participant shall endeavour to dispose of the application for grant of certificate of registration as soon as possible but not later than thirty days after receipt of application by the designated depository participant, or after the information called for under regulation 6 has been furnished; whichever is later.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -1869,7 +1900,8 @@
   "q1": "9. (1) Subject to the compliance with the provisions of the Act, these regulations and the circulars issued thereunder, the registration granted by the designated depository participant on behalf of the Board under these regulations shall be permanent unless suspended or cancelled by the Board or surrendered by the foreign portfolio investor.",
   "q2s": "SEBI (FPI) Regulations, 2019, Second Schedule, Part A(2)",
   "q2": "(2) Foreign portfolio investor belonging to Category I and II shall pay registration fees for every block of three years, till the validity of its registration,",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "ch": "II",
@@ -1915,7 +1947,8 @@
   "q1": "(3) When the foreign portfolio investor fails to pay the required fees for continuance of registration within the specified due date and such foreign portfolio investor does not have any cash or security or derivative position in India, such foreign portfolio investor shall be deemed to have applied for surrender of its registration and the designated depository participant of such foreign portfolio investor shall process the surrender after obtaining the approval from the Board.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -2008,7 +2041,8 @@
   "q1": "If an FPI registered under a particular category/sub-category fails to comply with applicable eligibility requirements, it shall promptly notify this change to its DDP to be reclassified under appropriate category/sub-category. FPI may be required to provide to the DDP with additional KYC documents, as applicable. The concerned DDP / Custodian shall not allow (block) such FPI to make fresh purchases till additional KYC requirements (if any) are complied with. However, such FPI shall be allowed to continue to sell the securities already purchased by it. If such FPI continues to hold securities 180 days after blocking, such FPI shall be referred to SEBI for any further action.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "III",
@@ -2054,7 +2088,8 @@
   "q1": "(2) Notwithstanding anything contained in sub-regulation (1) of this regulation, the Board may consider an application from an entity, regulated in India or in its home jurisdiction, for grant of approval to act as designated depository participant, upon being satisfied that the applicant has sufficient experience in providing custodial services and that the grant of such approval is in the interest of the development of the securities market: Provided that such entity shall be registered with the Board as a participant and custodian, and shall have a tie up with Authorised Dealer Category-1 bank.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "III",
@@ -2188,7 +2223,8 @@
   "q1": "(3) The applicant, who is aggrieved by the decision of the Board under sub-regulation (1) may, within a period of thirty days from the date of receipt of communication under sub-regulation (2), apply to the Board for reconsideration of its decision.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -2234,7 +2270,8 @@
   "q1": "(a) A foreign portfolio investor shall transact in the securities in India only on the basis of taking and giving delivery of securities purchased or sold;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -2276,7 +2313,8 @@
   "q1": "(c) The transaction involving dealing in securities by a foreign portfolio investor shall be only through stock brokers registered with the Board;",
   "q2s": "SEBI (FPI) Regulations, 2019, Regulation 20(4)(d)(iv)",
   "q2": "(iv) sale of securities in accordance with the Securities and Exchange Board of India (Buy-back of Securities) Regulations, 2018;",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -2322,7 +2360,8 @@
   "q1": "(6) Unless otherwise approved by the Board, securities shall be registered in the name of the foreign portfolio investor as a beneficial owner as defined in clause (a) of sub-section (1) of section 2 of the Depositories Act, 1996.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -2368,7 +2407,8 @@
   "q1": "(x) transactions to receive, hold and sell unlisted securities as referred at regulation 20(2) and transactions in unlisted securities received through involuntary corporate actions including a scheme of a merger or demerger approved in accordance with the provisions of the Companies Act, 2013 as well as the applicable guidelines issued by the Board or pursuant to implementation of any resolution plan approved under the Insolvency and Bankruptcy Code, 2016 or in accordance with the guidelines issued by the Government of India or the Reserve Bank of India or any other regulator for a scheme of debt resolution: Provided that such unlisted holdings of the foreign portfolio investor shall be treated as Foreign Direct Investment;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -2414,7 +2454,8 @@
   "q1": "(2) A foreign portfolio investor shall ensure that any transfer of offshore derivative instruments issued by or on behalf of it, is subject to the following conditions – (a) such offshore derivative instruments are transferred to persons subject to the fulfilment of sub-regulation (1); and (b) prior consent of the foreign portfolio investor is obtained for such transfer, except in cases, where the persons to whom the offshore derivative instruments are to be transferred, are pre-approved by the foreign portfolio investor.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "V",
@@ -2460,7 +2501,8 @@
   "q1": "(k) ensure that securities held by foreign portfolio investors are free from all encumbrances. Explanation – An encumbrance created to meet any statutory and regulatory requirements shall not be considered under this clause.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -2553,7 +2595,8 @@
   "q1": "24. An applicant seeking registration as a foreign portfolio investor shall engage a designated depository participant to avail its services for obtaining a certificate of registration as foreign portfolio investor and at all times the designated depository participant and the custodian of the foreign portfolio investor shall be the same entity.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -2599,7 +2642,8 @@
   "q1": "26. A foreign portfolio investor shall appoint a branch of a bank authorised by the Reserve Bank of India for opening a foreign currency denominated account and special non-resident rupee account before making any investments in India.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "V",
@@ -2645,7 +2689,8 @@
   "q1": "28. (1) A foreign portfolio investor, or any of its employees shall not render directly or indirectly any investment advice about any security in the publicly accessible media, whether real-time or otherwise, unless a disclosure of its interest including long or short position in the said security has been made, while rendering such advice.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "ch": "V",
@@ -2687,7 +2732,8 @@
   "q1": "30. Subject to the provisions of any other law, for the time being in force, every foreign portfolio investor shall preserve the books of accounts, records and documents specified in regulation 29 for a minimum period of five years from the date of approval of the surrender or cancellation of registration by the Board.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -2729,7 +2775,8 @@
   "q1": "27. (1) Every foreign portfolio investor shall appoint a compliance officer who shall be responsible for monitoring the compliance of the Act, rules and regulations, notifications, guidelines and instructions issued by the designated depository participant or the Board or the Central Government: Provided that in case of a foreign portfolio investor who is an individual, such individual shall be responsible for monitoring the compliance of the Act, rules and regulations, notifications, guidelines and instructions issued by the designated depository participant or the Board or the Central Government. (2) The compliance officer shall immediately and independently report any non-compliance observed by him to the Board and the designated depository participant.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "V",
@@ -2775,7 +2822,8 @@
   "q1": "(2) In case of jointly held depository accounts, each of the joint holders shall meet the requirements specified for foreign portfolio investor and each shall be deemed to be holding a depository account as a foreign portfolio investor.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "ch": "VI",
@@ -2817,7 +2865,8 @@
   "q1": "(g) in case of any penalty, pending litigation or proceedings, findings of inspections or investigations for which action may have been taken or is in the process of being taken by any regulator against a designated depository participant, the designated depository participant shall bring such information as soon as possible but not later than two working days, to the attention of the Board, depositories and stock exchanges;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "VI",
@@ -2863,7 +2912,8 @@
   "q1": "(c) carry out necessary due diligence to ensure that no other depository account per depository is held by any of the concerned applicant as a foreign portfolio investor, before opening a depository account Provided that a foreign portfolio investor can open separate depository accounts for holding securities under the Voluntary Retention Route or any other scheme as specified by the Reserve Bank of India or the Board;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "VI",
@@ -2905,7 +2955,8 @@
   "q1": "(6) The designated depository participant shall furnish to the Board annual audit reports on its internal control for a particular calendar year within ninety days of the next calendar year. (7) The designated depository participant shall submit the Action Taken Report, if any, on the audit report on a quarterly basis to the Board.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "VI",
@@ -2951,7 +3002,8 @@
   "q1": "(a) ascertain at the time of granting registration and whenever applicable, whether the applicant forms part of any investor group;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "FEE",
@@ -2993,7 +3045,8 @@
   "q1": "(1) Foreign portfolio investor belonging to Category I and II shall pay registration fees of Rs. 2,30,000 and Rs. 23,000 in eligible foreign exchange equivalent, respectively or any other amount specified by the Board from time to time prior to the grant of certificate of registration to the designated depository participant. (2) Foreign portfolio investor belonging to Category I and II shall pay registration fees for every block of three years, till the validity of its registration, Provided that a SWAGAT-FI shall pay registration fees for every block of ten years, till the validity of its registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "FEE",
@@ -3035,7 +3088,8 @@
   "q1": "(3) International or multilateral agency such as World Bank and other institutions, established outside India for providing aid, which have been granted privileges and immunities from payment of tax and duties by the Central Government shall be exempted from the payment of registration fees.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "FEE",
@@ -3077,7 +3131,8 @@
   "q1": "(5) Every designated depository participant shall remit the fees collected from the foreign portfolio investors in INR to the Board in the following manner: (a) in the case of initial registration, within five working days from the date of grant of certificate of registration to the foreign portfolio investor, along with the details in the format, as may be specified from time to time; (b) in the case of fees paid for subsequent blocks after registration or any late fees, within five working days from the date of receipt of such fees by the designated depository participant, along with the details in the format, as may be specified from time to time.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "FEE",
@@ -3119,7 +3174,8 @@
   "q1": "(1) A foreign portfolio investor shall collect the regulatory fee of Rs. 75,000 in eligible foreign exchange equivalent or any other amount, as may be specified by the Board from time to time, from every subscriber of offshore derivative instrument issued by it and deposit the same with the Board by way of electronic transfer in the designated bank account of the Board. (2) The regulatory fee shall be deposited once every three years beginning April 1, 2017.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/ELG/201",
@@ -3167,7 +3223,8 @@
   "q1": "With respect to the eligibility of FPI applicants from a country where there are separate securities market regulators for different provinces/ states within that country, applicants from only those provinces / states whose securities market regulator is a signatory to IOSCO MMOUs or has entered into a Bilateral MoU with SEBI would be eligible for grant of registration as FPI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/ELG/202",
@@ -3215,7 +3272,8 @@
   "q1": "Any reference in the Regulations and in this Master Circular, with regards to an entity ‘from a FATF member country’ will mean that the entity has its primary place of business in a FATF member country and, if regulated, is appropriately regulated in a FATF member country.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/REG/203",
@@ -3259,7 +3317,8 @@
   "q1": "The country code in the FPI registration number shall be the country of its registered/residence address.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/FIT/204",
@@ -3307,7 +3366,8 @@
   "q1": "Any past action taken by FPI applicant's regulator may not necessarily render such an applicant ineligible as long as such action did not result in cancellation of its registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/FIT/205",
@@ -3355,7 +3415,8 @@
   "q1": "Further, if an FPI applicant, which is present in multiple jurisdictions, is suspended by one of its foreign regulator and if this suspension does not affect the entity or any of its affiliates' ability to trade in any other country around the world, DDP can consider such an applicant eligible for grant of FPI registration subject to fulfillment of applicable eligibility requirements.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/REG/206",
@@ -3403,7 +3464,8 @@
   "q1": "The applicant may also add the name of its investment manager/ umbrella fund/trustee, etc. as a suffix to its name.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/BNK/207",
@@ -3451,7 +3513,8 @@
   "q1": "An FPI applicant under bank category (other than a central bank) would be deemed to be appropriately regulated if it is regulated by the unified financial sector regulator in its home jurisdiction or by a banking sector regulator in its home jurisdiction.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/CAT/208",
@@ -3547,7 +3610,8 @@
   "q1": "(v) An entity (A) whose investment manager is from the Financial Action Task Force member country and such an investment manager is registered as a Category I foreign portfolio investor; or (B) which is at least seventy-five per cent owned, directly or indirectly by another entity, eligible under sub-clause (ii), (iii) and (iv) of clause (a) of this regulation and such an eligible entity is from a Financial Action Task Force member country: Provided that such an investment manager or eligible entity undertakes the responsibility of all the acts of commission or omission of the applicants seeking registration under this sub-clause.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/MIM/210",
@@ -3595,7 +3659,8 @@
   "q1": "Where an entity engages multiple investment managers (MIM) for managing its investments, the entity can obtain multiple FPI registrations mentioning name of Investment Manager for each such registration. Such applicants can appoint different DDPs for each such registration. Investments made under such multiple registrations shall be clubbed for the purposes of monitoring of investment limits.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/MIM/211",
@@ -3740,7 +3805,8 @@
   "q1": "Where FPIs has delayed in submitting details of name change beyond 6 months, DDP shall provide details of all such instances with reasons.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "ONB/CUS/214",
@@ -3784,7 +3850,8 @@
   "q1": "Once the change of DDP/Custodian is approved by DDP, the FPI will need to transfer accounts and assets to the new DDP/Custodian within a period of 30 days. In case the transition does not take place within the stipulated time, the FPI shall provide reasons for the same and seek extension from DDP for a further period of 30 days.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "ONB/CUS/215",
@@ -3832,7 +3899,8 @@
   "q1": "With respect to the process of change of local custodian/DDP by an FPI, the new DDP (i.e. transferee) may rely on the due diligence carried out by the old DDP. However, the new DDP is required to carry out adequate due diligence at the time when the FPI applies for continuance of its registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "ONB/CUS/216",
@@ -3876,7 +3944,8 @@
   "q1": "In case, an FPI or its Global Custodian wishes to change the local custodian/DDP, the request for change shall be forwarded to new local custodian/DDP. In case, the Global Custodian of FPI wishes to change the local custodian/DDP, then the request for change can be sent by the Global Custodian on behalf of its underlying FPI clients provided such Global Custodian has been explicitly authorized to take such steps by the client.",
   "q2s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 11",
   "q2": "In case, the request for change in local custodian/DDP is received from Global Custodian, the transferee local custodian/DDP shall inform Compliance Officer of the concerned FPI(s) regarding the change in their local custodian/DDP.",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/AML/217",
@@ -3924,7 +3993,8 @@
   "q1": "(f) the applicant or its underlying investors contributing more than the threshold prescribed under sub-rule (3) of rule 9 of the Prevention of Money-laundering (Maintenance of Records) Rules, 2005 in the corpus of the applicant or identified on the basis of control, shall not be the person(s) mentioned in the Sanctions List notified from time to time by the United Nations Security Council and is not a resident in the country identified in the public statement of Financial Action Task Force as – (i) a jurisdiction having a strategic Anti-Money Laundering or Combating the Financing of Terrorism deficiencies to which counter measures apply; or (ii) a jurisdiction that has not made sufficient progress in addressing the deficiencies or has not committed to an action plan developed with the Financial Action Task Force to address the deficiencies;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "ONB/REN/218",
@@ -3972,7 +4042,8 @@
   "q1": "If DDP is in receipt of registration fees prior to validity date but the due-diligence including KYC review is not complete by the validity date due to non-submission of information by the FPI, no further purchases may be permitted till the intimation of continuance is given by DDP.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "KYC/UBO/221",
@@ -4020,7 +4091,8 @@
   "q1": "UBO is not required for Government and Government related entities.",
   "q2s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
   "q2": "Category I FPI registered under Regulation 5(a)(i) are exempt from providing BO details.",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ref": "KYC/RSK/222",
@@ -4068,7 +4140,8 @@
   "q1": "For FPI Category - I coming from high-risk jurisdiction (other than those registered under Regulation 5(a)(i)), the KYC documentation equivalent to FPI Category II shall apply.",
   "q2s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 4",
   "q2": "In respect of FPIs (other than Category I FPI registered under Regulation 5(a)(i)) coming from “high risk jurisdictions” as identified by intermediary, the intermediaries may apply lower materiality threshold of 10% for identification of BO.",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "KYC/RSK/223",
@@ -4160,7 +4233,8 @@
   "q1": "Power of Attorney granted to Global custodian/ local custodian is accepted in lieu of Board Resolution (BR). BR and the authorized signatory list (ASL) is not required if SWIFT is used as a medium of instruction.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "KYC/REL/225",
@@ -4208,7 +4282,8 @@
   "q1": "For non-PAN related KYC documents (including KYC form), a local custodian can rely on KYC carried out by another entity of the same financial group (like a Global Custodian or Investment Manager) which is regulated and coming from an FATF member country, where KYC is carried out as per their home jurisdiction standards. Where this reliance is placed, such entity/ FPI shall provide an undertaking to the effect that the relevant KYC documents, would be submitted to the DDP/ Local Custodian when required by regulator/law enforcement agency/ government departments/ tax authority, etc. However, the Custodian / local intermediary will be required to collect constitution documents and BO related declarations (wherever applicable) of the FPI and also, upload the evidence of KYC reliance on KRA.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ref": "KYC/DOC/226",
@@ -4256,7 +4331,8 @@
   "q1": "Prospectus and Information Memorandum are acceptable in lieu of an official constitutional document.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "KYC/PAN/227",
@@ -4300,7 +4376,8 @@
   "q1": "Intermediary can verify the PAN of FPIs online from website authorized by the Income-Tax department. To clarify no certification of PAN document required from FPI. Alternatively, e-PAN issued by CBDT can also be produced by FPI for KYC compliance without requiring any certifications. In such situations where the intermediary is relying on KRA, it shall verify the PAN and download the available documents from KRA. PAN is not mandatory for UBO, senior management and authorized signatories of FPI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "KYC/BO/228",
@@ -4348,7 +4425,8 @@
   "q1": "In case the intermediate shareholder/ owner entity is eligible for registration as Category I FPI under Regulation 5(a)(i), there is no need for further identification and verification of beneficial owner of such intermediate shareholder/ owner entity.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "KYC/BO/229",
@@ -4396,7 +4474,8 @@
   "q1": "In case of companies/ trusts represented by service providers like lawyers/ accountants, FPIs should provide information of the real owners/ effective controllers of those companies / trusts. If the BO exercises controls through means like voting rights, agreements, arrangement etc., that should also be specified. It is clarified that BO should not be a nominee of another person and real BO should be identified.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "KYC/BO/230",
@@ -4492,7 +4571,8 @@
   "q1": "Table 6 Jurisdiction FPI Category – I FPI Category – II Registered under Regulation 5(a)(i) – every 8 High Risk years Every 2 years Others – every 2 years",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "ref": "KYC/DOC/232",
@@ -4540,7 +4620,8 @@
   "q1": "If any proof of identity or address is in a foreign language, then translation into English is required.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "KYC/DOC/233",
@@ -4636,7 +4717,8 @@
   "q1": "Copies of all the documents submitted by the applicant should be accompanied by originals for verification. In case the original of any document is not produced for verification, then the copies should be properly attested by entities authorized for attesting the documents.",
   "q2s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part B para 8",
   "q2": "List of people authorized to attest the documents: Notary Public, officials of Multinational Foreign Banks or any Bank regulated by Reserve Bank of India (Name, Designation & Seal should be affixed on the copy).",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "KYC/IPV/235",
@@ -4680,7 +4762,8 @@
   "q1": "In person verification is not applicable for a non-individual Client. IPV for individual clients through web camera shall be allowed.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ref": "KYC/REC/236",
@@ -4724,7 +4807,8 @@
   "q1": "The Custodian should maintain the KYC records in original for a minimum period of five years from the date of cessation of the transactions with the said FPI. In case any litigation is pending, these records should be maintained till the completion of the proceedings.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "KYC/KRA/237",
@@ -4768,7 +4852,8 @@
   "q1": "Where Download Consent Flag is “Yes”, an email with the consent link with decision tab “Approve” or “Reject”, will be sent to the authorised representative of FPI (as per the details updated in “a” above) , requesting their consent to provide the KYC records to the requesting intermediary. d. KRA will send an email to the requesting intermediary that consent request email has been sent to the authorised representative of the FPI, to enable them to follow up for the consent. e. KRA will permit download of KYC records and information once the consent is received from the authorised representative of the FPI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "KYC/DOC/238",
@@ -4816,7 +4901,8 @@
   "q1": "Valid FATCA / CRS documentations is required to be submitted at the time of account opening.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "KYC/PAN/239",
@@ -4864,7 +4950,8 @@
   "q1": "PAN is not mandatory for UN entities/multilateral agencies exempt from paying taxes/filing tax returns in India.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "DDP/APP/301",
@@ -4908,7 +4995,8 @@
   "q1": "10. (1) No person shall act as a designated depository participant unless it has obtained the approval of the Board.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "DDP/APP/302",
@@ -4952,7 +5040,8 @@
   "q1": "(d) the applicant has a multinational presence, either through its branches or through agency relationships with overseas intermediaries regulated in their respective home jurisdictions;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "DDP/APP/303",
@@ -4996,7 +5085,8 @@
   "q1": "(2) The Board shall dispose of the application for grant of approval as soon as possible but not later than thirty days after receipt of application by the Board or, after all the information called for under regulation 12 has been furnished, whichever is later.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "DDP/SUR/304",
@@ -5128,7 +5218,8 @@
   "q1": "(e) the applicant has systems and procedures to comply with the requirements of the Financial Action Task Force Standards, Prevention of Money Laundering Act, 2002, Rules prescribed thereunder and the circulars issued from time to time by the Board;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "INV/ELG/401",
@@ -5216,7 +5307,8 @@
   "q1": "(2) Where a foreign portfolio investor, prior to commencement of these regulations, holds equity shares in a company whose shares are not listed on any recognised stock exchange, and continues to hold such shares after the initial public offering and listing thereof, such shares shall be subject to lock-in for the same period, if any, as is applicable to shares held by a foreign direct investor placed in similar position, under the policy of the Government of India relating to foreign direct investment for the time being in force.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "INV/DMT/403",
@@ -5260,7 +5352,8 @@
   "q1": "(e) A foreign portfolio investor shall hold, deliver or cause to be delivered securities only in the dematerialized form: Provided that any shares held in the physical form, before the commencement of these regulations, may continue to be held in the physical form, if such shares cannot be dematerialised: Provided further that all the Rights Entitlements may be held or transferred in non-dematerialized form.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ref": "INV/SET/404",
@@ -5308,7 +5401,8 @@
   "q1": "FPIs are not allowed to short sell in Indian market except as allowed under Securities Lending & Borrowing (SLB) or any other framework specified by the Board. Further, sales against open purchases are not permitted for FPIs and FPIs can sell such securities only after their settlement.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "ref": "INV/OFF/405",
@@ -5356,7 +5450,8 @@
   "q1": "In addition to the transactions set out under Regulation 20(4)(d) of the Regulations with domestic or foreign investors, FPIs shall also be permitted to request for ‘Off Market’ transfer of assets between FPIs operating under MIM structure (with same PAN issued by Income Tax Department) to their DDPs and such requests can be processed by DDPs at their end.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "INV/SHT/406",
@@ -5400,7 +5495,8 @@
   "q1": "FPIs are not allowed to short sell in Indian market except as allowed under Securities Lending & Borrowing (SLB) or any other framework specified by the Board. Further, sales against open purchases are not permitted for FPIs and FPIs can sell such securities only after their settlement.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "INV/IPO/407",
@@ -5444,7 +5540,8 @@
   "q1": "To ensure compliance of the above, at the time of finalization of basis of allotment during primary market issuances, Registrar and Transfer Agents ('RTAs') shall use PAN issued by Income Tax Department of India for checking compliance for a single FPI. Also, RTAs should obtain validation from Depositories for the FPI investor group who have invested in the particular primary market issuance to ensure there is no breach of investment limit within the timelines specified by SEBI for issue procedure. iii. Bids by FPIs submitted under MIM structure with the same PAN but with different beneficiary account numbers, Client IDs and DP IDs may not be treated as multiple bids.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "INV/RE/408",
@@ -5488,7 +5585,8 @@
   "q1": "FPI shall ensure that the transfer of rights entitlements shall be at market price or fair value, as applicable.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "INV/MRG/409",
@@ -5576,7 +5674,8 @@
   "q1": "FPIs are eligible to invest in corporate debt issues which are “to be listed” without any end-use restriction as applicable to unlisted debt securities. However, if the listing does not happen within 30 days or the issue is not meeting end use restriction, FPI shall immediately dispose such investment to either domestic investor or issuer",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "INV/DBT/411",
@@ -5712,7 +5811,8 @@
   "q1": "In the event the foreign shareholding in a company comes within permissible limit during the time period for disinvestment, on account of sale by other FPI or other group of FPIs, the original FPIs, which have been advised to disinvest, would still have to do so within the disinvestment time period, irrespective of the fresh availability of an investment headroom during the disinvestment time period.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "INV/AGG/414",
@@ -5844,7 +5944,8 @@
   "q1": "For individuals registered as FPIs, the individual and his/her relatives who is/are also registered as FPI(s) should also be considered for the purposes of investor group. The term “relative” shall mean a relative as per sub section (77) of section 2 of the Companies Act, 2013.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "INV/GRP/417",
@@ -5888,7 +5989,8 @@
   "q1": "Government of India, vide letter No. 10/06/2010-ECB dated January 06, 2016 has exempted World Bank Group viz. IBRD, IDA, MIGA and IFC from clubbing of the investment limits for the purpose of application of below 10% limit for FPI investments in a single company.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "INV/GRP/418",
@@ -5932,7 +6034,8 @@
   "q1": "The investment by foreign Government/ its related entities from provinces/ states of countries with federal structure shall not be clubbed if the said foreign entities have different BO identified in accordance with PMLA Rules.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "INV/GRP/419",
@@ -6020,7 +6123,8 @@
   "q1": "Investment restrictions prescribed under the Regulation 20(7) of SEBI (Foreign Portfolio Investor) Regulations, 2019 shall apply to ODI subscribers also. a) For this purpose, two or more ODI subscribers having common ownership, directly or indirectly, of more than fifty percent or common control shall be considered together as a single ODI subscriber, in the same manner as is being done in the case of FPIs. b) Further, where an investor has investments as FPI and also holds positions as an ODI subscriber, these investment restrictions shall apply on the aggregate of FPI investments and ODI positions held in the underlying Indian Company. In other words, the investment as FPI and positions held as ODI subscriber will be clubbed together with reference to the said investment restrictions.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "INV/ODI/421",
@@ -6064,7 +6168,8 @@
   "q1": "In determining whether a derivative instrument issued is an ODI or not, the threshold for trades with non-proprietary indices (e.g. MSCI World or MSCI EM Asia) as underlying shall be taken as 20%, i.e. those trades for which the materiality of Indian underlying is less than 20% of the index would not be regarded as ODIs, even if such exposure is hedged onshore in India.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "OBL/RPT/501",
@@ -6157,7 +6262,8 @@
   "q1": "(i) undertake necessary KYC on its shareholders/investors in accordance with the rules applicable to it in the jurisdiction where it is organised; (j) provide any additional information or documents including beneficiary ownership details of their clients as may be required by the designated depository participant or the Board or any other enforcement agency to ensure compliance with the Prevention of Money Laundering Act, 2002 and the rules and regulations specified thereunder, the Financial Action Task Force standards and circulars issued from time to time by the Board; and",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "OBL/COC/503",
@@ -6205,7 +6311,8 @@
   "q1": "4. A foreign portfolio investor shall ensure the following – (a) Clear segregation of its own money and securities and that of its client's money and securities. (b) Arm's length relationship between its business of fund management/investment and its other business.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "OBL/COC/504",
@@ -6253,7 +6360,8 @@
   "q1": "9. A foreign portfolio investor or any of its directors or managers shall not, either through its/his own account or through any associate or family members, relatives or friends indulge in any insider trading.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "OBL/CO/505",
@@ -6385,7 +6493,8 @@
   "q1": "In terms of Regulation 22(1)(c), if there is any change in the material information previously furnished by the FPI to the DDP and/or SEBI, which has a bearing on the certificate granted by the DDP on behalf of the Board or relating to any direct or indirect change in its structure or ownership or control, change in regulatory status, merger, demerger or restructuring, change in category/ sub-category / structure/ jurisdiction/ name of FPI/ beneficial ownership etc, of the FPI, it shall as soon as possible but not later than seven working days inform the DDP and/or the Board in writing. ii. The DDP shall examine all such material changes and re-assess the eligibility of the FPI including requiring FPIs to seek fresh registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "OBL/SEG/508",
@@ -6429,7 +6538,8 @@
   "q1": "FPIs having segregated portfolio(s) are required to provide BO declaration for each fund/sub-fund/share class/equivalent structure that invests in India. Further, in case of addition of fund / sub fund / share class /equivalent structure with segregated portfolio that invests in India, the FPI shall be required to provide BO information prior to investing in India through such new fund/sub fund/share class/equivalent structure.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "OBL/SEG/509",
@@ -6517,7 +6627,8 @@
   "q1": "24A. All claims, differences or disputes between a foreign portfolio investor and a designated depository participant arising out of or in relation to the activities of the designated depository participant in the securities market shall be submitted to a dispute resolution mechanism that includes mediation and/or conciliation and/or arbitration, in accordance with the procedure specified by the Board.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "OBL/CUS/511",
@@ -6605,7 +6716,8 @@
   "q1": "(e) ensure that only registered foreign portfolio investors are allowed to invest in securities market;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ref": "DDO/COI/602",
@@ -6649,7 +6761,8 @@
   "q1": "(3) The designated depository participant shall maintain segregation of activities such that there is no conflict of interest between the activity of grant of registration to a foreign portfolio investor in the capacity of a designated depository participant and its other activities.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "DDO/RPT/603",
@@ -6781,7 +6894,8 @@
   "q1": "(5) The designated depository participant shall carry out an annual review of its systems, procedures and controls by an independent professional. Explanation: The review shall cover the systems and procedures being followed by them to meet its obligations towards its clients, regulators and other relevant bodies and compliance with the requirements of the regulations and circulars issued by the Board.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "DDO/REC/606",
@@ -6869,7 +6983,8 @@
   "q1": "Manual: Every DDP shall have a manual setting out systems and procedures to be followed for the effective and efficient discharge of its functions as a DDP.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "DDO/REJ/608",
@@ -6957,7 +7072,8 @@
   "q1": "33. (1) Every designated depository participant shall appoint a compliance officer who shall be responsible for monitoring the compliance of the Act, rules and regulations, notifications, guidelines and instructions issued by the Board or the Central Government. (2) The compliance officer shall immediately and independently report any non-compliance observed by him to the Board.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "DDO/SIG/610",
@@ -7001,7 +7117,8 @@
   "q1": "DDP shall mention name of its signatory(ies) in the FPI registration approval while communicating registration approval to the FPI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "DDO/INS/611",
@@ -7045,7 +7162,8 @@
   "q1": "37. (1) Before undertaking an inspection under regulation 36, the Board shall give not less than ten days' notice to the designated depository participants: Provided that where the Board is satisfied that, in the interest of the investors, no such notice should be given, it may, by an order in writing direct that such inspection be taken up without such notice.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "DDO/INS/612",
@@ -7137,7 +7255,8 @@
   "q1": "35. (1) A designated depository participant, or any of its employees shall not render directly or indirectly any investment advice about any security in the publicly accessible media, whether real-time or otherwise, unless a disclosure of its interest including long or short position in the said security has been made, while rendering such advice. (2) In case, an employee of the designated depository participant is rendering such advice, he shall also disclose the interest of his dependent family members and his employer including their long or short position in the said security, while rendering such advice.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "ref": "FEE/ADV/701",
@@ -7181,7 +7300,8 @@
   "q1": "(4) The designated depository participants of the respective foreign portfolio investors shall collect the registration fees in advance once in every three years from all the foreign portfolio investors registered by it, and remit the fees to the Board in the manner specified by the Board from time to time.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "FEE/GRT/702",
@@ -7225,7 +7345,8 @@
   "q1": "(3) Upon grant of certificate of registration to the applicant, the designated depository participant shall remit the fees, as specified in Part A of the Second Schedule, received from the applicant to the Board.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "FEE/RLX/703",
@@ -7766,7 +7887,8 @@
   "q1": "While the National Instrument 81-101 does not mandate a Mutual fund to be open to retail public for all mutual funds, the prospectus should be used to verify these details. Generally, funds recognized as Mutual Fund/ETF or RRSP at SEDAR/ SEDAR+, can be considered as Public Retail Fund based on verification from simplified prospectus",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "SWG/MAL/810",
@@ -7810,7 +7932,8 @@
   "q1": "While the Guidelines on Unit Trust Funds does not mandate a Unit trust to be open to retail public, the prospectus/ trust deed should be used to verify if there are any restrictions on subscriptions",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ref": "SWG/IFS/811",
@@ -7942,7 +8065,8 @@
   "q1": "ii. FPI shall pay the fees for continuance of its registration at least 15 days prior to current validity of its registration in order to facilitate a smooth continuance process.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ref": "SWG/CTL/814",
@@ -7990,7 +8114,8 @@
   "q1": "b. Appropriately regulated mutual fund or unit trust open for subscription to retail investors without any specific investor type requirements like accredited investors and complying with the following conditions: i. The applicant operates as a blind pool (i.e. common portfolio) with diversified investors and investments. ii. The contributors to the applicant do not have control over day-to-day operations of the applicant and the investment manager of the applicant is independent from such contributors;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -8032,7 +8157,8 @@
   "q1": "Investor shall issue ODIs only through a separate dedicated FPI registration with no proprietary investments. Such FPI registration shall be in the name of the FPI with “ODI” as suffix under the same PAN. Where such addition is being requested for an existing FPI, this addition of suffix will not be considered a change in name of FPI. DDP may process the request in such cases and issue a new FPI registration certificate. Provided the requirement of separate dedicated registration shall not apply for issuance of ODIs with Government securities as reference/underlying.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -8078,7 +8204,8 @@
   "q1": "ii. A Foreign Portfolio Investor shall not issue ODIs with derivatives as reference/underlying. iii. A Foreign Portfolio Investor shall not hedge their ODIs with derivative positions on Stock Exchanges in India. Accordingly, ODIs shall only have securities (other than derivatives) as underlying and shall be fully hedged with the same securities on a one-to-one basis, throughout the tenure of the ODI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -8170,7 +8297,8 @@
   "q1": "or Power of Attorney given by FPI to Custodians specifying the address, executed using digital signature",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "GS",
@@ -8216,7 +8344,8 @@
   "q1": "(d) However, in case of GS-FPIs, all material changes (both Type I and Type II) shall be informed and supporting documents (if any) shall be provided by such FPIs as soon as possible and within 30 days of such change.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "GS",
@@ -8258,7 +8387,8 @@
   "q1": "the requirement for identification of investor group by an FPI investing only in",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -8304,7 +8434,8 @@
   "q1": "iv. The requirements specified in clause (ii) and (iii) above shall not apply to an applicant that is setup as a fund in IFSCs in India and regulated by IFSCA, subject to the following conditions: I. Pooling: Contribution of all investors of the FPI are required, by law, to be pooled into one investment vehicle at IFSC that takes registration as an FPI with SEBI, with no side-vehicles.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -8392,7 +8523,8 @@
   "q1": "ii. FPI shall pay the fees for continuance of its registration at least 15 days prior to current validity of its registration in order to facilitate a smooth continuance process.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -8438,7 +8570,8 @@
   "q1": "III. Diversification of investments: At every point of time, up to a maximum of 20% of the corpus of the FPI can be invested in the equity shares of an Indian listed entity.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -8526,7 +8659,8 @@
   "q1": "Table 6 Jurisdiction FPI Category – I FPI Category – II Registered under Regulation 5(a)(i) – every 8 High Risk years Every 2 years Others – every 2 years",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "FEE",
@@ -8568,7 +8702,8 @@
   "q1": "(1) Foreign portfolio investor belonging to Category I and II shall pay registration fees of Rs. 2,30,000 and Rs. 23,000 in eligible foreign exchange equivalent, respectively or any other amount specified by the Board from time to time prior to the grant of certificate of registration to the designated depository participant. (2) Foreign portfolio investor belonging to Category I and II shall pay registration fees for every block of three years, till the validity of its registration, Provided that a SWAGAT-FI shall pay registration fees for every block of ten years, till the validity of its registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "FEE",
@@ -8610,7 +8745,8 @@
   "q1": "Provided that a foreign portfolio investor shall, wherever applicable, pay the late fee of Rs. 4,500 in eligible foreign exchange equivalent per day for Category I and Rs. 500 in eligible foreign exchange equivalent per day for Category-II foreign portfolio investors.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -8652,7 +8788,8 @@
   "q1": "(a) An FPI shall enter into a tripartite agreement with the Clearing Member (CM) and Trading Member(TM), or a bipartite agreement with the Trading Cum Clearing Member(TCM) (or any other nomenclature used by the exchanges in this regard) as per their membership structure. The TM/TCM entering into such agreement, only for the purpose of devolvement of open positions, shall henceforth be called as designated TM/TCM.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -8694,7 +8831,8 @@
   "q1": "(c) Any open (residual) positions of the FPI at the end of the day preceding the start of the tender period shall devolve upon the designated TM/TCM",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -8736,7 +8874,8 @@
   "q1": "(b) Three trading days prior to the commencement of the tender/staggered delivery period, no fresh positions that result in an increase in the FPI's existing positions in the expiring futures contract shall be allowed; however, positions arising from the devolvement of options on futures on expiry shall not be treated as fresh positions for this purpose.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -8824,7 +8963,8 @@
   "q1": "Accordingly, ODIs shall only have securities (other than derivatives) as underlying and shall be fully hedged with the same securities on a one-to-one basis, throughout the tenure of the ODI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "III",
@@ -8866,7 +9006,8 @@
   "q1": "(2) An application for approval to act as a designated depository participant shall be made to the Board through a depository with which the applicant has an agreement to act as a participant and shall be accompanied by the application fee specified in Part B of the Second Schedule which shall be paid in the manner specified therein.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "III",
@@ -8908,7 +9049,8 @@
   "q1": "(3) The depository shall forward the application to the Board, as early as possible, but not later than thirty days from the date of its receipt by the depository, along with its recommendations and after certifying that the participant has complied with the eligibility criteria as provided for in these regulations.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "III",
@@ -8950,7 +9092,8 @@
   "q1": "(a) the applicant is a registered depository participant under the Securities and Exchange Board of India (Depositories and Participants) Regulations, 1996; (b) the applicant is a registered Custodian under the Securities and Exchange Board of India (Custodian) Regulations, 1996; (c) the applicant is an Authorised Dealer Category-1 bank authorised by the Reserve Bank of India under the Foreign Exchange Management Act, 1999; (d) the applicant has a multinational presence, either through its branches or through agency relationships with overseas intermediaries regulated in their respective home jurisdictions;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "III",
@@ -9080,7 +9223,8 @@
   "q1": "(3) The applicant, who is aggrieved by the decision of the Board under sub-regulation (1) may, within a period of thirty days from the date of receipt of communication under sub-regulation (2), apply to the Board for reconsideration of its decision.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "III",
@@ -9164,7 +9308,8 @@
   "q1": "17. Where any designated depository participant who has been granted approval under these regulations- (a) fails to comply with any conditions subject to which an approval has been granted to him under these regulations, or (b) contravenes any of the provisions of the securities laws or directions, instructions or circulars issued thereunder; the Board may, without prejudice to any action under the securities laws or directions, instructions or circulars issued thereunder, by an order suspend or withdraw such approval after providing the designated depository participant a reasonable opportunity of being heard.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "III",
@@ -9248,7 +9393,8 @@
   "q1": "20. (1) A foreign portfolio investor shall invest only in the following securities, namely- (a) shares, debentures and warrants issued by a body corporate; listed or to be listed on a recognized stock exchange in India; (b) units of schemes launched by mutual funds under Chapter V, VI-A and VI-B of the Securities and Exchange Board of India (Mutual Fund) Regulations, 1996; (c) units of schemes floated by a Collective Investment Scheme in accordance with the Securities and Exchange Board of India (Collective Investment Schemes) Regulations, 1999; (d) derivatives traded on a recognized stock exchange; (e) units of real estate investment trusts, infrastructure investment trusts and units of Category III Alternative Investment Funds registered with the Board; (f) Indian Depository Receipts; (g) any debt securities or other instruments as permitted by the Reserve Bank of India for foreign portfolio investors to invest in from time to time; and (h) such other instruments as specified by the Board from time to time.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -9290,7 +9436,8 @@
   "q1": "(a) A foreign portfolio investor shall transact in the securities in India only on the basis of taking and giving delivery of securities purchased or sold; (b) Nothing contained in clause (a) shall apply to – (i) any transactions in derivatives on a recognized stock exchange; (ii) short selling transactions in accordance with the framework specified by the Board; (iii) any transaction in securities pursuant to an agreement entered into with the merchant banker in the process of market making or subscribing to unsubscribed portion of the issue in accordance with Chapter IX of the Securities and Exchange Board of India (Issue of Capital and Disclosure Requirements) Regulations, 2018; (iv) any other transaction specified by the Board;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -9332,7 +9479,8 @@
   "q1": "(c) The transaction involving dealing in securities by a foreign portfolio investor shall be only through stock brokers registered with the Board;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -9374,7 +9522,8 @@
   "q1": "(viii) transactions in corporate bonds by foreign portfolio investors;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -9420,7 +9569,8 @@
   "q1": "(e) A foreign portfolio investor shall hold, deliver or cause to be delivered securities only in the dematerialized form: Provided that any shares held in the physical form, before the commencement of these regulations, may continue to be held in the physical form, if such shares cannot be dematerialised: Provided further that all the Rights Entitlements may be held or transferred in non-dematerialized form.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -9462,7 +9612,8 @@
   "q1": "(6) Unless otherwise approved by the Board, securities shall be registered in the name of the foreign portfolio investor as a beneficial owner as defined in clause (a) of sub-section (1) of section 2 of the Depositories Act, 1996.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -9504,7 +9655,8 @@
   "q1": "(7) The purchase of equity shares of each company by a single foreign portfolio investor including its investor group shall be below ten per cent of the total paid-up equity capital on a fully diluted basis of the company: Provided that where the total investment under these regulations by a foreign portfolio investor including its investor group exceeds the threshold of below ten per cent of the total paid up equity capital in a listed or to be listed company on a fully diluted basis, the foreign portfolio investor shall divest the excess holding within five trading days from the date of settlement of the trades resulting in the breach:",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -9546,7 +9698,8 @@
   "q1": "Provided further that in case the foreign portfolio investor fails to divest the excess holding, the entire investment in the company by such foreign portfolio investor including its investor group shall be considered as investment under the Foreign Direct Investment, as per the procedure specified by the Board and the foreign portfolio investor and its investor group shall not make further portfolio investment in that company under these regulations,",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -9630,7 +9783,8 @@
   "q1": "(x) transactions to receive, hold and sell unlisted securities as referred at regulation 20(2) and transactions in unlisted securities received through involuntary corporate actions including a scheme of a merger or demerger approved in accordance with the provisions of the Companies Act, 2013 as well as the applicable guidelines issued by the Board or pursuant to implementation of any resolution plan approved under the Insolvency and Bankruptcy Code, 2016 or in accordance with the guidelines issued by the Government of India or the Reserve Bank of India or any other regulator for a scheme of debt resolution: Provided that such unlisted holdings of the foreign portfolio investor shall be treated as Foreign Direct Investment;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -9672,7 +9826,8 @@
   "q1": "(xiii) transactions between registered foreign portfolio investors, who are multi investment manager structure of the same beneficial owner and have common Permanent Account Number;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -9714,7 +9869,8 @@
   "q1": "Provided further that all the Rights Entitlements may be held or transferred in non-dematerialized form.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "IV",
@@ -9798,7 +9954,8 @@
   "q1": "(f) obtain a Permanent Account Number from the Income Tax Department;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -9840,7 +9997,8 @@
   "q1": "(h) be a fit and proper person based on the criteria specified in Schedule II of the Securities and Exchange Board of India (Intermediaries) Regulations, 2008;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -9928,7 +10086,8 @@
   "q1": "(k) ensure that securities held by foreign portfolio investors are free from all encumbrances. Explanation – An encumbrance created to meet any statutory and regulatory requirements shall not be considered under this clause.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -9970,7 +10129,8 @@
   "q1": "Explanation – An encumbrance created to meet any statutory and regulatory requirements shall not be considered under this clause.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "V",
@@ -10012,7 +10172,8 @@
   "q1": "(d) as and when required by the Board or any other Government agency in India, submit any information, record or documents in relation to its activities as a foreign portfolio investor;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -10054,7 +10215,8 @@
   "q1": "(g) in relation to its activities as foreign portfolio investor, at all times, subject itself to the extant Indian laws, rules, regulations, guidelines and circulars issued from time to time;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -10096,7 +10258,8 @@
   "q1": "(j) provide any additional information or documents including beneficiary ownership details of their clients as may be required by the designated depository participant or the Board or any other enforcement agency to ensure compliance with the Prevention of Money Laundering Act, 2002",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -10138,7 +10301,8 @@
   "q1": "inform the Board and the designated depository participant, in case of any penalty, pending litigation or proceedings, findings of inspections or investigations for which action may have been taken or is in the process of being taken by an overseas regulator against it",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "V",
@@ -10180,7 +10344,8 @@
   "q1": "(2) In case of jointly held depository accounts, each of the joint holders shall meet the requirements specified for foreign portfolio investor and each shall be deemed to be holding a depository account as a foreign portfolio investor.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "V",
@@ -10272,7 +10437,8 @@
   "q1": "(4) Notwithstanding anything contained in sub-regulation (3), the clubbing of investment limit of foreign portfolio investors having common control shall not be applicable where – (a) foreign portfolio investors are appropriately regulated public retail funds;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "V",
@@ -10318,7 +10484,8 @@
   "q1": "mutual funds or unit trusts which are open for subscription to retail investors and which do not have specific investor type requirements like accredited investors; (ii) insurance companies where segregated portfolio with one to one correlation with a single investor is not maintained; and (iii)pension funds.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "V",
@@ -10444,7 +10611,8 @@
   "q1": "(l) ensure that accurate details regarding its investor group are maintained with its designated depository participant at all times.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "VI",
@@ -10490,7 +10658,8 @@
   "q1": "(f) have adequate systems to ensure that in case of jointly held depository accounts, each of the joint holders meet the requirements specified for foreign portfolio investors and shall perform KYC due diligence for each of the joint holders;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "VI",
@@ -10536,7 +10705,8 @@
   "q1": "(e) ensure that only registered foreign portfolio investors are allowed to invest in securities market;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "VI",
@@ -10582,7 +10752,8 @@
   "q1": "(a) ascertain at the time of granting registration and whenever applicable, whether the applicant forms part of any investor group;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "VI",
@@ -10628,7 +10799,8 @@
   "q1": "(b) open a dematerialized account for the applicant only after ensuring compliance with all the requirements under Prevention of Money Laundering Act, 2002 and rules and regulations specified thereunder, Financial Action Task Force standards and circulars issued by the Board in this regard, from time to time and shall also ensure that foreign portfolio investors comply with all these requirements on an ongoing basis;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "VI",
@@ -10670,7 +10842,8 @@
   "q1": "(c) carry out necessary due diligence to ensure that no other depository account per depository is held by any of the concerned applicant as a foreign portfolio investor, before opening a depository account Provided that a foreign portfolio investor can open separate depository accounts for holding securities under the Voluntary Retention Route or any other scheme as specified by the Reserve Bank of India or the Board;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "VI",
@@ -10716,7 +10889,8 @@
   "q1": "Provided that a foreign portfolio investor can open separate depository accounts for holding securities under the Voluntary Retention Route or any other scheme as specified by the Reserve Bank of India or the Board;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "ch": "VI",
@@ -10762,7 +10936,8 @@
   "q1": "(e) in case of change in structure or constitution or direct or indirect change in common ownership or control reported by the foreign portfolio investor, re-assess the eligibility of such foreign portfolio investor.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "VI",
@@ -10808,7 +10983,8 @@
   "q1": "(3) The designated depository participant shall maintain segregation of activities such that there is no conflict of interest between the activity of grant of registration to a foreign portfolio investor in the capacity of a designated depository participant and its other activities.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "VI",
@@ -10854,7 +11030,8 @@
   "q1": "(5) The designated depository participant shall carry out an annual review of its systems, procedures and controls by an independent professional.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "VI",
@@ -10900,7 +11077,8 @@
   "q1": "(6) The designated depository participant shall furnish to the Board annual audit reports on its internal control for a particular calendar year within ninety days of the next calendar year.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "ch": "VI",
@@ -11038,7 +11216,8 @@
   "q1": "(2) The compliance officer shall immediately and independently report any non-compliance observed by him to the Board.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "VI",
@@ -11084,7 +11263,8 @@
   "q1": "(1) A designated depository participant, or any of its employees shall not render directly or indirectly any investment advice about any security in the publicly accessible media, whether real-time or otherwise, unless a disclosure of its interest including long or short position in the said security has been made, while rendering such advice.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "VI",
@@ -11130,7 +11310,8 @@
   "q1": "37. (1) Before undertaking an inspection under regulation 36, the Board shall give not less than ten days’ notice to the designated depository participants: Provided that where the Board is satisfied that, in the interest of the investors, no such notice should be given, it may, by an order in writing direct that such inspection be taken up without such notice.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "VI",
@@ -11176,7 +11357,8 @@
   "q1": "Provided that where the Board is satisfied that, in the interest of the investors, no such notice should be given, it may, by an order in writing direct that such inspection be taken up without such notice.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 3
  },
  {
   "ch": "VI",
@@ -11448,7 +11630,8 @@
   "q1": "FPIs may use digital signatures for the purpose of execution of CAF and other registration related documents, provided such digital signatures are in accordance with the provisions of the Information Technology Act, 2000.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -11536,7 +11719,8 @@
   "q1": "FPI applicant belonging to an existing FPI investor group may submit its unique FPI investor group ID in the CAF, in lieu of providing complete details of all group constituents.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -11620,7 +11804,8 @@
   "q1": "Only upon receipt and verification of the physical documents by the DDP/ Custodian, the Custodian shall make an application to the Clearing Corporation (‘CC’) for allotment of a CP Code to the FPI",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -11666,7 +11851,8 @@
   "q1": "The country code in the FPI registration number shall be the country of its registered/residence address.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -11708,7 +11894,8 @@
   "q1": "Any reference in the Regulations and in this Master Circular, with regards to an entity ‘from a FATF member country’ will mean that the entity has its primary place of business in a FATF member country and, if regulated, is appropriately regulated in a FATF member country.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -11750,7 +11937,8 @@
   "q1": "a. the contribution of a single NRI or OCI or RI shall be below twenty-five percent of the total contribution in the corpus of the applicant;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -11792,7 +11980,8 @@
   "q1": "Explanation: The contribution of resident Indian individuals shall be made through the Liberalised Remittance Scheme (LRS) notified by Reserve Bank of India (RBI) and shall be in global funds whose Indian exposure is less than 50%.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -11838,7 +12027,8 @@
   "q1": "c. the NRIs, OCIs and RIs shall not be in control of the applicant.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -11968,7 +12158,8 @@
   "q1": "In case of temporary breach of above investment limits, the foreign portfolio investor shall comply with the eligibility conditions within ninety days of its breach.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12010,7 +12201,8 @@
   "q1": "Further, if an FPI applicant, which is present in multiple jurisdictions, is suspended by one of its foreign regulator and if this suspension does not affect the entity or any of its affiliates’ ability to trade in any other country around the world, DDP can consider such an applicant eligible for grant of FPI registration subject to fulfillment of applicable eligibility requirements.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -12056,7 +12248,8 @@
   "q1": "The applicant may also add the name of its investment manager/ umbrella fund/trustee, etc. as a suffix to its name.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12098,7 +12291,8 @@
   "q1": "d) FPIs are required to ensure that their LEI is active at all times. Accounts of FPIs whose LEI code has expired / lapsed shall be blocked for further purchases in the securities market till the time the LEI code is renewed by such FPIs.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12144,7 +12338,8 @@
   "q1": "a) All non-individual FPIs shall provide their LEI details in the Common Application Form (“CAF”), used for registration, KYC and account opening of FPIs.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12186,7 +12381,8 @@
   "q1": "In case an applicant/ its group entity is (i) bank or its subsidiary and has a bank branch/representative office in India or (ii) a central bank or its subsidiary, the respective DDP shall forward the application form to SEBI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12232,7 +12428,8 @@
   "q1": "No such reference to SEBI/ RBI shall be required for continuance of registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12278,7 +12475,8 @@
   "q1": "Insurance and reinsurance entities shall be deemed to be appropriately regulated for the purpose of the Regulations, if they are regulated or supervised by the relevant regulator",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12370,7 +12568,8 @@
   "q1": "i. Clients of FPI can only be individuals and family offices.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12458,7 +12657,8 @@
   "q1": "Investments made by each such client, either directly as FPI and/or through its investor group shall be clubbed with the investments made by such clients (holding more than 50% in the FPI) through the above referenced appropriately regulated FPIs.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12504,7 +12704,8 @@
   "q1": "FPIs from non - FATF member countries should perform KYC of their clients including identification and verification of beneficial owner as per Indian KYC requirements.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12592,7 +12793,8 @@
   "q1": "Where an entity engages multiple investment managers (MIM) for managing its investments, the entity can obtain multiple FPI registrations mentioning name of Investment Manager for each such registration. Such applicants can appoint different DDPs for each such registration. Investments made under such multiple registrations shall be clubbed for the purposes of monitoring of investment limits.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12684,7 +12886,8 @@
   "q1": "Where the FPI has not paid fees for continuance of its registration, its FPI registration shall cease to be valid after the date, up to which, the last registration fees were duly paid by the FPI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -12730,7 +12933,8 @@
   "q1": "An FPI cannot apply for continuance after expiry of its registration. However, if such entity intends to have FPI registration, it will have to make a fresh application for registration after surrender of its earlier FPI registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12772,7 +12976,8 @@
   "q1": "If DDP is in receipt of registration fees prior to validity date but the due-diligence including KYC review is not complete by the validity date due to non-submission of information by the FPI, no further purchases may be permitted till the intimation of continuance is given by DDP.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12860,7 +13065,8 @@
   "q1": "A DDP may consider an FPI application, which has been previously rejected by another DDP. However, before considering such an application, the DDP shall ascertain the reasons for which the application was rejected.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -12952,7 +13158,8 @@
   "q1": "Every DDP shall have a manual setting out systems and procedures to be followed for the effective and efficient discharge of its functions as a DDP.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "VI",
@@ -13090,7 +13297,8 @@
   "q1": "An undertaking by the FPI shall be given stating that it is a mere name change and does not involve change in beneficial ownership, category or structure.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -13228,7 +13436,8 @@
   "q1": "DDP shall seek a “No Objection Certificate” (NOC) from the Board to process such surrender after ensuring that the holdings of the concerned applicant in security account and bank account is nil and there are nil outstanding derivative positions.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -13320,7 +13529,8 @@
   "q1": "There are no dues/ fees pending towards SEBI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -13366,7 +13576,8 @@
   "q1": "the FPI will need to transfer accounts and assets to the new DDP/Custodian within a period of 30 days. In case the transition does not take place within the stipulated time, the FPI shall provide reasons for the same and seek extension from DDP for a further period of 30 days.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -13412,7 +13623,8 @@
   "q1": "provided such Global Custodian has been explicitly authorized to take such steps by the client.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -13504,7 +13716,8 @@
   "q1": "in case of addition of fund / sub fund / share class /equivalent structure with segregated portfolio that invests in India, the FPI shall be required to provide BO information prior to investing in India through such new fund/sub fund/share class/equivalent structure.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -13550,7 +13763,8 @@
   "q1": "In case of non-submission of BO details within the prescribed timelines, the FPI shall not be allowed to make fresh purchases till the time it is compliant with the said requirement.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -13596,7 +13810,8 @@
   "q1": "If an FPI registered under a particular category/sub-category fails to comply with applicable eligibility requirements, it shall promptly notify this change to its DDP to be reclassified under appropriate category/sub-category.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -13642,7 +13857,8 @@
   "q1": "If such FPI continues to hold securities 180 days after blocking, such FPI shall be referred to SEBI for any further action.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -13688,7 +13904,8 @@
   "q1": "However, DDP shall not process any request for change in jurisdiction of the FPI and in such cases, FPI may apply for new FPI registration.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "II",
@@ -13734,7 +13951,8 @@
   "q1": "DDPs shall continue to submit delay in intimation of certain material changes (excluding change in Name, Change in Senior Managing Official and Change in Beneficial owner not leading to change in Investor Grouping)",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "II",
@@ -13780,7 +13998,8 @@
   "q1": "then concerned Custodian shall not allow such FPIs to make fresh purchases till the time the jurisdiction/FPI is compliant with the Regulations. However, the FPI shall be allowed to sell the securities or continue to hold the securities already purchased by it.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -13826,7 +14045,8 @@
   "q1": "Further, in case the FPI itself or its underlying investors contributing twenty-five percent or more in the corpus of the FPI or identified on the basis of control, come under the Sanctions List notified by the United Nations Security Council, custodian",
   "q2s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part A para 15",
   "q2": "shall not allow any further buy/sell in the account of such FPI and shall as soon as possible but not later than two working days notify such instances to SEBI.",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -13872,7 +14092,8 @@
   "q1": "DDP shall take note of the other changes such as change in Compliance Officer, change in contact details and address and update the records accordingly.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "II",
@@ -13918,7 +14139,8 @@
   "q1": "For FPI Category - I coming from high-risk jurisdiction (other than those registered under Regulation 5(a)(i), the KYC documentation equivalent to FPI Category II shall apply.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "II",
@@ -13964,7 +14186,8 @@
   "q1": "FPI Category – II registered under Regulation 5(b)(i), shall provide KYC documentation equivalent to FPI Category - I. However, BO details need to be provided in specified format.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "II",
@@ -14052,7 +14275,8 @@
   "q1": "Prospectus and Information Memorandum are acceptable in lieu of an official constitutional document.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -14098,7 +14322,8 @@
   "q1": "Valid FATCA / CRS documentations is required to be submitted at the time of account opening.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -14144,7 +14369,8 @@
   "q1": "PAN is not mandatory for UBO, senior management and authorized signatories of FPI.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -14236,7 +14462,8 @@
   "q1": "PAN is not mandatory for UN entities/multilateral agencies exempt from paying taxes/filing tax returns in India.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "II",
@@ -14282,7 +14509,8 @@
   "q1": "Board Resolution and the authorized signatory list (ASL) is also not required if there is no exchange of physically signed documents",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -14328,7 +14556,8 @@
   "q1": "If all information required in KYC Form (Part I and II) is provided in Form itself, no separate KYC Form (Part I and II) will be required to be submitted.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -14374,7 +14603,8 @@
   "q1": "Intermediaries are advised to share the relevant KYC documents with the banks concerned based on appropriate authorization.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -14420,7 +14650,8 @@
   "q1": "In case, a FPI holds separate depository accounts in both NSDL and CDSL, it is allowed to appoint only one custodian.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -14512,7 +14743,8 @@
   "q1": "Category I FPI registered under Regulation 5(a)(i) are exempt from providing BO details.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "II",
@@ -14558,7 +14790,8 @@
   "q1": "the intermediaries may apply lower materiality threshold of 10% for identification of BO.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -14604,7 +14837,8 @@
   "q1": "In case the intermediate shareholder/ owner entity is eligible for registration as Category I FPI under Regulation 5(a)(i), there is no need for further identification",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -14696,7 +14930,8 @@
   "q1": "No foreign company shall be entitled to exemption under Rule 9(3)(f) of PMLA Rules.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -14742,7 +14977,8 @@
   "q1": "It is clarified that BO should not be a nominee of another person and real BO should be identified.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -14788,7 +15024,8 @@
   "q1": "BOs of FPIs having General Partner/Limited Partnership structure shall be identified on ownership or entitlement basis and control basis.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -14922,7 +15159,8 @@
   "q1": "In case any litigation is pending, these records should be maintained till the completion of the proceedings.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -15014,7 +15252,8 @@
   "q1": "In lieu of physical attestation, certification of copies of original documents by authorized bank officials (i.e. officials of Multinational Foreign Banks or any Bank regulated by RBI) through SWIFT mechanism may be accepted by DDPs/ Custodians for the purpose of verification of documents.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -15060,7 +15299,8 @@
   "q1": "If any proof of identity or address is in a foreign language, then translation into English is required.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -15106,7 +15346,8 @@
   "q1": "Name & address of the applicant mentioned on Form, should match with the documentary proof submitted.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -15198,7 +15439,8 @@
   "q1": "In person verification is not applicable for a non-individual Client. IPV for individual clients through web camera shall be allowed.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "II",
@@ -15290,7 +15532,8 @@
   "q1": "Notary Public, officials of Multinational Foreign Banks or any Bank regulated by Reserve Bank of India (Name, Designation & Seal should be affixed on the copy).",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "II",
@@ -15336,7 +15579,8 @@
   "q1": "Utility bills like Telephone Bill, Electricity bill or Gas bill - Not more than 2 months old.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -15382,7 +15626,8 @@
   "q1": "Bank Account Statement/Passbook/letter -- Not more than 3 months old.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 2
  },
  {
   "ch": "II",
@@ -15474,7 +15719,8 @@
   "q1": "Proof of address to be submitted only if the submitted POI does not have an address or address as per POI is invalid or not in force.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -15704,7 +15950,8 @@
   "q1": "has exempted World Bank Group viz. IBRD, IDA, MIGA and IFC from clubbing of the investment limits",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "IV",
@@ -15750,7 +15997,8 @@
   "q1": "of countries with federal structure shall not be clubbed if the said foreign entities have different BO identified in accordance with PMLA Rules.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -15796,7 +16044,8 @@
   "q1": "The investment by foreign Government agencies shall be clubbed with the investment by the foreign Government/ its related entities for the purpose of calculation of 10% limit for FPI investments in a single company, if they form part of an investor group.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "IV",
@@ -15888,7 +16137,8 @@
   "q1": "a. FPIs holding more than 50% of their Indian equity Assets Under Management (AUM) in a single Indian corporate group;",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -15934,7 +16184,8 @@
   "q1": "hold more than INR 25,000 crore of equity AUM in the Indian markets.",
   "q2s": "SEBI circular 9 Apr 2025, SEBI/HO/AFD/AFD-POD-3/P/CIR/2025/52",
   "q2": "it has been decided to increase the threshold under size criteria from INR 25,000 crore to INR 50,000 crore.",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 1
  },
  {
   "ch": "IV",
@@ -16026,7 +16277,8 @@
   "q1": "a. Government and Government related investors registered as FPIs under Regulation 5 (a) (i) of the FPI Regulations.",
   "q2s": "",
   "q2": "",
-  "as_of": "Dec 2026"
+  "as_of": "Dec 2026",
+  "key": 0
  },
  {
   "ch": "IV",

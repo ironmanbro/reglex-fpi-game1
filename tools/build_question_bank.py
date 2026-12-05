@@ -26,6 +26,7 @@ COLS += [("quote_1_source",30,"Where quote 1 comes from (document and clause)"),
          ("quote_1",70,"Exact wording of the regulation, shown after the answer"),
          ("quote_2_source",30,"Optional second clause: its source"),
          ("quote_2",70,"Optional second clause: exact wording")]
+COLS += [("key_fact",9,"Optional: number (1-4) of the fact that decides the case. A player who flags only that fact (and gets it right) earns a trap bonus")]
 COLS += [("citation",40,"Regulation / circular reference shown under the explanation"),
          ("verify",8,"Y = based on secondary sources; shows a Verify tag"),
          ("as_of",11,"Date the rule was checked"),
@@ -39,6 +40,7 @@ def row_for(c):
              question=c['q'], answer=L[c['ans']], explanation=c['why'], citation=c['cite'],
              verify="Y" if c.get('t')=='secondary' else "", as_of=c.get("as_of","Dec 2026"),
              quote_1_source=c.get('q1s',''), quote_1=c.get('q1',''), quote_2_source=c.get('q2s',''), quote_2=c.get('q2',''))
+    if c.get('key') is not None: r['key_fact']=str(c['key']+1)
     for i,(k,v) in enumerate(c['facts'],1):
         r[f"fact{i}_label"]=k; r[f"fact{i}_value"]=v
     for i,x in enumerate(L):

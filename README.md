@@ -77,6 +77,8 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 - **Winner.** When a room ends, the winner gets a podium, a score count-up and confetti (no animation if the device asks for reduced motion). Ties are decided on most right, then fastest.
 - **QR join.** The host lobby shows a QR code for the join link. It uses qrcode-generator 2.0.4 (MIT, Kazuhiko Arase), kept in `vendor/qrcode.min.js` and loaded only when a host lobby opens, so no outside CDN is needed.
 - **Motion.** A wrong answer shakes the case folder; shake, stamp and confetti are skipped when the device asks for reduced motion.
+- **Trap bonus (solo play).** On cards that carry a `key_fact` (about half the bank), flagging the deciding detail, and at most one other, earns +25 when you then answer correctly. Flagging everything earns nothing. The bonus is not used in rooms. `key_fact` is a column in the question bank (1 to 4, blank for none). It marks which fact decides the case; it is not a regulatory claim.
+- **Blitz timer.** Solo blitz can run at 60 s or 45 s a file (rooms stay at 60 s).
 - The room code shows as a tap-to-copy chip on every room screen.
 - Backend: `supabase/rooms.sql` (run once in the Supabase SQL editor). Tables are closed to visitors; the page calls functions only (`room_create`, `room_join`, `room_decide`, `room_start`, `room_answer`, `room_reveal`, `room_next`, `room_close`, `room_state`, `room_public_list`, `room_player_log`). The page polls `room_state` every 1.5 seconds. Rooms are deleted after 24 hours.
 - Limit: scores are counted in the browser. The server caps points per answer and enforces file order, but a player who reads the public CSV can answer perfectly. Fine for friends, a class or a team; not for prizes.

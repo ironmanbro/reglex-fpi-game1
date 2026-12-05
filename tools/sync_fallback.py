@@ -24,7 +24,7 @@ for rank in (1, 2, 3):
 def conv(c):
     law = [[c.get("q1s", ""), c["q1"]]] + ([[c.get("q2s", ""), c["q2"]]] if c.get("q2") else [])
     return {"ref": c["ref"], "ch": c["ch"], "d": c["d"], "title": c["title"], "facts": c["facts"], "q": c["q"], "opts": c["opts"],
-            "ans": c["ans"], "why": c["why"], "no": c["no"], "cite": c["cite"], "law": law}
+            "ans": c["ans"], "why": c["why"], "no": c["no"], "cite": c["cite"], "law": law, **({"key": c["key"]} if c.get("key") is not None else {})}
 line = "let CASES=" + json.dumps([conv(c) for c in out], ensure_ascii=False, separators=(",", ":")) + ";"
 p = os.path.join(root, "index.html")
 s = open(p, encoding="utf-8").read()
