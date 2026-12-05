@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>Reglex admin</title>
+<style>
+body{font:15px/1.5 system-ui,sans-serif;background:#0c0b08;color:#e6d9bb;margin:0;padding:20px;max-width:980px;margin-inline:auto}
+h1{font-size:20px;color:#e0a63f}input,button{font:inherit;padding:8px 12px;border-radius:2px;border:1px solid #6e5121;background:#1a1712;color:#e6d9bb}
+button{background:#e0a63f;color:#0c0b08;cursor:pointer;border:0}table{border-collapse:collapse;width:100%;margin:10px 0 24px}
+th,td{padding:6px 8px;border-bottom:1px solid #2a2418;text-align:left;font-size:14px}th{color:#e0a63f}.err{color:#e07a67}.note{color:#9c8d6e;font-size:13px}
+</style></head><body>
+<h1>Reglex admin</h1>
+<form id="f"><input id="k" type="password" placeholder="Admin key" autocomplete="off" required> <input id="min" type="number" min="1" value="5" style="width:70px" title="Minimum answers per card"> <button>Load</button></form>
+<p class="err" id="e" role="status"></p><p class="note" id="sum"></p>
+<h2>Hardest cards (most often wrong)</h2><div id="hard"></div>
+<h2>Problem reports</h2><div id="rep"></div>
+<script src="config.js"></script><script>const CFG=window.CDL_CONFIG;</script>
+<script>
+const $=id=>document.getElementById(id),esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function rpc(n,a){return fetch(CFG.supabaseUrl+"/rest/v1/rpc/"+n,{method:"POST",body:JSON.stringify(a),headers:{apikey:CFG.supabaseAnonKey,Authorization:"Bearer "+CFG.supabaseAnonKey,"Content-Type":"application/json"}})
+  .then(async r=>{const j=await r.json().catch(()=>null);if(!r.ok)throw new Error(j&&j.message||"http_"+r.status);return j;});}
+$("f").onsubmit=async e=>{e.preventDefault();$("e").textContent="";const key=$("k").value;
+  try{const [h,r]=await Promise.all([rpc("admin_hard_cards",{p_key:key,p_min:+$("min").value||5}),rpc("admin_reports",{p_key:key,p_limit:100})]);
+    $("sum").textContent=h.rounds+" rounds, "+h.answers+" answers recorded.";
+    $("hard").innerHTML=h.cards.length?"<table><tr><th>Card</th><th>Answers</th><th>Wrong %</th><th>A</th><th>B</th><th>C</th><th>D</th><th>Trap flag</th></tr>"+h.cards.map(c=>`<tr><td>${esc(c.ref)}</td><td>${c.n}</td><td>${c.wrong_pct}%</td><td>${c.A}</td><td>${c.B}</td><td>${c.C}</td><td>${c.D}</td><td>${c.T}</td></tr>`).join("")+"</table>":'<p class="note">No card has that many answers yet.</p>';
+    $("rep").innerHTML=r.length?"<table><tr><th>When</th><th>Card</th><th>Reason</th><th>Note</th></tr>"+r.map(x=>`<tr><td>${esc((x.created_at||"").slice(0,16).replace("T"," "))}</td><td>${esc(x.ref)}</td><td>${esc(x.reason)}</td><td>${esc(x.note)}</td></tr>`).join("")+"</table>":'<p class="note">No reports yet.</p>';
+  }catch(x){$("e").textContent=/not_admin/.test(x.message)?"Wrong key.":"Could not load: "+x.message;}};
+</script></body></html>

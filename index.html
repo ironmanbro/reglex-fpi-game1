@@ -3,6 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0c0b08">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
 <title>Reglex: the FPI regulation game</title>
 <meta name="description" content="Reglex is a game that tests what you know about India's FPI regulations. Read the case, make the call, and see the regulation that decides it. Regular FPI, SWAGAT-FI and GS-FPI.">
 <meta property="og:title" content="Reglex: the FPI regulation game">
@@ -154,6 +158,12 @@ input[type=text]{width:100%;max-width:360px;font:inherit;font-family:var(--f-typ
 .law figcaption{font-family:var(--f-type);font-size:12.5px;letter-spacing:.04em;color:var(--ink-soft);margin-bottom:6px}
 .law blockquote{margin:0;font-family:var(--f-body);font-size:15.5px;line-height:1.6;border-left:3px solid #7a3b1d;padding-left:14px;font-style:italic}
 .law .none{font-family:var(--f-type);font-size:14px;color:var(--ink-soft)}
+.linkbtn{background:none;border:0;padding:0;color:var(--amber);text-decoration:underline;cursor:pointer;font:inherit}
+#clogbox{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.7);display:flex;align-items:center;justify-content:center;padding:16px}
+#clogbox[hidden]{display:none}
+.clogin{background:var(--manila);color:var(--ink);max-width:520px;width:100%;max-height:86vh;overflow:auto;padding:20px;border-radius:3px;display:grid;gap:12px}
+.clogin h2{margin:0}.clog{margin:0;padding-left:18px;display:grid;gap:8px;font-size:14px}
+.clogin .note{color:var(--ink-soft)}
 .cite{font-family:var(--f-type);font-size:12.5px;color:var(--smoke)}
 /* report */
 .report h2{font-size:38px}
@@ -399,11 +409,24 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
     </aside>
   </div>
   <footer>
-    <details><summary>About &amp; sources</summary><p>Cases are built from public SEBI material: the SEBI (FPI) Regulations 2019, SEBI's FPI operational guidelines, the SWAGAT-FI circular of 16 January 2026 and the CDSSF SWAGAT-FI SOP of 27 May 2026. Quotes are reproduced from those documents; list numbering may be omitted. Files marked Verify rely on secondary summaries. Every entity is fictional. Not legal advice. Rules as of December 2026.</p></details>
+    <details><summary>About &amp; sources</summary><p>Cases are built from public SEBI material: the SEBI (FPI) Regulations 2019, SEBI's FPI operational guidelines, the SWAGAT-FI circular of 16 January 2026 and the CDSSF SWAGAT-FI SOP of 27 May 2026. Quotes are reproduced from those documents; list numbering may be omitted. Files marked Verify rely on secondary summaries. Every entity is fictional. Not legal advice. Rules as of December 2026.</p><p class="note"><button class="linkbtn" id="clogOpen" type="button">What changed in the cases</button> <button class="linkbtn" id="installBtn" type="button" hidden>Install as an app</button></p></details>
     <span class="by">Built by <a href="https://www.linkedin.com/in/kishansinghania/" target="_blank" rel="noopener">Kishan Singhania</a></span>
   </footer>
 </div>
 
+
+<div id="clogbox" hidden role="dialog" aria-modal="true" aria-labelledby="clogt">
+  <div class="clogin"><h2 id="clogt">What changed in the cases</h2>
+    <p class="note" style="margin:0">All cases currently carry the date <b>Dec 2026</b> as their "rules as of" date. If a rule changes, the affected cases are rewritten and listed here.</p>
+    <ul class="clog">
+      <li><b>5 Dec 2026</b> INV/APX/391 corrected: the question now states the group's share after exclusions so the denominator is unambiguous. Found by checking the card against the circular.</li>
+      <li><b>5 Dec 2026</b> Added a "key detail" label to 252 cards, used for the trap bonus.</li>
+      <li><b>4 Dec 2026</b> Wrong options on the 150 cards with the largest length gap were rewritten, so the longest option is no longer a giveaway.</li>
+      <li><b>3 Dec 2026</b> 265 older cards rewritten as named scenarios with specific questions.</li>
+      <li><b>3 Dec 2026</b> Question bank rebuilt: 500 case files, each citing the regulation it relies on.</li>
+    </ul>
+    <div class="row" style="margin:0"><button class="btn" type="button" id="clogClose">Close</button></div></div>
+</div>
 <div id="repbox" hidden role="dialog" aria-modal="true" aria-labelledby="reptitle">
   <form id="repform"><h2 id="reptitle">Report a problem</h2><p class="note" id="repref" style="margin:0"></p>
     <label for="repreason">What is wrong?</label>
@@ -526,7 +549,7 @@ function rowsToCases(rows){
     for(let i=1;i<=3;i++){const t=get(r,"quote_"+i);if(t)law.push([get(r,"quote_"+i+"_source"),t]);}
     const kf=parseInt(get(r,"key_fact"),10),key=kf>=1&&kf<=facts.length?kf-1:undefined;
     out.push({ref,key,ch:get(r,"chapter").toUpperCase()||"II",d,title:get(r,"title")||get(r,"question"),facts,q:get(r,"question"),opts,ans,
-      why:get(r,"explanation"),no,cite:get(r,"citation"),law,t:get(r,"verify").toUpperCase()==="Y"?SEC:undefined});
+      why:get(r,"explanation"),no,cite:get(r,"citation"),asof:get(r,"as_of"),law,t:get(r,"verify").toUpperCase()==="Y"?SEC:undefined});
   });
   return {cases:out,skipped};
 }
@@ -828,7 +851,7 @@ function reviewItem(h,i){
       <ol class="ropts">${opts}</ol>
       <p class="rwhy"><b>Why ${perm.indexOf(c.ans)+1} is right:</b> ${esc(c.why)}</p>
       <div class="law"><p class="sec">What the regulation says</p>${lawHTML(c)}</div>
-      <p class="cite">Filed under: ${esc(c.cite)}</p>
+      <p class="cite">Filed under: ${esc(c.cite)}${c.asof?" · rules as of "+esc(c.asof):""}</p>
     </div></details></li>`;
 }
 function reviewText(){
@@ -849,6 +872,31 @@ function shareText(){
   const grid=S.hist.map(h=>h.timeout?"⬛":h.ok?"🟩":"🟥").join("");
   return label+"\n"+grid+"\n"+S.correct+"/"+S.hist.length+" cleared · "+S.score+" reputation · "+(S.career||titleOf(careerGet())).name+"\n"+location.origin+location.pathname;
 }
+
+function scoreImage(){
+  const W=1080,H=1080,c=document.createElement("canvas");c.width=W;c.height=H;const x=c.getContext("2d");
+  x.fillStyle="#0c0b08";x.fillRect(0,0,W,H);x.strokeStyle="#e0a63f";x.lineWidth=6;x.strokeRect(36,36,W-72,H-72);
+  x.fillStyle="#e0a63f";x.font="600 34px 'Courier New',monospace";x.fillText("REGLEX · THE FPI REGULATION GAME",84,120);
+  x.fillStyle="#e6d9bb";x.font="bold 190px Georgia,serif";x.fillText(String(S.score),84,330);
+  x.font="38px 'Courier New',monospace";x.fillStyle="#e0a63f";x.fillText("REPUTATION",92,384);
+  x.fillStyle="#e6d9bb";x.font="bold 54px Georgia,serif";
+  const lab=S.room?"Room "+S.room.code:S.mode==="daily"?"File of the day "+S.daily.key:S.mode==="blitz"?"Market-open blitz":S.mode==="review"?"Review round":"Classic round";
+  x.fillText(lab,84,480);x.font="40px Georgia,serif";x.fillStyle="#bfae8a";
+  x.fillText(S.correct+" of "+S.hist.length+" files cleared · "+(S.career||titleOf(careerGet())).name,84,540);
+  const n=S.hist.length,cols=Math.min(n,10),cell=Math.min(78,(W-168)/cols-8);let i=0;
+  for(const h of S.hist){const cx=84+(i%cols)*(cell+8),cy=620+Math.floor(i/cols)*(cell+8);if(cy>900)break;
+    x.fillStyle=h.timeout?"#3a3630":h.ok?"#93b86c":"#c4432f";x.fillRect(cx,cy,cell,cell);i++;}
+  x.fillStyle="#e0a63f";x.font="34px 'Courier New',monospace";x.fillText(location.host+location.pathname.replace(/\/$/,""),84,H-84);
+  return c;
+}
+async function saveScoreImage(btn){
+  const c=scoreImage(),blob=await new Promise(r=>c.toBlob(r,"image/png")),f=new File([blob],"reglex-scorecard.png",{type:"image/png"});
+  try{
+    if(navigator.canShare&&navigator.canShare({files:[f]})){await navigator.share({files:[f],text:shareText()});return;}
+  }catch(e){if(e&&e.name==="AbortError")return;}
+  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="reglex-scorecard.png";document.body.appendChild(a);a.click();a.remove();
+  setTimeout(()=>URL.revokeObjectURL(a.href),4000);if(btn)btn.textContent="Saved";
+}
 function renderEnd(){
   const by=l=>S.hist.filter(h=>h.d===l),missed=S.hist.filter(h=>!h.ok),top=Math.max(...S.hist.map(h=>h.d));
   const verdict=missed.length===0?"A clean round. Not one file slipped past you.":missed.filter(h=>h.d===3).length?"Some Inspector-level files got away. Read the law on those before your next round.":"Solid work. A few files to revisit below.";
@@ -860,7 +908,7 @@ function renderEnd(){
     <div class="grade">${[1,2,3].map(l=>`<div><span>${RANK[l]}</span><b>${by(l).filter(h=>h.ok).length}/${by(l).length}</b></div>`).join("")}</div>
     ${S.room?"":`${S.promo?`<p class="promo">Promoted: ${esc(S.promo)}</p>`:""}<p class="career">Career rank: <b>${esc(S.career.name)}</b>${S.career.next?" · "+S.career.toNext+" reputation to "+esc(S.career.next):" · top rank"}</p>`}
     <pre class="grid" id="shareTxt" style="font-family:var(--f-type);white-space:pre-wrap;margin:8px 0">${esc(shareText())}</pre>
-    <div class="row"><button class="btn" id="share">Copy scorecard</button>${S.room?"":`<button class="btn" id="again">Play another round</button><button class="btn ghost" id="rename">Change name</button>`}</div>
+    <div class="row"><button class="btn" id="share">Copy scorecard</button><button class="btn ghost" id="shareImg">Save as image</button>${S.room?"":`<button class="btn" id="again">Play another round</button><button class="btn ghost" id="rename">Change name</button>`}</div>
   </section>
   ${S.room?roomEndPanel():""}
   <section class="panel review" aria-labelledby="revTitle">
@@ -885,6 +933,7 @@ function renderEnd(){
   });
   $("copyRev").onclick=async()=>{const t=reviewText();try{await navigator.clipboard.writeText(t);$("revNote").textContent="Copied every file from this round to your clipboard.";}catch(e){const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");$("revNote").textContent="Copied to your clipboard.";}catch(_){$("revNote").textContent="Copy didn't work in this browser. Use Download CSV instead.";}ta.remove();}};
   $("dlRev").onclick=()=>{const blob=new Blob(["﻿"+reviewCSV()],{type:"text/csv;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="reglex-round-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+".csv";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);$("revNote").textContent="Downloaded. Open it in Excel to sort and filter.";};
+  $("shareImg").onclick=e=>saveScoreImage(e.currentTarget);
   $("share").onclick=async()=>{const t=shareText();try{await navigator.clipboard.writeText(t);$("share").textContent="Copied";}catch(e){$("share").textContent="Select and copy the card above";}};
   if($("again"))$("again").onclick=()=>{S.screen="intro";render();setTimeout(begin,0);};
   if($("rename"))$("rename").onclick=()=>{S.screen="intro";render();};
@@ -1375,6 +1424,22 @@ async function pubPoll(){
 }
 
 start();BANK.ready=loadBank();roomBoot();
+
+/* change log, install prompt, service worker */
+(function(){
+  const b=document.getElementById("clogbox");
+  document.addEventListener("click",e=>{
+    if(e.target.id==="clogOpen"){b.hidden=false;document.getElementById("clogClose").focus();}
+    else if(e.target.id==="clogClose"||e.target===b)b.hidden=true;
+  });
+  document.addEventListener("keydown",e=>{if(e.key==="Escape")b.hidden=true;});
+  let dp=null;
+  window.addEventListener("beforeinstallprompt",e=>{e.preventDefault();dp=e;const i=document.getElementById("installBtn");if(i)i.hidden=false;});
+  document.addEventListener("click",async e=>{if(e.target.id==="installBtn"&&dp){dp.prompt();await dp.userChoice.catch(()=>{});dp=null;e.target.hidden=true;}});
+  if("serviceWorker" in navigator&&location.protocol.startsWith("http")&&!/^(localhost|127\.)/.test(location.hostname)||location.search.includes("sw=1")){
+    navigator.serviceWorker.register("sw.js").catch(()=>{});
+  }
+})();
 </script>
 </body>
 </html>
