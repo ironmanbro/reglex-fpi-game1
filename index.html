@@ -259,6 +259,9 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
 #drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100vw);z-index:50;background:var(--desk);border-left:1px solid var(--amber-dim);box-shadow:-12px 0 40px rgba(0,0,0,.5);display:flex;flex-direction:column;padding:16px;gap:10px;overflow:hidden}
 #drawer[hidden]{display:none}
 #drawer h2{margin:0;font-size:22px}#drawer input{width:100%}
+.dsrc{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 2px}
+.dsrc button{background:none;border:1px solid var(--rule);color:var(--smoke);font:inherit;font-size:12px;letter-spacing:.04em;padding:4px 9px;border-radius:3px;cursor:pointer}
+.dsrc button[aria-pressed="true"]{color:var(--amber);border-color:var(--amber)}
 #dres{overflow:auto;display:flex;flex-direction:column;gap:12px;padding-right:4px}
 #dres article{border-bottom:1px dashed var(--rule);padding-bottom:10px;font-size:14px;color:var(--smoke)}
 #dres article b{color:var(--bone);display:block;font-weight:600}#dres article small{display:block;color:var(--amber);font-family:var(--f-type);margin-top:4px}
@@ -382,6 +385,7 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
   <h2>Rulebook</h2>
   <p class="drawerwarn" id="dwarn"></p>
   <input type="search" id="dq" placeholder="Search rules, e.g. KYC, ODI, fee, SWAGAT" autocomplete="off">
+  <div class="dsrc" id="dsrc" role="group" aria-label="Filter by source"></div>
   <div id="dres"></div>
   <button class="btn ghost small" id="dclose">Close</button>
 </aside>
@@ -837,14 +841,21 @@ document.addEventListener("keydown",e=>{
 function openBook(){
   if(S.picked===null&&!S.peeked&&CASES[S.cur].d>=2)S.peeked=true;
   $("dwarn").textContent=S.picked===null&&CASES[S.cur].d>=2?"Opening the rulebook on a Detective or Inspector file forfeits its +50 no-peek bonus.":"";
-  $("drawer").hidden=false;$("dq").value="";searchBook();$("dq").focus();
+  $("drawer").hidden=false;$("dq").value="";S.dsrc="all";srcChips();searchBook();$("dq").focus();
 }
 function closeBook(){$("drawer").hidden=true;}
+const SRCS=[["all","All"],["regs","FPI Regs 2019"],["master","Master Circular"],["circ","Circulars"],["swagat","SWAGAT-FI SOP"]];
+function srcOf(cite){const t=(cite||"").toLowerCase();return t.startsWith("fpi regs")?"regs":t.startsWith("master c")?"master":t.startsWith("swagat")?"swagat":t.startsWith("sebi circular")||t.startsWith("circular")?"circ":"other";}
+function srcChips(){
+  const n={all:CASES.length};CASES.forEach(c=>{const k=srcOf(c.cite);n[k]=(n[k]||0)+1;});
+  $("dsrc").innerHTML=SRCS.filter(([k])=>n[k]).map(([k,l])=>`<button type="button" data-s="${k}" aria-pressed="${(S.dsrc||"all")===k}">${l} (${n[k]})</button>`).join("");
+  $("dsrc").querySelectorAll("button").forEach(b=>b.onclick=()=>{S.dsrc=b.dataset.s;srcChips();searchBook();});
+}
 function searchBook(){
-  const q=$("dq").value.trim().toLowerCase(),box=$("dres");
-  if(!q){box.innerHTML='<p class="note">Type a keyword. Results are rules and quotes from the wider bank; this file is left out.</p>';return;}
+  const q=$("dq").value.trim().toLowerCase(),box=$("dres"),sf=S.dsrc||"all";
+  if(!q&&sf==="all"){box.innerHTML='<p class="note">Type a keyword, or pick a source. Results are rules and quotes from the wider bank; this file is left out.</p>';return;}
   const toks=q.split(/\s+/),cur=S.cur!=null&&S.screen==="play"?CASES[S.cur].ref:"";
-  const hits=CASES.filter(c=>c.ref!==cur&&toks.every(t=>(c.title+" "+c.why+" "+c.cite+" "+(c.law||[]).map(l=>l[1]).join(" ")).toLowerCase().includes(t))).slice(0,12);
+  const hits=CASES.filter(c=>c.ref!==cur&&(sf==="all"||srcOf(c.cite)===sf)&&toks.every(t=>(c.title+" "+c.why+" "+c.cite+" "+(c.law||[]).map(l=>l[1]).join(" ")).toLowerCase().includes(t))).slice(0,12);
   box.innerHTML=hits.length?hits.map(c=>`<article><b>${esc(c.title)}</b>${esc(c.why)}<small>${esc(c.cite)}</small></article>`).join(""):'<p class="note">No rule matches.</p>';
 }
 $("dq").oninput=searchBook;$("dclose").onclick=closeBook;
