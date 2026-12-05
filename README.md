@@ -100,6 +100,18 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 - **Install as an app**: `manifest.webmanifest`, `icons/` and `sw.js` (network first, cache as offline fallback; database calls are never cached). Bump `V` in `sw.js` only if the cache shape changes.
 - **Admin page**: `admin.html` (not linked, `noindex`) lists the hardest cards and problem reports. It needs the admin key, which is checked on the server by `admin_hard_cards` and `admin_reports`; only its SHA-256 hash is stored (`admin_keys`). To rotate: run the SQL at the end of `supabase/extras.sql`.
 
+## Player sign-in (optional email code)
+
+Players can sign in with a 6-digit code sent to their email (Supabase Auth, no password). It only syncs progress (career, per-card memory, chapter stats, name) through `public.profiles`, where row-level security lets each user read and write only their own row. Playing without signing in is unchanged. Merging takes the larger counter and joins the sets, so progress is never lost. "Delete my account" calls `delete_my_account()`.
+
+One-time setup in the Supabase dashboard (not in the repo, and not something the code can do):
+1. Run `supabase/auth_profiles.sql` (already applied to the live project).
+2. Authentication, Email: keep the email provider on. Edit the **Magic Link** and **Confirm signup** templates so the body shows `{{ .Token }}` (the 6-digit code) instead of a link.
+3. Authentication, SMTP: add a custom SMTP sender (for example Brevo or Resend free tiers). The built-in sender allows only a few emails an hour and may not let you edit templates.
+4. Authentication, Rate limits: raise the email limit above the default once SMTP is set.
+
+Test without a real inbox: `tests/e2e/auth.js` mocks the auth endpoints.
+
 ## Tests and CI
 
 `tests/e2e/run.sh local` serves the site and runs the Playwright scripts with all Supabase calls blocked (this is what `.github/workflows/e2e.yml` runs on every push and pull request). `tests/e2e/run.sh live` also runs the room and report tests against the real database. Test rows use the name prefix `ZZ`; delete them afterwards:

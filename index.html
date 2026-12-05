@@ -374,6 +374,7 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
   @keyframes bob{50%{transform:translateY(-6px) rotate(-4deg)}}
 }
 /* phone first: later rules win, so this block stays last */
+.acct{margin:10px 0}.acct input{width:100%;font:inherit}
 html{-webkit-text-size-adjust:100%}
 html,body{overflow-x:clip}
 button,summary,[role=radio],[role=checkbox],.linkbtn{touch-action:manipulation;-webkit-tap-highlight-color:rgba(224,166,63,.25)}
@@ -695,7 +696,7 @@ function pick(j){
     if(S.strikesOn&&!RM)S.strikeN++;}
   if(!RM)memSet(m);
   S.hist.push({k:S.cur,ok,d:c.d,picked:k,perm:S.perm.slice(),pts,trap,oath:!!(S.oath&&c.d===3&&!RM),oathLoss,strike:!ok&&S.strikesOn&&!RM,bonus:ok?{streak:bonusStreakOf(pts,c.d),speed:spd,nopeek:nop}:null,timeout:j<0});
-  saveRound();if(RM&&!RM.noSend)roomSend({idx:RM.paced?RM.cur:S.used.length-1,pick:k,ok,pts,ms:Date.now()-(S.qStart||Date.now())});render();
+  syncSoon();saveRound();if(RM&&!RM.noSend)roomSend({idx:RM.paced?RM.cur:S.used.length-1,pick:k,ok,pts,ms:Date.now()-(S.qStart||Date.now())});render();
   const d=document.querySelector(".debrief");if(d)d.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
 }
 function next(){if(S.room&&S.room.paced)return;S.view=null;if(OUT()){S.suspended=true;S.ended=true;return finish();}if(S.hist.length>=S.len)return finish();draw();render();window.scrollTo({top:0});}
@@ -706,7 +707,7 @@ function finish(){
   const before=careerGet(),after=before+S.score;lsSet("cdl-career",String(after));
   S.career=titleOf(after);S.promo=titleOf(before).name!==S.career.name?S.career.name:null;
   if(S.mode==="daily"){const k="cdl-daily-"+S.daily.key;if(S.score>(+lsGet(k)||0))lsSet(k,String(S.score));}
-  render();window.scrollTo({top:0});
+  syncSoon();render();window.scrollTo({top:0});
 }
 
 function render(){
@@ -733,7 +734,7 @@ function renderIntro(){
     <h2>Every file hides a breach. <span>Find it before compliance does.</span></h2>
     <p class="lede">Real situations from FPI custody desks: investor groups, category changes, KYC, investment limits, SWAGAT-FI and GS-FPI. Get one right and the next file is harder. Miss one and it eases off.</p>
     <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}</p>
-    ${progressHTML()}
+    ${progressHTML()}<section class="acct" id="acct" aria-label="Account"></section>
     <ul class="proof">
       <li><b>Adaptive</b>Rookie to Inspector as you go</li>
       <li><b>Cited</b>Every answer quotes the regulation</li>
@@ -763,6 +764,7 @@ function renderIntro(){
     </article>
   </section>`;
   $("name").value=S.name||"";
+  if(typeof AUTH!=="undefined"&&AUTH&&ACC)acctRender();
   if($("progClear"))$("progClear").onclick=()=>{if(confirm("Clear your chapter progress and the list of missed files on this device?")){const m=memGet();delete m.cs;delete m.cm;memSet(m);if(S.mode==="review")S.mode="classic";renderIntro();}};
   document.querySelectorAll(".len[data-n]").forEach(b=>b.onclick=()=>{S.name=$("name").value;S.len=+b.dataset.n;lsSet("cdl-len",String(S.len));renderIntro();});
   document.querySelectorAll(".len[data-bt]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-bt",b.dataset.bt);renderIntro();});
@@ -1460,6 +1462,81 @@ start();BANK.ready=loadBank();roomBoot();
     navigator.serviceWorker.register("sw.js").catch(()=>{});
   }
 })();
+
+/* ---- optional player sign-in: email code (OTP) through Supabase Auth, progress sync only ---- */
+var AUTH={
+  get(){try{return JSON.parse(lsGet("cdl-auth")||"null");}catch(e){return null;}},
+  set(v){if(v)lsSet("cdl-auth",JSON.stringify(v));else{try{localStorage.removeItem("cdl-auth");}catch(e){}}},
+  async call(path,body){
+    const r=await fetch(CFG.supabaseUrl.replace(/\/$/,"")+"/auth/v1"+path,{method:"POST",headers:{apikey:CFG.supabaseAnonKey,"Content-Type":"application/json"},body:JSON.stringify(body)});
+    const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.msg||j.error_description||j.message||j.error_code||"http_"+r.status);return j;},
+  save(j,prev){const u=j.user||{};AUTH.set({at:j.access_token,rt:j.refresh_token,exp:Date.now()+((j.expires_in||3600)-60)*1000,email:u.email||(prev&&prev.email)||"",uid:u.id||(prev&&prev.uid)||""});},
+  async token(){const s=AUTH.get();if(!s)return null;if(Date.now()<s.exp)return s.at;
+    try{const j=await AUTH.call("/token?grant_type=refresh_token",{refresh_token:s.rt});AUTH.save(j,s);return j.access_token;}catch(e){if(!navigator.onLine)return null;AUTH.set(null);return null;}}
+};
+const AUTHERR=m=>/rate|too many|seconds/i.test(m)?"Too many codes requested. Wait a minute and try again.":/invalid|expired|otp/i.test(m)?"That code is wrong or has expired. Request a new one.":/email/i.test(m)?"That email address does not look right.":"Could not sign in right now. Try again in a moment.";
+async function profReq(method,body){
+  const t=await AUTH.token(),s=AUTH.get();if(!t||!s)return null;
+  const url=CFG.supabaseUrl.replace(/\/$/,"")+"/rest/v1/profiles"+(method==="GET"?"?user_id=eq."+encodeURIComponent(s.uid)+"&select=name,career,mem":"?on_conflict=user_id");
+  const r=await fetch(url,{method,headers:{apikey:CFG.supabaseAnonKey,Authorization:"Bearer "+t,"Content-Type":"application/json",Prefer:"resolution=merge-duplicates,return=minimal"},body:body?JSON.stringify(body):undefined});
+  if(!r.ok)throw new Error("http_"+r.status);return method==="GET"?r.json():null;}
+/* merge never loses progress: counters take the larger value, sets are joined */
+function mergeMem(a,b){
+  a=a||{};b=b||{};const o={};
+  o.miss={};for(const k of new Set([...Object.keys(a.miss||{}),...Object.keys(b.miss||{})]))o.miss[k]=Math.max((a.miss||{})[k]||0,(b.miss||{})[k]||0);
+  o.won=Object.assign({},a.won,b.won);
+  o.seen={};for(const k of new Set([...Object.keys(a.seen||{}),...Object.keys(b.seen||{})]))o.seen[k]=Math.max((a.seen||{})[k]||0,(b.seen||{})[k]||0);
+  o.cm={};for(const k of new Set([...Object.keys(a.cm||{}),...Object.keys(b.cm||{})])){const x=(a.cm||{})[k],y=(b.cm||{})[k];o.cm[k]=!x?y:!y?x:(x.w+x.r>=y.w+y.r?x:y);}
+  o.cs={};for(const k of new Set([...Object.keys(a.cs||{}),...Object.keys(b.cs||{})])){const x=(a.cs||{})[k],y=(b.cs||{})[k];o.cs[k]=!x?y:!y?x:(x.a>=y.a?x:y);}
+  return o;}
+var SYNC={busy:false,t:0,msg:""};
+async function syncNow(){
+  if(!AUTH.get()||SYNC.busy)return;SYNC.busy=true;
+  try{
+    const rows=await profReq("GET"),rem=rows&&rows[0]||null;
+    const mem=mergeMem(memGet(),rem&&rem.mem),career=Math.max(careerGet(),rem?+rem.career||0:0),name=lsGet("cdl-name")||(rem&&rem.name)||"";
+    memSet(mem);lsSet("cdl-career",String(career));if(name&&!lsGet("cdl-name"))lsSet("cdl-name",name);
+    await profReq("POST",{user_id:AUTH.get().uid,name:name.slice(0,24)||null,career,mem,updated_at:new Date().toISOString()});
+    SYNC.msg="Saved "+new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
+  }catch(e){SYNC.msg="Could not sync just now. It will retry.";}
+  SYNC.busy=false;if(S&&S.screen==="intro"){if(S.name===""&&lsGet("cdl-name"))S.name=lsGet("cdl-name");acctRender();}
+}
+function syncSoon(){if(!AUTH.get())return;clearTimeout(SYNC.t);SYNC.t=setTimeout(syncNow,2500);}
+var ACC={step:"email",email:"",msg:"",busy:false,cool:0};
+function acctRender(){
+  const el=document.getElementById("acct");if(!el)return;const s=AUTH.get();
+  if(s){el.innerHTML=`<div class="eyebrow">Signed in</div><p class="note" style="margin:4px 0">${esc(s.email)} · progress syncs across your devices. ${esc(SYNC.msg)}</p>
+    <div class="row" style="margin:6px 0 0"><button class="btn ghost" id="acctOut" type="button">Sign out</button><button class="btn ghost" id="acctDel" type="button">Delete my account</button></div><p class="err" id="acctMsg" role="status">${esc(ACC.msg)}</p>`;
+    document.getElementById("acctOut").onclick=()=>{AUTH.set(null);ACC={step:"email",email:"",msg:"",busy:false,cool:0};SYNC.msg="";acctRender();};
+    document.getElementById("acctDel").onclick=async()=>{
+      if(!confirm("Delete your account and the progress saved online? Progress on this device stays."))return;
+      try{const t=await AUTH.token();const r=await fetch(CFG.supabaseUrl.replace(/\/$/,"")+"/rest/v1/rpc/delete_my_account",{method:"POST",headers:{apikey:CFG.supabaseAnonKey,Authorization:"Bearer "+t,"Content-Type":"application/json"},body:"{}"});if(!r.ok)throw 0;AUTH.set(null);ACC={step:"email",email:"",msg:"Account deleted.",busy:false,cool:0};}catch(e){ACC.msg="Could not delete just now. Try again.";}acctRender();};
+    return;}
+  if(ACC.step==="email"){
+    el.innerHTML=`<details><summary class="linkbtn" style="display:inline-block">Save my progress across devices</summary>
+      <form id="acctForm" style="display:grid;gap:8px;margin-top:8px"><label for="acctEmail">Email (we send a 6-digit code, no password)</label>
+      <input type="email" id="acctEmail" autocomplete="email" inputmode="email" maxlength="120" required value="${esc(ACC.email)}">
+      <div class="row" style="margin:0"><button class="btn" id="acctSend" type="submit" ${ACC.busy?"disabled":""}>Email me a code</button></div>
+      <p class="note" style="margin:0">We store your email, name and progress only. Playing without signing in works exactly as before. You can delete your account any time.</p>
+      <p class="err" id="acctMsg" role="status">${esc(ACC.msg)}</p></form></details>`;
+    if(ACC.msg)el.querySelector("details").open=true;
+    document.getElementById("acctForm").onsubmit=async e=>{e.preventDefault();const em=document.getElementById("acctEmail").value.trim().toLowerCase();ACC.email=em;ACC.busy=true;ACC.msg="";acctRender();
+      try{await AUTH.call("/otp",{email:em,create_user:true});ACC.step="code";ACC.cool=Date.now()+60000;ACC.msg="";}catch(x){ACC.msg=AUTHERR(String(x.message));}
+      ACC.busy=false;acctRender();};
+  }else{
+    el.innerHTML=`<div class="eyebrow">Check your email</div><form id="acctForm" style="display:grid;gap:8px;margin-top:6px"><label for="acctCode">Enter the code we sent to ${esc(ACC.email)}</label>
+      <input type="text" id="acctCode" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" maxlength="8" required style="letter-spacing:.3em">
+      <div class="row" style="margin:0"><button class="btn" id="acctVerify" type="submit" ${ACC.busy?"disabled":""}>Sign in</button><button class="btn ghost" id="acctBack" type="button">Use another email</button></div>
+      <p class="err" id="acctMsg" role="status">${esc(ACC.msg)}</p></form>`;
+    document.getElementById("acctCode").focus();
+    document.getElementById("acctBack").onclick=()=>{ACC.step="email";ACC.msg="";acctRender();};
+    document.getElementById("acctForm").onsubmit=async e=>{e.preventDefault();const c=document.getElementById("acctCode").value.replace(/\D/g,"");ACC.busy=true;ACC.msg="";acctRender();
+      try{const j=await AUTH.call("/verify",{type:"email",email:ACC.email,token:c});AUTH.save(j);ACC={step:"email",email:"",msg:"",busy:false,cool:0};SYNC.msg="Syncing…";acctRender();syncNow();return;}catch(x){ACC.msg=AUTHERR(String(x.message));}
+      ACC.busy=false;acctRender();};
+  }
+}
+if(document.getElementById("acct"))acctRender();
+if(AUTH.get())setTimeout(syncNow,1200);
 </script>
 </body>
 </html>
