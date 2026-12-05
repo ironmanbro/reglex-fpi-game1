@@ -4,7 +4,7 @@
   "name": "reglex",
   "compatibility_date": "2026-10-01",
   "build": {
-    "command": "rm -rf dist && mkdir dist && cp index.html questions.csv config.js og.png dist/ && cp -r vendor dist/vendor"
+    "command": "rm -rf dist && mkdir dist && cp index.html admin.html sw.js manifest.webmanifest questions.csv config.js og.png dist/ && cp -r icons dist/icons && cp -r vendor dist/vendor"
   },
   "assets": {
     "directory": "./dist"

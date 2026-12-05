@@ -20,6 +20,8 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 | Path | What it is |
 |---|---|
 | `index.html` | The game, noir design (served by GitHub Pages from the repo root) |
+| `admin.html`, `manifest.webmanifest`, `sw.js`, `icons/` | Private admin view, installable-app files |
+| `supabase/extras.sql` | Name check, problem reports, admin RPCs |
 | `og.png` | 1200×630 link preview image for LinkedIn and other sites |
 | `designs/classic/index.html` | Previous light "Custody Desk League" design |
 | `questions.csv` | The question bank the game reads at load time |
@@ -28,7 +30,7 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 | `supabase/supabase-setup.sql` | Creates the `scores` table and its access rules |
 | `designs/noir/index.html` | Early noir prototype (built-in questions only) |
 | `tools/` | Scripts that rebuild the workbook and CSV from `tools/data/questions.json`, and extract regulation quotes |
-| `tests/` | Playwright scripts used to test rounds, the answer review and locked review (reference) |
+| `tests/e2e/`, `.github/workflows/e2e.yml` | Playwright end-to-end tests and CI (`tests/` also holds older reference scripts) |
 
 **Where the right answer sits.** The position of the correct option (A to D) is planned for each round, not left to chance: never the same position three times in a row, no A,B,A,B pattern, no A,B,C staircase, and all four positions used about equally. Daily and room rounds plan it from the same seed, so everyone sees the same order.
 
@@ -86,6 +88,27 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 - Backend: `supabase/rooms.sql` (run once in the Supabase SQL editor). Tables are closed to visitors; the page calls functions only (`room_create`, `room_join`, `room_decide`, `room_start`, `room_answer`, `room_reveal`, `room_next`, `room_close`, `room_state`, `room_public_list`, `room_player_log`). The page polls `room_state` every 1.5 seconds. Rooms are deleted after 24 hours.
 - Limit: scores are counted in the browser. The server caps points per answer and enforces file order, but a player who reads the public CSV can answer perfectly. Fine for friends, a class or a team; not for prizes.
 - Design and plan: `docs/superpowers/specs/2026-12-04-rooms-design.md`, `docs/superpowers/plans/2026-12-04-rooms.md`.
+
+## Reporting, review and install
+
+- **Report a problem**: every case has a button that sends the card reference, a reason and an optional 300-character note to `card_reports` through the `report_card` RPC. Rate-limited and length-checked on the server; no personal information is stored.
+- **Name check**: room names go through `_name_ok` on the server (token based, so real names are not caught by accident). Same message for every refusal.
+- **Review my misses**: a mode that deals only the files you got wrong and have not since beaten twice. Per-card results live in `localStorage` (`cdl-mem.cm`), nothing is sent for this.
+- **Progress by chapter**: accuracy per chapter on the start screen (`cdl-mem.cs`), with a clear button.
+- **Save as image**: the end screen draws a 1080x1080 scorecard on a canvas and shares it (Web Share) or downloads a PNG.
+- **Rules as of**: each case shows its `as_of` date in the debrief; the footer links a change log. Edit the list in `index.html` (`#clogbox`) when cases change.
+- **Install as an app**: `manifest.webmanifest`, `icons/` and `sw.js` (network first, cache as offline fallback; database calls are never cached). Bump `V` in `sw.js` only if the cache shape changes.
+- **Admin page**: `admin.html` (not linked, `noindex`) lists the hardest cards and problem reports. It needs the admin key, which is checked on the server by `admin_hard_cards` and `admin_reports`; only its SHA-256 hash is stored (`admin_keys`). To rotate: run the SQL at the end of `supabase/extras.sql`.
+
+## Tests and CI
+
+`tests/e2e/run.sh local` serves the site and runs the Playwright scripts with all Supabase calls blocked (this is what `.github/workflows/e2e.yml` runs on every push and pull request). `tests/e2e/run.sh live` also runs the room and report tests against the real database. Test rows use the name prefix `ZZ`; delete them afterwards:
+
+```sql
+delete from public.rounds where name like 'ZZ%';
+delete from public.card_reports where note like 'ZZ%';
+with t as (select distinct code from room_players where name like 'ZZ %') delete from rooms where code in (select code from t);
+```
 
 ## Fallback cases
 

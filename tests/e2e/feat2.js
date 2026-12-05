@@ -1,0 +1,20 @@
+const {chromium}=require('playwright');
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext({acceptDownloads:true,viewport:{width:1000,height:900}});const p=await ctx.newPage();
+const errs=[];p.on('pageerror',e=>errs.push(e.message));p.on('console',m=>{if(m.type()==='error')errs.push(m.text())});
+const ok=(n,c)=>console.log((c?'PASS ':'FAIL ')+n);
+await p.goto(''+(process.env.BASE||'http://localhost:8771').replace(/\/$/,'')+'/?sw=1');await p.waitForSelector('#go');
+ok('manifest linked',await p.evaluate(()=>!!document.querySelector('link[rel=manifest]')));
+const mf=await p.request.get(''+(process.env.BASE||'http://localhost:8771').replace(/\/$/,'')+'/manifest.webmanifest');ok('manifest 200',mf.ok());
+ok('icon 200',(await p.request.get(''+(process.env.BASE||'http://localhost:8771').replace(/\/$/,'')+'/icons/icon-512.png')).ok());
+await p.waitForTimeout(1200);
+ok('sw registered',await p.evaluate(async()=>!!(await navigator.serviceWorker.getRegistration())));
+await p.click('summary:has-text("About")');await p.click('#clogOpen');ok('changelog opens',await p.isVisible('#clogbox'));
+await p.keyboard.press('Escape');ok('changelog closes',!(await p.isVisible('#clogbox')));
+await p.fill('#name','ZZ img');await p.click('#go');
+for(let i=0;i<10;i++){await p.waitForSelector('.opt, [data-k]',{timeout:5000}).catch(()=>{});const o=p.locator('button.opt, .opts button').first();await o.click();await p.waitForTimeout(150);
+  const nx=p.locator('#next');if(await nx.count()){await nx.click();}else{await p.keyboard.press('Enter');}await p.waitForTimeout(150);if(await p.locator('#shareImg').count())break;}
+ok('end screen',await p.locator('#shareImg').count()>0);
+const [d]=await Promise.all([p.waitForEvent('download',{timeout:10000}).catch(()=>null),p.click('#shareImg')]);
+if(d){const path=require('os').tmpdir()+'/sc.png';await d.saveAs(path);ok('image downloaded',require('fs').statSync(path).size>5000);}else ok('image downloaded',false);
+ok('as-of in debrief',(await p.content()).includes('rules as of Dec 2026'));
+console.log('errs',errs.filter(e=>!/Failed to load resource/.test(e)));await b.close();})();
