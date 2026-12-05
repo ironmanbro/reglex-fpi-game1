@@ -23,7 +23,7 @@ const pool=await p.evaluate(()=>reviewPool().length);ok(pool>=1,'review pool has
 ok(!(await p.locator('[data-m=review]').isDisabled()),'review mode enabled');out.push('review label: '+(await p.innerText('[data-m=review]')).replace(/\n/g,' '));
 await p.click('[data-m=review]');await p.fill('#name','ZZ Feat');await p.click('#go');await p.waitForTimeout(500);
 const first=await p.evaluate(()=>CASES[S.cur].ref);ok(missed.includes(first),'review round serves a missed file ('+first+')');ok(await p.evaluate(()=>S.len)===Math.min(10,pool),'round length capped at pool size: '+await p.evaluate(()=>S.len));
-// answer it right twice via direct memory to test graduation
-await p.evaluate(()=>{const m=memGet();for(const k of Object.keys(m.cm))m.cm[k].r=2;memSet(m);});
-ok(await p.evaluate(()=>reviewPool().length)===0,'two right in a row removes a file from the pool');
+// answer it right three times via direct memory to test graduation
+await p.evaluate(()=>{const m=memGet();for(const k of Object.keys(m.cm))m.cm[k].r=3;memSet(m);});
+ok(await p.evaluate(()=>reviewPool().length)===0,'three right in a row removes a file from the pool');
 console.log(out.join('\n'),'\nerrs',JSON.stringify(errs));await b.close()})()
