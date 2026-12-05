@@ -2,25 +2,52 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>Reglex admin</title>
 <style>
-body{font:15px/1.5 system-ui,sans-serif;background:#0c0b08;color:#e6d9bb;margin:0;padding:20px;max-width:980px;margin-inline:auto}
-h1{font-size:20px;color:#e0a63f}input,button{font:inherit;padding:8px 12px;border-radius:2px;border:1px solid #6e5121;background:#1a1712;color:#e6d9bb}
-button{background:#e0a63f;color:#0c0b08;cursor:pointer;border:0}table{border-collapse:collapse;width:100%;margin:10px 0 24px}
-th,td{padding:6px 8px;border-bottom:1px solid #2a2418;text-align:left;font-size:14px}th{color:#e0a63f}.err{color:#e07a67}.note{color:#9c8d6e;font-size:13px}
+body{font:15px/1.5 system-ui,sans-serif;background:#0c0b08;color:#e6d9bb;margin:0;padding:16px;max-width:1040px;margin-inline:auto}
+h1{font-size:20px;color:#e0a63f;margin:0 0 8px}h2{font-size:17px;color:#e0a63f;margin:24px 0 6px}
+input,select,button{font:inherit;padding:8px 12px;border-radius:2px;border:1px solid #6e5121;background:#1a1712;color:#e6d9bb;min-height:40px}
+button{background:#e0a63f;color:#0c0b08;cursor:pointer;border:0}button.g{background:#1a1712;color:#e6d9bb;border:1px solid #6e5121}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%;margin:8px 0 12px;min-width:640px}
+th,td{padding:6px 8px;border-bottom:1px solid #2a2418;text-align:left;font-size:14px;vertical-align:top}th{color:#e0a63f;white-space:nowrap}
+.err{color:#e07a67}.note{color:#9c8d6e;font-size:13px}.flag{color:#0c0b08;background:#e07a67;padding:1px 6px;border-radius:2px;font-size:12px;white-space:nowrap;display:inline-block;margin:1px 0}
+.flag.w{background:#e0a63f}.key{color:#93b86c;font-weight:700}details{margin:2px 0}summary{cursor:pointer;color:#e0a63f}
+.dim{opacity:.55}
 </style></head><body>
 <h1>Reglex admin</h1>
-<form id="f"><input id="k" type="password" placeholder="Admin key" autocomplete="off" required> <input id="min" type="number" min="1" value="5" style="width:70px" title="Minimum answers per card"> <button>Load</button></form>
+<form id="f"><input id="k" type="password" placeholder="Admin key" autocomplete="off" required> <label class="note">min answers per card <input id="min" type="number" min="1" value="5" style="width:70px"></label> <button>Load</button></form>
 <p class="err" id="e" role="status"></p><p class="note" id="sum"></p>
-<h2>Hardest cards (most often wrong)</h2><div id="hard"></div>
-<h2>Problem reports</h2><div id="rep"></div>
-<script src="config.js"></script><script>const CFG=window.CDL_CONFIG;</script>
+<div id="tools" hidden><button class="g" id="dl" type="button">Download fix list (CSV)</button></div>
+<h2>Cards players get wrong most often</h2><p class="note">Flags: <span class="flag">Key may be wrong</span> a wrong option is chosen more often than the marked answer. <span class="flag w">Strong distractor</span> one wrong option gets over half the picks. Check the quoted rule before changing anything.</p><div class="wrap" id="hard"></div>
+<h2>Problem reports</h2><div class="wrap" id="rep"></div>
+<script src="config.js"></script>
 <script>
-const $=id=>document.getElementById(id),esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CFG=window.CDL_CONFIG,$=id=>document.getElementById(id),esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 function rpc(n,a){return fetch(CFG.supabaseUrl+"/rest/v1/rpc/"+n,{method:"POST",body:JSON.stringify(a),headers:{apikey:CFG.supabaseAnonKey,Authorization:"Bearer "+CFG.supabaseAnonKey,"Content-Type":"application/json"}})
-  .then(async r=>{const j=await r.json().catch(()=>null);if(!r.ok)throw new Error(j&&j.message||"http_"+r.status);return j;});}
-$("f").onsubmit=async e=>{e.preventDefault();$("e").textContent="";const key=$("k").value;
-  try{const [h,r]=await Promise.all([rpc("admin_hard_cards",{p_key:key,p_min:+$("min").value||5}),rpc("admin_reports",{p_key:key,p_limit:100})]);
-    $("sum").textContent=h.rounds+" rounds, "+h.answers+" answers recorded.";
-    $("hard").innerHTML=h.cards.length?"<table><tr><th>Card</th><th>Answers</th><th>Wrong %</th><th>A</th><th>B</th><th>C</th><th>D</th><th>Trap flag</th></tr>"+h.cards.map(c=>`<tr><td>${esc(c.ref)}</td><td>${c.n}</td><td>${c.wrong_pct}%</td><td>${c.A}</td><td>${c.B}</td><td>${c.C}</td><td>${c.D}</td><td>${c.T}</td></tr>`).join("")+"</table>":'<p class="note">No card has that many answers yet.</p>';
-    $("rep").innerHTML=r.length?"<table><tr><th>When</th><th>Card</th><th>Reason</th><th>Note</th></tr>"+r.map(x=>`<tr><td>${esc((x.created_at||"").slice(0,16).replace("T"," "))}</td><td>${esc(x.ref)}</td><td>${esc(x.reason)}</td><td>${esc(x.note)}</td></tr>`).join("")+"</table>":'<p class="note">No reports yet.</p>';
-  }catch(x){$("e").textContent=/not_admin/.test(x.message)?"Wrong key.":"Could not load: "+x.message;}};
+  .then(async r=>{const t=await r.text();let j=null;try{j=t?JSON.parse(t):null}catch(e){}if(!r.ok)throw new Error(j&&j.message||"http_"+r.status);return j;});}
+function parseCSV(t){const rows=[];let r=[],c="",q=false;t=t.replace(/^﻿/,"");
+  for(let i=0;i<t.length;i++){const ch=t[i];if(q){if(ch==='"'){if(t[i+1]==='"'){c+='"';i++;}else q=false;}else c+=ch;}
+    else if(ch==='"')q=true;else if(ch===","){r.push(c);c="";}else if(ch==="\n"||ch==="\r"){if(ch==="\r"&&t[i+1]==="\n")i++;r.push(c);c="";rows.push(r);r=[];}else c+=ch;}
+  if(c||r.length){r.push(c);rows.push(r);}const h=rows.shift();return rows.filter(x=>x.length>1).map(x=>Object.fromEntries(h.map((k,i)=>[k,x[i]])));}
+let BANK={},KEY="",FIX=[];
+async function loadBank(){try{const t=await (await fetch("questions.csv?v="+Date.now())).text();parseCSV(t).forEach(r=>BANK[r.ref]=r);}catch(e){}}
+const L="ABCD";
+function cardInfo(ref){const c=BANK[ref];if(!c)return "";return `<details><summary>${esc(c.title||ref)}</summary><div class="note"><b>${esc(c.question)}</b><br>${L.split("").map(x=>`<span class="${c.answer===x?"key":""}">${x}. ${esc(c["option_"+x])}</span>`).join("<br>")}<br><i>${esc(c.explanation)}</i><br>${esc(c.citation)}</div></details>`;}
+function flagsOf(c,b){const f=[];if(!b||c.n<5)return f;const key=b.answer,pk=+c[key]||0;
+  const wrong=L.split("").filter(x=>x!==key).map(x=>({x,v:+c[x]||0})).sort((a,b)=>b.v-a.v)[0];
+  if(wrong&&wrong.v>pk)f.push({t:"Key may be wrong",h:1,note:"option "+wrong.x+" picked "+wrong.v+" times vs "+pk+" for the marked answer "+key});
+  else if(wrong&&c.n&&wrong.v/c.n>.5)f.push({t:"Strong distractor",h:0,note:"option "+wrong.x+" took "+Math.round(100*wrong.v/c.n)+"% of picks"});return f;}
+function csvq(v){return '"'+String(v==null?"":v).replace(/"/g,'""')+'"';}
+async function load(){$("e").textContent="";
+  try{const [h,r]=await Promise.all([rpc("admin_hard_cards",{p_key:KEY,p_min:+$("min").value||5}),rpc("admin_reports",{p_key:KEY,p_limit:200})]);
+    $("sum").textContent=h.rounds+" rounds, "+h.answers+" answers recorded. "+r.filter(x=>x.status==="open").length+" open reports.";FIX=[];
+    $("hard").innerHTML=h.cards.length?"<table><tr><th>Card</th><th>Answers</th><th>Wrong</th><th>A</th><th>B</th><th>C</th><th>D</th><th>Trap flag</th><th>Check</th></tr>"+h.cards.map(c=>{const b=BANK[c.ref],fl=flagsOf(c,b);
+      fl.forEach(x=>FIX.push([c.ref,"data",x.t,x.note]));
+      return `<tr><td>${esc(c.ref)}${cardInfo(c.ref)}</td><td>${c.n}</td><td>${c.wrong_pct}%</td>${L.split("").map(x=>`<td class="${b&&b.answer===x?"key":""}">${c[x]}</td>`).join("")}<td>${c.T}</td><td>${fl.map(x=>`<span class="flag ${x.h?"":"w"}" title="${esc(x.note)}">${x.t}</span>`).join("<br>")}</td></tr>`;}).join("")+"</table>"
+      :'<p class="note">No card has that many answers yet. Lower the minimum, or wait for more rounds.</p>';
+    $("rep").innerHTML=r.length?"<table><tr><th>When</th><th>Card</th><th>Reason</th><th>Note</th><th>Status</th></tr>"+r.map(x=>{if(x.status==="open")FIX.push([x.ref,"report",x.reason,x.note]);
+      return `<tr class="${x.status!=="open"?"dim":""}"><td>${esc((x.created_at||"").slice(0,16).replace("T"," "))}</td><td>${esc(x.ref)}${cardInfo(x.ref)}</td><td>${esc(x.reason)}</td><td>${esc(x.note)}</td><td><select data-id="${x.id}">${["open","fixed","dismissed"].map(s=>`<option ${s===x.status?"selected":""}>${s}</option>`).join("")}</select></td></tr>`;}).join("")+"</table>":'<p class="note">No reports yet.</p>';
+    $("tools").hidden=false;
+  }catch(x){$("e").textContent=/not_admin/.test(x.message)?"Wrong key.":"Could not load: "+x.message;}}
+$("f").onsubmit=async e=>{e.preventDefault();KEY=$("k").value;await loadBank();load();};
+document.addEventListener("change",async e=>{const s=e.target;if(s.dataset&&s.dataset.id){try{await rpc("admin_set_report",{p_key:KEY,p_id:+s.dataset.id,p_status:s.value});load();}catch(x){$("e").textContent="Could not save: "+x.message;}}});
+$("dl").onclick=()=>{const t="﻿"+[["ref","source","what","detail"],...FIX].map(r=>r.map(csvq).join(",")).join("\r\n"),a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv"}));a.download="reglex-fix-list.csv";document.body.appendChild(a);a.click();a.remove();};
 </script></body></html>
