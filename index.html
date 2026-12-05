@@ -100,6 +100,17 @@ input[type=text]{width:100%;max-width:360px;font:inherit;font-family:var(--f-typ
 .chip{font-family:var(--f-type);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border:1px solid currentColor;border-radius:2px}
 .chip.rk{color:var(--ink-soft)} .chip.ver{color:#8a5a00;background:rgba(224,166,63,.25)}
 .stamp{position:absolute;right:22px;bottom:22px;font-family:var(--f-display);font-weight:700;font-size:30px;letter-spacing:.12em;text-transform:uppercase;padding:4px 14px;border:4px solid currentColor;border-radius:4px;transform:rotate(-11deg);opacity:.85;mix-blend-mode:multiply;pointer-events:none}
+.tog{font:inherit;font-size:13px;text-align:left;padding:8px 12px;background:transparent;color:var(--ink);border:1px solid var(--ink);border-radius:2px;cursor:pointer}
+.tog[aria-checked="true"]{background:var(--ink);color:var(--manila)}
+.strikes{display:flex;align-items:center;gap:6px;margin:6px 0;font-family:var(--f-type);font-size:12px;color:var(--smoke)}
+.strikes i{width:14px;height:14px;border:2px solid var(--rule);border-radius:50%}.strikes i.hit{background:var(--blood);border-color:var(--blood)}
+.oathrow{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 10px}
+.oath{font-family:var(--f-display);letter-spacing:.06em;text-transform:uppercase;font-size:14px;padding:8px 14px;background:transparent;color:var(--amber);border:1px solid var(--amber-dim);border-radius:2px;cursor:pointer}
+.oath[aria-pressed="true"]{background:var(--amber);color:var(--night)}.oathrow small{color:var(--smoke);font-family:var(--f-type);font-size:12px}
+.timer.rush #tsec{font-variant-numeric:tabular-nums}
+.notice{display:flex;flex-direction:column;gap:2px;border:3px solid var(--blood);color:var(--blood);padding:8px 14px;margin:10px 0;border-radius:3px;transform:rotate(-1.5deg);font-family:var(--f-display);letter-spacing:.08em;text-transform:uppercase;background:rgba(196,67,47,.08)}
+.notice b{font-size:20px}.notice span{font-size:13px;font-family:var(--f-type);letter-spacing:0;text-transform:none;color:var(--bone)}.notice.big b{font-size:26px}
+@media (prefers-reduced-motion:no-preference){.notice{animation:slam .35s cubic-bezier(.2,1.7,.4,1)}@keyframes slam{from{transform:rotate(-1.5deg) scale(1.8);opacity:0}to{transform:rotate(-1.5deg) scale(1);opacity:1}}}
 .stamp.ok{color:#2f5d1e} .stamp.bad{color:var(--blood)}
 @media (prefers-reduced-motion:no-preference){.folder:has(.stamp.bad){animation:shake .38s .12s}@keyframes shake{20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}}
 @media (prefers-reduced-motion:no-preference){.stamp{animation:thud .3s cubic-bezier(.2,1.7,.4,1)}@keyframes thud{from{transform:rotate(-11deg) scale(2.2);opacity:0}to{transform:rotate(-11deg) scale(1);opacity:.85}}}
@@ -398,6 +409,9 @@ const TITLES=[[0,"Junior Analyst"],[1500,"Compliance Associate"],[4000,"Senior A
 const careerGet=()=>+lsGet("cdl-career")||0;
 function titleOf(n){let t=TITLES[0],i=0;TITLES.forEach((x,k)=>{if(n>=x[0]){t=x;i=k;}});const nx=TITLES[i+1];return {name:t[1],next:nx?nx[1]:null,toNext:nx?nx[0]-n:0};}
 const BLITZ_MS=60000;
+const RUSH_PER=35000;   /* settlement rush: 35 s of market clock per file in the round */
+const OUT=()=>!S.room&&S.strikesOn&&S.strikeN>=3;
+const rushMult=()=>S.mode==="rush"&&!S.room?1+.5*Math.max(0,S.rushEnd-Date.now())/S.rushTotal:1;   /* 1.5x at the open, 1.0x at the cut-off */
 const BMS=()=>S&&!S.room&&+lsGet("cdl-bt")===45000?45000:BLITZ_MS;   /* solo blitz can run at 45 s a file; rooms stay at 60 s */
 function hash32(str){let h=2166136261;for(let i=0;i<str.length;i++){h^=str.charCodeAt(i);h=Math.imul(h,16777619);}return h>>>0;}
 function rngFrom(seed){let a=seed>>>0;return function(){a=(a+0x6D2B79F5)|0;let t=Math.imul(a^(a>>>15),1|a);t=(t+Math.imul(t^(t>>>7),61|t))^t;return((t^(t>>>14))>>>0)/4294967296;};}
@@ -523,7 +537,7 @@ let saveQ=Promise.resolve();
 function saveRound(){
   if(!SAVE_ON||!S.rid)return;
   const body=JSON.stringify({p_id:S.rid,p_name:S.name,p_total:S.len,p_answered:S.hist.length,p_correct:S.correct,p_score:S.score,
-    p_finished:S.hist.length>=S.len,p_answers:S.hist.map(h=>({ref:CASES[h.k].ref,ok:h.ok,level:h.d,pick:h.picked<0?"T":"ABCD"[h.picked]}))});
+    p_finished:S.hist.length>=S.len||!!S.ended,p_answers:S.hist.map(h=>({ref:CASES[h.k].ref,ok:h.ok,level:h.d,pick:h.picked<0?"T":"ABCD"[h.picked]}))});
   saveQ=saveQ.then(()=>fetch(CFG.supabaseUrl.replace(/\/$/,"")+"/rest/v1/rpc/save_round",{method:"POST",keepalive:true,body,
     headers:{apikey:CFG.supabaseAnonKey,Authorization:"Bearer "+CFG.supabaseAnonKey,"Content-Type":"application/json"}})
     .then(r=>{if(!r.ok)console.warn("Reglex: score not saved, HTTP "+r.status);})).catch(e=>console.warn("Reglex: score not saved",e));
@@ -572,7 +586,7 @@ function drawNext(){
   for(let i=0;i<avail.length;i++){r-=ws[i];if(r<=0)return avail[i];}
   return avail[avail.length-1];
 }
-function draw(){const P=S.room?S.room.plan:S.mode==="daily"?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();if(!S.room){const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;}
+function draw(){const P=S.room?S.room.plan:S.mode==="daily"?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.oath=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();if(!S.room){const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;}
 function begin(){
   applyBank();
   const lens=LENGTHS.filter(n=>n<=CASES.length);if(!lens.includes(S.len))S.len=Math.max(...lens);
@@ -580,7 +594,8 @@ function begin(){
   if(!v){$("nameErr").textContent="Sign the duty roster first: enter your name.";$("name").focus();return;}
   S.name=v;lsSet("cdl-name",v);lsSet("cdl-len",String(S.len));
   lsSet("cdl-mode",S.mode);
-  Object.assign(S,{screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId(),flags:{},promo:null});
+  Object.assign(S,{screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId(),flags:{},promo:null,strikeN:0,strikesOn:lsGet("cdl-strikes")==="1",ended:false,suspended:false,cut:false,oath:false});
+  if(S.mode==="rush"){S.rushTotal=S.len*RUSH_PER;S.rushEnd=Date.now()+S.rushTotal;}
   if(S.mode==="daily"){S.daily=dailyPlan();S.len=S.daily.list.length;}
   S.pos=posSeq(S.len,Math.random);
   draw();render();window.scrollTo({top:0});
@@ -590,7 +605,7 @@ function pick(j){
   if(S.view!==null||S.picked!==null)return;
   const RM=S.room;if(RM&&RM.paced&&RM.st&&RM.st.phase==="reveal"&&!RM.noSend)return;
   const c=CASES[S.cur],k=j<0?-1:S.perm[j];S.picked=k;
-  const ok=k===c.ans;let pts=0;const left=Math.max(0,S.deadline-Date.now());let spd=0,nop=0,trap=0;
+  const ok=k===c.ans;let pts=0;const left=Math.max(0,S.deadline-Date.now());let spd=0,nop=0,trap=0,oathLoss=0,mult=1;
   const m=memGet(),t=topicOf(c);m.miss=m.miss||{};m.won=m.won||{};
   if(ok){
     const bonusStreak=Math.min(100,25*(S.streak||0));            /* +25 per correct answer in a row, max +100 */
@@ -600,15 +615,19 @@ function pick(j){
     const fl=S.flags[S.cur]||[];
     trap=!RM&&c.key!=null&&fl.length>=1&&fl.length<=2&&fl.includes(c.key)?25:0;   /* flagged the deciding detail (and at most one other) */
     pts=PTS[c.d]+bonusStreak+bonusNew+spd+nop+trap;
+    mult=rushMult();if(mult>1)pts=Math.round(pts*mult/5)*5;
+    if(S.oath&&c.d===3&&!RM)pts*=2;
     S.streak=(S.streak||0)+1;m.won[t]=1;m.miss[t]=Math.max(0,(m.miss[t]||0)-1);
     S.score+=pts;S.correct++;S.level=Math.min(3,S.level+1);
-  }else{S.streak=0;m.miss[t]=(m.miss[t]||0)+1;S.level=Math.max(1,S.level-1);}
+  }else{S.streak=0;m.miss[t]=(m.miss[t]||0)+1;S.level=Math.max(1,S.level-1);
+    if(S.oath&&c.d===3&&!RM){oathLoss=Math.min(S.score,PTS[c.d]);S.score-=oathLoss;}
+    if(S.strikesOn&&!RM)S.strikeN++;}
   if(!RM)memSet(m);
-  S.hist.push({k:S.cur,ok,d:c.d,picked:k,perm:S.perm.slice(),pts,trap,bonus:ok?{streak:bonusStreakOf(pts,c.d),speed:spd,nopeek:nop}:null,timeout:j<0});
+  S.hist.push({k:S.cur,ok,d:c.d,picked:k,perm:S.perm.slice(),pts,trap,oath:!!(S.oath&&c.d===3&&!RM),oathLoss,mult,strike:!ok&&S.strikesOn&&!RM,bonus:ok?{streak:bonusStreakOf(pts,c.d),speed:spd,nopeek:nop}:null,timeout:j<0});
   saveRound();if(RM&&!RM.noSend)roomSend({idx:RM.paced?RM.cur:S.used.length-1,pick:k,ok,pts,ms:Date.now()-(S.qStart||Date.now())});render();
   const d=document.querySelector(".debrief");if(d)d.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
 }
-function next(){if(S.room&&S.room.paced)return;S.view=null;if(S.hist.length>=S.len)return finish();draw();render();window.scrollTo({top:0});}
+function next(){if(S.room&&S.room.paced)return;S.view=null;if(OUT()){S.suspended=true;S.ended=true;return finish();}if(S.hist.length>=S.len)return finish();draw();render();window.scrollTo({top:0});}
 function finish(){
   if(S.room)return roomFinishLocal();
   S.screen="end";
@@ -657,8 +676,10 @@ function renderIntro(){
         <div class="modes" role="radiogroup" aria-labelledby="modeLabel">
           <button class="mode" role="radio" aria-checked="${S.mode==="classic"}" data-m="classic">Classic<small>Take your time</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="blitz"}" data-m="blitz">Market-open blitz<small>${BMS()/1000} seconds a file, speed bonus</small></button>
+          <button class="mode" role="radio" aria-checked="${S.mode==="rush"}" data-m="rush">T+0 Settlement Rush<small>One clock for the whole round, cut-off 1:30 PM IST. Up to 1.5x points while it runs down</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="daily"}" data-m="daily">File of the day<small>${todayKey()} · same 10 files for everyone${+lsGet("cdl-daily-"+todayKey())?" · your best "+lsGet("cdl-daily-"+todayKey()):""}</small></button>
         </div>
+        <div style="margin-top:12px"><span class="lab" id="stLabel">Stakes</span><div class="lens"><button class="tog" role="checkbox" aria-checked="${lsGet("cdl-strikes")==="1"}" data-st="1">Audit strikes: three wrong calls and your licence is suspended</button></div><p class="note" style="margin:6px 0 0">On Inspector files you can also certify under oath: right doubles the points, wrong costs up to 300.</p></div>
         ${S.mode==="blitz"?`<div style="margin-top:12px"><span class="lab" id="btLabel">Time per file</span><div class="lens" role="radiogroup" aria-labelledby="btLabel">${[60000,45000].map(v=>`<button class="len" role="radio" aria-checked="${BMS()===v}" data-bt="${v}">${v/1000}s</button>`).join("")}</div></div>`:""}</div>
       <div class="row"><button class="btn" id="go">Open the first file</button></div>
       <div class="row" style="margin-top:10px"><button class="btn ghost" id="hostRoom">Host a room</button><button class="btn ghost" id="joinRoom">Join a room</button></div>
@@ -671,6 +692,7 @@ function renderIntro(){
   $("name").value=S.name||"";
   document.querySelectorAll(".len[data-n]").forEach(b=>b.onclick=()=>{S.name=$("name").value;S.len=+b.dataset.n;lsSet("cdl-len",String(S.len));renderIntro();});
   document.querySelectorAll(".len[data-bt]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-bt",b.dataset.bt);renderIntro();});
+  document.querySelectorAll(".tog[data-st]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-strikes",lsGet("cdl-strikes")==="1"?"0":"1");renderIntro();});
   document.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{S.name=$("name").value;S.mode=b.dataset.m;lsSet("cdl-mode",S.mode);renderIntro();});
   $("go").onclick=begin;
   $("hostRoom").onclick=()=>{S.name=$("name").value||S.name;S.screen="roomhost";render();window.scrollTo({top:0});};
@@ -715,24 +737,29 @@ function renderCase(){
   $("game").innerHTML=`
     ${S.room?roomBarHTML():""}<div class="strip">${stripHTML(null)}</div>
     <div class="rankbar"><span class="chev">${[1,2,3].map(l=>`<i class="${l<=c.d?"on":""}"></i>`).join("")}</span><span>${RANK[c.d]} file · worth ${PTS[c.d]}</span>${reviewableCount()?`<button class="linkbtn" id="toReview">← Previous files</button>`:""}${RL?"":'<button class="linkbtn" id="openBook">📖 Rulebook</button>'}</div>
+    ${S.strikesOn&&!S.room?`<div class="strikes" aria-label="Regulatory strikes: ${S.strikeN} of 3">${[0,1,2].map(n=>`<i class="${n<S.strikeN?"hit":""}"></i>`).join("")}<span>${S.strikeN} of 3 strikes</span></div>`:""}
     ${S.mode==="blitz"&&!done?`<div class="timer" id="timer"><i id="tbar"></i><span id="tsec"></span></div>`:""}
+    ${S.mode==="rush"&&!S.room?`<div class="timer rush" id="timer"><i id="tbar"></i><span id="tsec"></span></div>`:""}
     ${folderHTML(c,show?right:null,S.flags[S.cur],!done)}
     ${done?"":`<p class="flaghint">Tap any detail to flag it as suspicious. ${c.key!=null&&!S.room?"Flag the detail that decides this file, and at most one other, for a +25 trap bonus.":"Flags are your own notes and are not scored."}${c.d>=2&&!S.peeked?" Staying out of the rulebook on this file earns +50.":""}</p>`}
     <p class="q">${esc(c.q)}</p>
+    ${!done&&c.d===3&&!S.room?`<div class="oathrow"><button type="button" class="oath" id="oath" aria-pressed="${!!S.oath}">${S.oath?"Certified under oath":"Certify under oath (2x points)"}</button><small>${S.oath?"Right: +"+(PTS[3]*2)+" or more. Wrong: lose up to "+PTS[3]+".":"Optional. Right doubles the file. Wrong costs up to "+PTS[3]+"."}</small></div>`:""}
     <div class="opts">${perm.map((k,j)=>{let cls="opt";if(show)cls+=k===c.ans?" right":k===S.picked?" wrong":" dim";else if(hold)cls+=k===S.picked?" mine":" dim";
       return `<button class="${cls}" id="opt${j}" data-j="${j}" ${done?"disabled":""}><kbd>${j+1}</kbd><span>${esc(c.opts[k])}</span></button>`;}).join("")}</div>
     ${RL&&RL.role==="host"&&!done?`<div class="row"><button class="btn ghost small" id="rrev">Reveal now</button></div>`:""}
     ${hold?`<section class="debrief wait"><h3>Locked in. Waiting for the others</h3><p class="note" id="rwait">${RL.st.answered} answered</p>${RL.role==="host"?`<div><button class="btn" id="rrev">Reveal now</button></div>`:""}</section>`:""}
     ${show&&RL?roomRevealHTML(c,perm):""}
     ${show?`<section class="debrief ${right?"ok":"bad"}">
-      <h3>${S.picked<0?"Time ran out. Escalated, no points":right?"Cleared. +"+(S.hist[S.hist.length-1].pts||PTS[c.d])+" reputation"+((S.hist[S.hist.length-1].pts||PTS[c.d])>PTS[c.d]?" (base "+PTS[c.d]+" + bonus "+((S.hist[S.hist.length-1].pts||PTS[c.d])-PTS[c.d])+")":"")+(S.hist[S.hist.length-1].trap?" · trap spotted +25":""):"Escalated. No points this time"}</h3>
+      <h3>${S.picked<0?(S.hist[S.hist.length-1].oathLoss?"Time ran out. Escalated, -"+S.hist[S.hist.length-1].oathLoss+" under oath":"Time ran out. Escalated, no points"):right?"Cleared. +"+(S.hist[S.hist.length-1].pts||PTS[c.d])+" reputation"+((S.hist[S.hist.length-1].pts||PTS[c.d])>PTS[c.d]?" (base "+PTS[c.d]+" + bonus "+((S.hist[S.hist.length-1].pts||PTS[c.d])-PTS[c.d])+")":"")+(S.hist[S.hist.length-1].trap?" · trap spotted +25":"")+(S.hist[S.hist.length-1].oath?" · certified under oath, doubled":"")+(S.hist[S.hist.length-1].mult>1?" · market clock "+S.hist[S.hist.length-1].mult.toFixed(2)+"x":""):(S.hist[S.hist.length-1].oathLoss?"Escalated. -"+S.hist[S.hist.length-1].oathLoss+" for certifying under oath":"Escalated. No points this time")}</h3>
+      ${show&&S.hist[S.hist.length-1].strike?`<div class="notice" role="alert"><b>SEBI show-cause notice</b><span>${OUT()?"Third strike. Your licence is suspended.":"Strike "+S.strikeN+" of 3. "+(3-S.strikeN)+" left before suspension."}</span></div>`:""}
       ${notesHTML(c,perm,S.picked,"your call")}
-      <div>${RL?(RL.role==="host"&&RL.st.host_plays?`<button class="btn" id="next">${RL.st.cur+1>=RL.st.n?"Final board":"Next file"}</button>`:`<p class="note" id="rwait">Waiting for the host to continue…</p>`):`<button class="btn" id="next">${S.hist.length>=S.len?"File the round report":"Next file"}</button>`}</div>
+      <div>${RL?(RL.role==="host"&&RL.st.host_plays?`<button class="btn" id="next">${RL.st.cur+1>=RL.st.n?"Final board":"Next file"}</button>`:`<p class="note" id="rwait">Waiting for the host to continue…</p>`):`<button class="btn" id="next">${S.hist.length>=S.len||OUT()?"File the round report":"Next file"}</button>`}</div>
     </section>`:""}`;
   wireRoomBar();if($("rrev"))$("rrev").onclick=roomReveal;
   document.querySelectorAll(".opt:not(:disabled)").forEach(b=>b.onclick=()=>pick(+b.dataset.j));
   wireStrip();
   if($("openBook"))$("openBook").onclick=openBook;
+  if($("oath"))$("oath").onclick=()=>{S.oath=!S.oath;renderCase();};
   document.querySelectorAll(".evidence dd[data-fi]").forEach(el=>{const t=()=>{const i=+el.dataset.fi,f=S.flags[S.cur]=S.flags[S.cur]||[],p=f.indexOf(i);if(p<0)f.push(i);else f.splice(p,1);renderCase();};el.onclick=t;el.onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();e.stopPropagation();t();}};});
   if($("toReview"))$("toReview").onclick=()=>openReview(reviewableCount()-1);
   if($("next"))$("next").onclick=RL?roomHostNext:next;
@@ -748,7 +775,7 @@ function renderLocked(){
     <div class="opts">${perm.map((k,j)=>{const cls="opt locked"+(k===c.ans?" right":k===h.picked?" wrong":" dim");
       return `<button class="${cls}" disabled aria-disabled="true"><kbd>${j+1}</kbd><span>${esc(c.opts[k])}${k===h.picked?' <em class="yours">Your call</em>':""}</span></button>`;}).join("")}</div>
     <section class="debrief ${h.ok?"ok":"bad"}">
-      <h3>${h.ok?"Cleared. +"+(h.pts||PTS[c.d])+" reputation":"Escalated. No points"}</h3>
+      <h3>${h.ok?"Cleared. +"+(h.pts||PTS[c.d])+" reputation":h.oathLoss?"Escalated. -"+h.oathLoss+" under oath":"Escalated. No points"}</h3>
       ${notesHTML(c,perm,h.picked,"your call")}
       <div><button class="btn" id="revBack2">Back to the open file</button></div>
     </section>`;
@@ -787,7 +814,7 @@ function reviewCSV(){
   return [head,...rows].map(r=>r.map(q).join(",")).join("\r\n");
 }
 function shareText(){
-  const label=S.room?"Reglex room "+S.room.code:S.mode==="daily"?"Reglex Daily "+S.daily.key:S.mode==="blitz"?"Reglex Blitz":"Reglex";
+  const label=S.room?"Reglex room "+S.room.code:S.mode==="daily"?"Reglex Daily "+S.daily.key:S.mode==="blitz"?"Reglex Blitz":S.mode==="rush"?"Reglex T+0 Rush":"Reglex";
   const grid=S.hist.map(h=>h.timeout?"⬛":h.ok?"🟩":"🟥").join("");
   return label+"\n"+grid+"\n"+S.correct+"/"+S.hist.length+" cleared · "+S.score+" reputation · "+(S.career||titleOf(careerGet())).name+"\n"+location.origin+location.pathname;
 }
@@ -796,6 +823,7 @@ function renderEnd(){
   const verdict=missed.length===0?"A clean round. Not one file slipped past you.":missed.filter(h=>h.d===3).length?"Some Inspector-level files got away. Read the law on those before your next round.":"Solid work. A few files to revisit below.";
   $("game").innerHTML=`<section class="panel report">
     <div class="eyebrow">Round report</div>
+    ${S.suspended?`<div class="notice big"><b>Licence suspended</b><span>Three strikes. The round ended after ${S.hist.length} of ${S.len} files.</span></div>`:""}${S.cut?`<div class="notice big"><b>Market cut-off, 1:30 PM IST</b><span>The window closed after ${S.hist.length} of ${S.len} files.</span></div>`:""}
     <h2>${S.score} reputation</h2>
     <p>${esc(S.name)}, you cleared ${S.correct} of ${S.hist.length} files and made it to ${RANK[top]}.${S.newBest?" Your best round yet.":""} ${verdict} ${S.room?"Your room result is on the board below.":"There's no public league table, so this result stays private."}</p>
     <div class="grade">${[1,2,3].map(l=>`<div><span>${RANK[l]}</span><b>${by(l).filter(h=>h.ok).length}/${by(l).length}</b></div>`).join("")}</div>
@@ -870,7 +898,16 @@ document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("drawer").hidden
 let lastTick=Date.now();
 setInterval(()=>{
   const now=Date.now(),dt=now-lastTick;lastTick=now;
-  if(!S||S.screen!=="play"||S.mode!=="blitz"||S.picked!==null)return;
+  if(!S||S.screen!=="play")return;
+  if(S.mode==="rush"&&!S.room){
+    if(S.picked!==null||S.view!==null||document.hidden||!$("drawer").hidden){S.rushEnd+=dt;return;}
+    const left=S.rushEnd-now,bar=$("tbar");
+    if(bar){const el=(1-Math.max(0,left)/S.rushTotal)*30,mm=Math.min(30,Math.floor(el)),ss=Math.floor((el-mm)*60);bar.style.width=Math.max(0,100*left/S.rushTotal)+"%";
+      $("tsec").textContent="1:"+String(mm).padStart(2,"0")+":"+String(ss).padStart(2,"0")+" PM IST · "+rushMult().toFixed(2)+"x";$("timer").classList.toggle("low",left<S.rushTotal*.2);}
+    if(left<=0){if(!S.hist.length){S.screen="intro";render();return;}S.cut=true;S.ended=true;finish();}
+    return;
+  }
+  if(S.mode!=="blitz"||S.picked!==null)return;
   if(S.view!==null||!$("drawer").hidden){S.deadline+=dt;return;}
   const left=S.deadline-now,bar=$("tbar");
   if(bar){bar.style.width=Math.max(0,100*left/BMS())+"%";$("tsec").textContent=Math.max(0,Math.ceil(left/1000))+"s";$("timer").classList.toggle("low",left<15000);}
