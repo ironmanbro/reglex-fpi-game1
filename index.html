@@ -277,6 +277,7 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
 .board .pr{font-family:var(--f-type);font-size:12px;color:var(--smoke)}
 .board .sc{font-family:var(--f-display);font-size:18px;color:var(--amber);min-width:44px;text-align:right}
 .board em,.plist em{font-family:var(--f-type);font-size:11px;font-style:normal;color:var(--amber);border:1px solid var(--amber-dim);padding:0 5px;margin-left:4px}
+.qrbox{width:168px;height:168px;margin:6px auto 10px;background:#fff;padding:6px;border-radius:4px;border:1px solid var(--rule)}.qrbox:empty{visibility:hidden}.qrbox svg{display:block;width:100%;height:100%}
 .bigcode{font-family:var(--f-display);font-size:60px;letter-spacing:.28em;color:var(--amber);margin:6px 0 4px;line-height:1.1}
 .rh{font-family:var(--f-display);text-transform:uppercase;letter-spacing:.08em;font-size:15px;color:var(--smoke);margin:18px 0 6px}
 .plist{list-style:none;margin:0;padding:0}
@@ -872,6 +873,15 @@ const bankHash=()=>hash32(CASES.map(c=>c.ref).sort().join("|")).toString(36)+"-"
 function roomRanks(n){const a=Math.round(n*.2),c=Math.round(n*.4),b=n-a-c;return [...Array(a).fill(1),...Array(b).fill(2),...Array(c).fill(3)];}
 const CODE_CHARS="BCDFGHJKLMNPQRSTVWXZ";
 const roomLink=code=>location.origin+location.pathname+"?room="+code;
+/* QR code (qrcode-generator 2.0.4, MIT, vendor/qrcode.min.js), loaded only when a host lobby opens */
+let QRLOAD=null;const QRC={};
+function qrSvg(text){
+  if(QRC[text])return Promise.resolve(QRC[text]);
+  QRLOAD=QRLOAD||new Promise((ok,no)=>{const sc=document.createElement("script");sc.src="vendor/qrcode.min.js";sc.onload=ok;sc.onerror=()=>{QRLOAD=null;no(new Error("qr"));};document.head.appendChild(sc);});
+  return QRLOAD.then(()=>{const q=qrcode(0,"M");q.addData(text);q.make();return QRC[text]=q.createSvgTag({cellSize:4,margin:2,scalable:true});});
+}
+function qrPaint(){const R=S.room,el=$("rqr");if(!R||!el)return;const link=roomLink(R.code);
+  if(el.dataset.l===link)return;el.dataset.l=link;qrSvg(link).then(svg=>{const e=$("rqr");if(e&&e.dataset.l===link)e.innerHTML=svg;}).catch(()=>{});}
 function roomSave(){const R=S.room;if(R)lsSet("cdl-room",JSON.stringify({code:R.code,role:R.role,pid:R.pid,ptoken:R.ptoken,htoken:R.htoken}));}
 function roomStop(){const R=S.room;if(R&&R.timer)clearInterval(R.timer);}
 function roomLeave(msg){
@@ -1089,7 +1099,8 @@ function renderRoomLobby(){
   if(R.role==="host"){
     $("game").innerHTML=`<section class="panel lobby"><div class="eyebrow">Your room · ${esc(rsetting(st))}</div>
       <div class="bigcode" id="rcode" aria-label="Room code ${esc(R.code.split("").join(" "))}">${esc(R.code)}</div>
-      <p>Share this code, or send the link. Players type a name and wait for you to accept them.</p>
+      <div class="qrbox" id="rqr" role="img" aria-label="QR code that opens this room's join page"></div>
+      <p>Share this code, send the link, or let people scan the QR code. Players type a name and wait for you to accept them.</p>
       <div class="row" style="margin-top:0"><button class="btn small" id="rcopy">Copy link</button><button class="btn ghost small" id="rcloseL">Close room</button></div>
       <h3 class="rh">Waiting to join (${pend.length})</h3>
       <ul class="plist" id="rpend">${pend.map(p=>`<li><span>${esc(p.name)}</span><span><button class="btn small" data-a="1" data-p="${p.pid}">Accept</button> <button class="btn ghost small" data-a="0" data-p="${p.pid}">Reject</button></span></li>`).join("")||'<li class="none">Nobody is waiting.</li>'}</ul>
@@ -1097,7 +1108,7 @@ function renderRoomLobby(){
       <div class="row"><button class="btn" id="rstart" ${acc.length<1?"disabled":""}>Start the round</button></div>
       <p class="err" id="rmsg"></p></section>`;
     document.querySelectorAll("#rpend button[data-p]").forEach(b=>b.onclick=()=>roomDecide(b.dataset.p,b.dataset.a==="1"));
-    $("rstart").onclick=roomStartNow;$("rcloseL").onclick=roomCloseNow;
+    $("rstart").onclick=roomStartNow;$("rcloseL").onclick=roomCloseNow;qrPaint();
     $("rcopy").onclick=async()=>{try{await navigator.clipboard.writeText(roomLink(R.code));$("rcopy").textContent="Copied";}catch(e){$("rcopy").textContent=roomLink(R.code);}};
     return;
   }
