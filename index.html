@@ -433,6 +433,10 @@ body{min-height:100vh;min-height:100dvh}
 .life{min-height:44px;padding:4px 14px;display:grid;justify-items:center;border:1px solid var(--amber);background:transparent;color:var(--amber);border-radius:3px;font-family:var(--f-type);cursor:pointer}
 .life b{font-size:15px}.life small{font-size:11px;color:var(--smoke)}.life:disabled{opacity:.45;cursor:default;border-color:rgba(224,166,63,.3)}
 .opt.out{opacity:.25;text-decoration:line-through;pointer-events:none}
+.rxbar{display:flex;gap:6px;margin:6px 0}.rxb{font-size:20px;line-height:1;min-width:44px;min-height:44px;border:1px solid var(--line,#c9bfa8);background:transparent;border-radius:8px;cursor:pointer}.rxb:active{transform:scale(.92)}
+.rxfloat{position:relative;height:0}.rxf{position:absolute;bottom:0;font-size:28px;pointer-events:none;display:flex;flex-direction:column;align-items:center;z-index:40}.rxf small{font-size:10px;opacity:.7}
+@media (prefers-reduced-motion:no-preference){.rxf{animation:rxup 2.5s ease-out forwards}@keyframes rxup{from{transform:translateY(0);opacity:1}to{transform:translateY(-140px);opacity:0}}}
+@media (prefers-reduced-motion:reduce){.rxf{animation:rxfade 2.5s forwards}@keyframes rxfade{80%{opacity:1}to{opacity:0}}}
 .adots{display:flex;align-items:center;gap:8px;min-height:12px;margin:4px 0 0}.adots:empty{display:none}
 .dots{display:flex;gap:3px;flex-wrap:wrap}.dots i{width:10px;height:10px;border-radius:50%;background:rgba(224,166,63,.2)}.dots i.on{background:var(--amber)}.dlab{font-family:var(--f-type);font-size:12px;color:var(--smoke)}
 #shareWa,#rwa{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
@@ -1459,11 +1463,24 @@ function adotsHTML(st){
   const lit=Math.round(n/tot*shown),lab=n+" of "+tot+(st.paced?" answered":" finished");
   return `<span class="dots" role="img" aria-label="${lab}">${Array.from({length:shown},(_,i)=>`<i class="${i<lit?"on":""}"></i>`).join("")}</span><span class="dlab">${lab}</span>`;
 }
+const RX_SET=["👏","😂","🔥","😮","🤔","💪"];
+function rxHTML(){const R=S.room,st=R&&R.st;if(!st)return "";
+  const can=R.pid&&R.ptoken&&(st.status==="live"||st.status==="done")&&st.me&&st.me.status==="accepted";
+  return `<div class="rxfloat" id="rxfloat" aria-hidden="true"></div>${can?`<div class="rxbar" id="rxbar" role="group" aria-label="Send a reaction">${RX_SET.map(e=>`<button type="button" class="rxb" data-e="${e}" aria-label="React ${e}">${e}</button>`).join("")}</div>`:""}`;}
+function rxWire(){const R=S.room;document.querySelectorAll(".rxb").forEach(b=>{b.onclick=()=>{
+  const now=Date.now();if(R.rxAt&&now-R.rxAt<2000)return;R.rxAt=now;rxShow({emoji:b.dataset.e,name:"You"});
+  RPC("room_react",{p_code:R.code,p_pid:R.pid,p_ptoken:R.ptoken,p_emoji:b.dataset.e}).catch(()=>{});};});}
+function rxShow(x){const f=$("rxfloat");if(!f)return;const el=document.createElement("span");el.className="rxf";el.style.left=(8+Math.random()*80)+"%";
+  el.innerHTML=x.emoji+'<small>'+esc(x.name)+'</small>';f.appendChild(el);while(f.children.length>14)f.firstChild.remove();setTimeout(()=>el.remove(),2600);}
+function rxPaint(st){const R=S.room;const list=st.reactions||[];
+  if(R.rxLast===undefined){R.rxLast=list.length?list[list.length-1].id:0;return;}
+  list.forEach(x=>{if(x.id>R.rxLast){R.rxLast=x.id;if(!(x.name&&R.st&&R.st.me&&x.name===(R.st.players.find(p=>p.pid===R.pid)||{}).name))rxShow(x);}});}
 function roomPaintLive(){
   const R=S.room;if(!R||!R.st)return;const st=R.st;
   const b=$("rboard");if(b){const h=boardHTML(st,!st.paced);if(b.dataset.h!==h){b.innerHTML=h;b.dataset.h=h;}}
   const slot=$("rpodslot");
   if(slot&&(st.status==="done"||st.status==="closed")&&!slot.firstChild){const ph=podiumHTML(st);if(ph){slot.innerHTML=ph;roomCelebrate();}}
+  rxPaint(st);
   const ad=$("adots");if(ad){const h=st.status==="live"?adotsHTML(st):"";if(ad.dataset.h!==h){ad.innerHTML=h;ad.dataset.h=h;}}
   const w=$("rwait");if(w)w.textContent=st.answered+" of "+st.players.filter(p=>p.status==="accepted").length+" answered";
   const f=$("rfin");if(f){const done=st.players.filter(p=>p.status==="accepted"&&p.answered>=st.n).length,tot=st.players.filter(p=>p.status==="accepted").length;
@@ -1473,10 +1490,11 @@ function roomBarHTML(){
   const R=S.room,st=R.st;if(!st)return "";
   const live=st.status==="live";
   return `<div class="roombar"><span>Room ${codeChip(R.code)} · ${st.paced?"host-paced":"own pace"}${st.paced&&live?" · file "+(st.cur+1)+" of "+st.n:""}</span><button class="linkbtn" id="rleaveBar">Leave room</button></div>
-    <div class="adots" id="adots">${live?adotsHTML(st):""}</div>
+    <div class="adots" id="adots">${live?adotsHTML(st):""}</div>${rxHTML()}
     <details class="rboardwrap" ${R.bo?"open":""} id="rbwrap"><summary>Live board</summary><div id="rboard">${boardHTML(st,!st.paced)}</div></details>`;
 }
 function wireRoomBar(){
+  rxWire();
   if($("rbwrap"))$("rbwrap").ontoggle=()=>{S.room.bo=$("rbwrap").open;};
   if($("rleaveBar"))$("rleaveBar").onclick=()=>{if(confirm("Leave this room? Your answers so far stay on the board."))roomLeave();};
 }
@@ -1510,7 +1528,7 @@ function renderRoomConsole(){
     body=`<p id="rfin" class="note">Players are working through the files at their own pace.</p>`;
   }
   $("game").innerHTML=`<div class="roombar"><span>Room ${codeChip(R.code)} · ${esc(rsetting(st))}</span><button class="linkbtn" id="rleaveBar">Leave screen</button></div>
-    <div class="adots" id="adots">${live?adotsHTML(st):""}</div>
+    <div class="adots" id="adots">${live?adotsHTML(st):""}</div>${rxHTML()}
     ${body}
     <div id="rpodslot"></div>
     <section class="panel"><div class="eyebrow">${fin?"Final board":"Live board"}</div><div id="rboard">${boardHTML(st,!st.paced)}</div>
@@ -1519,7 +1537,7 @@ function renderRoomConsole(){
   wireExport();if($("rrem"))$("rrem").onclick=roomRematch;
   if($("rrev"))$("rrev").onclick=roomReveal;if($("rnext"))$("rnext").onclick=roomHostNext;if($("rclose"))$("rclose").onclick=roomCloseNow;
   $("rleaveBar").onclick=()=>{if(confirm("Leave this screen? The room keeps running for the players."))roomLeave();};
-  roomPaintLive();
+  rxWire();roomPaintLive();
 }
 function roomEndPanel(){
   const R=S.room,st=R.st;
