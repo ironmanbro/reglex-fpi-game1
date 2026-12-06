@@ -433,6 +433,9 @@ body{min-height:100vh;min-height:100dvh}
 .life{min-height:44px;padding:4px 14px;display:grid;justify-items:center;border:1px solid var(--amber);background:transparent;color:var(--amber);border-radius:3px;font-family:var(--f-type);cursor:pointer}
 .life b{font-size:15px}.life small{font-size:11px;color:var(--smoke)}.life:disabled{opacity:.45;cursor:default;border-color:rgba(224,166,63,.3)}
 .opt.out{opacity:.25;text-decoration:line-through;pointer-events:none}
+.adots{display:flex;align-items:center;gap:8px;min-height:12px;margin:4px 0 0}.adots:empty{display:none}
+.dots{display:flex;gap:3px;flex-wrap:wrap}.dots i{width:10px;height:10px;border-radius:50%;background:rgba(224,166,63,.2)}.dots i.on{background:var(--amber)}.dlab{font-family:var(--f-type);font-size:12px;color:var(--smoke)}
+#shareWa,#rwa{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
 </style>
 </head>
 <body>
@@ -675,6 +678,7 @@ let S;
 function start(){
   S={screen:"intro",mode:lsGet("cdl-mode")||"classic",flags:{},peeked:false,deadline:0,name:lsGet("cdl-name"),len:+lsGet("cdl-len")||10,level:2,used:[],cur:null,perm:[0,1,2,3],picked:null,score:0,correct:0,hist:[],view:null};
   if(!LENGTHS.includes(S.len))S.len=10;
+  if(/[?&]daily=1(&|$)/.test(location.search)&&!/[?&]room=/.test(location.search))S.mode="daily";   /* shared "today's file" link */
   render();
 }
 /* ---- question picker ----
@@ -1024,10 +1028,20 @@ function reviewCSV(){
     return [i+1,h.ok?"cleared":"escalated",c.ref,CH[c.ch]||c.ch,RANK[c.d],c.title,c.q,...perm.map(k=>c.opts[k]),(perm.indexOf(h.picked)+1)+". "+pickTxt(h,c),(perm.indexOf(c.ans)+1)+". "+c.opts[c.ans],c.why,c.cite];});
   return [head,...rows].map(r=>r.map(q).join(",")).join("\r\n");
 }
+const WA=t=>"https://wa.me/?text="+encodeURIComponent(t);
+const dailyLink=()=>location.origin+location.pathname+"?daily=1";
+/* phone share sheet when there is one, otherwise copy the text */
+async function shareOut(text,url,btn){
+  try{if(navigator.share){await navigator.share(url?{text,url}:{text});return;}}catch(e){if(e&&e.name==="AbortError")return;}
+  try{await navigator.clipboard.writeText(text+(url?"\n"+url:""));if(btn){const o=btn.textContent;btn.textContent="Copied";setTimeout(()=>{btn.textContent=o;},1800);}}
+  catch(e){if(btn)btn.textContent="Select and copy the card above";}
+}
 function shareText(){
   const label=S.room?"Reglex room "+S.room.code:S.mode==="daily"?"Reglex Daily "+S.daily.key:S.mode==="blitz"?"Reglex Blitz":S.mode==="review"?"Reglex Review":"Reglex";
   const grid=S.hist.map(h=>h.timeout?"⬛":h.ok?"🟩":"🟥").join("");
-  return label+"\n"+grid+"\n"+S.correct+"/"+S.hist.length+" cleared · "+S.score+" reputation · "+(S.career||titleOf(careerGet())).name+"\n"+location.origin+location.pathname;
+  const sk=!S.room?streakGet():null,daily=S.mode==="daily"&&!S.room;
+  return label+"\n"+grid+"\n"+S.correct+"/"+S.hist.length+" cleared · "+S.score+" reputation · "+(S.career||titleOf(careerGet())).name+(sk&&sk.n>1?" · "+sk.n+"-day streak":"")
+    +"\n"+(daily?"Same files for everyone today. Beat my score: "+dailyLink():location.origin+location.pathname);
 }
 
 function scoreImage(){
@@ -1065,7 +1079,7 @@ function renderEnd(){
     <div class="grade">${[1,2,3].map(l=>`<div><span>${RANK[l]}</span><b>${by(l).filter(h=>h.ok).length}/${by(l).length}</b></div>`).join("")}</div>
     ${S.room?"":`${S.promo?`<p class="promo">Promoted: ${esc(S.promo)}</p>`:""}${S.newBadges&&S.newBadges.length?`<div class="newb"><div class="eyebrow">New badge${S.newBadges.length>1?"s":""}</div>${badgeChips(S.newBadges)}</div>`:""}<p class="career">Career rank: <b>${esc(S.career.name)}</b>${S.career.next?" · "+S.career.toNext+" reputation to "+esc(S.career.next):" · top rank"}</p>`}
     <pre class="grid" id="shareTxt" style="font-family:var(--f-type);white-space:pre-wrap;margin:8px 0">${esc(shareText())}</pre>
-    <div class="row"><button class="btn" id="share">Copy scorecard</button><button class="btn ghost" id="shareImg">Save as image</button>${S.room?"":`<button class="btn" id="again">Play another round</button><button class="btn ghost" id="rename">Change name</button>`}</div>
+    <div class="row"><button class="btn" id="share">Copy scorecard</button><button class="btn ghost" id="shareNative">Share</button><a class="btn ghost" id="shareWa" target="_blank" rel="noopener" href="${esc(WA(shareText()))}">WhatsApp</a><button class="btn ghost" id="shareImg">Save as image</button>${S.room?"":`<button class="btn" id="again">Play another round</button><button class="btn ghost" id="rename">Change name</button>`}</div>
   </section>
   ${S.room?roomEndPanel():""}
   <section class="panel review" aria-labelledby="revTitle">
@@ -1091,10 +1105,12 @@ function renderEnd(){
   $("copyRev").onclick=async()=>{const t=reviewText();try{await navigator.clipboard.writeText(t);$("revNote").textContent="Copied every file from this round to your clipboard.";}catch(e){const ta=document.createElement("textarea");ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand("copy");$("revNote").textContent="Copied to your clipboard.";}catch(_){$("revNote").textContent="Copy didn't work in this browser. Use Download CSV instead.";}ta.remove();}};
   $("dlRev").onclick=()=>{const blob=new Blob(["﻿"+reviewCSV()],{type:"text/csv;charset=utf-8"});const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="reglex-round-"+new Date().toISOString().slice(0,16).replace(/[:T]/g,"-")+".csv";document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove();},500);$("revNote").textContent="Downloaded. Open it in Excel to sort and filter.";};
   $("shareImg").onclick=e=>saveScoreImage(e.currentTarget);
+  $("shareNative").onclick=e=>shareOut(shareText(),"",e.currentTarget);
   $("share").onclick=async()=>{const t=shareText();try{await navigator.clipboard.writeText(t);$("share").textContent="Copied";}catch(e){$("share").textContent="Select and copy the card above";}};
   if($("again"))$("again").onclick=()=>{S.screen="intro";render();setTimeout(()=>begin(),0);};
   if($("rename"))$("rename").onclick=()=>{S.screen="intro";render();};
   if($("rexit"))$("rexit").onclick=()=>roomLeave();
+  if($("rrem"))$("rrem").onclick=roomRematch;
   wireExport();
   if(S.room)roomPaintLive();
 }
@@ -1303,6 +1319,19 @@ async function roomCreate(){
     roomSave();S.screen="roomlobby";render();roomStartPolling();
   }catch(e){$("rmsg").textContent=rerr(e);}
 }
+/* host: open a fresh room with the same settings. Players need the new code or link. */
+async function roomRematch(){
+  const R=S.room,st=R&&R.st;if(!R||R.role!=="host"||!st)return;
+  const btn=$("rrem");if(btn){btn.disabled=true;btn.textContent="Opening…";}
+  try{
+    await BANK.ready;applyBank();
+    const nm=st.host_plays?((S.name||lsGet("cdl-name")||"Host")+"").slice(0,20):"";
+    const j=await RPC("room_create",{p_n:st.n,p_mode:st.mode,p_paced:!!st.paced,p_host_plays:!!st.host_plays,p_name:nm,p_bank:bankHash(),p_chapters:st.chapters||"",p_public:!!st.public});
+    roomStop();
+    S.room={code:j.code,role:"host",pid:j.pid,ptoken:j.ptoken,htoken:j.host_token,outbox:[],st:null,plan:null,sig:""};
+    roomSave();S.screen="roomlobby";render();roomStartPolling();
+  }catch(e){if(btn){btn.disabled=false;btn.textContent="Rematch";}if($("rremmsg"))$("rremmsg").textContent=rerr(e);}
+}
 async function roomJoin(){
   const code=($("jcode").value||"").toUpperCase().replace(/[^A-Z]/g,""),name=($("jname").value||"").trim().slice(0,20);
   if(code.length!==5){$("rmsg").textContent="Enter the 5-letter room code.";return;}
@@ -1397,7 +1426,7 @@ function renderRoomLobby(){
       <div class="bigcode" id="rcode" aria-label="Room code ${esc(R.code.split("").join(" "))}">${esc(R.code)}</div>
       <div class="qrbox" id="rqr" role="img" aria-label="QR code that opens this room's join page"></div>
       <p>Share this code, send the link, or let people scan the QR code. Players type a name and wait for you to accept them.</p>
-      <div class="row" style="margin-top:0"><button class="btn small" id="rcopy">Copy link</button><button class="btn ghost small" id="rcloseL">Close room</button></div>
+      <div class="row" style="margin-top:0"><button class="btn small" id="rcopy">Copy link</button><button class="btn ghost small" id="rshare">Share</button><a class="btn ghost small" id="rwa" target="_blank" rel="noopener" href="${esc(WA("Join my Reglex room "+R.code+": "+roomLink(R.code)))}">WhatsApp</a><button class="btn ghost small" id="rcloseL">Close room</button></div>
       <h3 class="rh">Waiting to join (${pend.length})</h3>
       <ul class="plist" id="rpend">${pend.map(p=>`<li><span>${esc(p.name)}</span><span><button class="btn small" data-a="1" data-p="${p.pid}">Accept</button> <button class="btn ghost small" data-a="0" data-p="${p.pid}">Reject</button></span></li>`).join("")||'<li class="none">Nobody is waiting.</li>'}</ul>
       <h3 class="rh">In the room (${acc.length})</h3><ul class="plist plain">${list}</ul>
@@ -1406,6 +1435,7 @@ function renderRoomLobby(){
     document.querySelectorAll("#rpend button[data-p]").forEach(b=>b.onclick=()=>roomDecide(b.dataset.p,b.dataset.a==="1"));
     $("rstart").onclick=roomStartNow;$("rcloseL").onclick=roomCloseNow;qrPaint();
     $("rcopy").onclick=async()=>{try{await navigator.clipboard.writeText(roomLink(R.code));$("rcopy").textContent="Copied";}catch(e){$("rcopy").textContent=roomLink(R.code);}};
+    $("rshare").onclick=e=>shareOut("Join my Reglex room "+R.code,roomLink(R.code),e.currentTarget);
     return;
   }
   const me=st.me||{status:"pending"};
@@ -1422,11 +1452,19 @@ function boardHTML(st,showProg){
   const R=S.room,rows=st.players.filter(p=>p.status==="accepted");
   return `<ol class="board">${rows.map((p,i)=>`<li class="${R.pid&&p.pid===R.pid?"me":""}"><span class="rk">${i+1}</span><span class="nm"><button class="nmb" data-pid="${p.pid}" title="See ${esc(p.name)}'s answers">${esc(p.name)}</button>${p.is_host?" <em>host</em>":""}</span><span class="pr">${showProg?p.answered+"/"+st.n+" · ":""}${p.correct} right</span><span class="sc">${p.score}</span></li>`).join("")||'<li class="none">Nobody yet.</li>'}</ol>`;
 }
+/* live progress dots: how many players have answered this file (host-paced) or finished the round (own pace) */
+function adotsHTML(st){
+  const acc=st.players.filter(p=>p.status==="accepted"),tot=acc.length;if(!tot)return "";
+  const n=st.paced?Math.min(tot,st.answered||0):acc.filter(p=>p.answered>=st.n).length,shown=Math.min(tot,24);
+  const lit=Math.round(n/tot*shown),lab=n+" of "+tot+(st.paced?" answered":" finished");
+  return `<span class="dots" role="img" aria-label="${lab}">${Array.from({length:shown},(_,i)=>`<i class="${i<lit?"on":""}"></i>`).join("")}</span><span class="dlab">${lab}</span>`;
+}
 function roomPaintLive(){
   const R=S.room;if(!R||!R.st)return;const st=R.st;
   const b=$("rboard");if(b){const h=boardHTML(st,!st.paced);if(b.dataset.h!==h){b.innerHTML=h;b.dataset.h=h;}}
   const slot=$("rpodslot");
   if(slot&&(st.status==="done"||st.status==="closed")&&!slot.firstChild){const ph=podiumHTML(st);if(ph){slot.innerHTML=ph;roomCelebrate();}}
+  const ad=$("adots");if(ad){const h=st.status==="live"?adotsHTML(st):"";if(ad.dataset.h!==h){ad.innerHTML=h;ad.dataset.h=h;}}
   const w=$("rwait");if(w)w.textContent=st.answered+" of "+st.players.filter(p=>p.status==="accepted").length+" answered";
   const f=$("rfin");if(f){const done=st.players.filter(p=>p.status==="accepted"&&p.answered>=st.n).length,tot=st.players.filter(p=>p.status==="accepted").length;
     f.textContent=st.status==="live"&&!st.paced?done+" of "+tot+" players have finished":"Room finished";}
@@ -1435,6 +1473,7 @@ function roomBarHTML(){
   const R=S.room,st=R.st;if(!st)return "";
   const live=st.status==="live";
   return `<div class="roombar"><span>Room ${codeChip(R.code)} · ${st.paced?"host-paced":"own pace"}${st.paced&&live?" · file "+(st.cur+1)+" of "+st.n:""}</span><button class="linkbtn" id="rleaveBar">Leave room</button></div>
+    <div class="adots" id="adots">${live?adotsHTML(st):""}</div>
     <details class="rboardwrap" ${R.bo?"open":""} id="rbwrap"><summary>Live board</summary><div id="rboard">${boardHTML(st,!st.paced)}</div></details>`;
 }
 function wireRoomBar(){
@@ -1471,12 +1510,13 @@ function renderRoomConsole(){
     body=`<p id="rfin" class="note">Players are working through the files at their own pace.</p>`;
   }
   $("game").innerHTML=`<div class="roombar"><span>Room ${codeChip(R.code)} · ${esc(rsetting(st))}</span><button class="linkbtn" id="rleaveBar">Leave screen</button></div>
+    <div class="adots" id="adots">${live?adotsHTML(st):""}</div>
     ${body}
     <div id="rpodslot"></div>
     <section class="panel"><div class="eyebrow">${fin?"Final board":"Live board"}</div><div id="rboard">${boardHTML(st,!st.paced)}</div>
-      ${live?`<div class="row"><button class="btn ghost small" id="rclose">Close room</button></div>`:`<p class="note" id="rfin">Room finished</p>`}${hostExportHTML()}
+      ${live?`<div class="row"><button class="btn ghost small" id="rclose">Close room</button></div>`:`<p class="note" id="rfin">Room finished</p><div class="row"><button class="btn" id="rrem">Rematch</button></div><p class="err" id="rremmsg" role="status"></p>`}${hostExportHTML()}
       <p class="err" id="rmsg"></p></section>`;
-  wireExport();
+  wireExport();if($("rrem"))$("rrem").onclick=roomRematch;
   if($("rrev"))$("rrev").onclick=roomReveal;if($("rnext"))$("rnext").onclick=roomHostNext;if($("rclose"))$("rclose").onclick=roomCloseNow;
   $("rleaveBar").onclick=()=>{if(confirm("Leave this screen? The room keeps running for the players."))roomLeave();};
   roomPaintLive();
@@ -1484,7 +1524,7 @@ function renderRoomConsole(){
 function roomEndPanel(){
   const R=S.room,st=R.st;
   return `<div id="rpodslot"></div><section class="panel"><div class="eyebrow">Room ${codeChip(R.code)} · final board</div><div id="rboard">${st?boardHTML(st,!st.paced):""}</div>
-    <p class="note" id="rfin"></p>${hostExportHTML()}<div class="row"><button class="btn" id="rexit">Leave room</button></div></section>`;
+    <p class="note" id="rfin"></p>${hostExportHTML()}${R.role==="host"?"":'<p class="note">The host can start a rematch. Ask for the new link.</p>'}<div class="row">${R.role==="host"?'<button class="btn" id="rrem">Rematch</button>':""}<button class="btn ${R.role==="host"?"ghost":""}" id="rexit">Leave room</button></div><p class="err" id="rremmsg" role="status"></p></section>`;
 }
 
 
