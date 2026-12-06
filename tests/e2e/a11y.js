@@ -1,0 +1,21 @@
+/* axe-core accessibility scan of the main screens on a phone. Needs: npm i axe-core (AXE env = path to axe.min.js). */
+const {chromium}=require('playwright');const fs=require('fs');
+const BASE=(process.env.BASE||'http://localhost:8771').replace(/\/$/,'');
+const AXE=fs.readFileSync(process.env.AXE||require.resolve('axe-core/axe.min.js'),'utf8');
+let FAILS=0;
+(async()=>{const b=await chromium.launch();
+const c=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+await c.route('**/rest/v1/**',r=>r.fulfill({status:200,contentType:'application/json',body:'[]'}));
+const p=await c.newPage();let bad=0;
+const scan=async tag=>{await p.addScriptTag({content:AXE}).catch(()=>{});
+ const r=await p.evaluate(()=>axe.run(document,{runOnly:['wcag2a','wcag2aa','wcag21aa','best-practice']}));
+ console.log('== '+tag+': '+r.violations.length+' issue types');
+ for(const v of r.violations){console.log((v.impact==='critical'||v.impact==='serious'?'FAIL ':'WARN ')+v.id+' ('+v.impact+', '+v.nodes.length+') '+v.help);
+  v.nodes.slice(0,3).forEach(n=>console.log('     '+n.target.join(' ')+'  '+(n.any[0]&&n.any[0].message||'').slice(0,110)));
+  if(v.impact==='critical'||v.impact==='serious')FAILS++;}};
+await p.goto(BASE+'/');await p.waitForSelector('#go');await p.waitForTimeout(1400);
+await p.evaluate(()=>{const g=document.getElementById('guide');if(g&&!g.hidden)g.querySelector('#gskip')?.click();});
+await scan('start screen');
+await p.fill('#name','ZZ ax');await p.click('#go');await p.waitForTimeout(600);await scan('question');
+await p.locator('.opts button, button.opt').first().click();await p.waitForTimeout(500);await scan('after answer');
+console.log((FAILS?'FAIL ':'PASS ')+'no serious or critical accessibility issues');await b.close();process.exit(0);})();
