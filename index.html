@@ -428,6 +428,10 @@ body{min-height:100vh;min-height:100dvh}
 #rankup .ruold{color:var(--smoke);text-decoration:line-through;margin:14px 0 0;font-family:var(--f-type)}#rankup .ruarrow{margin:0;color:var(--amber);font-size:26px}
 #rankup .runew{font-family:var(--f-display);font-size:clamp(26px,8vw,38px);margin:0;color:#ece3d2}#rankup .runext{font-family:var(--f-type);color:var(--smoke);margin:6px 0 16px}
 @media (prefers-reduced-motion:no-preference){#rankup h2{animation:rupop .45s cubic-bezier(.2,1.7,.4,1)}@keyframes rupop{from{transform:rotate(-12deg) scale(2.2);opacity:0}to{transform:rotate(-4deg) scale(1);opacity:1}}#rankup .runew{animation:fadeup .6s .3s both}@keyframes fadeup{from{opacity:0;transform:translateY(10px)}}}
+.lifes{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0 0}.lifes .lbl{font-family:var(--f-type);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--smoke)}
+.life{min-height:44px;padding:4px 14px;display:grid;justify-items:center;border:1px solid var(--amber);background:transparent;color:var(--amber);border-radius:3px;font-family:var(--f-type);cursor:pointer}
+.life b{font-size:15px}.life small{font-size:11px;color:var(--smoke)}.life:disabled{opacity:.45;cursor:default;border-color:rgba(224,166,63,.3)}
+.opt.out{opacity:.25;text-decoration:line-through;pointer-events:none}
 </style>
 </head>
 <body>
@@ -709,7 +713,7 @@ function drawNext(){
   for(let i=0;i<avail.length;i++){r-=ws[i];if(r<=0)return avail[i];}
   return avail[avail.length-1];
 }
-function draw(){const P=S.room?S.room.plan:S.mode==="daily"?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.oath=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();if(!S.room){const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;}
+function draw(){const P=S.room?S.room.plan:S.mode==="daily"?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.oath=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();if(!S.room){const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;S.hide=[];S.f5=false;S.fT=false;}
 function begin(ch){
   S.chOnly=typeof ch==="string"?ch:null;
   applyBank();
@@ -719,7 +723,7 @@ function begin(ch){
   S.name=v;lsSet("cdl-name",v);lsSet("cdl-len",String(S.len));
   lsSet("cdl-mode",S.mode);
   if(S.chOnly){const cnt=CASES.filter(c=>c.ch===S.chOnly).length,ok=lens.filter(n=>n<=cnt);S.len=ok.length?Math.min(S.len,Math.max(...ok)):cnt;}
-  Object.assign(S,{screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId(),flags:{},promo:null,strikeN:0,strikesOn:lsGet("cdl-strikes")==="1",ended:false,suspended:false,oath:false});
+  Object.assign(S,{ll:{f:1,t:1},screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId(),flags:{},promo:null,strikeN:0,strikesOn:lsGet("cdl-strikes")==="1",ended:false,suspended:false,oath:false});
   if(S.mode==="daily"){S.daily=dailyPlan();S.len=S.daily.list.length;}
   if(S.mode==="review"){const n=reviewPool().length;if(!n){S.mode="classic";$("nameErr").textContent="No missed files to review yet. Play a round first.";return;}S.len=Math.min(S.len,n);}
   S.pos=posSeq(S.len,Math.random);
@@ -783,8 +787,18 @@ function showRankUp(prev,now){
   const close=()=>{o.remove();document.removeEventListener("keydown",kd,true);if(was&&was.focus)was.focus();};
   const kd=e=>{if(e.key==="Escape"||e.key==="Enter"||e.key===" "){e.preventDefault();e.stopPropagation();close();}else if(e.key==="Tab"){e.preventDefault();}};
   document.addEventListener("keydown",kd,true);o.querySelector("#ruok").onclick=close;o.querySelector("#ruok").focus();}
+/* Lifelines: one of each per round, solo only. 50/50 rules out two wrong options but the file then pays base points only.
+   +10 s (blitz) adds time but drops the speed bonus. No new regulatory content: they only narrow or extend. */
+function lifeHTML(){const L=S.ll||{f:0,t:0};
+  const f=`<button type="button" class="life" id="ll5050" ${L.f?"":"disabled"} aria-describedby="llnote"><b>50/50</b><small>${S.f5?"in use":L.f?"base points only":"used"}</small></button>`;
+  const t=S.mode==="blitz"?`<button type="button" class="life" id="llTime" ${L.t?"":"disabled"} aria-describedby="llnote"><b>+10 s</b><small>${S.fT?"in use":L.t?"no speed bonus":"used"}</small></button>`:"";
+  return `<div class="lifes" role="group" aria-label="Lifelines, one of each per round"><span class="lbl">Lifelines</span>${f}${t}<p class="sr" id="llnote">50/50 removes two wrong answers. The file then pays base points only. Plus ten seconds drops the speed bonus.</p></div>`;}
+function use5050(){if(S.picked!==null||S.room||!S.ll||!S.ll.f)return;const c=CASES[S.cur];
+  const wrong=shuffle(S.perm.map((k,j)=>j).filter(j=>S.perm[j]!==c.ans));S.hide=wrong.slice(0,2);S.f5=true;S.ll.f=0;SND.tick();renderCase();
+  const first=document.querySelector(".opts .opt:not([disabled])");if(first)first.focus();}
+function useTime(){if(S.picked!==null||S.room||S.mode!=="blitz"||!S.ll||!S.ll.t)return;S.deadline+=10000;S.fT=true;S.ll.t=0;SND.tick();renderCase();}
 function pick(j){
-  if(S.view!==null||S.picked!==null)return;
+  if(S.view!==null||S.picked!==null)return;if(j>=0&&(S.hide||[]).includes(j))return;
   const RM=S.room;if(RM&&RM.paced&&RM.st&&RM.st.phase==="reveal"&&!RM.noSend)return;
   const c=CASES[S.cur],k=j<0?-1:S.perm[j];S.picked=k;
   const ok=k===c.ans;let pts=0;const left=Math.max(0,S.deadline-Date.now());let spd=0,nop=0,trap=0,oathLoss=0;
@@ -797,7 +811,8 @@ function pick(j){
     if(c.d>=2&&!S.peeked&&!(RM&&RM.paced))nop=50;                                 /* no-peek bonus on Detective and Inspector files */
     const fl=S.flags[S.cur]||[];
     trap=!RM&&c.key!=null&&fl.length>=1&&fl.length<=2&&fl.includes(c.key)?25:0;   /* flagged the deciding detail (and at most one other) */
-    pts=PTS[c.d]+bonusStreak+bonusNew+spd+nop+trap;
+    if(S.fT&&!RM)spd=0;if(S.f5&&!RM){nop=0;trap=0;}
+    pts=S.f5&&!RM?PTS[c.d]:PTS[c.d]+bonusStreak+bonusNew+spd+nop+trap;     /* 50/50 pays base points only */
     if(S.oath&&c.d===3&&!RM)pts*=2;
     S.streak=(S.streak||0)+1;m.won[t]=1;m.miss[t]=Math.max(0,(m.miss[t]||0)-1);
     S.score+=pts;S.correct++;S.level=Math.min(3,S.level+1);
@@ -937,8 +952,9 @@ function renderCase(){
     ${done?"":`<p class="flaghint">Tap any detail to flag it as suspicious. ${c.key!=null&&!S.room?"Flag the detail that decides this file, and at most one other, for a +25 trap bonus.":"Flags are your own notes and are not scored."}${c.d>=2&&!S.peeked?" Staying out of the rulebook on this file earns +50.":""}</p>`}
     <p class="q">${esc(c.q)}</p>
     ${!done&&c.d===3&&!S.room?`<div class="oathrow"><button type="button" class="oath" id="oath" aria-pressed="${!!S.oath}">${S.oath?"Certified under oath":"Certify under oath (2x points)"}</button><small>${S.oath?"Right: +"+(PTS[3]*2)+" or more. Wrong: lose up to "+PTS[3]+".":"Optional. Right doubles the file. Wrong costs up to "+PTS[3]+"."}</small></div>`:""}
-    <div class="opts">${perm.map((k,j)=>{let cls="opt";if(show)cls+=k===c.ans?" right":k===S.picked?" wrong":" dim";else if(hold)cls+=k===S.picked?" mine":" dim";
-      return `<button class="${cls}" id="opt${j}" data-j="${j}" ${done?"disabled":""}><kbd>${j+1}</kbd><span>${esc(c.opts[k])}</span></button>`;}).join("")}</div>
+    ${!done&&!S.room?lifeHTML():""}
+    <div class="opts">${perm.map((k,j)=>{const out=!done&&(S.hide||[]).includes(j);let cls="opt"+(out?" out":"");if(show)cls+=k===c.ans?" right":k===S.picked?" wrong":" dim";else if(hold)cls+=k===S.picked?" mine":" dim";
+      return `<button class="${cls}" id="opt${j}" data-j="${j}" ${done||out?"disabled":""}><kbd>${j+1}</kbd><span>${esc(c.opts[k])}</span></button>`;}).join("")}</div>
     ${RL&&RL.role==="host"&&!done?`<div class="row"><button class="btn ghost small" id="rrev">Reveal now</button></div>`:""}
     ${hold?`<section class="debrief wait"><h3>Locked in. Waiting for the others</h3><p class="note" id="rwait">${RL.st.answered} answered</p>${RL.role==="host"?`<div><button class="btn" id="rrev">Reveal now</button></div>`:""}</section>`:""}
     ${show&&RL?roomRevealHTML(c,perm):""}
@@ -952,6 +968,7 @@ function renderCase(){
   document.querySelectorAll(".opt:not(:disabled)").forEach(b=>b.onclick=()=>pick(+b.dataset.j));
   wireStrip();
   if($("openBook"))$("openBook").onclick=openBook;
+  if($("ll5050"))$("ll5050").onclick=use5050;if($("llTime"))$("llTime").onclick=useTime;
   if($("oath"))$("oath").onclick=()=>{S.oath=!S.oath;renderCase();};
   document.querySelectorAll(".evidence dd[data-fi]").forEach(el=>{const t=()=>{const i=+el.dataset.fi,f=S.flags[S.cur]=S.flags[S.cur]||[],p=f.indexOf(i);if(p<0)f.push(i);else f.splice(p,1);renderCase();};el.onclick=t;el.onkeydown=e=>{if(e.key===" "||e.key==="Enter"){e.preventDefault();e.stopPropagation();t();}};});
   if($("toReview"))$("toReview").onclick=()=>openReview(reviewableCount()-1);
@@ -1133,7 +1150,7 @@ setInterval(()=>{
   if(!S||S.screen!=="play"||S.mode!=="blitz"||S.picked!==null)return;
   if(S.view!==null||!$("drawer").hidden){S.deadline+=dt;return;}
   const left=S.deadline-now,bar=$("tbar");
-  if(bar){bar.style.width=Math.max(0,100*left/BMS())+"%";$("tsec").textContent=Math.max(0,Math.ceil(left/1000))+"s";$("timer").classList.toggle("low",left<15000);}
+  if(bar){bar.style.width=Math.min(100,Math.max(0,100*left/BMS()))+"%";$("tsec").textContent=Math.max(0,Math.ceil(left/1000))+"s";$("timer").classList.toggle("low",left<15000);}
   if(left<=0)pick(-1);
 },250);
 /* ---------- Rooms: host a mini competition ----------
