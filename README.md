@@ -115,7 +115,7 @@ Players can sign in with Google or a 6-digit email code through [Clerk](https://
 What it does: syncs reputation, solved cases, chapter counts, badges, day streak and the player name between this browser and the account (`user.unsafeMetadata.reglexProgress`, limit 8 KB). Merging never lowers anything: higher reputation, union of solved cases, earliest badge dates. It does **not** sync the spaced-review schedule (too big for the 8 KB limit). Rooms and scores still go through Supabase and need no account.
 
 One-time setup (in the Clerk dashboard, not something the code can do):
-1. Create a Clerk application. Under User & authentication, turn on **Email** with the **email code** strategy and the **Google** social connection.
+1. Create a Clerk application. Under User & authentication, turn on **Email** with the **email code** strategy and the **Google** social connection. Turn **Password**, **Username** and **Phone** off so the modal shows only Google and email. (Live check: the modal then shows "Continue with Google" and an email box.)
 2. Optional: allow users to delete their own account (the Account menu then shows Delete account).
 3. Copy the **Publishable key** (starts with `pk_test_` or `pk_live_`; it is public by design) and paste it into `CLERK_PUBLISHABLE_KEY` in `index.html`. Never paste a secret key (`sk_`).
 4. Check `_headers`: the CSP allows `https://*.clerk.accounts.dev` (Clerk development instances). To see which host your key uses, run `node -e "console.log(Buffer.from('<key after pk_test_>','base64').toString())"`; if it is not under `clerk.accounts.dev` (for example a production custom domain), add that host to `script-src` and `connect-src`.
