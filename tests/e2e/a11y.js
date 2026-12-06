@@ -27,4 +27,5 @@ await p.goto(BASE+'/');await p.waitForSelector('#go');await p.evaluate(()=>{loca
 await p.fill('#name','ZZ ax');await p.click('#go');await p.waitForTimeout(400);
 for(let i=0;i<3;i++){const j=await p.evaluate(()=>S.perm.indexOf(CASES[S.cur].ans));await p.click('#opt'+j);await p.waitForTimeout(150);if(i<2)await p.click('#next');await p.waitForTimeout(150);}
 await p.evaluate(()=>finish());await p.waitForTimeout(900);await p.screenshot({path:'/tmp/ax/rankup.png'});await scan('rank-up screen');
+await p.goto(BASE+'/');await p.waitForSelector('#go');await p.evaluate(()=>document.querySelector('#gskip')?.click());await p.fill('#name','ZZ ax');await p.click('#go');await p.waitForTimeout(400);await p.click('#ll5050');await p.waitForTimeout(200);await scan('50/50 used');
 console.log((FAILS?'FAIL ':'PASS ')+'no serious or critical accessibility issues');await b.close();process.exit(0);})();
