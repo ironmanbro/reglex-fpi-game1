@@ -13,7 +13,7 @@ const mk=async({key,seed,T,block})=>{const c=await b.newContext({viewport:{width
  await c.route('**/rest/v1/**',r=>r.fulfill({status:200,contentType:'application/json',body:'[]'}));
  const p=await c.newPage();p.errs=[];p.reqs=[];p.on('pageerror',e=>p.errs.push(e.message));p.on('console',m=>{if(/Content Security/i.test(m.text()))p.errs.push(m.text().slice(0,100));});
  p.on('request',r=>{if(/clerk/i.test(r.url()))p.reqs.push(r.url());});
- await p.route(BASE+'/',async r=>{const res=await r.fetch();let t=await res.text();if(key)t=t.replace('REPLACE_WITH_YOUR_CLERK_PUBLISHABLE_KEY',key);r.fulfill({response:res,body:t});});
+ await p.route(BASE+'/',async r=>{const res=await r.fetch();let t=await res.text();t=t.replace(/const CLERK_PUBLISHABLE_KEY="[^"]*"/,'const CLERK_PUBLISHABLE_KEY="'+(key||'REPLACE_WITH_YOUR_CLERK_PUBLISHABLE_KEY')+'"');r.fulfill({response:res,body:t});});
  await p.route('https://'+HOST+'/**',r=>{if(block)return r.abort();const u=r.request().url();r.fulfill({status:200,contentType:'application/javascript',body:/ui\.browser/.test(u)?UI:CLERKJS});});
  await p.addInitScript(`window.__T=${JSON.stringify(T||{})};`);if(seed)await p.addInitScript(seed);
  await p.goto(BASE+'/');await p.waitForSelector('#go');await p.waitForTimeout(700);return p;};

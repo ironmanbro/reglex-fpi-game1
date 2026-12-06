@@ -1634,7 +1634,7 @@ start();BANK.ready=loadBank();roomBoot();
    Put your Clerk publishable key below. While it still says REPLACE_..., Clerk is never loaded and the game is guest-only.
    The Clerk scripts are added from the key's own Frontend API host (the host is decoded from the key), so no script
    tag is shipped with a placeholder. */
-const CLERK_PUBLISHABLE_KEY="REPLACE_WITH_YOUR_CLERK_PUBLISHABLE_KEY";
+const CLERK_PUBLISHABLE_KEY="pk_test_ZHJpdmluZy1tdWxlLTkwOTIuY2xlcmsuYWNjb3VudHMuZGV2JA";
 var CK={on:false,user:null,uid:null,msg:"",t:0,last:"",busy:false,ub:false};
 function clerkHost(k){try{const m=/^pk_(?:test|live)_([A-Za-z0-9+\/=]+)$/.exec(k||"");if(!m)return null;const d=atob(m[1]);return /^[a-z0-9.-]+\$$/i.test(d)?d.slice(0,-1):null;}catch(e){return null;}}
 function clerkScript(src,attrs){return new Promise((ok,no)=>{const x=document.createElement("script");x.src=src;x.async=true;x.crossOrigin="anonymous";
