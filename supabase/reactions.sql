@@ -30,7 +30,7 @@ end $$;
 revoke all on function public.room_react(text, uuid, text, text) from public;
 grant execute on function public.room_react(text, uuid, text, text) to anon, authenticated;
 
--- room_state now also returns the last 10 s of reactions ('reactions': [{id,name,emoji}], oldest first).
+-- room_state now also returns the last 10 s of reactions ('reactions': [{id,pid,name,emoji}], oldest first).
 create or replace function public.room_state(p_code text, p_pid uuid default null, p_ptoken text default null, p_host_token text default null)
 returns jsonb language plpgsql security definer set search_path = public as $$
 declare
@@ -85,9 +85,9 @@ begin
       where a.code = r.code and a.idx = r.cur;
     end if;
   end if;
-  select coalesce(jsonb_agg(jsonb_build_object('id', x.id, 'name', x.name, 'emoji', x.emoji) order by x.id), '[]'::jsonb)
+  select coalesce(jsonb_agg(jsonb_build_object('id', x.id, 'pid', x.pid, 'name', x.name, 'emoji', x.emoji) order by x.id), '[]'::jsonb)
     into v_rx
-  from (select q.id, p.name, q.emoji from public.room_reactions q join public.room_players p on p.id = q.pid
+  from (select q.id, q.pid, p.name, q.emoji from public.room_reactions q join public.room_players p on p.id = q.pid
         where q.code = r.code and q.at > now() - interval '10 seconds' order by q.id desc limit 20) x;
   v_elapsed := floor(extract(epoch from (now() - r.q_started_at)) * 1000);
   return jsonb_build_object('role', v_role, 'code', r.code, 'status', r.status, 'n', r.n, 'mode', r.mode,
