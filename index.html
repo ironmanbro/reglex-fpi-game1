@@ -143,7 +143,7 @@ input[type=text]{width:100%;max-width:360px;font:inherit;font-family:var(--f-typ
 .debrief{display:flex;flex-direction:column;gap:16px;border:1px solid var(--rule);border-top:3px solid var(--amber);background:var(--desk);padding:20px 22px;border-radius:2px}
 .debrief.ok{border-top-color:var(--moss)} .debrief.bad{border-top-color:var(--blood)}
 .debrief h3{margin:0;font-family:var(--f-display);font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:20px}
-.debrief.ok h3{color:var(--moss)} .debrief.bad h3{color:var(--blood)}
+.debrief.ok h3{color:var(--moss)} .debrief.bad h3{color:#e0705c}
 .sec{font-family:var(--f-type);font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--amber);margin:0 0 6px}
 .debrief p{margin:0}
 .leads{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
@@ -285,7 +285,7 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
 .timer{position:relative;height:22px;border:1px solid var(--rule);border-radius:2px;background:#0f0d0a;overflow:hidden;font-family:var(--f-type);font-size:12px}
 .timer i{position:absolute;inset:0 auto 0 0;width:100%;background:var(--amber-dim);transition:width .25s linear}
 .timer.low i{background:var(--blood)}.timer span{position:relative;display:block;text-align:right;padding:2px 8px;color:var(--bone)}
-.evidence dd[data-fi]{cursor:pointer}.evidence dd[data-fi]:hover{background:rgba(196,67,47,.08)}
+.evidence dd[data-fi]{cursor:pointer}.evidence dd .fl{display:block}.evidence dd .fl:focus-visible{outline:2px solid var(--amber);outline-offset:3px}.evidence dd[data-fi]:hover{background:rgba(196,67,47,.08)}
 .evidence dd.flag,.evidence dt.flag{background:rgba(196,67,47,.16);box-shadow:inset 3px 0 0 var(--blood)}
 .flaghint{font-family:var(--f-type);font-size:12px;color:var(--smoke);margin:0}
 #drawer{position:fixed;top:0;right:0;bottom:0;width:min(440px,100vw);z-index:50;background:var(--desk);border-left:1px solid var(--amber-dim);box-shadow:-12px 0 40px rgba(0,0,0,.5);display:flex;flex-direction:column;padding:16px;gap:10px;overflow:hidden}
@@ -819,7 +819,7 @@ function folderHTML(c,stamp,flags,clickable){flags=flags||[];
       <span class="clip" aria-hidden="true"></span>
       <div class="fhead"><span>Case file ${esc(c.ref)}</span><span class="fmeta"><span class="chip rk">${RANK[c.d]}</span>${c.t===SEC?'<span class="chip ver">Verify</span>':""}</span></div>
       <h2>${esc(c.title)}</h2>
-      <dl class="evidence">${c.facts.map(([k,v],i)=>`<dt class="${flags.includes(i)?"flag":""}">${esc(k)}</dt><dd class="${flags.includes(i)?"flag":""}" ${clickable?`data-fi="${i}" tabindex="0" role="button" aria-pressed="${flags.includes(i)}"`:""}>${esc(v)}</dd>`).join("")}</dl>
+      <dl class="evidence">${c.facts.map(([k,v],i)=>`<dt class="${flags.includes(i)?"flag":""}">${esc(k)}</dt><dd class="${flags.includes(i)?"flag":""}" ${clickable?`data-fi="${i}"`:""}>${clickable?`<span class="fl" tabindex="0" role="button" aria-pressed="${flags.includes(i)}">${esc(v)}</span>`:esc(v)}</dd>`).join("")}</dl>
       ${stamp===null?"":`<div class="stamp ${stamp?"ok":"bad"}">${stamp?"Cleared":"Escalated"}</div>`}
     </article>`;
 }
