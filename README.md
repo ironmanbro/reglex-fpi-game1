@@ -94,7 +94,7 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 - **Practise your weakest chapter**: the progress panel offers a round drawn only from your lowest chapter (needs 3 answers and under 75% right).
 - **Day streak**: at least one round on a calendar day (your local time). Stored in `cdl-mem.st`, synced with the account, and shown on the start screen.
 - **Host export**: when a room has finished, the host gets two CSV files: results (rank, score, right/wrong per file) and a file summary (percent wrong, most picked wrong option). `room_export` is host-token only and refuses until the room is done.
-- **Reserved names**: a signed-in player can reserve one room name (`claim_name`). `room_create` and `room_join` refuse a name reserved by someone else (`name_reserved`); the page sends the player's token so the server can tell. See `supabase/engage.sql`.
+- **Reserved names** (legacy): the server can still refuse a name reserved in the old `reserved_names` table (`claim_name`, `name_reserved`), but nothing in the game creates reservations any more now that sign-in is Clerk. See the sign-in section.
 - **Admin page** now shows the card text next to the counts, flags "Key may be wrong" (a wrong option picked more often than the marked answer, from 5 answers) and "Strong distractor" (over half the picks), lets you set each report to open, fixed or dismissed, and downloads a fix list CSV. Flags are prompts to check the cited rule, not proof.
 
 ## Reporting, review and install
@@ -108,17 +108,22 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 - **Install as an app**: `manifest.webmanifest`, `icons/` and `sw.js` (network first, cache as offline fallback; database calls are never cached). Bump `V` in `sw.js` only if the cache shape changes.
 - **Admin page**: `admin.html` (not linked, `noindex`) lists the hardest cards and problem reports. It needs the admin key, which is checked on the server by `admin_hard_cards` and `admin_reports`; only its SHA-256 hash is stored (`admin_keys`). To rotate: run the SQL at the end of `supabase/extras.sql`.
 
-## Player sign-in (optional email code)
+## Player sign-in (optional, Clerk)
 
-Players can sign in with a 6-digit code sent to their email (Supabase Auth, no password). It only syncs progress (career, per-card memory, chapter stats, name) through `public.profiles`, where row-level security lets each user read and write only their own row. Playing without signing in is unchanged. Merging takes the larger counter and joins the sets, so progress is never lost. "Delete my account" calls `delete_my_account()`.
+Players can sign in with Google or a 6-digit email code through [Clerk](https://clerk.com). Sign-in is optional: the game works fully as a guest, and nothing from Clerk loads until a key is set.
 
-One-time setup in the Supabase dashboard (not in the repo, and not something the code can do):
-1. Run `supabase/auth_profiles.sql` (already applied to the live project).
-2. Authentication, Email: keep the email provider on. Edit the **Magic Link** and **Confirm signup** templates so the body shows `{{ .Token }}` (the 6-digit code) instead of a link.
-3. Authentication, SMTP: add a custom SMTP sender (for example Brevo or Resend free tiers). The built-in sender allows only a few emails an hour and may not let you edit templates.
-4. Authentication, Rate limits: raise the email limit above the default once SMTP is set.
+What it does: syncs reputation, solved cases, chapter counts, badges, day streak and the player name between this browser and the account (`user.unsafeMetadata.reglexProgress`, limit 8 KB). Merging never lowers anything: higher reputation, union of solved cases, earliest badge dates. It does **not** sync the spaced-review schedule (too big for the 8 KB limit). Rooms and scores still go through Supabase and need no account.
 
-Test without a real inbox: `tests/e2e/auth.js` mocks the auth endpoints.
+One-time setup (in the Clerk dashboard, not something the code can do):
+1. Create a Clerk application. Under User & authentication, turn on **Email** with the **email code** strategy and the **Google** social connection.
+2. Optional: allow users to delete their own account (the Account menu then shows Delete account).
+3. Copy the **Publishable key** (starts with `pk_test_` or `pk_live_`; it is public by design) and paste it into `CLERK_PUBLISHABLE_KEY` in `index.html`. Never paste a secret key (`sk_`).
+4. Check `_headers`: the CSP allows `https://*.clerk.accounts.dev` (Clerk development instances). To see which host your key uses, run `node -e "console.log(Buffer.from('<key after pk_test_>','base64').toString())"`; if it is not under `clerk.accounts.dev` (for example a production custom domain), add that host to `script-src` and `connect-src`.
+5. Add the live URL to the allowed origins in Clerk if it asks.
+
+Notes: the page loads Clerk's own scripts from your Frontend API host at run time (core `@clerk/clerk-js@6` and `@clerk/ui@1`, no integrity hash), so Clerk's code runs on the page. Clerk **development** instances are for testing; a production instance needs a domain you own. Reserved room names are no longer enforced on the server (that needed Supabase accounts); the saved name only prefills. The old Supabase `profiles` table and `delete_my_account` function are unused and left in place.
+
+Test without a real account: `tests/e2e/clerk.js` stubs Clerk.
 
 ## First-time guide
 

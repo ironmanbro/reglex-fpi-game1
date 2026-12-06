@@ -374,7 +374,8 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
   @keyframes bob{50%{transform:translateY(-6px) rotate(-4deg)}}
 }
 /* phone first: later rules win, so this block stays last */
-.acct{margin:10px 0}.acct input{width:100%;font:inherit}
+.authbar{display:flex;align-items:center;gap:10px;margin-left:auto}.authbar[hidden],.authbar [hidden]{display:none}.syncst{font-family:var(--f-type);font-size:12px;color:var(--moss)}
+#signin{min-height:44px}
 .due{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0;padding:12px 14px;border:1px solid var(--amber-dim);background:rgba(224,166,63,.08);border-radius:3px}.due small{display:block;color:var(--smoke)}
 #guide{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
 #guide[hidden]{display:none}
@@ -446,6 +447,7 @@ body{min-height:100vh;min-height:100dvh}
       <div class="meter"><span>Solved</span><b id="correct">0/0</b></div>
       <div class="meter"><span>File</span><b id="count">–</b></div>
     </div>
+    <div class="authbar" id="authbar" hidden><span class="syncst" id="syncst" role="status" hidden>Synced</span><button type="button" class="btn ghost small" id="signin">Sign in to save progress</button><div id="user-button" hidden></div></div>
   </header>
   <div class="layout" id="layout">
     <main class="game" id="game"></main>
@@ -803,7 +805,7 @@ function pick(j){
   const c=CASES[S.cur],k=j<0?-1:S.perm[j];S.picked=k;
   const ok=k===c.ans;let pts=0;const left=Math.max(0,S.deadline-Date.now());let spd=0,nop=0,trap=0,oathLoss=0;
   const m=memGet(),t=topicOf(c);m.miss=m.miss||{};m.won=m.won||{};
-  if(!RM){m.cm=m.cm||{};m.cs=m.cs||{};const x=m.cm[c.ref]||{w:0,r:0};if(ok)x.r++;else{x.w++;x.r=0;}if(x.w>0&&x.r<3)x.d=Date.now()+REV_STEPS[Math.min(x.r,2)]*DAY;else delete x.d;m.cm[c.ref]=x;const y=m.cs[c.ch]||{a:0,c:0};y.a++;if(ok)y.c++;m.cs[c.ch]=y;}
+  if(!RM){m.cm=m.cm||{};m.cs=m.cs||{};const x=m.cm[c.ref]||{w:0,r:0};if(ok)x.r++;else{x.w++;x.r=0;}if(x.w>0&&x.r<3)x.d=Date.now()+REV_STEPS[Math.min(x.r,2)]*DAY;else delete x.d;m.cm[c.ref]=x;const y=m.cs[c.ch]||{a:0,c:0};y.a++;if(ok)y.c++;m.cs[c.ch]=y;if(ok){m.sv=m.sv||{};m.sv[c.ref]=1;}}
   if(ok){
     const bonusStreak=Math.min(100,25*(S.streak||0));            /* +25 per correct answer in a row, max +100 */
     const bonusNew=RM||m.won[t]?0:25;                                /* first clear of a topic on this browser */
@@ -863,7 +865,7 @@ function renderIntro(){
     <p class="lede">Real situations from FPI custody desks: investor groups, category changes, KYC, investment limits, SWAGAT-FI and GS-FPI. Get one right and the next file is harder. Miss one and it eases off.</p>
     <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}${streakHTML()}</p>
     <p class="note" style="margin:6px 0 0"><button class="linkbtn" data-guide type="button">New here? How to play (1 minute)</button></p>
-    <div class="row" style="margin:0 0 6px">${sndBtn()}</div>${progressHTML()}${dueHTML()}${badgesPanel()}<section class="acct" id="acct" aria-label="Account"></section>
+    <div class="row" style="margin:0 0 6px">${sndBtn()}</div>${progressHTML()}${dueHTML()}${badgesPanel()}
     <ul class="proof">
       <li><b>Adaptive</b>Rookie to Inspector as you go</li>
       <li><b>Cited</b>Every answer quotes the regulation</li>
@@ -893,7 +895,6 @@ function renderIntro(){
     </article>
   </section>`;
   $("name").value=S.name||"";
-  if(typeof AUTH!=="undefined"&&AUTH&&ACC)acctRender();
   if($("progClear"))$("progClear").onclick=()=>{if(confirm("Clear your chapter progress and the list of missed files on this device?")){const m=memGet();delete m.cs;delete m.cm;memSet(m);if(S.mode==="review")S.mode="classic";renderIntro();}};
   document.querySelectorAll(".len[data-n]").forEach(b=>b.onclick=()=>{S.name=$("name").value;S.len=+b.dataset.n;lsSet("cdl-len",String(S.len));renderIntro();});
   document.querySelectorAll(".len[data-bt]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-bt",b.dataset.bt);renderIntro();});
@@ -1156,13 +1157,11 @@ setInterval(()=>{
 /* ---------- Rooms: host a mini competition ----------
    All room logic lives in Postgres functions (supabase/rooms.sql). The page calls them and polls room_state.
    Players keep a private token in this browser; the host keeps a host token. No accounts. */
-const RERR={name_reserved:"That name is reserved by a signed-in player. Pick another name, or sign in if it is yours.",not_finished:"The export is available once the room has finished.",no_room:"No room with that code.",name_taken:"That name is already in the room. Pick another.",started:"That room has already started.",full:"That room is full.",bad_name:"Enter a name of 1 to 20 characters, with no links or rude words.",not_host:"Only the host can do that.",busy:"Busy right now. Try again in a minute.",bad_report:"That report could not be sent.",no_players:"Accept at least one player first.",bad_settings:"Those settings are not allowed.",late:"Too late for that file.",not_open:"The room is not open."};
+const RERR={name_reserved:"That name is reserved. Pick another name.",not_finished:"The export is available once the room has finished.",no_room:"No room with that code.",name_taken:"That name is already in the room. Pick another.",started:"That room has already started.",full:"That room is full.",bad_name:"Enter a name of 1 to 20 characters, with no links or rude words.",not_host:"Only the host can do that.",busy:"Busy right now. Try again in a minute.",bad_report:"That report could not be sent.",no_players:"Accept at least one player first.",bad_settings:"Those settings are not allowed.",late:"Too late for that file.",not_open:"The room is not open."};
 const rerr=e=>RERR[e&&e.message]||"Could not reach the room. Check your connection and try again.";
 async function RPC(name,args){
-  /* signed-in players send their own token so the server can honour reserved names */
-  const tok=(typeof AUTH!=="undefined"&&AUTH&&AUTH.get&&AUTH.get())?await AUTH.token():null;
   return fetch(CFG.supabaseUrl.replace(/\/$/,"")+"/rest/v1/rpc/"+name,{method:"POST",body:JSON.stringify(args||{}),
-    headers:{apikey:CFG.supabaseAnonKey,Authorization:"Bearer "+(tok||CFG.supabaseAnonKey),"Content-Type":"application/json"}})
+    headers:{apikey:CFG.supabaseAnonKey,Authorization:"Bearer "+CFG.supabaseAnonKey,"Content-Type":"application/json"}})
     .then(async r=>{const t=await r.text();let j=null;try{j=t?JSON.parse(t):null;}catch(e){}
       if(!r.ok)throw new Error((j&&j.message)||"http_"+r.status);return j;});
 }
@@ -1631,88 +1630,79 @@ start();BANK.ready=loadBank();roomBoot();
   }
 })();
 
-/* ---- optional player sign-in: email code (OTP) through Supabase Auth, progress sync only ---- */
-var AUTH={
-  get(){try{return JSON.parse(lsGet("cdl-auth")||"null");}catch(e){return null;}},
-  set(v){if(v)lsSet("cdl-auth",JSON.stringify(v));else{try{localStorage.removeItem("cdl-auth");}catch(e){}}},
-  async call(path,body){
-    const r=await fetch(CFG.supabaseUrl.replace(/\/$/,"")+"/auth/v1"+path,{method:"POST",headers:{apikey:CFG.supabaseAnonKey,"Content-Type":"application/json"},body:JSON.stringify(body)});
-    const j=await r.json().catch(()=>({}));if(!r.ok)throw new Error(j.msg||j.error_description||j.message||j.error_code||"http_"+r.status);return j;},
-  save(j,prev){const u=j.user||{};AUTH.set({at:j.access_token,rt:j.refresh_token,exp:Date.now()+((j.expires_in||3600)-60)*1000,email:u.email||(prev&&prev.email)||"",uid:u.id||(prev&&prev.uid)||""});},
-  async token(){const s=AUTH.get();if(!s)return null;if(Date.now()<s.exp)return s.at;
-    try{const j=await AUTH.call("/token?grant_type=refresh_token",{refresh_token:s.rt});AUTH.save(j,s);return j.access_token;}catch(e){if(!navigator.onLine)return null;AUTH.set(null);return null;}}
-};
-const AUTHERR=m=>/rate|too many|seconds/i.test(m)?"Too many codes requested. Wait a minute and try again.":/invalid|expired|otp/i.test(m)?"That code is wrong or has expired. Request a new one.":/email/i.test(m)?"That email address does not look right.":"Could not sign in right now. Try again in a moment.";
-async function profReq(method,body){
-  const t=await AUTH.token(),s=AUTH.get();if(!t||!s)return null;
-  const url=CFG.supabaseUrl.replace(/\/$/,"")+"/rest/v1/profiles"+(method==="GET"?"?user_id=eq."+encodeURIComponent(s.uid)+"&select=name,career,mem":"?on_conflict=user_id");
-  const r=await fetch(url,{method,headers:{apikey:CFG.supabaseAnonKey,Authorization:"Bearer "+t,"Content-Type":"application/json",Prefer:"resolution=merge-duplicates,return=minimal"},body:body?JSON.stringify(body):undefined});
-  if(!r.ok)throw new Error("http_"+r.status);return method==="GET"?r.json():null;}
-/* merge never loses progress: counters take the larger value, sets are joined */
-function mergeMem(a,b){
-  a=a||{};b=b||{};const o={};
-  o.miss={};for(const k of new Set([...Object.keys(a.miss||{}),...Object.keys(b.miss||{})]))o.miss[k]=Math.max((a.miss||{})[k]||0,(b.miss||{})[k]||0);
-  o.won=Object.assign({},a.won,b.won);
-  o.seen={};for(const k of new Set([...Object.keys(a.seen||{}),...Object.keys(b.seen||{})]))o.seen[k]=Math.max((a.seen||{})[k]||0,(b.seen||{})[k]||0);
-  o.cm={};for(const k of new Set([...Object.keys(a.cm||{}),...Object.keys(b.cm||{})])){const x=(a.cm||{})[k],y=(b.cm||{})[k];o.cm[k]=!x?y:!y?x:(x.w+x.r>=y.w+y.r?x:y);}
-  o.cs={};for(const k of new Set([...Object.keys(a.cs||{}),...Object.keys(b.cs||{})])){const x=(a.cs||{})[k],y=(b.cs||{})[k];o.cs[k]=!x?y:!y?x:(x.a>=y.a?x:y);}
-  {const x=a.st,y=b.st;if(x||y){const p=!x?y:!y?x:(x.last>y.last?x:(y.last>x.last?y:((x.n||0)>=(y.n||0)?x:y)));o.st=Object.assign({},p,{best:Math.max((x||{}).best||0,(y||{}).best||0)});}}
-  o.bd={};for(const k of new Set([...Object.keys(a.bd||{}),...Object.keys(b.bd||{})])){const x=(a.bd||{})[k],y=(b.bd||{})[k];o.bd[k]=x&&y?Math.min(x,y):(x||y);}
-  return o;}
-var SYNC={busy:false,t:0,msg:""};
-async function syncNow(){
-  if(!AUTH.get()||SYNC.busy)return;SYNC.busy=true;
+/* ---- optional player sign-in: Clerk (Google or email code). Progress sync only; guests play with localStorage ----
+   Put your Clerk publishable key below. While it still says REPLACE_..., Clerk is never loaded and the game is guest-only.
+   The Clerk scripts are added from the key's own Frontend API host (the host is decoded from the key), so no script
+   tag is shipped with a placeholder. */
+const CLERK_PUBLISHABLE_KEY="REPLACE_WITH_YOUR_CLERK_PUBLISHABLE_KEY";
+var CK={on:false,user:null,uid:null,msg:"",t:0,last:"",busy:false,ub:false};
+function clerkHost(k){try{const m=/^pk_(?:test|live)_([A-Za-z0-9+\/=]+)$/.exec(k||"");if(!m)return null;const d=atob(m[1]);return /^[a-z0-9.-]+\$$/i.test(d)?d.slice(0,-1):null;}catch(e){return null;}}
+function clerkScript(src,attrs){return new Promise((ok,no)=>{const x=document.createElement("script");x.src=src;x.async=true;x.crossOrigin="anonymous";
+  Object.keys(attrs||{}).forEach(k=>x.setAttribute(k,attrs[k]));x.onload=ok;x.onerror=()=>no(new Error("clerk script"));document.head.appendChild(x);});}
+async function clerkInit(){
+  const host=clerkHost(CLERK_PUBLISHABLE_KEY);if(!host)return;            /* no key yet: guest mode, nothing is loaded */
   try{
-    const rows=await profReq("GET"),rem=rows&&rows[0]||null;
-    const mem=mergeMem(memGet(),rem&&rem.mem),career=Math.max(careerGet(),rem?+rem.career||0:0),name=lsGet("cdl-name")||(rem&&rem.name)||"";
-    memSet(mem);lsSet("cdl-career",String(career));if(name&&!lsGet("cdl-name"))lsSet("cdl-name",name);
-    await profReq("POST",{user_id:AUTH.get().uid,name:name.slice(0,24)||null,career,mem,updated_at:new Date().toISOString()});
-    SYNC.msg="Saved "+new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
-  }catch(e){SYNC.msg="Could not sync just now. It will retry.";}
-  SYNC.busy=false;if(S&&S.screen==="intro"){if(S.name===""&&lsGet("cdl-name"))S.name=lsGet("cdl-name");acctRender();}
+    await clerkScript("https://"+host+"/npm/@clerk/ui@1/dist/ui.browser.js");
+    await clerkScript("https://"+host+"/npm/@clerk/clerk-js@6/dist/clerk.browser.js",{"data-clerk-publishable-key":CLERK_PUBLISHABLE_KEY});
+    await window.Clerk.load({ui:{ClerkUI:window.__internal_ClerkUICtor},telemetry:false});
+    CK.on=true;window.Clerk.addListener(onClerk);onClerk({user:window.Clerk.user});authbarRender();
+  }catch(e){CK.on=false;authbarRender();}                                /* Clerk unreachable: stay a guest, game unaffected */
 }
-function syncSoon(){if(!AUTH.get())return;clearTimeout(SYNC.t);SYNC.t=setTimeout(syncNow,2500);}
-var ACC={step:"email",email:"",msg:"",busy:false,cool:0};
-function acctRender(){
-  const el=document.getElementById("acct");if(!el)return;const s=AUTH.get();
-  if(s){el.innerHTML=`<div class="eyebrow">Signed in</div><p class="note" style="margin:4px 0">${esc(s.email)} · progress syncs across your devices. ${esc(SYNC.msg)}</p>
-    <div style="margin:8px 0 0">${ACC.res?`<p class="note" style="margin:0">Your reserved room name: <b>${esc(ACC.res)}</b> <button class="linkbtn" id="acctRel" type="button">release</button></p>`
-      :`<form id="acctResForm" style="display:grid;gap:6px"><label for="acctName">Reserve your name in rooms so nobody else can use it</label><input type="text" id="acctName" maxlength="20" value="${esc(lsGet("cdl-name"))}"><div class="row" style="margin:0"><button class="btn ghost" type="submit">Reserve name</button></div></form>`}</div>
-    <div class="row" style="margin:6px 0 0"><button class="btn ghost" id="acctOut" type="button">Sign out</button><button class="btn ghost" id="acctDel" type="button">Delete my account</button></div><p class="err" id="acctMsg" role="status">${esc(ACC.msg)}</p>`;
-    if(ACC.res===undefined&&!ACC.resBusy){ACC.resBusy=true;RPC("my_reserved_name",{}).then(v=>{ACC.res=v||"";ACC.resBusy=false;acctRender();}).catch(()=>{ACC.res="";ACC.resBusy=false;});}
-    const rf=document.getElementById("acctResForm");
-    if(rf)rf.onsubmit=async e=>{e.preventDefault();try{ACC.res=await RPC("claim_name",{p_name:document.getElementById("acctName").value});ACC.msg="Reserved.";}catch(x){ACC.msg=rerr(x);}acctRender();};
-    const rl=document.getElementById("acctRel");if(rl)rl.onclick=async()=>{try{await RPC("release_name",{});ACC.res="";ACC.msg="Released.";}catch(x){ACC.msg=rerr(x);}acctRender();};
-    document.getElementById("acctOut").onclick=()=>{AUTH.set(null);ACC={step:"email",email:"",msg:"",busy:false,cool:0};SYNC.msg="";acctRender();};
-    document.getElementById("acctDel").onclick=async()=>{
-      if(!confirm("Delete your account and the progress saved online? Progress on this device stays."))return;
-      try{const t=await AUTH.token();const r=await fetch(CFG.supabaseUrl.replace(/\/$/,"")+"/rest/v1/rpc/delete_my_account",{method:"POST",headers:{apikey:CFG.supabaseAnonKey,Authorization:"Bearer "+t,"Content-Type":"application/json"},body:"{}"});if(!r.ok)throw 0;AUTH.set(null);ACC={step:"email",email:"",msg:"Account deleted.",busy:false,cool:0};}catch(e){ACC.msg="Could not delete just now. Try again.";}acctRender();};
-    return;}
-  if(ACC.step==="email"){
-    el.innerHTML=`<details><summary class="linkbtn" style="display:inline-block">Save my progress across devices</summary>
-      <form id="acctForm" style="display:grid;gap:8px;margin-top:8px"><label for="acctEmail">Email (we send a 6-digit code, no password)</label>
-      <input type="email" id="acctEmail" autocomplete="email" inputmode="email" maxlength="120" required value="${esc(ACC.email)}">
-      <div class="row" style="margin:0"><button class="btn" id="acctSend" type="submit" ${ACC.busy?"disabled":""}>Email me a code</button></div>
-      <p class="note" style="margin:0">We store your email, name and progress only. Playing without signing in works exactly as before. You can delete your account any time.</p>
-      <p class="err" id="acctMsg" role="status">${esc(ACC.msg)}</p></form></details>`;
-    if(ACC.msg)el.querySelector("details").open=true;
-    document.getElementById("acctForm").onsubmit=async e=>{e.preventDefault();const em=document.getElementById("acctEmail").value.trim().toLowerCase();ACC.email=em;ACC.busy=true;ACC.msg="";acctRender();
-      try{await AUTH.call("/otp",{email:em,create_user:true});ACC.step="code";ACC.cool=Date.now()+60000;ACC.msg="";}catch(x){ACC.msg=AUTHERR(String(x.message));}
-      ACC.busy=false;acctRender();};
-  }else{
-    el.innerHTML=`<div class="eyebrow">Check your email</div><form id="acctForm" style="display:grid;gap:8px;margin-top:6px"><label for="acctCode">Enter the code we sent to ${esc(ACC.email)}</label>
-      <input type="text" id="acctCode" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9]*" maxlength="8" required style="letter-spacing:.3em">
-      <div class="row" style="margin:0"><button class="btn" id="acctVerify" type="submit" ${ACC.busy?"disabled":""}>Sign in</button><button class="btn ghost" id="acctBack" type="button">Use another email</button></div>
-      <p class="err" id="acctMsg" role="status">${esc(ACC.msg)}</p></form>`;
-    document.getElementById("acctCode").focus();
-    document.getElementById("acctBack").onclick=()=>{ACC.step="email";ACC.msg="";acctRender();};
-    document.getElementById("acctForm").onsubmit=async e=>{e.preventDefault();const c=document.getElementById("acctCode").value.replace(/\D/g,"");ACC.busy=true;ACC.msg="";acctRender();
-      try{const j=await AUTH.call("/verify",{type:"email",email:ACC.email,token:c});AUTH.save(j);ACC={step:"email",email:"",msg:"",busy:false,cool:0};SYNC.msg="Syncing…";acctRender();syncNow();return;}catch(x){ACC.msg=AUTHERR(String(x.message));}
-      ACC.busy=false;acctRender();};
-  }
+function authbarRender(){
+  const el=document.getElementById("authbar");if(!el)return;
+  if(!CK.on){el.hidden=true;return;}
+  el.hidden=false;
+  const si=document.getElementById("signin"),ub=document.getElementById("user-button"),st=document.getElementById("syncst");
+  si.hidden=!!CK.user;st.hidden=!CK.user;ub.hidden=!CK.user;st.textContent=CK.msg||"Synced";
+  if(CK.user&&!CK.ub){try{window.Clerk.mountUserButton(ub);CK.ub=true;}catch(e){}}
+  if(!CK.user&&CK.ub){try{window.Clerk.unmountUserButton(ub);}catch(e){}CK.ub=false;}
 }
-if(document.getElementById("acct"))acctRender();
-if(AUTH.get())setTimeout(syncNow,1200);
+function onClerk(e){const u=(e&&e.user)||null,id=u?u.id:null;CK.user=u;
+  if(id!==CK.uid){CK.uid=id;CK.last="";CK.msg="";authbarRender();if(u)syncNow(true);}}
+/* what this browser knows, in the compact shape stored in Clerk unsafeMetadata.reglexProgress (limit 8KB) */
+function localProg(){const m=memGet(),sv=new Set(Object.keys(m.sv||{}));
+  Object.keys(m.cm||{}).forEach(k=>{if(m.cm[k]&&m.cm[k].r>=1)sv.add(k);});
+  return {v:1,reputation:careerGet(),best:+lsGet("cdl-best")||0,solvedIds:[...sv].sort(),cs:m.cs||{},bd:m.bd||{},st:m.st||null,roomName:(lsGet("cdl-name")||"").slice(0,24)};}
+/* merge never loses progress: higher reputation, union of solved cases, earliest badge dates, larger chapter counts, better day streak */
+function mergeProg(a,b){a=a||{};b=b||{};const o={v:1};
+  o.reputation=Math.max(+a.reputation||0,+b.reputation||0);o.best=Math.max(+a.best||0,+b.best||0);
+  o.solvedIds=[...new Set([...(a.solvedIds||[]),...(b.solvedIds||[])])].sort();o.solved=o.solvedIds.length;
+  o.cs={};for(const k of new Set([...Object.keys(a.cs||{}),...Object.keys(b.cs||{})])){const x=(a.cs||{})[k],y=(b.cs||{})[k];o.cs[k]=!x?y:!y?x:(x.a>=y.a?x:y);}
+  o.bd={};for(const k of new Set([...Object.keys(a.bd||{}),...Object.keys(b.bd||{})])){const x=(a.bd||{})[k],y=(b.bd||{})[k];o.bd[k]=x&&y?Math.min(x,y):(x||y);}
+  {const x=a.st,y=b.st;if(x||y){const p=!x?y:!y?x:(x.last>y.last?x:(y.last>x.last?y:((x.n||0)>=(y.n||0)?x:y)));o.st=Object.assign({},p,{best:Math.max((x||{}).best||0,(y||{}).best||0)});}}
+  o.roomName=(a.roomName||b.roomName||"").slice(0,24);return o;}
+/* write the merged result back to this browser (never lowers anything) */
+function applyProg(p){
+  if((+p.reputation||0)>careerGet())lsSet("cdl-career",String(p.reputation));
+  if((+p.best||0)>(+lsGet("cdl-best")||0))lsSet("cdl-best",String(p.best));
+  if(p.roomName&&!lsGet("cdl-name"))lsSet("cdl-name",p.roomName);
+  const m=memGet();m.sv=m.sv||{};(p.solvedIds||[]).forEach(k=>{m.sv[k]=1;});
+  const mm=mergeMem(m,{cs:p.cs,bd:p.bd,st:p.st});m.cs=mm.cs;m.bd=mm.bd;if(mm.st)m.st=mm.st;memSet(m);}
+function mergeMem(a,b){a=a||{};b=b||{};const o={};
+  o.cs={};for(const k of new Set([...Object.keys(a.cs||{}),...Object.keys(b.cs||{})])){const x=(a.cs||{})[k],y=(b.cs||{})[k];o.cs[k]=!x?y:!y?x:(x.a>=y.a?x:y);}
+  o.bd={};for(const k of new Set([...Object.keys(a.bd||{}),...Object.keys(b.bd||{})])){const x=(a.bd||{})[k],y=(b.bd||{})[k];o.bd[k]=x&&y?Math.min(x,y):(x||y);}
+  {const x=a.st,y=b.st;if(x||y){const p=!x?y:!y?x:(x.last>y.last?x:(y.last>x.last?y:((x.n||0)>=(y.n||0)?x:y)));o.st=Object.assign({},p,{best:Math.max((x||{}).best||0,(y||{}).best||0)});}}
+  return o;}
+async function syncNow(fresh){
+  const u=CK.user;if(!u||CK.busy)return;CK.busy=true;
+  try{
+    const cloud=u.unsafeMetadata&&u.unsafeMetadata.reglexProgress,merged=mergeProg(localProg(),cloud);
+    if(fresh)applyProg(merged);                                          /* first time on this sign-in: bring cloud progress down */
+    let out=merged;if(JSON.stringify(out).length>7000){out=Object.assign({},merged,{cs:{},bd:{}});}   /* stay well under the 8KB metadata limit */
+    const str=JSON.stringify(out);
+    if(str.length>7500){CK.msg="Too much to sync";}
+    else if(str!==CK.last&&str!==JSON.stringify(cloud||null)){
+      await u.update({unsafeMetadata:Object.assign({},u.unsafeMetadata||{},{reglexProgress:Object.assign({},out,{at:Date.now()})})});
+      CK.msg="Synced "+new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
+    }else CK.msg=CK.msg||"Synced";
+    CK.last=str;
+  }catch(e){CK.msg="Could not sync. Will retry.";}
+  CK.busy=false;authbarRender();
+  if(fresh&&S&&S.screen==="intro"){if(S.name===""&&lsGet("cdl-name"))S.name=lsGet("cdl-name");render();}
+}
+function syncSoon(){if(!CK.user)return;clearTimeout(CK.t);CK.t=setTimeout(syncNow,2500);}
+document.getElementById("signin").onclick=()=>{try{window.Clerk.openSignIn({});}catch(e){}};
+clerkInit();
 
 /* ---- first-time guide: five short steps, shown once to brand-new visitors, reopenable ---- */
 (function(){

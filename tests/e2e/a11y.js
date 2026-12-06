@@ -20,7 +20,6 @@ await p.fill('#name','ZZ ax');await p.click('#go');await p.waitForTimeout(600);a
 await p.locator('.opts button, button.opt').first().click();await p.waitForTimeout(500);await scan('after answer');
 await p.evaluate(()=>{try{finish()}catch(e){}});await p.waitForTimeout(800);await scan('end screen');
 await p.goto(BASE+'/');await p.waitForSelector('#go');await p.waitForTimeout(500);
-await p.evaluate(()=>{const d=document.querySelector('#acct details');if(d)d.open=true;});await scan('start + account panel open');
 await p.evaluate(()=>{const b=document.getElementById('clogOpen');b&&b.click();});await p.waitForTimeout(300);await scan('change log open');
 await p.evaluate(()=>{document.getElementById('clogbox').hidden=true;const g=document.querySelector('[data-guide]');g&&g.click();});await p.waitForTimeout(400);await scan('guide open');
 await p.goto(BASE+'/');await p.waitForSelector('#go');await p.evaluate(()=>{localStorage.setItem('cdl-career','1400');const d=document.querySelector('.badges');d&&(d.open=true);});await p.reload();await p.waitForSelector('#go');await p.waitForTimeout(400);await p.evaluate(()=>{document.querySelector('#gskip')?.click();document.querySelector('.badges').open=true;});await scan('badges panel open');
