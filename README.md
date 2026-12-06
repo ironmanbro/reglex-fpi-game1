@@ -89,16 +89,45 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 - Limit: scores are counted in the browser. The server caps points per answer and enforces file order, but a player who reads the public CSV can answer perfectly. Fine for friends, a class or a team; not for prizes.
 - Design and plan: `docs/superpowers/specs/2026-12-04-rooms-design.md`, `docs/superpowers/plans/2026-12-04-rooms.md`.
 
+## Practice, streaks, desks and names
+
+- **Practise your weakest chapter**: the progress panel offers a round drawn only from your lowest chapter (needs 3 answers and under 75% right).
+- **Day streak**: at least one round on a calendar day (your local time). Stored in `cdl-mem.st`, synced with the account, and shown on the start screen.
+- **Host export**: when a room has finished, the host gets two CSV files: results (rank, score, right/wrong per file) and a file summary (percent wrong, most picked wrong option). `room_export` is host-token only and refuses until the room is done.
+- **Reserved names**: a signed-in player can reserve one room name (`claim_name`). `room_create` and `room_join` refuse a name reserved by someone else (`name_reserved`); the page sends the player's token so the server can tell. See `supabase/engage.sql`.
+- **Admin page** now shows the card text next to the counts, flags "Key may be wrong" (a wrong option picked more often than the marked answer, from 5 answers) and "Strong distractor" (over half the picks), lets you set each report to open, fixed or dismissed, and downloads a fix list CSV. Flags are prompts to check the cited rule, not proof.
+
 ## Reporting, review and install
 
 - **Report a problem**: every case has a button that sends the card reference, a reason and an optional 300-character note to `card_reports` through the `report_card` RPC. Rate-limited and length-checked on the server; no personal information is stored.
 - **Name check**: room names go through `_name_ok` on the server (token based, so real names are not caught by accident). Same message for every refusal.
-- **Review my misses**: a mode that deals only the files you got wrong and have not since beaten twice. Per-card results live in `localStorage` (`cdl-mem.cm`), nothing is sent for this.
+- **Review my misses**: spaced repetition. A missed file comes back after 1 day, then 3, then 7; three right answers in a row clear it. The start screen shows "N files due for review today" with a Review now button. Rounds deal due files first. Per-card results live in `localStorage` (`cdl-mem.cm`), nothing is sent for this.
 - **Progress by chapter**: accuracy per chapter on the start screen (`cdl-mem.cs`), with a clear button.
 - **Save as image**: the end screen draws a 1080x1080 scorecard on a canvas and shares it (Web Share) or downloads a PNG.
 - **Rules as of**: each case shows its `as_of` date in the debrief; the footer links a change log. Edit the list in `index.html` (`#clogbox`) when cases change.
 - **Install as an app**: `manifest.webmanifest`, `icons/` and `sw.js` (network first, cache as offline fallback; database calls are never cached). Bump `V` in `sw.js` only if the cache shape changes.
 - **Admin page**: `admin.html` (not linked, `noindex`) lists the hardest cards and problem reports. It needs the admin key, which is checked on the server by `admin_hard_cards` and `admin_reports`; only its SHA-256 hash is stored (`admin_keys`). To rotate: run the SQL at the end of `supabase/extras.sql`.
+
+## Player sign-in (optional email code)
+
+Players can sign in with a 6-digit code sent to their email (Supabase Auth, no password). It only syncs progress (career, per-card memory, chapter stats, name) through `public.profiles`, where row-level security lets each user read and write only their own row. Playing without signing in is unchanged. Merging takes the larger counter and joins the sets, so progress is never lost. "Delete my account" calls `delete_my_account()`.
+
+One-time setup in the Supabase dashboard (not in the repo, and not something the code can do):
+1. Run `supabase/auth_profiles.sql` (already applied to the live project).
+2. Authentication, Email: keep the email provider on. Edit the **Magic Link** and **Confirm signup** templates so the body shows `{{ .Token }}` (the 6-digit code) instead of a link.
+3. Authentication, SMTP: add a custom SMTP sender (for example Brevo or Resend free tiers). The built-in sender allows only a few emails an hour and may not let you edit templates.
+4. Authentication, Rate limits: raise the email limit above the default once SMTP is set.
+
+Test without a real inbox: `tests/e2e/auth.js` mocks the auth endpoints.
+
+## Security
+
+Audit of 6 Dec 2026, fixes in `supabase/hardening.sql` and `_headers`:
+- `_headers` sets a Content-Security-Policy (inline scripts are allowed because the game is one file; connections are limited to this site and the Supabase project, fonts to Google Fonts), plus `X-Frame-Options: DENY`, `nosniff`, a referrer policy, HSTS and a permissions policy. `wrangler.jsonc` copies it into the deployed folder. The test server (`tests/e2e/serve.py`) sends the same headers, so a CSP break fails `tests/e2e/csp.js`.
+- `save_round` validates each answer (ref pattern, pick A to D or T, level 1 to 3, boolean ok, at most 4 keys), caps the size at 4000 bytes and new rounds at 5000 a day.
+- `_admin_ok` is no longer callable from the browser; the admin functions still use it internally. The old `scores` table takes no anonymous inserts. `profiles` grants only select, insert and update to signed-in users.
+- CI actions are pinned to commit hashes. To update them, look up the new commit for the tag and replace the hash.
+- Still to do by hand in the dashboards: Supabase Auth rate limits and code expiry, and an optional Cloudflare rate-limit rule for the public room functions. The unrelated tables in the Supabase project (`applications`, `companies`, `job_*`, `users`) are not Reglex's; they are blocked by row-level security only.
 
 ## Tests and CI
 
