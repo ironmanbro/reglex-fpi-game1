@@ -22,7 +22,7 @@ ok('end screen shows the First file badge',/First file/.test(await p.textContent
 const bd=await p.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('cdl-mem')).bd||{}));
 ok('badge is stored',bd.includes('first'),bd.join(','));
 await p.reload();await p.waitForSelector('#go');
-ok('badge panel counts it after reload',/1\/12/.test(await p.textContent('.badges summary')));
+ok('badge panel counts them after reload',new RegExp('^\\s*Badges\\s*'+bd.length+'/12').test(await p.textContent('.badges summary')),bd.length+' stored');
 ok('no page errors',p.errs.length===0,p.errs.join('|'));
 p=await mk("localStorage.setItem('cdl-career','10')");await play(p);
 ok('no rank-up screen without a promotion',!(await p.isVisible('#rankup')));
