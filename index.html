@@ -376,6 +376,17 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
 /* phone first: later rules win, so this block stays last */
 .acct{margin:10px 0}.acct input{width:100%;font:inherit}
 .due{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0;padding:12px 14px;border:1px solid var(--amber-dim);background:rgba(224,166,63,.08);border-radius:3px}.due small{display:block;color:var(--smoke)}
+#guide{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
+#guide[hidden]{display:none}
+.gin{background:var(--manila);color:var(--ink);max-width:520px;width:100%;max-height:90vh;max-height:90dvh;overflow:auto;padding:20px;border-radius:3px;display:grid;gap:12px}
+.gin h2{margin:0;font-size:26px;line-height:1.1}.gtop{display:flex;justify-content:space-between;align-items:center}.gtop .eyebrow{color:var(--ink-soft)}.gtop .linkbtn{color:var(--ink-soft)}
+.gbody{display:grid;gap:10px;font-size:15.5px;line-height:1.5}.gbody p{margin:0}.gbody ul{margin:0;padding-left:18px;display:grid;gap:6px}
+.gbody .k{display:inline-block;font-family:var(--f-type);font-size:12px;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--manila);padding:1px 7px;border-radius:2px;margin-right:4px}
+.gbody .pts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.gbody .pts div{border:1px solid var(--ink-soft);padding:8px;text-align:center;border-radius:2px}.gbody .pts b{display:block;font-size:20px}
+.gin>.row{position:sticky;bottom:-20px;background:var(--manila);padding:10px 0 4px;margin:0!important}
+.gin .btn.ghost{color:var(--ink);border:1px solid var(--ink-soft);background:transparent;box-shadow:none}
+.gdots{display:flex;gap:6px}.gdots i{width:9px;height:9px;border-radius:50%;background:var(--manila-2);border:1px solid var(--ink-soft)}.gdots i.on{background:var(--ink)}
+@media (max-width:640px){#guide{align-items:flex-end;padding:0}.gin{max-width:none;border-radius:12px 12px 0 0;padding-bottom:max(18px,env(safe-area-inset-bottom,0px))}.gin .btn{flex:1}}
 html{-webkit-text-size-adjust:100%}
 html,body{overflow-x:clip}
 button,summary,[role=radio],[role=checkbox],.linkbtn{touch-action:manipulation;-webkit-tap-highlight-color:rgba(224,166,63,.25)}
@@ -431,12 +442,18 @@ body{min-height:100vh;min-height:100dvh}
     </aside>
   </div>
   <footer>
-    <details><summary>About &amp; sources</summary><p>Cases are built from public SEBI material: the SEBI (FPI) Regulations 2019, SEBI's FPI operational guidelines, the SWAGAT-FI circular of 16 January 2026 and the CDSSF SWAGAT-FI SOP of 27 May 2026. Quotes are reproduced from those documents; list numbering may be omitted. Files marked Verify rely on secondary summaries. Every entity is fictional. Not legal advice. Rules as of December 2026.</p><p class="note"><button class="linkbtn" id="clogOpen" type="button">What changed in the cases</button> <button class="linkbtn" id="installBtn" type="button" hidden>Install as an app</button></p></details>
+    <details><summary>About &amp; sources</summary><p>Cases are built from public SEBI material: the SEBI (FPI) Regulations 2019, SEBI's FPI operational guidelines, the SWAGAT-FI circular of 16 January 2026 and the CDSSF SWAGAT-FI SOP of 27 May 2026. Quotes are reproduced from those documents; list numbering may be omitted. Files marked Verify rely on secondary summaries. Every entity is fictional. Not legal advice. Rules as of December 2026.</p><p class="note"><button class="linkbtn" data-guide type="button">How to play</button> <button class="linkbtn" id="clogOpen" type="button">What changed in the cases</button> <button class="linkbtn" id="installBtn" type="button" hidden>Install as an app</button></p></details>
     <span class="by">Built by <a href="https://www.linkedin.com/in/kishansinghania/" target="_blank" rel="noopener">Kishan Singhania</a></span>
   </footer>
 </div>
 
 
+<div id="guide" hidden role="dialog" aria-modal="true" aria-labelledby="gtitle">
+  <div class="gin"><div class="gtop"><span class="eyebrow" id="gstep"></span><button class="linkbtn" id="gskip" type="button">Skip</button></div>
+    <h2 id="gtitle"></h2><div id="gbody" class="gbody"></div>
+    <div class="gdots" id="gdots" aria-hidden="true"></div>
+    <div class="row" style="margin:0"><button class="btn ghost" id="gback" type="button">Back</button><button class="btn" id="gnext" type="button">Next</button></div></div>
+</div>
 <div id="clogbox" hidden role="dialog" aria-modal="true" aria-labelledby="clogt">
   <div class="clogin"><h2 id="clogt">What changed in the cases</h2>
     <p class="note" style="margin:0">All cases currently carry the date <b>Dec 2026</b> as their "rules as of" date. If a rule changes, the affected cases are rewritten and listed here.</p>
@@ -749,6 +766,7 @@ function renderIntro(){
     <h2>Every file hides a breach. <span>Find it before compliance does.</span></h2>
     <p class="lede">Real situations from FPI custody desks: investor groups, category changes, KYC, investment limits, SWAGAT-FI and GS-FPI. Get one right and the next file is harder. Miss one and it eases off.</p>
     <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}${streakHTML()}</p>
+    <p class="note" style="margin:6px 0 0"><button class="linkbtn" data-guide type="button">New here? How to play (1 minute)</button></p>
     ${progressHTML()}${dueHTML()}<section class="acct" id="acct" aria-label="Account"></section>
     <ul class="proof">
       <li><b>Adaptive</b>Rookie to Inspector as you go</li>
@@ -1595,6 +1613,48 @@ function acctRender(){
 }
 if(document.getElementById("acct"))acctRender();
 if(AUTH.get())setTimeout(syncNow,1200);
+
+/* ---- first-time guide: five short steps, shown once to brand-new visitors, reopenable ---- */
+(function(){
+  const box=document.getElementById("guide"),T=document.getElementById("gtitle"),B=document.getElementById("gbody"),D=document.getElementById("gdots"),N=document.getElementById("gnext"),P=document.getElementById("gback"),ST=document.getElementById("gstep");
+  const STEPS=[
+    {t:"Your job: spot the breach",h:()=>`<p>Each round is a stack of case files from an FPI custody desk. Read the facts on the folder, then pick the one answer that fits the regulation.</p>
+      <p>Right call: the file is stamped <b>Cleared</b>. Wrong call: <b>Escalated</b>. Either way you then see why you were right or wrong, why every other option fails, and the exact rule quoted. That part is the point of the game.</p>`},
+    {t:"Harder when you win, easier when you slip",h:()=>`<div class="pts"><div><b>${PTS[1]}</b>Rookie</div><div><b>${PTS[2]}</b>Detective</div><div><b>${PTS[3]}</b>Inspector</div></div>
+      <p>Get a file right and the next one is harder. Miss one and it eases off. Bonuses on top of the base points:</p>
+      <ul><li>Each extra right answer in a row: <b>+25</b>, up to +100.</li><li>First time you clear a topic: <b>+25</b>.</li><li>No Rulebook before answering, on Detective and Inspector files: <b>+50</b>.</li></ul>`},
+    {t:"Two tools on every file",h:()=>`<p><span class="k">Flag</span>Tap any detail on the case folder to flag it as suspicious. On files with a deciding detail, flag that one (and at most one other) for a <b>+25</b> trap bonus.</p>
+      <p><span class="k">Rulebook</span>Search the actual rules at any time. The catch: opening it before you answer a Detective or Inspector file gives up the +50 no-peek bonus.</p>`},
+    {t:"Ways to play",h:()=>`<ul><li><b>Classic</b>: take your time.</li><li><b>Market-open blitz</b>: 60 or 45 seconds a file, up to +50 for speed.</li><li><b>Review my misses</b>: files you got wrong come back after 1, 3 and 7 days.</li><li><b>File of the day</b>: the same 10 files for everyone.</li><li><b>Rooms</b>: host or join with a 5-letter code or QR and race friends or colleagues live. No sign-in.</li></ul>
+      <p>Optional stakes: <b>audit strikes</b> end your round after three wrong calls, and <b>certify under oath</b> on an Inspector file doubles a right answer but costs ${PTS[3]} if you are wrong.</p>`},
+    {t:"Ready when you are",h:()=>`<p>Type a name, choose how many files, and press <b>Open the first file</b>.</p>
+      <p>There is no public league table: your score is shown only to you, and your career rank grows as you play. Your name and answers are saved privately so the cases can be improved. Signing in is optional and only keeps your progress across devices.</p>
+      <p>Not sure about a case? Use <b>Report a problem</b> on any file. You can reopen this guide from <b>How to play</b> on the start screen.</p>`}
+  ];
+  let i=0,opener=null;
+  const seen=()=>{try{localStorage.setItem("cdl-guide","1");}catch(e){}};
+  function paint(){
+    const s=STEPS[i],last=i===STEPS.length-1;
+    ST.textContent="Step "+(i+1)+" of "+STEPS.length;T.textContent=s.t;B.innerHTML=s.h();
+    D.innerHTML=STEPS.map((_,k)=>`<i class="${k===i?"on":""}"></i>`).join("");
+    P.hidden=i===0;N.textContent=last?"Start playing":"Next";document.getElementById("gskip").hidden=last;
+    box.querySelector(".gin").scrollTop=0;
+  }
+  function open(){opener=document.activeElement;i=0;paint();box.hidden=false;N.focus();}
+  function close(){box.hidden=true;seen();if(opener&&opener.focus)try{opener.focus();}catch(e){}else{const n=document.getElementById("name");if(n)n.focus();}}
+  N.onclick=()=>{if(i>=STEPS.length-1)return close();i++;paint();};
+  P.onclick=()=>{if(i>0){i--;paint();}};
+  document.getElementById("gskip").onclick=close;
+  box.addEventListener("click",e=>{if(e.target===box)close();});
+  document.addEventListener("click",e=>{const t=e.target.closest&&e.target.closest("[data-guide]");if(t){e.preventDefault();open();}});
+  document.addEventListener("keydown",e=>{if(box.hidden)return;
+    if(e.key==="Escape")close();else if(e.key==="ArrowRight"&&i<STEPS.length-1){i++;paint();}else if(e.key==="ArrowLeft"&&i>0){i--;paint();}
+    else if(e.key==="Tab"){const f=[...box.querySelectorAll("button:not([hidden])")];if(!f.length)return;const a=document.activeElement,k=f.indexOf(a);
+      if(e.shiftKey&&(k<=0)){e.preventDefault();f[f.length-1].focus();}else if(!e.shiftKey&&(k===f.length-1||k<0)){e.preventDefault();f[0].focus();}}});
+  /* only brand-new visitors: no saved name, progress or rank, not arriving through a room link, never seen it */
+  const fresh=()=>{try{return !localStorage.getItem("cdl-guide")&&!localStorage.getItem("cdl-name")&&!localStorage.getItem("cdl-mem")&&!(+localStorage.getItem("cdl-career"))&&!/[?&]room=/.test(location.search);}catch(e){return false;}};
+  if(fresh())setTimeout(()=>{if(typeof S!=="undefined"&&S&&S.screen==="intro"&&box.hidden)open();},700);
+})();
 </script>
 </body>
 </html>

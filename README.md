@@ -120,6 +120,10 @@ One-time setup in the Supabase dashboard (not in the repo, and not something the
 
 Test without a real inbox: `tests/e2e/auth.js` mocks the auth endpoints.
 
+## First-time guide
+
+New visitors see a five-step "How to play" card once: the job, scoring and bonuses, the Flag and Rulebook tools, ways to play, and what is private. It is skipped for anyone with a saved name, progress or rank, and for room links. Anyone can reopen it from "How to play" on the start screen or in the footer. The point values in the text come from the game's own `PTS` table, so they cannot drift; the other numbers (bonus sizes, review days, blitz seconds) are written in the `STEPS` list near the end of `index.html` and need updating by hand if the rules change. Tested by `tests/e2e/guide.js`.
+
 ## Security
 
 Audit of 6 Dec 2026, fixes in `supabase/hardening.sql` and `_headers`:
