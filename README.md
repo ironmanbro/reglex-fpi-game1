@@ -120,6 +120,15 @@ One-time setup in the Supabase dashboard (not in the repo, and not something the
 
 Test without a real inbox: `tests/e2e/auth.js` mocks the auth endpoints.
 
+## Security
+
+Audit of 6 Dec 2026, fixes in `supabase/hardening.sql` and `_headers`:
+- `_headers` sets a Content-Security-Policy (inline scripts are allowed because the game is one file; connections are limited to this site and the Supabase project, fonts to Google Fonts), plus `X-Frame-Options: DENY`, `nosniff`, a referrer policy, HSTS and a permissions policy. `wrangler.jsonc` copies it into the deployed folder. The test server (`tests/e2e/serve.py`) sends the same headers, so a CSP break fails `tests/e2e/csp.js`.
+- `save_round` validates each answer (ref pattern, pick A to D or T, level 1 to 3, boolean ok, at most 4 keys), caps the size at 4000 bytes and new rounds at 5000 a day.
+- `_admin_ok` is no longer callable from the browser; the admin functions still use it internally. The old `scores` table takes no anonymous inserts. `profiles` grants only select, insert and update to signed-in users.
+- CI actions are pinned to commit hashes. To update them, look up the new commit for the tag and replace the hash.
+- Still to do by hand in the dashboards: Supabase Auth rate limits and code expiry, and an optional Cloudflare rate-limit rule for the public room functions. The unrelated tables in the Supabase project (`applications`, `companies`, `job_*`, `users`) are not Reglex's; they are blocked by row-level security only.
+
 ## Tests and CI
 
 `tests/e2e/run.sh local` serves the site and runs the Playwright scripts with all Supabase calls blocked (this is what `.github/workflows/e2e.yml` runs on every push and pull request). `tests/e2e/run.sh live` also runs the room and report tests against the real database. Test rows use the name prefix `ZZ`; delete them afterwards:
