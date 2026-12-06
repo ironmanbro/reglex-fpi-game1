@@ -407,6 +407,12 @@ body{min-height:100vh;min-height:100dvh}
   #repbox,#clogbox{align-items:flex-end;padding:0}
   #repbox form,.clogin{max-width:none;width:100%;border-radius:12px 12px 0 0;max-height:92dvh;overflow:auto;padding-bottom:max(18px,env(safe-area-inset-bottom,0px))}
 }
+.combo{display:flex;align-items:center;gap:10px;margin:8px 0 0;font-family:var(--f-type);font-size:13px;color:var(--smoke)}
+.combo b{color:var(--amber)}.combo .pips{display:flex;gap:4px}.combo .pips i{width:22px;height:8px;border-radius:2px;background:rgba(224,166,63,.18)}
+.combo .pips i.on{background:var(--amber)}.combo.max .pips i.on{background:var(--moss);box-shadow:0 0 8px rgba(147,184,108,.6)}
+.newtag{font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#15120e;background:var(--amber);padding:2px 6px;border-radius:3px;margin-left:6px}
+.sndbtn{min-height:44px;padding-inline:10px}
+@media (prefers-reduced-motion:no-preference){.combo .pips i.on:last-of-type,.combo.max .pips i.on{animation:pip .35s ease-out}@keyframes pip{from{transform:scaleY(2.2)}to{transform:none}}}
 </style>
 </head>
 <body>
@@ -705,6 +711,24 @@ function begin(ch){
   draw();render();window.scrollTo({top:0});
 }
 function bonusStreakOf(pts,d){return pts-PTS[d];}
+/* Sound and buzz: off until the player turns it on. Web Audio, no files. */
+var SND=(function(){let ctx=null,on=lsGet("cdl-snd")==="1";
+  function ac(){try{if(!ctx){const A=window.AudioContext||window.webkitAudioContext;if(!A)return null;ctx=new A();}if(ctx.state==="suspended")ctx.resume();return ctx;}catch(e){return null;}}
+  function tone(f,t,d,type,g){const a=ac();if(!a)return;const o=a.createOscillator(),v=a.createGain(),t0=a.currentTime+t;o.type=type||"sine";o.frequency.setValueAtTime(f,t0);
+    v.gain.setValueAtTime(0.0001,t0);v.gain.exponentialRampToValueAtTime(g||.18,t0+.015);v.gain.exponentialRampToValueAtTime(0.0001,t0+d);o.connect(v);v.connect(a.destination);o.start(t0);o.stop(t0+d+.02);}
+  function buzz(p){try{if(on&&navigator.vibrate)navigator.vibrate(p);}catch(e){}}
+  return{
+    on(){return on;},
+    set(v){on=!!v;lsSet("cdl-snd",on?"1":"0");if(on){ac();this.ok(0);buzz(20);}},
+    ok(n){if(!on)return;const base=[523,587,659,784,880][Math.min(4,n||0)];tone(base,0,.12,"triangle");tone(base*1.5,.09,.2,"triangle",.14);buzz(n>=3?[25,40,25]:25);},
+    bad(){if(!on)return;tone(196,0,.18,"sawtooth",.1);tone(147,.12,.3,"sawtooth",.1);buzz([60,40,60]);},
+    trap(){if(!on)return;[784,988,1175].forEach((f,i)=>tone(f,i*.07,.18,"square",.07));},
+    tick(){if(on)tone(660,0,.05,"square",.05);}
+  };})();
+function sndBtn(){return `<button type="button" class="linkbtn sndbtn" aria-pressed="${SND.on()}" aria-label="Sound and vibration">${SND.on()?"🔊 Sound on":"🔇 Sound off"}</button>`;}
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".sndbtn");if(!b)return;SND.set(!SND.on());document.querySelectorAll(".sndbtn").forEach(x=>{x.setAttribute("aria-pressed",SND.on());x.textContent=SND.on()?"🔊 Sound on":"🔇 Sound off";});});
+function comboHTML(){const n=S.streak||0;if(!n)return "";const nx=Math.min(100,25*n),max=n>=4;
+  return `<div class="combo ${max?"max":""}" aria-label="Streak ${n}. Next right answer earns ${nx} streak bonus"><span class="pips">${[1,2,3,4].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</span><span><b>Streak ${n}</b> · ${max?"max bonus +100 on every right answer":"next right +"+nx+" bonus"}</span></div>`;}
 function pick(j){
   if(S.view!==null||S.picked!==null)return;
   const RM=S.room;if(RM&&RM.paced&&RM.st&&RM.st.phase==="reveal"&&!RM.noSend)return;
@@ -727,6 +751,7 @@ function pick(j){
     if(S.oath&&c.d===3&&!RM){oathLoss=Math.min(S.score,PTS[c.d]);S.score-=oathLoss;}
     if(S.strikesOn&&!RM)S.strikeN++;}
   if(!RM)memSet(m);
+  if(ok){SND.ok(Math.min(4,S.streak-1));if(trap)setTimeout(()=>SND.trap(),260);}else SND.bad();
   S.hist.push({k:S.cur,ok,d:c.d,picked:k,perm:S.perm.slice(),pts,trap,oath:!!(S.oath&&c.d===3&&!RM),oathLoss,strike:!ok&&S.strikesOn&&!RM,bonus:ok?{streak:bonusStreakOf(pts,c.d),speed:spd,nopeek:nop}:null,timeout:j<0});
   syncSoon();saveRound();if(RM&&!RM.noSend)roomSend({idx:RM.paced?RM.cur:S.used.length-1,pick:k,ok,pts,ms:Date.now()-(S.qStart||Date.now())});render();
   const d=document.querySelector(".debrief");if(d)d.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
@@ -767,7 +792,7 @@ function renderIntro(){
     <p class="lede">Real situations from FPI custody desks: investor groups, category changes, KYC, investment limits, SWAGAT-FI and GS-FPI. Get one right and the next file is harder. Miss one and it eases off.</p>
     <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}${streakHTML()}</p>
     <p class="note" style="margin:6px 0 0"><button class="linkbtn" data-guide type="button">New here? How to play (1 minute)</button></p>
-    ${progressHTML()}${dueHTML()}<section class="acct" id="acct" aria-label="Account"></section>
+    <div class="row" style="margin:0 0 6px">${sndBtn()}</div>${progressHTML()}${dueHTML()}<section class="acct" id="acct" aria-label="Account"></section>
     <ul class="proof">
       <li><b>Adaptive</b>Rookie to Inspector as you go</li>
       <li><b>Cited</b>Every answer quotes the regulation</li>
@@ -784,7 +809,7 @@ function renderIntro(){
           <button class="mode" role="radio" aria-checked="${S.mode==="classic"}" data-m="classic">Classic<small>Take your time</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="blitz"}" data-m="blitz">Market-open blitz<small>${BMS()/1000} seconds a file, speed bonus</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="review"}" data-m="review" ${reviewPool().length?"":"disabled"}>Review my misses<small>${reviewPool().length?dueSet().size+" due today · "+reviewPool().length+" waiting in all":"Nothing to review yet. Missed files collect here"}</small></button>
-          <button class="mode" role="radio" aria-checked="${S.mode==="daily"}" data-m="daily">File of the day<small>${todayKey()} · same 10 files for everyone${+lsGet("cdl-daily-"+todayKey())?" · your best "+lsGet("cdl-daily-"+todayKey()):""}</small></button>
+          <button class="mode" role="radio" aria-checked="${S.mode==="daily"}" data-m="daily">File of the day${+lsGet("cdl-daily-"+todayKey())?"":" <em class=\"newtag\">New today</em>"}<small>${todayKey()} · same 10 files for everyone${+lsGet("cdl-daily-"+todayKey())?" · your best "+lsGet("cdl-daily-"+todayKey()):""}</small></button>
         </div>
         <div style="margin-top:12px"><span class="lab" id="stLabel">Stakes</span><div class="lens"><button class="tog" role="checkbox" aria-checked="${lsGet("cdl-strikes")==="1"}" data-st="1">Audit strikes: three wrong calls and your licence is suspended</button></div><p class="note" style="margin:6px 0 0">On Inspector files you can also certify under oath: right doubles the points, wrong costs up to 300.</p></div>
         ${S.mode==="blitz"?`<div style="margin-top:12px"><span class="lab" id="btLabel">Time per file</span><div class="lens" role="radiogroup" aria-labelledby="btLabel">${[60000,45000].map(v=>`<button class="len" role="radio" aria-checked="${BMS()===v}" data-bt="${v}">${v/1000}s</button>`).join("")}</div></div>`:""}</div>
@@ -848,7 +873,8 @@ function renderCase(){
   const RL=S.room&&S.room.paced&&S.room.st?S.room:null,hold=!!RL&&done&&RL.st.phase!=="reveal",show=done&&!hold;
   $("game").innerHTML=`
     ${S.room?roomBarHTML():""}<div class="strip">${stripHTML(null)}</div>
-    <div class="rankbar"><span class="chev">${[1,2,3].map(l=>`<i class="${l<=c.d?"on":""}"></i>`).join("")}</span><span>${RANK[c.d]} file · worth ${PTS[c.d]}</span>${reviewableCount()?`<button class="linkbtn" id="toReview">← Previous files</button>`:""}${RL?"":'<button class="linkbtn" id="openBook">📖 Rulebook</button>'}</div>
+    <div class="rankbar"><span class="chev">${[1,2,3].map(l=>`<i class="${l<=c.d?"on":""}"></i>`).join("")}</span><span>${RANK[c.d]} file · worth ${PTS[c.d]}</span>${reviewableCount()?`<button class="linkbtn" id="toReview">← Previous files</button>`:""}${RL?"":'<button class="linkbtn" id="openBook">📖 Rulebook</button>'}${sndBtn()}</div>
+    ${comboHTML()}
     ${S.strikesOn&&!S.room?`<div class="strikes" aria-label="Regulatory strikes: ${S.strikeN} of 3">${[0,1,2].map(n=>`<i class="${n<S.strikeN?"hit":""}"></i>`).join("")}<span>${S.strikeN} of 3 strikes</span></div>`:""}
     ${S.mode==="blitz"&&!done?`<div class="timer" id="timer"><i id="tbar"></i><span id="tsec"></span></div>`:""}
     ${folderHTML(c,show?right:null,S.flags[S.cur],!done)}
