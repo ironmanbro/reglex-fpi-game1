@@ -27,7 +27,7 @@ await p.locator('.rxb').nth(1).tap();
 ok('a second tap within 2 s is ignored',p.calls.filter(([n])=>n==='room_react').length===1&&await p.locator('.rxf').count()===2);
 await p.evaluate(()=>{S.room.st.reactions.push({id:7,name:'ZZ me',emoji:'👏'});roomPaintLive();});
 ok('the server echo of my own reaction is not shown again',await p.locator('.rxf').count()===2);
-ok('buttons are at least 44px',await p.evaluate(()=>[...document.querySelectorAll('.rxb')].every(e=>{const r=e.getBoundingClientRect();return r.width>=44&&r.height>=44;})));
+ok('buttons are at least 44px',await p.evaluate(()=>[...document.querySelectorAll('.rxb')].every(e=>{return e.offsetWidth>=44&&e.offsetHeight>=44;})));
 // no bar for the host-only console, nor in the lobby
 await setup('host','live',[]);ok('host-only screen has no reaction bar',await p.locator('.rxb').count()===0);
 await setup('player','lobby',[]);ok('no reaction bar in the lobby',await p.locator('.rxb').count()===0);
