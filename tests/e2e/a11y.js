@@ -23,4 +23,8 @@ await p.goto(BASE+'/');await p.waitForSelector('#go');await p.waitForTimeout(500
 await p.evaluate(()=>{const d=document.querySelector('#acct details');if(d)d.open=true;});await scan('start + account panel open');
 await p.evaluate(()=>{const b=document.getElementById('clogOpen');b&&b.click();});await p.waitForTimeout(300);await scan('change log open');
 await p.evaluate(()=>{document.getElementById('clogbox').hidden=true;const g=document.querySelector('[data-guide]');g&&g.click();});await p.waitForTimeout(400);await scan('guide open');
+await p.goto(BASE+'/');await p.waitForSelector('#go');await p.evaluate(()=>{localStorage.setItem('cdl-career','1400');const d=document.querySelector('.badges');d&&(d.open=true);});await p.reload();await p.waitForSelector('#go');await p.waitForTimeout(400);await p.evaluate(()=>{document.querySelector('#gskip')?.click();document.querySelector('.badges').open=true;});await scan('badges panel open');
+await p.fill('#name','ZZ ax');await p.click('#go');await p.waitForTimeout(400);
+for(let i=0;i<3;i++){const j=await p.evaluate(()=>S.perm.indexOf(CASES[S.cur].ans));await p.click('#opt'+j);await p.waitForTimeout(150);if(i<2)await p.click('#next');await p.waitForTimeout(150);}
+await p.evaluate(()=>finish());await p.waitForTimeout(900);await p.screenshot({path:'/tmp/ax/rankup.png'});await scan('rank-up screen');
 console.log((FAILS?'FAIL ':'PASS ')+'no serious or critical accessibility issues');await b.close();process.exit(0);})();

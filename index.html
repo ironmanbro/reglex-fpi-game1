@@ -413,6 +413,21 @@ body{min-height:100vh;min-height:100dvh}
 .newtag{font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:#15120e;background:var(--amber);padding:2px 6px;border-radius:3px;margin-left:6px}
 .sndbtn{min-height:44px;padding-inline:10px}
 @media (prefers-reduced-motion:no-preference){.combo .pips i.on:last-of-type,.combo.max .pips i.on{animation:pip .35s ease-out}@keyframes pip{from{transform:scaleY(2.2)}to{transform:none}}}
+.bgrid,.bchips{list-style:none;margin:8px 0 0;padding:0;display:grid;gap:8px}
+.bgrid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+.bgrid li{border:1px solid rgba(224,166,63,.25);border-radius:3px;padding:10px;display:grid;gap:2px;font-family:var(--f-type);font-size:13px}
+.bgrid li.got{border-color:var(--amber);background:rgba(224,166,63,.08)}.bgrid li.lock{opacity:.6}
+.bgrid li>span:first-child,.bchips li>span:first-child{font-size:22px}.bgrid small,.bchips small{display:block;color:var(--smoke);font-size:12px;line-height:1.35}
+.bchips li{border:1px solid var(--amber);border-radius:3px;padding:10px 12px;font-family:var(--f-type);background:rgba(224,166,63,.08)}
+.badges summary{cursor:pointer;min-height:44px;display:flex;align-items:center;gap:8px;font-family:var(--f-type);color:var(--amber)}
+.newb{margin:12px 0}.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+#rankup{position:fixed;inset:0;z-index:65;background:rgba(8,7,5,.98);display:flex;align-items:center;justify-content:center;padding:20px}
+#rankup .ruin{text-align:center;max-width:420px;display:grid;gap:6px;justify-items:center}
+#rankup .ruk{font-family:var(--f-type);letter-spacing:.2em;text-transform:uppercase;color:var(--amber);font-size:13px;margin:0}
+#rankup h2{font-family:var(--f-display);font-size:clamp(44px,14vw,72px);text-transform:uppercase;letter-spacing:.08em;margin:0;color:var(--moss);border:4px solid var(--moss);padding:2px 18px;transform:rotate(-4deg)}
+#rankup .ruold{color:var(--smoke);text-decoration:line-through;margin:14px 0 0;font-family:var(--f-type)}#rankup .ruarrow{margin:0;color:var(--amber);font-size:26px}
+#rankup .runew{font-family:var(--f-display);font-size:clamp(26px,8vw,38px);margin:0;color:#ece3d2}#rankup .runext{font-family:var(--f-type);color:var(--smoke);margin:6px 0 16px}
+@media (prefers-reduced-motion:no-preference){#rankup h2{animation:rupop .45s cubic-bezier(.2,1.7,.4,1)}@keyframes rupop{from{transform:rotate(-12deg) scale(2.2);opacity:0}to{transform:rotate(-4deg) scale(1);opacity:1}}#rankup .runew{animation:fadeup .6s .3s both}@keyframes fadeup{from{opacity:0;transform:translateY(10px)}}}
 </style>
 </head>
 <body>
@@ -723,12 +738,51 @@ var SND=(function(){let ctx=null,on=lsGet("cdl-snd")==="1";
     ok(n){if(!on)return;const base=[523,587,659,784,880][Math.min(4,n||0)];tone(base,0,.12,"triangle");tone(base*1.5,.09,.2,"triangle",.14);buzz(n>=3?[25,40,25]:25);},
     bad(){if(!on)return;tone(196,0,.18,"sawtooth",.1);tone(147,.12,.3,"sawtooth",.1);buzz([60,40,60]);},
     trap(){if(!on)return;[784,988,1175].forEach((f,i)=>tone(f,i*.07,.18,"square",.07));},
+    rank(){if(!on)return;[523,659,784,1047].forEach((f,i)=>tone(f,i*.12,.3,"triangle",.16));buzz([30,50,30,50,80]);},
     tick(){if(on)tone(660,0,.05,"square",.05);}
   };})();
 function sndBtn(){return `<button type="button" class="linkbtn sndbtn" aria-pressed="${SND.on()}" aria-label="Sound and vibration">${SND.on()?"🔊 Sound on":"🔇 Sound off"}</button>`;}
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".sndbtn");if(!b)return;SND.set(!SND.on());document.querySelectorAll(".sndbtn").forEach(x=>{x.setAttribute("aria-pressed",SND.on());x.textContent=SND.on()?"🔊 Sound on":"🔇 Sound off";});});
 function comboHTML(){const n=S.streak||0;if(!n)return "";const nx=Math.min(100,25*n),max=n>=4;
   return `<div class="combo ${max?"max":""}" aria-label="Streak ${n}. Next right answer earns ${nx} streak bonus"><span class="pips">${[1,2,3,4].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</span><span><b>Streak ${n}</b> · ${max?"max bonus +100 on every right answer":"next right +"+nx+" bonus"}</span></div>`;}
+/* Badges: earned at the end of a round, stored in cdl-mem.bd (id -> timestamp) so they sync with the account. */
+const BADGES=[
+ ["first","First file","Finish your first round","📁"],
+ ["clean","Clean sheet","Finish a round of 10 or more files with every answer right","✅"],
+ ["hot","Hot streak","Get 5 files right in a row in one round","🔥"],
+ ["trap","Trap hunter","Earn the trap bonus 3 times in one round","🎯"],
+ ["insp","Inspector's eye","Clear 3 Inspector files in one round","🔎"],
+ ["oath","Under oath","Clear an Inspector file you certified under oath","⚖️"],
+ ["blitz","Market-open ace","Clear 8 files or more in a blitz round","⚡"],
+ ["daily","File of the day","Finish the file of the day","📅"],
+ ["day3","3-day streak","Play 3 days in a row","🗓️"],
+ ["day7","7-day streak","Play 7 days in a row","🏅"],
+ ["master","Chapter master","Answer 10 or more files in one chapter, at least 90% right","📚"],
+ ["review","Back from the dead","Clear a file you had missed, 3 times in a row","♻️"]];
+function badgesGet(){const b=memGet().bd;return b&&typeof b==="object"?b:{};}
+function badgeCheck(){
+  const m=memGet(),have=m.bd&&typeof m.bd==="object"?m.bd:{},now=[],H=S.hist;
+  let run=0,best=0;H.forEach(h=>{run=h.ok?run+1:0;best=Math.max(best,run);});
+  const cs=m.cs||{},st=m.st||{},cm=m.cm||{};
+  const t={first:true,clean:H.length>=10&&H.every(h=>h.ok),hot:best>=5,trap:H.filter(h=>h.trap).length>=3,insp:H.filter(h=>h.ok&&h.d===3).length>=3,
+    oath:H.some(h=>h.ok&&h.oath),blitz:S.mode==="blitz"&&S.correct>=8,daily:S.mode==="daily",day3:(st.n||0)>=3,day7:(st.n||0)>=7,
+    master:Object.values(cs).some(x=>x&&x.a>=10&&x.c/x.a>=.9),review:S.mode==="review"&&Object.values(cm).some(x=>x&&x.w>0&&x.r>=3)};
+  BADGES.forEach(b=>{if(t[b[0]]&&!have[b[0]]){have[b[0]]=Date.now();now.push(b);}});
+  if(now.length){m.bd=have;memSet(m);}
+  return now;}
+function badgeChips(list){return `<ul class="bchips">${list.map(b=>`<li><span aria-hidden="true">${b[3]}</span> <b>${esc(b[1])}</b><small>${esc(b[2])}</small></li>`).join("")}</ul>`;}
+function badgesPanel(){const have=badgesGet(),n=BADGES.filter(b=>have[b[0]]).length;
+  return `<details class="badges"><summary>Badges <b>${n}/${BADGES.length}</b></summary><ul class="bgrid">${BADGES.map(b=>`<li class="${have[b[0]]?"got":"lock"}"><span aria-hidden="true">${have[b[0]]?b[3]:"🔒"}</span><b>${esc(b[1])}</b><small>${esc(b[2])}</small><span class="sr">${have[b[0]]?"Earned":"Locked"}</span></li>`).join("")}</ul></details>`;}
+/* Rank-up screen: full-screen moment when a round lifts the career title. */
+function showRankUp(prev,now){
+  if(document.getElementById("rankup"))return;const was=document.activeElement;
+  const o=document.createElement("div");o.id="rankup";o.setAttribute("role","dialog");o.setAttribute("aria-modal","true");o.setAttribute("aria-labelledby","rutitle");
+  const nx=now.next?`${now.toNext} reputation to ${esc(now.next)}`:"You hold the top rank";
+  o.innerHTML=`<div class="ruin"><p class="ruk">Career rank up</p><h2 id="rutitle">Promoted</h2><p class="ruold">${esc(prev)}</p><p class="ruarrow" aria-hidden="true">↓</p><p class="runew">${esc(now.name)}</p><p class="runext">${nx}</p><button class="btn" id="ruok" type="button">Continue</button></div>`;
+  document.body.appendChild(o);SND.rank();try{confetti();}catch(e){}
+  const close=()=>{o.remove();document.removeEventListener("keydown",kd,true);if(was&&was.focus)was.focus();};
+  const kd=e=>{if(e.key==="Escape"||e.key==="Enter"||e.key===" "){e.preventDefault();e.stopPropagation();close();}else if(e.key==="Tab"){e.preventDefault();}};
+  document.addEventListener("keydown",kd,true);o.querySelector("#ruok").onclick=close;o.querySelector("#ruok").focus();}
 function pick(j){
   if(S.view!==null||S.picked!==null)return;
   const RM=S.room;if(RM&&RM.paced&&RM.st&&RM.st.phase==="reveal"&&!RM.noSend)return;
@@ -763,8 +817,10 @@ function finish(){
   const best=+lsGet("cdl-best")||0;S.newBest=S.score>best&&S.score>0;if(S.newBest)lsSet("cdl-best",String(S.score));
   streakBump();const before=careerGet(),after=before+S.score;lsSet("cdl-career",String(after));
   S.career=titleOf(after);S.promo=titleOf(before).name!==S.career.name?S.career.name:null;
+  S.newBadges=badgeCheck();const prevTitle=titleOf(before).name;
   if(S.mode==="daily"){const k="cdl-daily-"+S.daily.key;if(S.score>(+lsGet(k)||0))lsSet(k,String(S.score));}
   syncSoon();render();window.scrollTo({top:0});
+  if(S.promo)setTimeout(()=>showRankUp(prevTitle,S.career),350);
 }
 
 function render(){
@@ -792,7 +848,7 @@ function renderIntro(){
     <p class="lede">Real situations from FPI custody desks: investor groups, category changes, KYC, investment limits, SWAGAT-FI and GS-FPI. Get one right and the next file is harder. Miss one and it eases off.</p>
     <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}${streakHTML()}</p>
     <p class="note" style="margin:6px 0 0"><button class="linkbtn" data-guide type="button">New here? How to play (1 minute)</button></p>
-    <div class="row" style="margin:0 0 6px">${sndBtn()}</div>${progressHTML()}${dueHTML()}<section class="acct" id="acct" aria-label="Account"></section>
+    <div class="row" style="margin:0 0 6px">${sndBtn()}</div>${progressHTML()}${dueHTML()}${badgesPanel()}<section class="acct" id="acct" aria-label="Account"></section>
     <ul class="proof">
       <li><b>Adaptive</b>Rookie to Inspector as you go</li>
       <li><b>Cited</b>Every answer quotes the regulation</li>
@@ -989,7 +1045,7 @@ function renderEnd(){
     <h2>${S.score} reputation</h2>
     <p>${esc(S.name)}, you cleared ${S.correct} of ${S.hist.length} files and made it to ${RANK[top]}.${S.newBest?" Your best round yet.":""} ${verdict} ${S.room?"Your room result is on the board below.":"There's no public league table, so this result stays private."}</p>
     <div class="grade">${[1,2,3].map(l=>`<div><span>${RANK[l]}</span><b>${by(l).filter(h=>h.ok).length}/${by(l).length}</b></div>`).join("")}</div>
-    ${S.room?"":`${S.promo?`<p class="promo">Promoted: ${esc(S.promo)}</p>`:""}<p class="career">Career rank: <b>${esc(S.career.name)}</b>${S.career.next?" · "+S.career.toNext+" reputation to "+esc(S.career.next):" · top rank"}</p>`}
+    ${S.room?"":`${S.promo?`<p class="promo">Promoted: ${esc(S.promo)}</p>`:""}${S.newBadges&&S.newBadges.length?`<div class="newb"><div class="eyebrow">New badge${S.newBadges.length>1?"s":""}</div>${badgeChips(S.newBadges)}</div>`:""}<p class="career">Career rank: <b>${esc(S.career.name)}</b>${S.career.next?" · "+S.career.toNext+" reputation to "+esc(S.career.next):" · top rank"}</p>`}
     <pre class="grid" id="shareTxt" style="font-family:var(--f-type);white-space:pre-wrap;margin:8px 0">${esc(shareText())}</pre>
     <div class="row"><button class="btn" id="share">Copy scorecard</button><button class="btn ghost" id="shareImg">Save as image</button>${S.room?"":`<button class="btn" id="again">Play another round</button><button class="btn ghost" id="rename">Change name</button>`}</div>
   </section>
@@ -1584,6 +1640,7 @@ function mergeMem(a,b){
   o.cm={};for(const k of new Set([...Object.keys(a.cm||{}),...Object.keys(b.cm||{})])){const x=(a.cm||{})[k],y=(b.cm||{})[k];o.cm[k]=!x?y:!y?x:(x.w+x.r>=y.w+y.r?x:y);}
   o.cs={};for(const k of new Set([...Object.keys(a.cs||{}),...Object.keys(b.cs||{})])){const x=(a.cs||{})[k],y=(b.cs||{})[k];o.cs[k]=!x?y:!y?x:(x.a>=y.a?x:y);}
   {const x=a.st,y=b.st;if(x||y){const p=!x?y:!y?x:(x.last>y.last?x:(y.last>x.last?y:((x.n||0)>=(y.n||0)?x:y)));o.st=Object.assign({},p,{best:Math.max((x||{}).best||0,(y||{}).best||0)});}}
+  o.bd={};for(const k of new Set([...Object.keys(a.bd||{}),...Object.keys(b.bd||{})])){const x=(a.bd||{})[k],y=(b.bd||{})[k];o.bd[k]=x&&y?Math.min(x,y):(x||y);}
   return o;}
 var SYNC={busy:false,t:0,msg:""};
 async function syncNow(){

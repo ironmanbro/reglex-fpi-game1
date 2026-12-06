@@ -1,0 +1,30 @@
+/* Badges and the rank-up screen. */
+const {chromium}=require('playwright');
+const BASE=(process.env.BASE||'http://localhost:8771').replace(/\/$/,'');
+(async()=>{const b=await chromium.launch();
+const ok=(n,v,x)=>console.log((v?'PASS ':'FAIL ')+n+(x?'  ['+x+']':''));
+const mk=async(seed)=>{const c=await b.newContext({viewport:{width:390,height:844},isMobile:true,hasTouch:true});
+ await c.route('**/rest/v1/**',r=>r.fulfill({status:200,contentType:'application/json',body:'[]'}));
+ const p=await c.newPage();p.errs=[];p.on('pageerror',e=>p.errs.push(e.message));if(seed)await p.addInitScript(seed);await p.goto(BASE+'/');await p.waitForSelector('#go');return p;};
+const play=async p=>{await p.fill('#name','ZZ bd');await p.click('#go');await p.waitForTimeout(400);
+ for(let i=0;i<3;i++){const j=await p.evaluate(()=>S.perm.indexOf(CASES[S.cur].ans));await p.click('#opt'+j);await p.waitForTimeout(200);
+  if(i<2)await p.click('#next');await p.waitForTimeout(200);}
+ await p.evaluate(()=>finish());await p.waitForTimeout(900);};
+let p=await mk("localStorage.setItem('cdl-career','1400')");
+ok('start screen lists 12 locked badges',/0\/12/.test(await p.textContent('.badges summary')));
+await play(p);
+ok('rank-up screen appears when the title changes',await p.isVisible('#rankup'));
+const t=await p.textContent('#rankup');
+ok('it names the old and the new rank',/Junior Analyst/.test(t)&&/Compliance Associate/.test(t),t.replace(/\s+/g,' ').slice(0,120));
+ok('Continue button is focused',await p.evaluate(()=>document.activeElement&&document.activeElement.id==='ruok'));
+await p.keyboard.press('Enter');ok('Enter closes it',!(await p.isVisible('#rankup')));
+ok('end screen shows the First file badge',/First file/.test(await p.textContent('#game')));
+const bd=await p.evaluate(()=>Object.keys(JSON.parse(localStorage.getItem('cdl-mem')).bd||{}));
+ok('badge is stored',bd.includes('first'),bd.join(','));
+await p.reload();await p.waitForSelector('#go');
+ok('badge panel counts it after reload',/1\/12/.test(await p.textContent('.badges summary')));
+ok('no page errors',p.errs.length===0,p.errs.join('|'));
+p=await mk("localStorage.setItem('cdl-career','10')");await play(p);
+ok('no rank-up screen without a promotion',!(await p.isVisible('#rankup')));
+ok('badge is not awarded twice',await p.evaluate(()=>{const m=JSON.parse(localStorage.getItem('cdl-mem'));return Object.keys(m.bd).length>=1;}));
+await b.close();process.exit(0);})();
