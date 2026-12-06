@@ -1474,7 +1474,7 @@ function rxShow(x){const f=$("rxfloat");if(!f)return;const el=document.createEle
   el.innerHTML=x.emoji+'<small>'+esc(x.name)+'</small>';f.appendChild(el);while(f.children.length>14)f.firstChild.remove();setTimeout(()=>el.remove(),2600);}
 function rxPaint(st){const R=S.room;const list=st.reactions||[];
   if(R.rxLast===undefined){R.rxLast=list.length?list[list.length-1].id:0;return;}
-  list.forEach(x=>{if(x.id>R.rxLast){R.rxLast=x.id;if(!(x.name&&R.st&&R.st.me&&x.name===(R.st.players.find(p=>p.pid===R.pid)||{}).name))rxShow(x);}});}
+  list.forEach(x=>{if(x.id>R.rxLast){R.rxLast=x.id;if(!(R.pid&&x.pid===R.pid))rxShow(x);}});}
 function roomPaintLive(){
   const R=S.room;if(!R||!R.st)return;const st=R.st;
   const b=$("rboard");if(b){const h=boardHTML(st,!st.paced);if(b.dataset.h!==h){b.innerHTML=h;b.dataset.h=h;}}
