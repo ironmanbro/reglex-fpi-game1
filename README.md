@@ -147,6 +147,7 @@ delete from public.rounds where name like 'ZZ%';
 delete from public.card_reports where note like 'ZZ%';
 with t as (select distinct code from room_players where name like 'ZZ %') delete from rooms where code in (select code from t);
 ```
+`tests/e2e/room_extras.js` (live) also leaves one empty rematch room that has no players, so the query above does not find it. Delete it by code: `delete from rooms where code = '<code>' and not exists (select 1 from room_players p where p.code = rooms.code);`.
 
 ## Fallback cases
 
