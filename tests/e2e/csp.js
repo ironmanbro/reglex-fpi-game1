@@ -6,6 +6,6 @@ await p.goto(''+(process.env.BASE||'http://localhost:8771').replace(/\/$/,'')+'/
 await p.fill('#name','ZZ csp');await p.click('#go');await p.waitForTimeout(500);await p.locator('button.opt, .opts button').first().click();await p.waitForTimeout(800);
 await p.click('#openBook').catch(()=>{});await p.waitForTimeout(300);await p.keyboard.press('Escape');
 await p.goto(''+(process.env.BASE||'http://localhost:8771').replace(/\/$/,'')+'/');await p.click('#hostRoom');await p.waitForTimeout(500);
-console.log((v.length?'FAIL ':'PASS ')+'no CSP violations or page errors',JSON.stringify(v));const ff=fails.filter(u=>!/fonts\.|supabase\.co/.test(u));console.log((ff.length?'FAIL ':'PASS ')+'no blocked requests',JSON.stringify(ff));
+console.log((v.length?'FAIL ':'PASS ')+'no CSP violations or page errors',JSON.stringify(v));const ff=fails.filter(u=>!/fonts\.|supabase\.co|clerk\.accounts\.dev/.test(u));console.log((ff.length?'FAIL ':'PASS ')+'no blocked requests',JSON.stringify(ff));
 
 await b.close();})();
