@@ -683,6 +683,8 @@ function start(){
   S={screen:"intro",mode:lsGet("cdl-mode")||"classic",flags:{},peeked:false,deadline:0,name:lsGet("cdl-name"),len:+lsGet("cdl-len")||10,level:2,used:[],cur:null,perm:[0,1,2,3],picked:null,score:0,correct:0,hist:[],view:null};
   if(!LENGTHS.includes(S.len))S.len=10;
   if(/[?&]daily=1(&|$)/.test(location.search)&&!/[?&]room=/.test(location.search))S.mode="daily";   /* shared "today's file" link */
+{const m=location.search.match(/[?&]ch=([a-z0-9]{4,10})(&|$)/i);if(m&&!/[?&]room=/.test(location.search)){const q=new URLSearchParams(location.search),cl=(v,mx)=>Math.max(0,Math.min(mx,parseInt(v,10)||0));
+  S.chIn={seed:m[1].toLowerCase(),by:(q.get("by")||"").replace(/[^\p{L}\p{N} .'_-]/gu,"").trim().slice(0,24)||"A friend",s:cl(q.get("s"),9999),c:cl(q.get("c"),10)};S.mode="challenge";}}   /* friend challenge link */
   render();
 }
 /* ---- question picker ----
@@ -723,7 +725,7 @@ function drawNext(){
   for(let i=0;i<avail.length;i++){r-=ws[i];if(r<=0)return avail[i];}
   return avail[avail.length-1];
 }
-function draw(){const P=S.room?S.room.plan:S.mode==="daily"?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.oath=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();if(!S.room){const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;S.hide=[];S.f5=false;S.fT=false;}
+function draw(){const P=S.room?S.room.plan:(S.mode==="daily"||S.mode==="challenge")?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.oath=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();if(!S.room){const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;S.hide=[];S.f5=false;S.fT=false;}
 function begin(ch){
   S.chOnly=typeof ch==="string"?ch:null;
   applyBank();
@@ -735,6 +737,7 @@ function begin(ch){
   if(S.chOnly){const cnt=CASES.filter(c=>c.ch===S.chOnly).length,ok=lens.filter(n=>n<=cnt);S.len=ok.length?Math.min(S.len,Math.max(...ok)):cnt;}
   Object.assign(S,{ll:{f:1,t:1},screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId(),flags:{},promo:null,strikeN:0,strikesOn:lsGet("cdl-strikes")==="1",ended:false,suspended:false,oath:false});
   if(S.mode==="daily"){S.daily=dailyPlan();S.len=S.daily.list.length;}
+  if(S.mode==="challenge"){S.chSeed=S.chIn?S.chIn.seed:newSeed();S.daily=Object.assign({key:S.chSeed},planFor("ch-"+S.chSeed,[1,1,2,2,2,2,3,3,3,3]));S.len=S.daily.list.length;}
   if(S.mode==="review"){const n=reviewPool().length;if(!n){S.mode="classic";$("nameErr").textContent="No missed files to review yet. Play a round first.";return;}S.len=Math.min(S.len,n);}
   S.pos=posSeq(S.len,Math.random);
   draw();render();window.scrollTo({top:0});
@@ -883,7 +886,7 @@ function renderIntro(){
       <div class="startgrid">
         <div><label for="name">Detective name</label><input type="text" id="name" maxlength="24" autocomplete="nickname" placeholder="e.g. Kishan S."></div>
         <div><span class="lab" id="lenLabel">Files this round</span>
-          <div class="lens" role="radiogroup" aria-labelledby="lenLabel" ${S.mode==="daily"?'style="opacity:.4;pointer-events:none"':""}>${lens.map(n=>`<button class="len" role="radio" aria-checked="${n===S.len}" data-n="${n}">${n}</button>`).join("")}</div></div>
+          <div class="lens" role="radiogroup" aria-labelledby="lenLabel" ${S.mode==="daily"||S.mode==="challenge"?'style="opacity:.4;pointer-events:none"':""}>${lens.map(n=>`<button class="len" role="radio" aria-checked="${n===S.len}" data-n="${n}">${n}</button>`).join("")}</div></div>
       </div>
       <div style="margin-top:18px"><span class="lab" id="modeLabel">Mode</span>
         <div class="modes" role="radiogroup" aria-labelledby="modeLabel">
@@ -891,7 +894,9 @@ function renderIntro(){
           <button class="mode" role="radio" aria-checked="${S.mode==="blitz"}" data-m="blitz">Market-open blitz<small>${BMS()/1000} seconds a file, speed bonus</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="review"}" data-m="review" ${reviewPool().length?"":"disabled"}>Review my misses<small>${reviewPool().length?dueSet().size+" due today · "+reviewPool().length+" waiting in all":"Nothing to review yet. Missed files collect here"}</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="daily"}" data-m="daily">File of the day${+lsGet("cdl-daily-"+todayKey())?"":" <em class=\"newtag\">New today</em>"}<small>${todayKey()} · same 10 files for everyone${+lsGet("cdl-daily-"+todayKey())?" · your best "+lsGet("cdl-daily-"+todayKey()):""}</small></button>
+          <button class="mode" role="radio" aria-checked="${S.mode==="challenge"}" data-m="challenge">${S.chIn?esc(S.chIn.by)+"'s challenge":"Challenge a friend"}<small>${S.chIn?"Same 10 files as "+esc(S.chIn.by)+". Beat "+S.chIn.s+" reputation":"10 set files. Share the link after, your friend plays the same ones"}</small></button>
         </div>
+        ${S.chIn&&S.mode==="challenge"?`<p class="note" id="chnote" style="margin:10px 0 0"><b>${esc(S.chIn.by)}</b> cleared ${S.chIn.c} of 10 for ${S.chIn.s} reputation. Play the same ten files and beat it.</p>`:""}
         <div style="margin-top:12px"><span class="lab" id="stLabel">Stakes</span><div class="lens"><button class="tog" role="checkbox" aria-checked="${lsGet("cdl-strikes")==="1"}" data-st="1">Audit strikes: three wrong calls and your licence is suspended</button></div><p class="note" style="margin:6px 0 0">On Inspector files you can also certify under oath: right doubles the points, wrong costs up to 300.</p></div>
         ${S.mode==="blitz"?`<div style="margin-top:12px"><span class="lab" id="btLabel">Time per file</span><div class="lens" role="radiogroup" aria-labelledby="btLabel">${[60000,45000].map(v=>`<button class="len" role="radio" aria-checked="${BMS()===v}" data-bt="${v}">${v/1000}s</button>`).join("")}</div></div>`:""}</div>
       <div class="row"><button class="btn" id="go">Open the first file</button></div>
@@ -907,7 +912,7 @@ function renderIntro(){
   document.querySelectorAll(".len[data-n]").forEach(b=>b.onclick=()=>{S.name=$("name").value;S.len=+b.dataset.n;lsSet("cdl-len",String(S.len));renderIntro();});
   document.querySelectorAll(".len[data-bt]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-bt",b.dataset.bt);renderIntro();});
   document.querySelectorAll(".tog[data-st]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-strikes",lsGet("cdl-strikes")==="1"?"0":"1");renderIntro();});
-  document.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{S.name=$("name").value;S.mode=b.dataset.m;lsSet("cdl-mode",S.mode);renderIntro();});
+  document.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{S.name=$("name").value;if(!(b.dataset.m==="challenge"&&S.mode==="challenge"))S.chIn=null;S.mode=b.dataset.m;lsSet("cdl-mode",S.mode);renderIntro();});
   $("go").onclick=()=>begin();
   if($("dueGo"))$("dueGo").onclick=()=>{S.mode="review";begin();};
   document.querySelectorAll("[data-wk]").forEach(b=>b.onclick=()=>{S.mode="classic";begin(b.dataset.wk);});
@@ -1034,6 +1039,9 @@ function reviewCSV(){
 }
 const WA=t=>"https://wa.me/?text="+encodeURIComponent(t);
 const dailyLink=()=>location.origin+location.pathname+"?daily=1";
+const newSeed=()=>(Math.random().toString(36).slice(2)+"abcdef").slice(0,6);
+const chLink=()=>location.origin+location.pathname+"?ch="+S.chSeed+"&by="+encodeURIComponent((S.name||"").trim().slice(0,24))+"&s="+S.score+"&c="+S.correct;
+function chResult(){const f=S.chIn;if(!f)return "";return S.score>f.s?"You beat "+f.by+": "+S.score+" to "+f.s+".":S.score<f.s?f.by+" wins: "+f.s+" to "+S.score+".":"Dead heat with "+f.by+" at "+S.score+".";}
 /* phone share sheet when there is one, otherwise copy the text */
 async function shareOut(text,url,btn){
   try{if(navigator.share){await navigator.share(url?{text,url}:{text});return;}}catch(e){if(e&&e.name==="AbortError")return;}
@@ -1041,11 +1049,11 @@ async function shareOut(text,url,btn){
   catch(e){if(btn)btn.textContent="Select and copy the card above";}
 }
 function shareText(){
-  const label=S.room?"Reglex room "+S.room.code:S.mode==="daily"?"Reglex Daily "+S.daily.key:S.mode==="blitz"?"Reglex Blitz":S.mode==="review"?"Reglex Review":"Reglex";
+  const label=S.room?"Reglex room "+S.room.code:S.mode==="daily"?"Reglex Daily "+S.daily.key:S.mode==="challenge"?"Reglex challenge":S.mode==="blitz"?"Reglex Blitz":S.mode==="review"?"Reglex Review":"Reglex";
   const grid=S.hist.map(h=>h.timeout?"⬛":h.ok?"🟩":"🟥").join("");
   const sk=!S.room?streakGet():null,daily=S.mode==="daily"&&!S.room;
   return label+"\n"+grid+"\n"+S.correct+"/"+S.hist.length+" cleared · "+S.score+" reputation · "+(S.career||titleOf(careerGet())).name+(sk&&sk.n>1?" · "+sk.n+"-day streak":"")
-    +"\n"+(daily?"Same files for everyone today. Beat my score: "+dailyLink():location.origin+location.pathname);
+    +"\n"+(daily?"Same files for everyone today. Beat my score: "+dailyLink():S.mode==="challenge"&&!S.room?(S.chIn?chResult()+" ":"")+"Same ten files. Beat my "+S.score+": "+chLink():location.origin+location.pathname);
 }
 
 function scoreImage(){
@@ -1055,7 +1063,7 @@ function scoreImage(){
   x.fillStyle="#e6d9bb";x.font="bold 190px Georgia,serif";x.fillText(String(S.score),84,330);
   x.font="38px 'Courier New',monospace";x.fillStyle="#e0a63f";x.fillText("REPUTATION",92,384);
   x.fillStyle="#e6d9bb";x.font="bold 54px Georgia,serif";
-  const lab=S.room?"Room "+S.room.code:S.mode==="daily"?"File of the day "+S.daily.key:S.mode==="blitz"?"Market-open blitz":S.mode==="review"?"Review round":"Classic round";
+  const lab=S.room?"Room "+S.room.code:S.mode==="daily"?"File of the day "+S.daily.key:S.mode==="challenge"?"Friend challenge":S.mode==="blitz"?"Market-open blitz":S.mode==="review"?"Review round":"Classic round";
   x.fillText(lab,84,480);x.font="40px Georgia,serif";x.fillStyle="#bfae8a";
   x.fillText(S.correct+" of "+S.hist.length+" files cleared · "+(S.career||titleOf(careerGet())).name,84,540);
   const n=S.hist.length,cols=Math.min(n,10),cell=Math.min(78,(W-168)/cols-8);let i=0;
@@ -1083,6 +1091,7 @@ function renderEnd(){
     <div class="grade">${[1,2,3].map(l=>`<div><span>${RANK[l]}</span><b>${by(l).filter(h=>h.ok).length}/${by(l).length}</b></div>`).join("")}</div>
     ${S.room?"":`${S.promo?`<p class="promo">Promoted: ${esc(S.promo)}</p>`:""}${S.newBadges&&S.newBadges.length?`<div class="newb"><div class="eyebrow">New badge${S.newBadges.length>1?"s":""}</div>${badgeChips(S.newBadges)}</div>`:""}<p class="career">Career rank: <b>${esc(S.career.name)}</b>${S.career.next?" · "+S.career.toNext+" reputation to "+esc(S.career.next):" · top rank"}</p>`}
     <pre class="grid" id="shareTxt" style="font-family:var(--f-type);white-space:pre-wrap;margin:8px 0">${esc(shareText())}</pre>
+    ${S.mode==="challenge"&&!S.room?`<p class="note" id="chres">${S.chIn?esc(chResult())+" ":""}Share the card: your friend plays the same ten files.</p>`:""}
     <div class="row"><button class="btn" id="share">Copy scorecard</button><button class="btn ghost" id="shareNative">Share</button><a class="btn ghost" id="shareWa" target="_blank" rel="noopener" href="${esc(WA(shareText()))}">WhatsApp</a><button class="btn ghost" id="shareImg">Save as image</button>${S.room?"":`<button class="btn" id="again">Play another round</button><button class="btn ghost" id="rename">Change name</button>`}</div>
   </section>
   ${S.room?roomEndPanel():""}
