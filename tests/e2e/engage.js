@@ -36,7 +36,6 @@ const st=await p.evaluate(()=>{streakBump();return memGet().st;});
 ok('finishing a round today makes the streak 5 and best 9',st.n===5&&st.best===9);
 const gap=await p.evaluate(()=>{const m=memGet();m.st={last:'2020-01-01',n:30,best:30};memSet(m);return streakGet();});
 ok('a gap resets the shown streak to 0 but keeps best',gap.n===0&&gap.best===30);
-ok('merge keeps the later streak and larger best',await p.evaluate(()=>{const o=mergeMem({st:{last:'2026-12-05',n:3,best:3}},{st:{last:'2026-12-04',n:8,best:8}});return o.st.last==='2026-12-05'&&o.st.n===3&&o.st.best===8;}));
 // host export CSVs
 const csv=await p.evaluate(()=>{const list=[0,1,2];const plan={list};const c0=CASES[0];const wrong=[0,1,2,3].find(k=>k!==c0.ans);
   const j={n:3,players:[{name:'Zed, "Z"',answers:[{idx:0,pick:c0.ans,ok:true,pts:150,ms:4000},{idx:1,pick:-1,ok:false,pts:0,ms:9000}]},{name:'Amy',answers:[{idx:0,pick:wrong,ok:false,pts:0,ms:3000}]}]};

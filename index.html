@@ -374,8 +374,6 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
   @keyframes bob{50%{transform:translateY(-6px) rotate(-4deg)}}
 }
 /* phone first: later rules win, so this block stays last */
-.authbar{display:flex;align-items:center;gap:10px;margin-left:auto}.authbar[hidden],.authbar [hidden]{display:none}.syncst{font-family:var(--f-type);font-size:12px;color:var(--moss)}
-#signin{min-height:44px}
 .due{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0;padding:12px 14px;border:1px solid var(--amber-dim);background:rgba(224,166,63,.08);border-radius:3px}.due small{display:block;color:var(--smoke)}
 #guide{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
 #guide[hidden]{display:none}
@@ -454,7 +452,6 @@ body{min-height:100vh;min-height:100dvh}
       <div class="meter"><span>Solved</span><b id="correct">0/0</b></div>
       <div class="meter"><span>File</span><b id="count">–</b></div>
     </div>
-    <div class="authbar" id="authbar" hidden><span class="syncst" id="syncst" role="status" hidden>Synced</span><button type="button" class="btn ghost small" id="signin">Sign in to save progress</button><div id="user-button" hidden></div></div>
   </header>
   <div class="layout" id="layout">
     <main class="game" id="game"></main>
@@ -529,7 +526,7 @@ const dKey=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+Str
 function streakGet(){const st=(memGet().st)||{},t=new Date(),y=new Date(t);y.setDate(t.getDate()-1);
   const today=st.last===dKey(t),live=today||st.last===dKey(y);return {n:live?(st.n||0):0,best:st.best||0,today};}
 function streakBump(){const m=memGet(),t=new Date(),y=new Date(t);y.setDate(t.getDate()-1);const td=dKey(t),st=m.st||{n:0,best:0};
-  if(st.last===td)return;st.n=st.last===dKey(y)?(st.n||0)+1:1;st.last=td;st.best=Math.max(st.best||0,st.n);m.st=st;memSet(m);syncSoon();}
+  if(st.last===td)return;st.n=st.last===dKey(y)?(st.n||0)+1:1;st.last=td;st.best=Math.max(st.best||0,st.n);m.st=st;memSet(m);}
 function streakHTML(){const k=streakGet();if(!k.n&&!k.best)return "";return ` · Day streak <b>${k.n}</b>${k.n&&!k.today?" (play today to keep it)":""}${k.best>k.n?" · best "+k.best:""}`;}
 function titleOf(n){let t=TITLES[0],i=0;TITLES.forEach((x,k)=>{if(n>=x[0]){t=x;i=k;}});const nx=TITLES[i+1];return {name:t[1],next:nx?nx[1]:null,toNext:nx?nx[0]-n:0};}
 const BLITZ_MS=60000;
@@ -762,7 +759,7 @@ function sndBtn(){return `<button type="button" class="linkbtn sndbtn" aria-pres
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest(".sndbtn");if(!b)return;SND.set(!SND.on());document.querySelectorAll(".sndbtn").forEach(x=>{x.setAttribute("aria-pressed",SND.on());x.textContent=SND.on()?"🔊 Sound on":"🔇 Sound off";});});
 function comboHTML(){const n=S.streak||0;if(!n)return "";const nx=Math.min(100,25*n),max=n>=4;
   return `<div class="combo ${max?"max":""}" aria-label="Streak ${n}. Next right answer earns ${nx} streak bonus"><span class="pips">${[1,2,3,4].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</span><span><b>Streak ${n}</b> · ${max?"max bonus +100 on every right answer":"next right +"+nx+" bonus"}</span></div>`;}
-/* Badges: earned at the end of a round, stored in cdl-mem.bd (id -> timestamp) so they sync with the account. */
+/* Badges: earned at the end of a round, stored in cdl-mem.bd (id -> timestamp) in this browser. */
 const BADGES=[
  ["first","First file","Finish your first round","📁"],
  ["clean","Clean sheet","Finish a round of 10 or more files with every answer right","✅"],
@@ -835,7 +832,7 @@ function pick(j){
   if(!RM)memSet(m);
   if(ok){SND.ok(Math.min(4,S.streak-1));if(trap)setTimeout(()=>SND.trap(),260);}else SND.bad();
   S.hist.push({k:S.cur,ok,d:c.d,picked:k,perm:S.perm.slice(),pts,trap,oath:!!(S.oath&&c.d===3&&!RM),oathLoss,strike:!ok&&S.strikesOn&&!RM,bonus:ok?{streak:bonusStreakOf(pts,c.d),speed:spd,nopeek:nop}:null,timeout:j<0});
-  syncSoon();saveRound();if(RM&&!RM.noSend)roomSend({idx:RM.paced?RM.cur:S.used.length-1,pick:k,ok,pts,ms:Date.now()-(S.qStart||Date.now())});render();
+  saveRound();if(RM&&!RM.noSend)roomSend({idx:RM.paced?RM.cur:S.used.length-1,pick:k,ok,pts,ms:Date.now()-(S.qStart||Date.now())});render();
   const d=document.querySelector(".debrief");if(d)d.scrollIntoView({behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth",block:"start"});
 }
 function next(){if(S.room&&S.room.paced)return;S.view=null;if(OUT()){S.suspended=true;S.ended=true;return finish();}if(S.hist.length>=S.len)return finish();draw();render();window.scrollTo({top:0});}
@@ -847,7 +844,7 @@ function finish(){
   S.career=titleOf(after);S.promo=titleOf(before).name!==S.career.name?S.career.name:null;
   S.newBadges=badgeCheck();const prevTitle=titleOf(before).name;
   if(S.mode==="daily"){const k="cdl-daily-"+S.daily.key;if(S.score>(+lsGet(k)||0))lsSet(k,String(S.score));}
-  syncSoon();render();window.scrollTo({top:0});
+  render();window.scrollTo({top:0});
   if(S.promo)setTimeout(()=>showRankUp(prevTitle,S.career),350);
 }
 
@@ -1696,80 +1693,6 @@ start();BANK.ready=loadBank();roomBoot();
     navigator.serviceWorker.register("sw.js").catch(()=>{});
   }
 })();
-
-/* ---- optional player sign-in: Clerk (Google or email code). Progress sync only; guests play with localStorage ----
-   Put your Clerk publishable key below. While it still says REPLACE_..., Clerk is never loaded and the game is guest-only.
-   The Clerk scripts are added from the key's own Frontend API host (the host is decoded from the key), so no script
-   tag is shipped with a placeholder. */
-const CLERK_PUBLISHABLE_KEY="pk_test_ZHJpdmluZy1tdWxlLTkwOTIuY2xlcmsuYWNjb3VudHMuZGV2JA";
-var CK={on:false,user:null,uid:null,msg:"",t:0,last:"",busy:false,ub:false};
-function clerkHost(k){try{const m=/^pk_(?:test|live)_([A-Za-z0-9+\/=]+)$/.exec(k||"");if(!m)return null;const d=atob(m[1]);return /^[a-z0-9.-]+\$$/i.test(d)?d.slice(0,-1):null;}catch(e){return null;}}
-function clerkScript(src,attrs){return new Promise((ok,no)=>{const x=document.createElement("script");x.src=src;x.async=true;x.crossOrigin="anonymous";
-  Object.keys(attrs||{}).forEach(k=>x.setAttribute(k,attrs[k]));x.onload=ok;x.onerror=()=>no(new Error("clerk script"));document.head.appendChild(x);});}
-async function clerkInit(){
-  const host=clerkHost(CLERK_PUBLISHABLE_KEY);if(!host)return;            /* no key yet: guest mode, nothing is loaded */
-  try{
-    await clerkScript("https://"+host+"/npm/@clerk/ui@1/dist/ui.browser.js");
-    await clerkScript("https://"+host+"/npm/@clerk/clerk-js@6/dist/clerk.browser.js",{"data-clerk-publishable-key":CLERK_PUBLISHABLE_KEY});
-    await window.Clerk.load({ui:{ClerkUI:window.__internal_ClerkUICtor},telemetry:false});
-    CK.on=true;window.Clerk.addListener(onClerk);onClerk({user:window.Clerk.user});authbarRender();
-  }catch(e){CK.on=false;authbarRender();}                                /* Clerk unreachable: stay a guest, game unaffected */
-}
-function authbarRender(){
-  const el=document.getElementById("authbar");if(!el)return;
-  if(!CK.on){el.hidden=true;return;}
-  el.hidden=false;
-  const si=document.getElementById("signin"),ub=document.getElementById("user-button"),st=document.getElementById("syncst");
-  si.hidden=!!CK.user;st.hidden=!CK.user;ub.hidden=!CK.user;st.textContent=CK.msg||"Synced";
-  if(CK.user&&!CK.ub){try{window.Clerk.mountUserButton(ub);CK.ub=true;}catch(e){}}
-  if(!CK.user&&CK.ub){try{window.Clerk.unmountUserButton(ub);}catch(e){}CK.ub=false;}
-}
-function onClerk(e){const u=(e&&e.user)||null,id=u?u.id:null;CK.user=u;
-  if(id!==CK.uid){CK.uid=id;CK.last="";CK.msg="";authbarRender();if(u)syncNow(true);}}
-/* what this browser knows, in the compact shape stored in Clerk unsafeMetadata.reglexProgress (limit 8KB) */
-function localProg(){const m=memGet(),sv=new Set(Object.keys(m.sv||{}));
-  Object.keys(m.cm||{}).forEach(k=>{if(m.cm[k]&&m.cm[k].r>=1)sv.add(k);});
-  return {v:1,reputation:careerGet(),best:+lsGet("cdl-best")||0,solvedIds:[...sv].sort(),cs:m.cs||{},bd:m.bd||{},st:m.st||null,roomName:(lsGet("cdl-name")||"").slice(0,24)};}
-/* merge never loses progress: higher reputation, union of solved cases, earliest badge dates, larger chapter counts, better day streak */
-function mergeProg(a,b){a=a||{};b=b||{};const o={v:1};
-  o.reputation=Math.max(+a.reputation||0,+b.reputation||0);o.best=Math.max(+a.best||0,+b.best||0);
-  o.solvedIds=[...new Set([...(a.solvedIds||[]),...(b.solvedIds||[])])].sort();o.solved=o.solvedIds.length;
-  o.cs={};for(const k of new Set([...Object.keys(a.cs||{}),...Object.keys(b.cs||{})])){const x=(a.cs||{})[k],y=(b.cs||{})[k];o.cs[k]=!x?y:!y?x:(x.a>=y.a?x:y);}
-  o.bd={};for(const k of new Set([...Object.keys(a.bd||{}),...Object.keys(b.bd||{})])){const x=(a.bd||{})[k],y=(b.bd||{})[k];o.bd[k]=x&&y?Math.min(x,y):(x||y);}
-  {const x=a.st,y=b.st;if(x||y){const p=!x?y:!y?x:(x.last>y.last?x:(y.last>x.last?y:((x.n||0)>=(y.n||0)?x:y)));o.st=Object.assign({},p,{best:Math.max((x||{}).best||0,(y||{}).best||0)});}}
-  o.roomName=(a.roomName||b.roomName||"").slice(0,24);return o;}
-/* write the merged result back to this browser (never lowers anything) */
-function applyProg(p){
-  if((+p.reputation||0)>careerGet())lsSet("cdl-career",String(p.reputation));
-  if((+p.best||0)>(+lsGet("cdl-best")||0))lsSet("cdl-best",String(p.best));
-  if(p.roomName&&!lsGet("cdl-name"))lsSet("cdl-name",p.roomName);
-  const m=memGet();m.sv=m.sv||{};(p.solvedIds||[]).forEach(k=>{m.sv[k]=1;});
-  const mm=mergeMem(m,{cs:p.cs,bd:p.bd,st:p.st});m.cs=mm.cs;m.bd=mm.bd;if(mm.st)m.st=mm.st;memSet(m);}
-function mergeMem(a,b){a=a||{};b=b||{};const o={};
-  o.cs={};for(const k of new Set([...Object.keys(a.cs||{}),...Object.keys(b.cs||{})])){const x=(a.cs||{})[k],y=(b.cs||{})[k];o.cs[k]=!x?y:!y?x:(x.a>=y.a?x:y);}
-  o.bd={};for(const k of new Set([...Object.keys(a.bd||{}),...Object.keys(b.bd||{})])){const x=(a.bd||{})[k],y=(b.bd||{})[k];o.bd[k]=x&&y?Math.min(x,y):(x||y);}
-  {const x=a.st,y=b.st;if(x||y){const p=!x?y:!y?x:(x.last>y.last?x:(y.last>x.last?y:((x.n||0)>=(y.n||0)?x:y)));o.st=Object.assign({},p,{best:Math.max((x||{}).best||0,(y||{}).best||0)});}}
-  return o;}
-async function syncNow(fresh){
-  const u=CK.user;if(!u||CK.busy)return;CK.busy=true;
-  try{
-    const cloud=u.unsafeMetadata&&u.unsafeMetadata.reglexProgress,merged=mergeProg(localProg(),cloud);
-    if(fresh)applyProg(merged);                                          /* first time on this sign-in: bring cloud progress down */
-    let out=merged;if(JSON.stringify(out).length>7000){out=Object.assign({},merged,{cs:{},bd:{}});}   /* stay well under the 8KB metadata limit */
-    const str=JSON.stringify(out);
-    if(str.length>7500){CK.msg="Too much to sync";}
-    else if(str!==CK.last&&str!==JSON.stringify(cloud||null)){
-      await u.update({unsafeMetadata:Object.assign({},u.unsafeMetadata||{},{reglexProgress:Object.assign({},out,{at:Date.now()})})});
-      CK.msg="Synced "+new Date().toLocaleTimeString([],{hour:"2-digit",minute:"2-digit"});
-    }else CK.msg=CK.msg||"Synced";
-    CK.last=str;
-  }catch(e){CK.msg="Could not sync. Will retry.";}
-  CK.busy=false;authbarRender();
-  if(fresh&&S&&S.screen==="intro"){if(S.name===""&&lsGet("cdl-name"))S.name=lsGet("cdl-name");render();}
-}
-function syncSoon(){if(!CK.user)return;clearTimeout(CK.t);CK.t=setTimeout(syncNow,2500);}
-document.getElementById("signin").onclick=()=>{try{window.Clerk.openSignIn({});}catch(e){}};
-clerkInit();
 
 /* ---- first-time guide: five short steps, shown once to brand-new visitors, reopenable ---- */
 (function(){
