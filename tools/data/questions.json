@@ -23163,5 +23163,1213 @@
   "q2s": "",
   "q2": "",
   "as_of": "Dec 2026"
+ },
+ {
+  "ch": "FDEF",
+  "d": 1,
+  "ref": "FDI/DEF/101",
+  "title": "Six per cent of a listed company",
+  "facts": [
+   [
+    "Investor",
+    "Overseas fund"
+   ],
+   [
+    "Target",
+    "Listed Indian company"
+   ],
+   [
+    "Stake",
+    "6% of post-issue paid-up equity"
+   ],
+   [
+    "Question",
+    "FDI or portfolio?"
+   ]
+  ],
+  "q": "How is the 6% holding classed?",
+  "opts": [
+   "FDI, since it is a stake in an Indian company",
+   "Foreign portfolio investment, since it is under 10%",
+   "FDI, because the investor is a fund",
+   "Neither; it needs a separate category"
+  ],
+  "ans": 1,
+  "why": "In a listed Indian company, investment below ten per cent of post-issue paid-up fully diluted equity is foreign portfolio investment. At ten per cent or more it is FDI.",
+  "no": [
+   "Any stake in a listed company below 10% is portfolio investment.",
+   null,
+   "The investor's type doesn't decide it. The 10% line does.",
+   "The policy defines both categories."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), paras 2.1.16, 2.1.20",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), paras 2.1.16, 2.1.20",
+  "q1": "Foreign Portfolio Investment’ means any investment made by a person resident outside India through capital instruments where such investment is less than ten percent of the post issue paid-up share capital on a fully diluted basis of a listed Indian company",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FDEF",
+  "d": 2,
+  "ref": "FDI/DEF/102",
+  "title": "Unlisted company, small stake",
+  "facts": [
+   [
+    "Investor",
+    "Person resident outside India"
+   ],
+   [
+    "Target",
+    "Unlisted Indian company"
+   ],
+   [
+    "Stake",
+    "2%"
+   ],
+   [
+    "Question",
+    "FDI or portfolio?"
+   ]
+  ],
+  "q": "How is a 2% stake in an unlisted company classed?",
+  "opts": [
+   "Portfolio investment, as it is under 10%",
+   "FDI, as the 10% test applies only to listed companies",
+   "Neither, until the company lists",
+   "FDI only if it has board rights"
+  ],
+  "ans": 1,
+  "why": "FDI means investment through capital instruments in an unlisted Indian company, whatever the size. The ten per cent test is for a listed company.",
+  "no": [
+   "The 10% line is used only for listed companies.",
+   null,
+   "The investment is FDI now, not after listing.",
+   "Board rights don't decide the class."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 2.1.16",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 2.1.16",
+  "q1": "by a person resident outside India in an unlisted Indian company; or in ten per cent or more of the post issue paid-up equity capital on a fully diluted basis of a listed Indian company",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FDEF",
+  "d": 2,
+  "ref": "FDI/DEF/103",
+  "title": "Stake dips under ten per cent",
+  "facts": [
+   [
+    "Investor",
+    "Overseas company"
+   ],
+   [
+    "Target",
+    "Listed Indian company"
+   ],
+   [
+    "History",
+    "Held 12%, sold down to 8%"
+   ],
+   [
+    "Question",
+    "What is the 8% now?"
+   ]
+  ],
+  "q": "How is the remaining 8% treated?",
+  "opts": [
+   "Foreign portfolio investment from the day it falls",
+   "It continues to be treated as FDI",
+   "It must be reclassified within a year",
+   "It must be sold"
+  ],
+  "ans": 1,
+  "why": "If an existing investment in a listed company falls below ten per cent, it continues to be treated as FDI.",
+  "no": [
+   "The policy says it stays FDI.",
+   null,
+   "No reclassification is needed or allowed.",
+   "There is no forced sale."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 2.1.16 (Note)",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 2.1.16 (Note)",
+  "q1": "the investment shall continue to be treated as FDI",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FDEF",
+  "d": 1,
+  "ref": "FDI/DEF/104",
+  "title": "What 'automatic route' means",
+  "facts": [
+   [
+    "Investor",
+    "Overseas company"
+   ],
+   [
+    "Sector",
+    "Permits 100% under the automatic route"
+   ],
+   [
+    "Question",
+    "What does automatic route mean?"
+   ],
+   [
+    "Approvals",
+    "None sought"
+   ]
+  ],
+  "q": "What does the automatic route require?",
+  "opts": [
+   "Prior approval of the Reserve Bank or the Government",
+   "No prior approval of the Reserve Bank or the Central Government",
+   "SEBI approval only",
+   "Approval of the Foreign Investment Promotion Board"
+  ],
+  "ans": 1,
+  "why": "Under the automatic route, investment by a person resident outside India does not need the prior approval of the Reserve Bank of India or the Central Government.",
+  "no": [
+   "Needing prior approval is the Government route.",
+   null,
+   "SEBI approval isn't part of the definition.",
+   "Prior approval isn't needed under the automatic route."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 2.1.4",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 2.1.4",
+  "q1": "does not require the prior approval of the Reserve Bank of",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FDEF",
+  "d": 2,
+  "ref": "FDI/DEF/105",
+  "title": "Optionally convertible debentures",
+  "facts": [
+   [
+    "Investor",
+    "Overseas fund"
+   ],
+   [
+    "Instrument",
+    "Optionally convertible debentures"
+   ],
+   [
+    "Question",
+    "Is it 'capital' under the policy?"
+   ],
+   [
+    "Need",
+    "FDI-eligible instrument"
+   ]
+  ],
+  "q": "Do these debentures count as 'capital'?",
+  "opts": [
+   "Yes, any convertible debenture counts",
+   "No; only fully, compulsorily and mandatorily convertible ones do",
+   "Yes, if they convert within a year",
+   "Yes, if the investee agrees"
+  ],
+  "ans": 1,
+  "why": "'Capital' covers equity shares, fully, compulsorily and mandatorily convertible preference shares and debentures, and warrants. An optional conversion falls outside it.",
+  "no": [
+   "Only fully, compulsorily and mandatorily convertible debentures count.",
+   null,
+   "Conversion timing isn't the test.",
+   "The investee's agreement doesn't change the definition."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 2.1.5",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 2.1.5",
+  "q1": "fully, compulsorily & mandatorily convertible debentures",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FDEF",
+  "d": 3,
+  "ref": "FDI/DEF/106",
+  "title": "Resident name, foreign owner",
+  "facts": [
+   [
+    "Holder",
+    "Resident Indian citizen"
+   ],
+   [
+    "Declaration",
+    "Under the Companies Act, 2013, a person resident outside India holds the beneficial interest"
+   ],
+   [
+    "Question",
+    "How is the investment counted?"
+   ],
+   [
+    "Route",
+    "Not yet reviewed"
+   ]
+  ],
+  "q": "How is the investment counted?",
+  "opts": [
+   "As domestic investment, since the holder is resident",
+   "As foreign investment",
+   "It is disregarded until the declaration is verified",
+   "As FPI"
+  ],
+  "ans": 1,
+  "why": "If a declaration under the Companies Act, 2013 shows a beneficial interest held by a person resident outside India, the investment counts as foreign investment even though a resident Indian citizen made it.",
+  "no": [
+   "The holder's residence doesn't decide it.",
+   null,
+   "No verification step delays the classification.",
+   "The class is foreign investment. FDI or FPI is a further split."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 2.1.17 (Explanation)",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 2.1.17 (Explanation)",
+  "q1": "the same shall be counted as foreign investment",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FDEF",
+  "d": 3,
+  "ref": "FDI/DEF/107",
+  "title": "Who has 'control'",
+  "facts": [
+   [
+    "Investor",
+    "Overseas company, 30% shareholder"
+   ],
+   [
+    "Rights",
+    "Shareholders' agreement lets it appoint a majority of directors"
+   ],
+   [
+    "Question",
+    "Does it have control?"
+   ],
+   [
+    "Voting",
+    "Acts alone"
+   ]
+  ],
+  "q": "Does the policy treat this as control?",
+  "opts": [
+   "No; control needs more than 50% of shares",
+   "Yes; the right to appoint a majority of directors is control",
+   "Only if it acts in concert with others",
+   "No; agreements don't count"
+  ],
+  "ans": 1,
+  "why": "'Control' includes the right to appoint a majority of the directors or to control the management or policy decisions, including by shareholding, management rights, shareholders agreements or voting agreements.",
+  "no": [
+   "Control doesn't need a majority of shares.",
+   null,
+   "Control can be exercised individually or in concert.",
+   "Shareholders agreements are named in the definition."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 2.1.8",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 2.1.8",
+  "q1": "right to appoint a majority of the directors or to control",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FLB",
+  "d": 1,
+  "ref": "FDI/LB/201",
+  "title": "Entity from a land-border country",
+  "facts": [
+   [
+    "Investor",
+    "Entity of a country sharing a land border with India"
+   ],
+   [
+    "Sector",
+    "Normally automatic route"
+   ],
+   [
+    "Question",
+    "Which route?"
+   ],
+   [
+    "Rule",
+    "Press Note 2 (2026) text"
+   ]
+  ],
+  "q": "Which route must it use?",
+  "opts": [
+   "Automatic route, same as others",
+   "Government route only",
+   "Government route only for sectors above 49%",
+   "Reserve Bank approval route"
+  ],
+  "ans": 1,
+  "why": "An entity or citizen of a country sharing a land border with India, or an investment whose beneficial owner is a citizen of one, can invest only under the Government route.",
+  "no": [
+   "The rule moves these investors to the Government route.",
+   null,
+   "There is no 49% carve-out in the paragraph.",
+   "The route is Government approval, not Reserve Bank approval."
+  ],
+  "cite": "DPIIT Press Note 2 (2026 Series), para 3.1.1(a)",
+  "status": "live",
+  "q1s": "DPIIT Press Note 2 (2026 Series), para 3.1.1(a)",
+  "q1": "can invest only under the Government route",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Mar 2026"
+ },
+ {
+  "ch": "FLB",
+  "d": 3,
+  "ref": "FDI/LB/202",
+  "title": "Ownership change after the investment",
+  "facts": [
+   [
+    "Investee",
+    "Indian company with approved FDI"
+   ],
+   [
+    "Event",
+    "Parent's ownership transfers"
+   ],
+   [
+    "Result",
+    "Beneficial ownership now falls in a land-border country"
+   ],
+   [
+    "Question",
+    "What follows?"
+   ]
+  ],
+  "q": "What does the change require?",
+  "opts": [
+   "Nothing, as the original FDI was lawful",
+   "Prior Government approval",
+   "A report to the Reserve Bank within 30 days",
+   "Exit within one year"
+  ],
+  "ans": 1,
+  "why": "A transfer of ownership of existing or future FDI that results in beneficial ownership falling within the restriction needs prior Government approval.",
+  "no": [
+   "Later changes in beneficial ownership are caught.",
+   null,
+   "A report doesn't replace approval.",
+   "The rule asks for approval, not exit."
+  ],
+  "cite": "DPIIT Press Note 2 (2026 Series), para 3.1.1(b)",
+  "status": "live",
+  "q1s": "DPIIT Press Note 2 (2026 Series), para 3.1.1(b)",
+  "q1": "such subsequent change in beneficial ownership shall require prior Government approval",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Mar 2026"
+ },
+ {
+  "ch": "FLB",
+  "d": 3,
+  "ref": "FDI/LB/203",
+  "title": "No approval needed, still a duty",
+  "facts": [
+   [
+    "Investor",
+    "Entity with some ownership by a land-border citizen"
+   ],
+   [
+    "Approval",
+    "Not needed under the paragraph"
+   ],
+   [
+    "Question",
+    "Any further duty?"
+   ],
+   [
+    "Timing",
+    "After Press Note 2 (2026)"
+   ]
+  ],
+  "q": "What other duty applies?",
+  "opts": [
+   "None; no approval means no compliance",
+   "A reporting requirement in the DPIIT format, on top of sectoral caps and conditions",
+   "Annual re-approval",
+   "A deposit with the Reserve Bank"
+  ],
+  "ans": 1,
+  "why": "Investment from an investor entity with such direct or indirect ownership that needs no prior approval is subject to a reporting requirement under the DPIIT Standard Operating Procedure, in addition to sectoral caps, entry route and conditions.",
+  "no": [
+   "A reporting requirement still applies.",
+   null,
+   "No annual re-approval is mentioned.",
+   "No deposit is mentioned."
+  ],
+  "cite": "DPIIT Press Note 2 (2026 Series), para 3.1.1(d)",
+  "status": "live",
+  "q1s": "DPIIT Press Note 2 (2026 Series), para 3.1.1(d)",
+  "q1": "shall be subject to reporting requirement in the format as per the Standard Operating Procedure laid down by DPIIT",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Mar 2026"
+ },
+ {
+  "ch": "FLB",
+  "d": 3,
+  "ref": "FDI/LB/204",
+  "title": "When Press Note 2 (2026) bites",
+  "facts": [
+   [
+    "Press Note",
+    "No. 2 (2026 Series)"
+   ],
+   [
+    "Subject",
+    "Land-border investment, para 3.1.1"
+   ],
+   [
+    "Question",
+    "From when does it apply?"
+   ],
+   [
+    "File date",
+    "15.03.2026"
+   ]
+  ],
+  "q": "When does the decision take effect?",
+  "opts": [
+   "On the date of the Press Note",
+   "From the date of FEMA notification",
+   "From 1 April 2026",
+   "From publication on the DPIIT website"
+  ],
+  "ans": 1,
+  "why": "The Press Note says the decision takes effect from the date of FEMA notification.",
+  "no": [
+   "It isn't tied to the Press Note's own date.",
+   null,
+   "No 1 April date is given.",
+   "The website upload doesn't start it."
+  ],
+  "cite": "DPIIT Press Note 2 (2026 Series), para 2",
+  "status": "live",
+  "q1s": "DPIIT Press Note 2 (2026 Series), para 2",
+  "q1": "will take effect from the date of FEMA notification",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Mar 2026"
+ },
+ {
+  "ch": "FSUP",
+  "d": 2,
+  "ref": "FDI/SUP/301",
+  "title": "What the 2020 circular replaced",
+  "facts": [
+   [
+    "Document",
+    "Consolidated FDI Policy Circular 2020"
+   ],
+   [
+    "Dated",
+    "15 October 2020"
+   ],
+   [
+    "Question",
+    "What did it supersede?"
+   ],
+   [
+    "Scope",
+    "DPIIT instruments"
+   ]
+  ],
+  "q": "What does the 2020 circular supersede?",
+  "opts": [
+   "Only the 2017 circular",
+   "All DPIIT Press Notes, Releases, Clarifications and Circulars in force on 15 October 2020",
+   "Only Press Notes from 2019 onward",
+   "Nothing; it only adds to earlier texts"
+  ],
+  "ans": 1,
+  "why": "The consolidation subsumes and supersedes all Press Notes, Press Releases, Clarifications and Circulars issued by DPIIT that were in force on 15 October 2020.",
+  "no": [
+   "It isn't limited to one earlier circular.",
+   null,
+   "No 2019 start date is given.",
+   "The circular replaces earlier instruments."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 1.1.3",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 1.1.3",
+  "q1": "subsumes and supersedes all Press Notes/Press",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FSUP",
+  "d": 3,
+  "ref": "FDI/SUP/302",
+  "title": "Circular and Rules disagree",
+  "facts": [
+   [
+    "Text A",
+    "Consolidated FDI Policy Circular"
+   ],
+   [
+    "Text B",
+    "Notification under the NDI Rules, 2019"
+   ],
+   [
+    "Issue",
+    "They conflict"
+   ],
+   [
+    "Question",
+    "Which prevails?"
+   ]
+  ],
+  "q": "Which prevails?",
+  "opts": [
+   "The Consolidated FDI Policy Circular",
+   "The relevant notification under the NDI Rules, 2019",
+   "The later of the two",
+   "Whichever favours the investor"
+  ],
+  "ans": 1,
+  "why": "In a conflict, the relevant notification under the Foreign Exchange Management (Non-Debt Instruments) Rules, 2019 prevails.",
+  "no": [
+   "The circular yields to the Rules.",
+   null,
+   "Date order doesn't decide it.",
+   "Investor advantage isn't a test."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 1.1.2",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 1.1.2",
+  "q1": "In case of any conflict, the relevant Notification under Foreign Exchange",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FNRI",
+  "d": 2,
+  "ref": "FDI/NRI/401",
+  "title": "OCBs",
+  "facts": [
+   [
+    "Class",
+    "Overseas Corporate Bodies"
+   ],
+   [
+    "Question",
+    "What is their status?"
+   ],
+   [
+    "Source",
+    "FDI policy"
+   ],
+   [
+    "Date",
+    "Mentioned in the paragraph"
+   ]
+  ],
+  "q": "What is the status of OCBs?",
+  "opts": [
+   "A recognised class, with a special route",
+   "Derecognised as a class of investors from 16 September 2003",
+   "Derecognised from 1 April 2000",
+   "Recognised for debt only"
+  ],
+  "ans": 1,
+  "why": "OCBs were derecognised as a class of investors in India with effect from 16 September 2003. Erstwhile OCBs not under RBI adverse notice can invest as incorporated non-resident entities.",
+  "no": [
+   "They are no longer a recognised class.",
+   null,
+   "The date is 16 September 2003.",
+   "They aren't recognised for any purpose as a class."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 3.1.3",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 3.1.3",
+  "q1": "derecognized as a class of investors in India with effect from",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text"
+ },
+ {
+  "ch": "FVR",
+  "d": 1,
+  "ref": "FVC/ELG/101",
+  "title": "Who can apply as an FVCI",
+  "facts": [
+   [
+    "Applicant",
+    "University endowment fund"
+   ],
+   [
+    "Incorporated",
+    "Outside India"
+   ],
+   [
+    "Question",
+    "Is it an eligible type?"
+   ],
+   [
+    "Regulation",
+    "FVCI Regulations, 2000"
+   ]
+  ],
+  "q": "Can an entity of this type be considered?",
+  "opts": [
+   "No, only banks qualify",
+   "Yes, endowment and university funds incorporated outside India are named",
+   "Only if registered in India",
+   "Only if it is a mutual fund"
+  ],
+  "ans": 1,
+  "why": "The eligibility conditions name investment companies, trusts, partnerships, pension funds, mutual funds, endowment funds, university funds and charitable institutions incorporated outside India.",
+  "no": [
+   "Banks aren't the only eligible type.",
+   null,
+   "The applicant is incorporated outside India.",
+   "Mutual funds are one of several named types."
+  ],
+  "cite": "SEBI FVCI Regulations 2000, Reg 4(1)(c)",
+  "status": "live",
+  "q1s": "SEBI FVCI Regulations 2000, Reg 4(1)(c)",
+  "q1": "whether the applicant is an investment company, investment trust, investment partnership, pension fund, mutual fund, endowment fund, university fund, charitable institution or any other entity incorporated outside India",
+  "q2s": "",
+  "q2": "",
+  "as_of": "SEBI consolidated text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVR",
+  "d": 2,
+  "ref": "FVC/ELG/102",
+  "title": "Neither regulated nor a taxpayer",
+  "facts": [
+   [
+    "Applicant",
+    "Foreign fund, no regulator, pays no income tax"
+   ],
+   [
+    "Evidence offered",
+    "Banker's certificate on its track record"
+   ],
+   [
+    "Question",
+    "Can that satisfy the condition?"
+   ],
+   [
+    "Regulation",
+    "Reg 4(1)(f)"
+   ]
+  ],
+  "q": "Does the banker's certificate meet the condition?",
+  "opts": [
+   "No; it must be regulated or a taxpayer",
+   "Yes; where it is neither, a banker's certificate of track record is allowed",
+   "Yes, but only for promoters",
+   "No; a Reserve Bank certificate is needed"
+  ],
+  "ans": 1,
+  "why": "The applicant should be regulated by an appropriate foreign regulator or an income tax payer, or it submits a banker's certificate of its or its promoters' track record where it is neither.",
+  "no": [
+   "The regulation provides the banker's certificate alternative.",
+   null,
+   "The certificate may cover the applicant or its promoters.",
+   "The certificate comes from the applicant's banker."
+  ],
+  "cite": "SEBI FVCI Regulations 2000, Reg 4(1)(f)",
+  "status": "live",
+  "q1s": "SEBI FVCI Regulations 2000, Reg 4(1)(f)",
+  "q1": "submits a certificate from its banker of its or its promoters track record where the applicant is neither a regulated entity nor an income tax payer",
+  "q2s": "",
+  "q2": "",
+  "as_of": "SEBI consolidated text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVR",
+  "d": 1,
+  "ref": "FVC/APP/201",
+  "title": "Where the FVCI application goes",
+  "facts": [
+   [
+    "Applicant",
+    "Foreign venture capital fund"
+   ],
+   [
+    "Form",
+    "Form A"
+   ],
+   [
+    "Fee",
+    "Application fee"
+   ],
+   [
+    "Question",
+    "Who receives it?"
+   ]
+  ],
+  "q": "To whom is the application made?",
+  "opts": [
+   "The Reserve Bank of India",
+   "The Board (SEBI), in Form A with the application fee",
+   "The designated depository participant only",
+   "The Ministry of Finance"
+  ],
+  "ans": 1,
+  "why": "The applicant makes the application to the Board in Form A along with the application fee in the Second Schedule.",
+  "no": [
+   "The regulation names the Board.",
+   null,
+   "A DDP isn't named in the regulation.",
+   "The Ministry isn't the registering authority."
+  ],
+  "cite": "SEBI FVCI Regulations 2000, Reg 3",
+  "status": "live",
+  "q1s": "SEBI FVCI Regulations 2000, Reg 3",
+  "q1": "the applicant shall make an application to the Board in Form A along with the application fee",
+  "q2s": "",
+  "q2": "",
+  "as_of": "SEBI consolidated text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVR",
+  "d": 3,
+  "ref": "FVC/APP/202",
+  "title": "Incomplete application",
+  "facts": [
+   [
+    "Application",
+    "Incomplete in some respects"
+   ],
+   [
+    "Board action",
+    "Sends objections"
+   ],
+   [
+    "Applicant",
+    "Needs more time"
+   ],
+   [
+    "Question",
+    "How long can it get at most?"
+   ]
+  ],
+  "q": "What is the longest the cure period can be?",
+  "opts": [
+   "30 days, with no extension",
+   "30 days, extendable to not beyond 90 days",
+   "60 days, extendable to 120 days",
+   "90 days, extendable to 180 days"
+  ],
+  "ans": 1,
+  "why": "Before rejecting an incomplete application, the applicant gets thirty days to remove the objections. The Board may extend that, but not beyond ninety days.",
+  "no": [
+   "The Board can extend the 30 days.",
+   null,
+   "The base period is 30 days.",
+   "The ceiling is 90 days."
+  ],
+  "cite": "SEBI FVCI Regulations 2000, Reg 6",
+  "status": "live",
+  "q1s": "SEBI FVCI Regulations 2000, Reg 6",
+  "q1": "such period not beyond ninety days",
+  "q2s": "",
+  "q2": "",
+  "as_of": "SEBI consolidated text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVR",
+  "d": 2,
+  "ref": "FVC/APP/203",
+  "title": "After the Board is satisfied",
+  "facts": [
+   [
+    "Stage",
+    "Board finds the applicant eligible"
+   ],
+   [
+    "Step 1",
+    "Intimation to the applicant"
+   ],
+   [
+    "Question",
+    "What comes next?"
+   ],
+   [
+    "End",
+    "Certificate in Form B"
+   ]
+  ],
+  "q": "What must the applicant do on receiving the intimation?",
+  "opts": [
+   "Start investing at once",
+   "Pay the registration fee, after which the Board grants a Form B certificate",
+   "Appoint a trustee",
+   "Wait 90 days"
+  ],
+  "ans": 1,
+  "why": "On receipt of the intimation, the applicant pays the registration fee. On receiving it the Board grants the certificate of registration in Form B.",
+  "no": [
+   "Registration comes first.",
+   null,
+   "No trustee is part of this step.",
+   "No 90-day wait is set."
+  ],
+  "cite": "SEBI FVCI Regulations 2000, Reg 7",
+  "status": "live",
+  "q1s": "SEBI FVCI Regulations 2000, Reg 7",
+  "q1": "The Board shall on receipt of the registration fee grant a certificate of registration in Form B",
+  "q2s": "",
+  "q2": "",
+  "as_of": "SEBI consolidated text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVR",
+  "d": 2,
+  "ref": "FVC/CON/301",
+  "title": "Conditions of the certificate",
+  "facts": [
+   [
+    "FVCI",
+    "Newly registered"
+   ],
+   [
+    "Question",
+    "Which duty is a certificate condition?"
+   ],
+   [
+    "Custody",
+    "Securities"
+   ],
+   [
+    "Banking",
+    "Special account"
+   ]
+  ],
+  "q": "Which is a condition of the certificate?",
+  "opts": [
+   "Appoint a domestic custodian for custody of securities",
+   "Hold all securities in physical form",
+   "List within a year",
+   "Keep all funds in one scheme"
+  ],
+  "ans": 0,
+  "why": "The certificate is subject to conditions that include appointing a domestic custodian for custody of securities and arranging with a designated bank to operate a special account.",
+  "no": [
+   null,
+   "No physical-form rule is among the conditions.",
+   "No listing step is among the conditions.",
+   "No single-scheme rule is among the conditions."
+  ],
+  "cite": "SEBI FVCI Regulations 2000, Reg 8",
+  "status": "live",
+  "q1s": "SEBI FVCI Regulations 2000, Reg 8",
+  "q1": "it shall appoint a domestic custodian for purpose of custody of securities",
+  "q2s": "",
+  "q2": "",
+  "as_of": "SEBI consolidated text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVR",
+  "d": 3,
+  "ref": "FVC/INV/401",
+  "title": "The 66.67% rule",
+  "facts": [
+   [
+    "Fund",
+    "Foreign venture capital investor"
+   ],
+   [
+    "Investible funds",
+    "US$60 million"
+   ],
+   [
+    "Question",
+    "Minimum in unlisted equity of venture capital undertakings?"
+   ],
+   [
+    "Rule",
+    "Reg 11(c)(i)"
+   ]
+  ],
+  "q": "What is the minimum for unlisted equity or equity-linked instruments of venture capital undertakings?",
+  "opts": [
+   "US$30 million",
+   "About US$40 million (66.67%)",
+   "US$45 million (75%)",
+   "US$20 million"
+  ],
+  "ans": 1,
+  "why": "At least 66.67% of investible funds must go into unlisted equity shares or equity linked instruments of venture capital undertakings. For US$60 million that is about US$40 million.",
+  "no": [
+   "That is 50%, below the required share.",
+   null,
+   "The rule says 66.67%, not 75%.",
+   "That is the 33.33% ceiling bucket's size."
+  ],
+  "cite": "SEBI FVCI Regulations 2000, Reg 11(c)(i)",
+  "status": "live",
+  "q1s": "SEBI FVCI Regulations 2000, Reg 11(c)(i)",
+  "q1": "of the investible funds shall be invested in unlisted equity shares or equity linked instruments",
+  "q2s": "",
+  "q2": "",
+  "as_of": "SEBI consolidated text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVR",
+  "d": 3,
+  "ref": "FVC/INV/402",
+  "title": "What fits the 33.33% bucket",
+  "facts": [
+   [
+    "Fund",
+    "FVCI"
+   ],
+   [
+    "Candidate",
+    "Debt of a company it already holds equity in"
+   ],
+   [
+    "Company",
+    "Venture capital undertaking"
+   ],
+   [
+    "Question",
+    "Does it fit the remaining bucket?"
+   ]
+  ],
+  "q": "Does this debt investment fit the up-to 33.33% bucket?",
+  "opts": [
+   "No; debt is never allowed",
+   "Yes; debt of a venture capital undertaking it has already invested in by equity",
+   "Only if listed",
+   "Only with Board approval"
+  ],
+  "ans": 1,
+  "why": "Up to 33.33% of investible funds may go into debt or debt instruments of a venture capital undertaking in which the FVCI has already invested by equity, among other items such as IPO subscription and preferential allotment of a listed company with a one-year lock-in.",
+  "no": [
+   "Debt is allowed in this bucket under conditions.",
+   null,
+   "The company is a venture capital undertaking, not necessarily listed.",
+   "The regulation sets the permission without case approval."
+  ],
+  "cite": "SEBI FVCI Regulations 2000, Reg 11(c)(ii)",
+  "status": "live",
+  "q1s": "SEBI FVCI Regulations 2000, Reg 11(c)(ii)",
+  "q1": "debt or debt instrument of a venture capital undertaking in which",
+  "q2s": "",
+  "q2": "",
+  "as_of": "SEBI consolidated text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVR",
+  "d": 2,
+  "ref": "FVC/BKS/501",
+  "title": "How long to keep the books",
+  "facts": [
+   [
+    "FVCI",
+    "Registered"
+   ],
+   [
+    "Duty",
+    "Maintain books, records and documents"
+   ],
+   [
+    "Question",
+    "For how many years?"
+   ],
+   [
+    "Also",
+    "Tell the Board where they are kept"
+   ]
+  ],
+  "q": "For how long must the books be kept?",
+  "opts": [
+   "Three years",
+   "Five years",
+   "Eight years",
+   "Ten years"
+  ],
+  "ans": 2,
+  "why": "Every FVCI must maintain books of accounts, records and documents for eight years, and tell the Board where they are kept.",
+  "no": [
+   "The period is eight years.",
+   "Five years is too short.",
+   null,
+   "Ten years is too long."
+  ],
+  "cite": "SEBI FVCI Regulations 2000, Reg 12",
+  "status": "live",
+  "q1s": "SEBI FVCI Regulations 2000, Reg 12",
+  "q1": "shall maintain for a period of eight years, books of accounts",
+  "q2s": "",
+  "q2": "",
+  "as_of": "SEBI consolidated text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVF",
+  "d": 2,
+  "ref": "FVC/POL/601",
+  "title": "Where FDI policy points for FVCIs",
+  "facts": [
+   [
+    "Investor",
+    "Registered FVCI"
+   ],
+   [
+    "Question",
+    "Which rules govern its investment under FDI policy?"
+   ],
+   [
+    "Policy",
+    "Consolidated FDI Policy 2020"
+   ],
+   [
+    "Para",
+    "3.1.7"
+   ]
+  ],
+  "q": "Which provisions does the FDI policy point to?",
+  "opts": [
+   "Schedule I of the NDI Rules, 2019",
+   "Schedule VII of the NDI Rules, 2019",
+   "Schedule II of the NDI Rules, 2019",
+   "Schedule III of the NDI Rules, 2019"
+  ],
+  "ans": 1,
+  "why": "An FVCI may invest in the manner and on the terms in Schedule VII of the Foreign Exchange Management (Non-Debt Instruments) Rules, 2019.",
+  "no": [
+   "Schedule I is the FDI schedule.",
+   null,
+   "Schedule II is for FPIs.",
+   "Schedule III is for NRIs."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 3.1.7",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 3.1.7",
+  "q1": "Foreign Venture Capital Investor (FVCI) may make investments in the manner and subject to the terms and conditions specified in Schedule VII",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVF",
+  "d": 1,
+  "ref": "FVC/POL/602",
+  "title": "Who counts as an FVCI",
+  "facts": [
+   [
+    "Investor",
+    "Venture fund incorporated abroad"
+   ],
+   [
+    "Registration",
+    "With SEBI"
+   ],
+   [
+    "Question",
+    "Under which regulations?"
+   ],
+   [
+    "Policy",
+    "FDI Policy 2020"
+   ]
+  ],
+  "q": "Under which regulations must an FVCI be registered?",
+  "opts": [
+   "FPI Regulations, 2019",
+   "SEBI (Foreign Venture Capital Investors) Regulations, 2000",
+   "Alternative Investment Fund Regulations, 2012",
+   "FEMA Regulations, 2000"
+  ],
+  "ans": 1,
+  "why": "An FVCI is a foreign venture capital investor incorporated and established outside India and registered with SEBI under the SEBI (Foreign Venture Capital Investors) Regulations, 2000.",
+  "no": [
+   "That is the FPI route.",
+   null,
+   "AIFs are domestic funds.",
+   "FEMA is not SEBI's registration regime."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 2.1.22",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 2.1.22",
+  "q1": "registered with the SEBI under the Securities and Exchange Board of India (Foreign Venture Capital Investors) Regulations, 2000",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text",
+  "t": "secondary"
+ },
+ {
+  "ch": "FVF",
+  "d": 3,
+  "ref": "FVC/POL/603",
+  "title": "Start-up issues to an FVCI",
+  "facts": [
+   [
+    "Issuer",
+    "Start-up company"
+   ],
+   [
+    "Investor",
+    "FVCI"
+   ],
+   [
+    "Instruments",
+    "Equity, equity-linked or debt"
+   ],
+   [
+    "Question",
+    "Under which schedule?"
+   ]
+  ],
+  "q": "Under which schedule may a start-up issue these to an FVCI?",
+  "opts": [
+   "Schedule VII of the NDI Rules, 2019",
+   "Schedule I only",
+   "Schedule VI of the NDI Rules, 2019",
+   "No schedule; the policy bars debt"
+  ],
+  "ans": 0,
+  "why": "Start-ups can issue equity, equity linked or debt instruments to an FVCI against foreign remittance, as per Schedule VII of the NDI Rules, 2019.",
+  "no": [
+   null,
+   "The policy points to Schedule VII for the FVCI.",
+   "Schedule VI is for LLPs.",
+   "The policy allows debt to an FVCI."
+  ],
+  "cite": "FDI Policy 2020 (15 Oct 2020), para 3.2.6",
+  "status": "live",
+  "q1s": "FDI Policy 2020 (15 Oct 2020), para 3.2.6",
+  "q1": "Start-ups can issue equity or equity linked instruments or debt instruments to FVCI",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Oct 2020 text",
+  "t": "secondary"
  }
 ]
