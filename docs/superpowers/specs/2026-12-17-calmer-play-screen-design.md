@@ -8,7 +8,7 @@ Players said the game is "too much to take in" and over-animated. The detective 
 ## Goals
 - Case folder + question + four answers fit on one laptop screen (about 800px high) without scrolling, before answering.
 - One thin top bar replaces the stacked rows above the folder (file strip, rank/difficulty row, rulebook, sound, combo, strikes).
-- Motion only for real events (stamp landing on an answer, rank-up). No background or looping motion; the wrong-answer shake goes.
+- Motion that responds to the player, generously; motion that runs on its own, never (see Animation).
 - Everything else keeps working: rooms, daily, challenge a friend, rulebook drawer, review, league table.
 
 ## Non-goals
@@ -40,3 +40,14 @@ Players said the game is "too much to take in" and over-animated. The detective 
 
 ## Left to the builder
 Exact menu implementation, spacing values, which home-screen blocks to fold away, and test selector updates.
+
+## Animation (owner delegated the call: "do what would make the game feel better")
+Rule: every animation is a reaction to something the player did, lasts under 0.4s (rank-up up to about 0.8s), and is off under `prefers-reduced-motion`. Nothing loops or drifts.
+- Answer button: press-in on tap, then the chosen option settles; right option gets a soft green glow, wrong option a short red outline. No shake.
+- Stamp (Cleared / Escalated) lands with the existing thud.
+- Why-panel and regulation quote slide open under the answer.
+- Next file: the folder slides in from the right and the thin progress line fills.
+- Points count up to the new total; combo pips fill one by one.
+- Rank-up, streak and round-end keep their celebratory moments, shortened.
+- Removed: the wrong-answer shake, looping crown bob, any background motion, pulsing buttons.
+- Timer bar (Blitz only) stays, but without a pulse until the last 15 seconds.
