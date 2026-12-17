@@ -18661,7 +18661,7 @@
    "Not G-Sec. The rule points to \"The prevalent corporate debt limit\" instead."
   ],
   "cite": "Master Circular (30 May 2024) Part C para 16",
-  "status": "live",
+  "status": "retired",
   "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 16",
   "q1": "All investments by FPIs in such bonds shall be reckoned against the prevalent corporate debt limit.",
   "q2s": "",
@@ -24371,5 +24371,787 @@
   "q2": "",
   "as_of": "Oct 2020 text",
   "t": "secondary"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/SAR/801",
+  "d": 1,
+  "title": "One door for corporate bonds",
+  "facts": [
+   [
+    "Investor",
+    "FPI"
+   ],
+   [
+    "Wants",
+    "New investment in corporate bonds"
+   ],
+   [
+    "Date",
+    "After 4 Dec 2026"
+   ],
+   [
+    "Question",
+    "Which route?"
+   ]
+  ],
+  "q": "Which route does a fresh FPI corporate-bond investment use?",
+  "opts": [
+   "The General Route",
+   "The Voluntary Retention Route",
+   "The Single Access Route",
+   "The Fully Accessible Route"
+  ],
+  "ans": 2,
+  "why": "RBI introduced a Single Access Route for FPI investment in corporate debt securities, excluding money market instruments. It replaces the General Route and the VRR for fresh investments.",
+  "no": [
+   "The General Route now covers Government securities.",
+   "The VRR takes no new investment.",
+   null,
+   "The FAR is a Government securities route."
+  ],
+  "cite": "RBI press release 2026-2027/1640 (4 Dec 2026), item 3",
+  "status": "live",
+  "q1s": "RBI press release 2026-2027/1640 (4 Dec 2026), item 3",
+  "q1": "Introduce a Single Access Route for foreign portfolio investment (FPI) in corporate debt securities (excluding money market instruments), replacing the existing General Route and Voluntary Retention Route (VRR) for fresh investments",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/SAR/802",
+  "d": 1,
+  "title": "The cap on corporate bonds is gone",
+  "facts": [
+   [
+    "FPI",
+    "Buys a large corporate bond issue"
+   ],
+   [
+    "Route",
+    "Single Access Route"
+   ],
+   [
+    "Question",
+    "Is there an investment limit?"
+   ],
+   [
+    "Instrument",
+    "Not a money market instrument"
+   ]
+  ],
+  "q": "Is the investment under this route subject to an investment limit?",
+  "opts": [
+   "Yes, 15% of the outstanding corporate bonds",
+   "Yes, 50% of each issue",
+   "No investment limit applies",
+   "Yes, a limit set each year"
+  ],
+  "ans": 2,
+  "why": "FPI investments in eligible instruments under the Single Access Route are not subject to any investment limit.",
+  "no": [
+   "No 15% cap applies under this route.",
+   "No issue-wise limit applies.",
+   null,
+   "The Directions set no annual limit."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 19",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 19",
+  "q1": "FPI investments in eligible instruments under this Route shall not be subject to any investment limit.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/SAR/803",
+  "d": 2,
+  "title": "Money market instruments stay out",
+  "facts": [
+   [
+    "FPI",
+    "Wants commercial paper"
+   ],
+   [
+    "Route",
+    "Single Access Route"
+   ],
+   [
+    "Instrument",
+    "Money market instrument"
+   ],
+   [
+    "Question",
+    "Is it eligible?"
+   ]
+  ],
+  "q": "What does the Single Access Route cover?",
+  "opts": [
+   "All corporate debt securities including money market instruments",
+   "Corporate debt securities excluding money market instruments",
+   "Government securities only",
+   "Only listed bonds"
+  ],
+  "ans": 1,
+  "why": "The eligible instruments are corporate debt securities, excluding money market instruments.",
+  "no": [
+   "Money market instruments are excluded.",
+   null,
+   "Government securities have their own routes.",
+   "The route isn't limited to listed bonds."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 18",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 18",
+  "q1": "Corporate debt securities excluding money market instruments.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/VRR/804",
+  "d": 2,
+  "title": "A fund already in the VRR",
+  "facts": [
+   [
+    "FPI",
+    "Committed under the Voluntary Retention Route in 2025"
+   ],
+   [
+    "Retention period",
+    "Runs to 2028"
+   ],
+   [
+    "Date",
+    "After 4 Dec 2026"
+   ],
+   [
+    "Question",
+    "What happens?"
+   ]
+  ],
+  "q": "How are its existing investments treated?",
+  "opts": [
+   "They must be sold at once",
+   "They continue under the earlier instructions until the retention period ends",
+   "They move to the Single Access Route immediately",
+   "They are cancelled"
+  ],
+  "ans": 1,
+  "why": "No further investment under the VRR is permitted. Existing VRR investments stay under the earlier instructions until the end of their retention periods.",
+  "no": [
+   "The Directions don't force a sale.",
+   null,
+   "Existing VRR investments are governed by the earlier instructions.",
+   "The Directions don't cancel them."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 7",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 7",
+  "q1": "Existing investments by FPIs under the VRR shall continue to be governed by the instructions prevailing prior to the issuance of these Directions",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/VRR/805",
+  "d": 2,
+  "title": "New money into the VRR",
+  "facts": [
+   [
+    "FPI",
+    "Wants to add a fresh tranche to the VRR"
+   ],
+   [
+    "Date",
+    "After 4 Dec 2026"
+   ],
+   [
+    "Question",
+    "Can it?"
+   ],
+   [
+    "Route",
+    "Voluntary Retention Route"
+   ]
+  ],
+  "q": "Can it make fresh VRR investments?",
+  "opts": [
+   "Yes, with RBI approval",
+   "Yes, up to its Committed Portfolio Size",
+   "No further investments under the VRR are permitted",
+   "Yes, but only in Government securities"
+  ],
+  "ans": 2,
+  "why": "The Directions say no further investments in debt instruments under the VRR shall be permitted.",
+  "no": [
+   "No approval path is given.",
+   "The VRR no longer takes fresh investment.",
+   null,
+   "No fresh VRR investment is permitted at all."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 7",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 7",
+  "q1": "No further investments in debt instruments under the VRR shall be permitted.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/EFF/806",
+  "d": 1,
+  "title": "When it applies",
+  "facts": [
+   [
+    "Instrument",
+    "RBI Non-resident Investment in Debt Instruments Directions, 2026"
+   ],
+   [
+    "Dated",
+    "4 December 2026"
+   ],
+   [
+    "Question",
+    "From when?"
+   ],
+   [
+    "Source",
+    "Commencement paragraph"
+   ]
+  ],
+  "q": "From when are the Directions applicable?",
+  "opts": [
+   "1 January 2027",
+   "1 April 2027",
+   "The date of Gazette notification of the Fifth Amendment",
+   "Immediate effect"
+  ],
+  "ans": 3,
+  "why": "The Directions say they are applicable with immediate effect. The 1 January 2027 date in the press release belongs to the FX help desk and records items.",
+  "no": [
+   "The 1 January 2027 date applies to other measures in the press release.",
+   "No April 2027 date is given.",
+   "The Directions' own commencement paragraph governs them.",
+   null
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 2",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 2",
+  "q1": "These Directions shall be applicable with immediate effect.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/RES/807",
+  "d": 3,
+  "title": "Options inside the first year",
+  "facts": [
+   [
+    "FPI",
+    "Eyes a corporate bond"
+   ],
+   [
+    "Feature",
+    "Put option exercisable 9 months after issue"
+   ],
+   [
+    "Route",
+    "Single Access Route"
+   ],
+   [
+    "Question",
+    "Can it buy?"
+   ]
+  ],
+  "q": "Can the FPI invest in this bond?",
+  "opts": [
+   "Yes, there is no restriction on options",
+   "No, an optionality clause exercisable within a year of issue bars it",
+   "Only if it is unlisted",
+   "Only up to a quarter of the issue"
+  ],
+  "ans": 1,
+  "why": "An FPI cannot invest in corporate debt securities with any optionality clause exercisable within a year of issue.",
+  "no": [
+   "The Directions bar early options.",
+   null,
+   "Listing status doesn't lift the bar.",
+   "No quarter-of-issue cap exists."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 20(1)(i)",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 20(1)(i)",
+  "q1": "corporate debt securities with any optionality clause that is exercisable within a year from the date of issue",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/RES/808",
+  "d": 3,
+  "title": "Partly paid bonds",
+  "facts": [
+   [
+    "FPI",
+    "Offered a partly paid debenture"
+   ],
+   [
+    "Route",
+    "Single Access Route"
+   ],
+   [
+    "Question",
+    "Allowed?"
+   ],
+   [
+    "Listed",
+    "Yes"
+   ]
+  ],
+  "q": "May the FPI invest in a partly paid debt instrument?",
+  "opts": [
+   "Yes, if listed",
+   "No; partly paid debt instruments are barred",
+   "Yes, if the unpaid part is under 25%",
+   "Yes, with custodian approval"
+  ],
+  "ans": 1,
+  "why": "An FPI shall not invest in partly paid debt instruments, among the other barred categories.",
+  "no": [
+   "Listing doesn't lift the bar.",
+   null,
+   "No 25% test exists.",
+   "A custodian cannot lift this bar."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 20(1)(iii)",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 20(1)(iii)",
+  "q1": "partly paid debt instruments",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/RES/809",
+  "d": 2,
+  "title": "Unlisted debentures and end use",
+  "facts": [
+   [
+    "FPI",
+    "Buys unlisted NCDs"
+   ],
+   [
+    "Issuer",
+    "Private company"
+   ],
+   [
+    "Question",
+    "What end-use limits apply?"
+   ],
+   [
+    "Route",
+    "Single Access Route"
+   ]
+  ],
+  "q": "What end-use restrictions apply to the unlisted NCDs?",
+  "opts": [
+   "None",
+   "On real estate business, capital market and purchase of land",
+   "On exports only",
+   "On working capital only"
+  ],
+  "ans": 1,
+  "why": "FPI investment in unlisted NCDs and bonds is subject to end-use restrictions on real estate business, capital market, and purchase of land.",
+  "no": [
+   "Unlisted NCDs carry end-use limits.",
+   null,
+   "Exports aren't the restricted use.",
+   "Working capital isn't the restricted use."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 20(2)",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 20(2)",
+  "q1": "shall be subject to end-use restrictions on investments in real estate business, capital market, and purchase of land",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/RES/810",
+  "d": 3,
+  "title": "A bond that must list",
+  "facts": [
+   [
+    "FPI",
+    "Buys a 'to be listed' corporate bond"
+   ],
+   [
+    "Listing",
+    "Not done within SEBI's period"
+   ],
+   [
+    "Term",
+    "Issuer redemption clause"
+   ],
+   [
+    "Question",
+    "What follows?"
+   ]
+  ],
+  "q": "What must the FPI do if the bond is not listed in time?",
+  "opts": [
+   "Hold it until listed",
+   "Immediately sell it to the issuer or a third party",
+   "Convert it into equity",
+   "Report it and wait"
+  ],
+  "ans": 1,
+  "why": "If it is not listed within the SEBI-prescribed period, the FPI shall immediately sell it to the issuer or a third party. The offer terms must contain a clause requiring the issuer to redeem or buy it back.",
+  "no": [
+   "It cannot simply be held.",
+   null,
+   "No conversion is provided.",
+   "Reporting alone isn't enough."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 20(3)",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 20(3)",
+  "q1": "the FPI shall immediately sell the corporate debt security to the issuer or to a third party",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/IND/811",
+  "d": 2,
+  "title": "A non-resident individual who is not an FPI",
+  "facts": [
+   [
+    "Investor",
+    "Foreign national, not an NRI or OCI"
+   ],
+   [
+    "Wants",
+    "FPI-eligible debt"
+   ],
+   [
+    "Registered as FPI",
+    "No"
+   ],
+   [
+    "Question",
+    "Allowed?"
+   ]
+  ],
+  "q": "Can this individual invest without registering as an FPI?",
+  "opts": [
+   "No; registration as an FPI is compulsory",
+   "Yes, on repatriation basis, with no investment limit under the Directions",
+   "Yes, but only in Government securities",
+   "Yes, up to a cap fixed each year"
+  ],
+  "ans": 1,
+  "why": "Individual PROIs other than NRIs and OCIs may invest on repatriation basis, without registering as an FPI, in debt instruments an FPI may hold. Their investments are not subject to any limit under the Directions.",
+  "no": [
+   "Registration isn't needed.",
+   null,
+   "They may hold what an FPI may hold.",
+   "The Directions set no cap."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 31",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 31",
+  "q1": "without the need to register as an FPI",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/IND/812",
+  "d": 2,
+  "title": "NRIs and OCIs and corporate bonds",
+  "facts": [
+   [
+    "Investor",
+    "NRI"
+   ],
+   [
+    "Before",
+    "Government securities"
+   ],
+   [
+    "Now",
+    "FPI-eligible corporate debt"
+   ],
+   [
+    "Question",
+    "Any limit?"
+   ]
+  ],
+  "q": "Is an NRI's investment in FPI-eligible debt subject to a limit under the Directions?",
+  "opts": [
+   "Yes, a per-investor cap",
+   "Yes, 5% of each issue",
+   "No investment limit",
+   "Yes, but only for corporate debt"
+  ],
+  "ans": 2,
+  "why": "NRIs and OCIs may invest in the specified debt instruments, and such investments are not subject to any investment limit under the Directions.",
+  "no": [
+   "No per-investor cap applies.",
+   "No 5% limit applies.",
+   null,
+   "Corporate debt has no limit for them either."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 30",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 30",
+  "q1": "Such investments shall not be subject to any investment limit under these Directions.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/GRT/813",
+  "d": 3,
+  "title": "Government securities still have limits",
+  "facts": [
+   [
+    "Route",
+    "General Route"
+   ],
+   [
+    "Instrument",
+    "Central Government securities other than 'specified securities'"
+   ],
+   [
+    "Question",
+    "What is the limit?"
+   ],
+   [
+    "Investor",
+    "FPI"
+   ]
+  ],
+  "q": "What limit applies to those Central Government securities?",
+  "opts": [
+   "No limit",
+   "Six per cent of the outstanding stock of those securities",
+   "Fifteen per cent of the outstanding stock",
+   "Two per cent of the outstanding stock"
+  ],
+  "ans": 1,
+  "why": "Under the General Route the limit is six per cent of the outstanding stock of Central Government securities other than specified securities. State Government securities have a two per cent limit.",
+  "no": [
+   "The General Route keeps limits for Government securities.",
+   null,
+   "The Table sets no fifteen per cent limit for Government securities.",
+   "Two per cent is the State Government securities limit."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 9, Table-I",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 9, Table-I",
+  "q1": "Six per cent of the outstanding stock of Central Government Securities other than ‘specified securities’ under the Fully Accessible Route.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/FAR/814",
+  "d": 2,
+  "title": "The Fully Accessible Route",
+  "facts": [
+   [
+    "FPI",
+    "Buys a specified Government security"
+   ],
+   [
+    "Route",
+    "Fully Accessible Route"
+   ],
+   [
+    "Question",
+    "Which limit applies?"
+   ],
+   [
+    "Status",
+    "Specified security"
+   ]
+  ],
+  "q": "Does the General Route limit apply?",
+  "opts": [
+   "Yes, six per cent",
+   "No; FAR investment in specified securities is not subject to the General Route limit",
+   "Yes, two per cent",
+   "Yes, but only above US$100 million"
+  ],
+  "ans": 1,
+  "why": "FPI investment in specified securities under the FAR is not subject to any investment limit applicable to the General Route.",
+  "no": [
+   "The General Route limit doesn't bind the FAR.",
+   null,
+   "Two per cent is the State securities limit.",
+   "No dollar threshold exists."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 15",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 15",
+  "q1": "shall not be subject to any investment limit as applicable for investments in Government Securities through the General Route",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/MIN/815",
+  "d": 3,
+  "title": "A minor violation",
+  "facts": [
+   [
+    "FPI",
+    "Breaches a debt limit unintentionally"
+   ],
+   [
+    "Nature",
+    "Temporary, corrected on detection"
+   ],
+   [
+    "Custodian",
+    "Approves regularising"
+   ],
+   [
+    "Question",
+    "By when?"
+   ]
+  ],
+  "q": "Within what time can the FPI regularise a minor violation?",
+  "opts": [
+   "Immediately on notice, and in any case within five working days of the violation",
+   "Within 30 days of the violation",
+   "Within the same quarter",
+   "Within one year"
+  ],
+  "ans": 0,
+  "why": "With the custodian's approval, an FPI may regularise minor violations immediately on notice, and in any case within five working days of the violation. Custodians report other violations and unregularised minor ones to SEBI.",
+  "no": [
+   null,
+   "Thirty days is too long.",
+   "The quarter-end isn't the test.",
+   "One year is far too long."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 40",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 40",
+  "q1": "within five working days from occurrence of the violation",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/OTC/816",
+  "d": 3,
+  "title": "Reporting an OTC Government securities trade",
+  "facts": [
+   [
+    "FPI",
+    "Trades Government securities over the counter"
+   ],
+   [
+    "Venue",
+    "Not the NDS-OM web module"
+   ],
+   [
+    "Question",
+    "By when is it reported?"
+   ],
+   [
+    "Platform",
+    "NDS-OM"
+   ]
+  ],
+  "q": "When must the trade be reported to NDS-OM?",
+  "opts": [
+   "The next working day",
+   "On the trade date, within three hours after the close of trading hours",
+   "Within seven days",
+   "At the month end"
+  ],
+  "ans": 1,
+  "why": "OTC trades in Government securities by FPIs, other than those through the NDS-OM web module, are reported to NDS-OM on the trade date within three hours after trading hours close.",
+  "no": [
+   "It isn't the next day.",
+   null,
+   "Seven days is too long.",
+   "Month-end reporting isn't allowed."
+  ],
+  "cite": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 33(4)",
+  "status": "live",
+  "q1s": "RBI Non-resident Investment in Debt Instruments Directions, 2026 (4 Dec 2026), para 33(4)",
+  "q1": "on the trade date within three hours after the close of trading hours",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "ch": "DEB",
+  "ref": "RBD/FX5/817",
+  "d": 2,
+  "title": "Fifth Amendment to the Debt Instruments Regulations",
+  "facts": [
+   [
+    "Notification",
+    "FEMA.396(5)/2026-RB"
+   ],
+   [
+    "Dated",
+    "4 December 2026"
+   ],
+   [
+    "Question",
+    "When did it come into force?"
+   ],
+   [
+    "Amends",
+    "Schedule 1, para 1"
+   ]
+  ],
+  "q": "When did the Fifth Amendment Regulations come into force?",
+  "opts": [
+   "On the date of their publication in the Official Gazette",
+   "On 1 January 2027",
+   "On 1 April 2027",
+   "After 90 days"
+  ],
+  "ans": 0,
+  "why": "The Regulations come into force on the date of their publication in the Official Gazette.",
+  "no": [
+   null,
+   "1 January 2027 is the date for other measures.",
+   "No April date is given.",
+   "No 90-day wait is given."
+  ],
+  "cite": "FEMA.396(5)/2026-RB (4 Dec 2026), para 1(ii)",
+  "status": "live",
+  "q1s": "FEMA.396(5)/2026-RB (4 Dec 2026), para 1(ii)",
+  "q1": "They shall come into force with effect from the date of their publication in the",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
  }
 ]

@@ -585,7 +585,7 @@ let REG=REGIMES.some(r=>r[0]===lsGet("cdl-regime"))?lsGet("cdl-regime"):"FPI",AC
 let CASES=ALLCASES.filter(c=>regimeOf(c)==="FPI");
 function useRegime(r){const sub=ALLCASES.filter(c=>regimeOf(c)===r);if(sub.length<10)r="FPI";ACT=r;CASES=ALLCASES.filter(c=>regimeOf(c)===r);}
 const regCount=r=>ALLCASES.filter(c=>regimeOf(c)===r).length;
-const CHX={FDEF:"FDI · Definitions",FLB:"FDI · Land-border investors",FSUP:"FDI · What supersedes what",FNRI:"FDI · NRIs and OCBs",FVR:"FVCI Regulations, 2000",FVF:"FVCI · FDI policy link"};
+const CHX={FDEF:"FDI · Definitions",FLB:"FDI · Land-border investors",FSUP:"FDI · What supersedes what",FNRI:"FDI · NRIs and OCBs",FVR:"FVCI Regulations, 2000",FVF:"FVCI · FDI policy link",DEB:"RBI · Debt routes (Dec 2026)"};
 
 
 const $=id=>document.getElementById(id);

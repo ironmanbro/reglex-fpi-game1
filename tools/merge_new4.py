@@ -1,7 +1,8 @@
 import json,re,sys,runpy
-ns=runpy.run_path("data/new4_fdi_fvci.py"); Q=ns["Q"]
-def norm(s): return re.sub(r"\s+"," ",re.sub(r"\[\d+\]|\*","",s)).replace("’","'").replace("‘","'").strip()
-src={k:norm(open(f"/tmp/ax/src/{f}").read()) for k,f in [("fdi","fdi.txt"),("pn2","pn2.txt"),("fvc","fvc.txt")]}
+mod=sys.argv[1] if len(sys.argv)>1 else "data/new4_fdi_fvci.py"
+ns=runpy.run_path(mod); Q=ns["Q"]
+def norm(s): return re.sub(r"\s+"," ",re.sub(r"\[\d+\]|\*","",s)).replace("’","'").replace("‘","'").replace("“","\"").replace("”","\"").strip()
+src={k:norm(open(f"/tmp/ax/src/{f}").read()) for k,f in [("fdi","fdi.txt"),("pn2","pn2.txt"),("fvc","fvc.txt"),("rbidir","rbidir.txt"),("rbipr","rbipr.txt"),("fe5","fe5.txt")]}
 src={k:re.sub(r"Consolidated FDI Policy 2020 Department for Promotion of Industry and Internal Trade \d+ ","",v) for k,v in src.items()}
 bad=0
 for q in Q:
