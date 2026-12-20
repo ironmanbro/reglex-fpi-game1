@@ -24,7 +24,7 @@ ok('no wrong-answer shake',shake!=='shake'&&await p.isVisible('.stamp'),shake);
 ok('wrong pick gets an outline animation',await p.evaluate(()=>{const e=document.querySelector('.opt.wrong');return !!e&&getComputedStyle(e).animationName!=='none';}));
 ok('why panel opens with an animation',await p.evaluate(()=>getComputedStyle(document.querySelector('.debrief')).animationName!=='none'));
 ok('no looping animation anywhere',await p.evaluate(()=>![...document.querySelectorAll('*')].some(e=>getComputedStyle(e).animationIterationCount==='infinite')));
-ok('score counts up',await p.evaluate(async()=>{if(typeof countUp!=='function')return false;const el={textContent:'0'};countUp(el,500,50);await new Promise(r=>setTimeout(r,200));return el.textContent==='500';}));
+ok('score counts up',await p.evaluate(async()=>{if(typeof countUp!=='function')return false;const el={textContent:'0'};countUp(el,500,50);await new Promise(r=>setTimeout(r,200));return String(el.textContent)==='500';}));
 ok('previous files opens read-only review',await (async()=>{await p.click('#next');await p.waitForTimeout(300);await p.click('.strip .seg[data-i="0"]');await p.waitForTimeout(200);return (await p.evaluate(()=>S.view))===0;})());
 ok('room play hides the rulebook button',await p.evaluate(()=>{S.room={paced:true,st:{}};let h="";try{h=hudHTML(CASES[S.cur]);}catch(e){h="ERR"}S.room=null;return h!==""&&h!=="ERR"&&!h.includes('openBook');}));
 const o=await p.evaluate(()=>{S.view=null;S.screen='play';return CASES.filter(c=>c).map(c=>c.d);});

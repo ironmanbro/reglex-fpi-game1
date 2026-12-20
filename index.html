@@ -133,7 +133,6 @@ body[data-screen=play] h1{font-size:28px;margin-top:0}body[data-screen=play] hea
 #repbox h2{margin:0;font-size:20px}#repbox select,#repbox textarea{width:100%;font:inherit;background:#0f0d0a;color:var(--bone);border:1px solid var(--rule);border-radius:2px;padding:8px}
 #repbox textarea{min-height:80px;resize:vertical}
 .stamp.ok{color:#2f5d1e} .stamp.bad{color:var(--blood)}
-@media (prefers-reduced-motion:no-preference){.folder:has(.stamp.bad){animation:shake .38s .12s}@keyframes shake{20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}}
 @media (prefers-reduced-motion:no-preference){.stamp{animation:thud .3s cubic-bezier(.2,1.7,.4,1)}@keyframes thud{from{transform:rotate(-11deg) scale(2.2);opacity:0}to{transform:rotate(-11deg) scale(1);opacity:.85}}}
 /* question + options */
 .q{font-family:var(--f-display);font-weight:500;font-size:20px;letter-spacing:.02em;line-height:1.3;margin:10px 0 0;text-wrap:balance}
@@ -374,10 +373,8 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
   .podium li{animation:rise .7s cubic-bezier(.2,.8,.2,1) both}
   .podium li.p2{animation-delay:.25s} .podium li.p1{animation-delay:.5s} .podium li.p3{animation-delay:.1s}
   .winner h2{animation:pop .8s .6s cubic-bezier(.2,1.4,.4,1) both}
-  .winner .crown{animation:bob 2.4s ease-in-out infinite}
   @keyframes rise{from{transform:translateY(60px);opacity:0}to{transform:none;opacity:1}}
   @keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
-  @keyframes bob{50%{transform:translateY(-6px) rotate(-4deg)}}
 }
 /* phone first: later rules win, so this block stays last */
 .due{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0;padding:12px 14px;border:1px solid var(--amber-dim);background:rgba(224,166,63,.08);border-radius:3px}.due small{display:block;color:var(--smoke)}
@@ -444,6 +441,16 @@ body{min-height:100vh;min-height:100dvh}
 .adots{display:flex;align-items:center;gap:8px;min-height:12px;margin:4px 0 0}.adots:empty{display:none}
 .dots{display:flex;gap:3px;flex-wrap:wrap}.dots i{width:10px;height:10px;border-radius:50%;background:rgba(224,166,63,.2)}.dots i.on{background:var(--amber)}.dlab{font-family:var(--f-type);font-size:12px;color:var(--smoke)}
 #shareWa,#rwa{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}
+/* reaction-only motion: each plays once after something the player did */
+@media (prefers-reduced-motion:no-preference){
+  .opt{transition:border-color .12s,background .12s,transform .1s}.opt:active:not(:disabled){transform:scale(.985)}
+  .opt.right{animation:glow .35s ease-out}@keyframes glow{from{box-shadow:0 0 0 0 rgba(147,184,108,.7)}to{box-shadow:0 0 0 12px rgba(147,184,108,0)}}
+  .opt.wrong{animation:ring .3s ease-out}@keyframes ring{from{outline:3px solid var(--blood);outline-offset:6px}to{outline:3px solid transparent;outline-offset:0}}
+  .debrief{animation:dopen .3s ease-out both}@keyframes dopen{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .folder.enter{animation:slidein .3s ease-out}@keyframes slidein{from{opacity:0;transform:translateX(24px) rotate(-.25deg)}to{opacity:1;transform:rotate(-.25deg)}}
+  .strip .seg,.strip i{transition:background-color .25s}.combo .pips i{transition:background-color .15s}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
@@ -854,10 +861,13 @@ function finish(){
   if(S.promo)setTimeout(()=>showRankUp(prevTitle,S.career),350);
 }
 
+function countUp(el,to,ms){ms=ms||350;const from=parseInt(el.textContent,10)||0;
+  if(from===to||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)){el.textContent=to;return;}
+  const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/ms);el.textContent=Math.round(from+(to-from)*k);if(k<1)requestAnimationFrame(step);};requestAnimationFrame(step);}
 function render(){
   document.body.dataset.screen=S.screen;
   $("meters").hidden=!(S.screen==="play"||S.screen==="end");
-  $("score").textContent=S.score;
+  countUp($("score"),S.score);
   $("correct").textContent=S.correct+"/"+S.hist.length;
   $("count").textContent=S.screen==="play"?Math.min(S.hist.length+(S.picked===null?1:0),S.len)+"/"+S.len:S.len+"/"+S.len;
   layoutSide();
@@ -972,7 +982,7 @@ function renderCase(){
     ${S.room?roomBarHTML():""}<div class="strip">${stripHTML(null)}</div>
     ${hudHTML(c)}
     ${S.mode==="blitz"&&!done?`<div class="timer" id="timer"><i id="tbar"></i><span id="tsec"></span></div>`:""}
-    ${folderHTML(c,show?right:null,S.flags[S.cur],!done)}
+    ${folderHTML(c,show?right:null,S.flags[S.cur],!done).replace("class=\"folder\"",S.lastShown!==S.cur&&!done?"class=\"folder enter\"":"class=\"folder\"")}
     ${done||hintSeen?"":`<p class="flaghint">${flagHintText(c)}</p>`}
     <p class="q">${esc(c.q)}</p>
     <div class="ctlrow">${!done&&c.d===3&&!S.room?`<div class="oathrow"><button type="button" class="oath" id="oath" aria-pressed="${!!S.oath}">${S.oath?"Certified under oath":"Certify under oath (2x points)"}</button><small>${S.oath?"Right: +"+(PTS[3]*2)+" or more. Wrong: lose up to "+PTS[3]+".":"Optional. Right doubles the file. Wrong costs up to "+PTS[3]+"."}</small></div>`:""}
@@ -988,6 +998,7 @@ function renderCase(){
       ${notesHTML(c,perm,S.picked,"your call")}
       <div>${RL?(RL.role==="host"&&RL.st.host_plays?`<button class="btn" id="next">${RL.st.cur+1>=RL.st.n?"Final board":"Next file"}</button>`:`<p class="note" id="rwait">Waiting for the host to continue…</p>`):`<button class="btn" id="next">${S.hist.length>=S.len||OUT()?"File the round report":"Next file"}</button>`}</div>
     </section>`:""}`;
+  S.lastShown=S.cur;
   if(!hintSeen&&!done)lsSet("cdl-flaghint-seen","1");
   wireRoomBar();if($("rrev"))$("rrev").onclick=roomReveal;
   document.querySelectorAll(".opt:not(:disabled)").forEach(b=>b.onclick=()=>pick(+b.dataset.j));
