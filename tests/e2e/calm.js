@@ -1,0 +1,48 @@
+/* Calmer play screen: one status row, answers on the first screen, reaction-only motion. */
+const {chromium}=require('playwright');
+const BASE=(process.env.BASE||'http://localhost:8771').replace(/\/$/,'');
+(async()=>{const b=await chromium.launch();
+const ok=(n,v,x)=>console.log((v?'PASS ':'FAIL ')+n+(x?'  ['+x+']':''));
+const open=async(vp,opt)=>{const c=await b.newContext(Object.assign({viewport:vp},opt||{}));
+  await c.route('**/rest/v1/**',r=>r.fulfill({status:200,contentType:'application/json',body:'[]'}));
+  const p=await c.newPage();p.errs=[];p.on('pageerror',e=>p.errs.push(e.message));
+  await p.goto(BASE+'/');await p.waitForSelector('#go');return p;};
+const start=async p=>{await p.fill('#name','Test');await p.click('#go');await p.waitForSelector('.folder');await p.waitForTimeout(400);};
+const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexOf(CASES[S.cur].ans);return r?a:(a+1)%4;},right);await p.click('#opt'+j);await p.waitForTimeout(500);};
+
+let p=await open({width:1280,height:800});await start(p);
+const bottom=await p.evaluate(()=>Math.max(...[...document.querySelectorAll('.opts .opt')].map(e=>e.getBoundingClientRect().bottom)));
+ok('four answers fit on the first screen (laptop)',bottom<=800,'bottom='+Math.round(bottom));
+const hud=await p.evaluate(()=>{const h=document.querySelector('.hud');const f=document.querySelector('.folder').getBoundingClientRect().top;
+  const old=[...document.querySelectorAll('.rankbar,.combo,.strikes,.flaghint')].filter(e=>e.getBoundingClientRect().top<f&&e.offsetParent);
+  return {has:!!h,h:h?h.getBoundingClientRect().height:0,old:old.length};});
+ok('one compact status row',hud.has&&hud.h<64&&hud.old===0,JSON.stringify(hud));
+await answer(p,false);
+const shake=await p.evaluate(()=>getComputedStyle(document.querySelector('.folder')).animationName);
+ok('no wrong-answer shake',shake!=='shake'&&await p.isVisible('.stamp'),shake);
+ok('wrong pick gets an outline animation',await p.evaluate(()=>{const e=document.querySelector('.opt.wrong');return !!e&&getComputedStyle(e).animationName!=='none';}));
+ok('why panel opens with an animation',await p.evaluate(()=>getComputedStyle(document.querySelector('.debrief')).animationName!=='none'));
+ok('no looping animation anywhere',await p.evaluate(()=>![...document.querySelectorAll('*')].some(e=>getComputedStyle(e).animationIterationCount==='infinite')));
+ok('score counts up',await p.evaluate(async()=>{if(typeof countUp!=='function')return false;const el={textContent:'0'};countUp(el,500,50);await new Promise(r=>setTimeout(r,200));return el.textContent==='500';}));
+ok('previous files opens read-only review',await (async()=>{await p.click('#next');await p.waitForTimeout(300);await p.click('.strip .seg[data-i="0"]');await p.waitForTimeout(200);return (await p.evaluate(()=>S.view))===0;})());
+ok('room play hides the rulebook button',await p.evaluate(()=>{S.room={paced:false};let h="";try{h=hudHTML(CASES[S.cur]);}catch(e){h="ERR"}S.room=null;return h!==""&&h!=="ERR"&&!h.includes('openBook');}));
+const o=await p.evaluate(()=>{S.view=null;S.screen='play';return CASES.filter(c=>c).map(c=>c.d);});
+for(const d of [1,2,3]){const fit=await p.evaluate(dd=>{S.cur=CASES.findIndex(c=>c.d===dd);S.picked=null;S.view=null;S.hide=[];renderCase();return Math.max(...[...document.querySelectorAll('.opts .opt')].map(e=>e.getBoundingClientRect().bottom));},d);
+  ok('answers fit at difficulty '+d,fit<=800,Math.round(fit));}
+ok('flagging still works',await p.evaluate(()=>{S.cur=0;S.picked=null;S.flags={};renderCase();document.querySelector('.fl').click();return (S.flags[0]||[]).length===1;}));
+ok('no page errors (laptop)',p.errs.length===0,p.errs.join('|'));
+
+p=await open({width:390,height:844},{isMobile:true,hasTouch:true});await start(p);
+await p.evaluate(()=>{CASES[S.cur].title="A very long case title ".repeat(4);CASES[S.cur].opts[0]="An option with quite a lot of text in it ".repeat(4);renderCase();});
+const m=await p.evaluate(()=>({w:document.documentElement.scrollWidth,min:Math.min(...[...document.querySelectorAll('.opt')].map(e=>e.getBoundingClientRect().height))}));
+ok('no horizontal overflow (phone)',m.w<=390,m.w);ok('phone options stay tappable',m.min>=56,Math.round(m.min));
+
+p=await open({width:1280,height:800},{reducedMotion:'reduce'});await start(p);await answer(p,true);
+const mv=await p.evaluate(()=>[...document.querySelectorAll('#game *')].filter(e=>{const s=getComputedStyle(e);return s.animationName!=='none'||parseFloat(s.transitionDuration)>0;}).length);
+ok('reduced motion removes all motion',mv===0,mv);
+
+p=await open({width:1280,height:800});
+const st=await p.evaluate(()=>document.querySelector('#go').getBoundingClientRect().bottom);
+ok('start button visible without scrolling (laptop)',st<=800,Math.round(st));
+ok('progress and badges still reachable',await p.evaluate(()=>{const d=document.querySelector('details.more');return !!d&&d.querySelectorAll('*').length>3;}));
+await b.close();})();
