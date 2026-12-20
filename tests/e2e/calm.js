@@ -46,4 +46,17 @@ p=await open({width:1280,height:800});
 const st=await p.evaluate(()=>document.querySelector('#go').getBoundingClientRect().bottom);
 ok('start button visible without scrolling (laptop)',st<=800,Math.round(st));
 ok('progress and badges still reachable',await p.evaluate(()=>{const d=document.querySelector('details.more');return !!d&&d.querySelectorAll('*').length>3;}));
+// review fixes: hint stays on the file where it first showed; ? reopens it later; due banner sits below the start button
+p=await open({width:1280,height:800});await start(p);
+await p.click('.fl');await p.waitForTimeout(150);
+ok('hint stays after flagging on the first file',await p.isVisible('.flaghint'));
+await answer(p,true);await p.click('#next');await p.waitForTimeout(400);
+ok('file 2 has a ? and no hint',await p.isVisible('.qmark')&&!(await p.isVisible('.flaghint')));
+await p.click('.qmark');await p.waitForTimeout(150);
+ok('? shows the hint again',await p.isVisible('.flaghint'));
+await p.click('.qmark');await p.waitForTimeout(150);
+ok('? hides the hint again',!(await p.isVisible('.flaghint')));
+p=await open({width:1280,height:800});
+const dueGo=await p.evaluate(()=>{window.dueHTML=()=>'<div class="due" style="height:70px"><button id="dueGo" class="btn">Review now</button></div>';renderIntro();return document.querySelector('#go').getBoundingClientRect().bottom;});
+ok('start button stays on screen when files are due',dueGo<=800,Math.round(dueGo));
 await b.close();})();
