@@ -202,6 +202,8 @@ footer{position:relative;z-index:1;font-size:13px;color:var(--smoke);border-top:
 .hero h2{font-family:var(--f-display);font-weight:700;text-transform:uppercase;letter-spacing:.02em;font-size:clamp(30px,4.6vw,48px);line-height:1.02;margin:0;text-wrap:balance}
 .hero h2 span{color:var(--amber)}
 .hero p.lede{margin:0;font-size:17px;color:#cfc3ad;max-width:62ch}
+body[data-screen=intro] h1{font-size:40px}body[data-screen=intro] .hero{gap:10px}body[data-screen=intro] .hero h2{font-size:clamp(26px,3.2vw,36px)}body[data-screen=intro] .hero p.lede{font-size:15.5px}body[data-screen=intro] .wrap{gap:14px}body[data-screen=intro] .startfile{padding:16px 20px 18px}body[data-screen=intro] .startfile .row{margin-top:8px!important}body[data-screen=intro] .startfile .mode{padding:6px 12px}body[data-screen=intro] .hero h2{margin:0}body[data-screen=intro] .hero p.note{margin:0!important}
+details.more>summary{cursor:pointer;font-family:var(--f-type);font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--amber);padding:10px 0;min-height:44px}details.more[open]{display:flex;flex-direction:column;gap:16px}
 .proof{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
 @media (max-width:620px){.proof{grid-template-columns:minmax(0,1fr)}}
 .proof li{border:1px solid var(--rule);padding:12px 14px;font-size:14px;color:var(--smoke);background:rgba(21,18,14,.6)}
@@ -888,14 +890,9 @@ function renderIntro(){
   $("game").innerHTML=`<section class="hero">
     <h2>Every file hides a breach. <span>Find it before compliance does.</span></h2>
     <p class="lede">Real situations from FPI custody desks: investor groups, category changes, KYC, investment limits, SWAGAT-FI and GS-FPI. Get one right and the next file is harder. Miss one and it eases off.</p>
-    <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}${streakHTML()}</p>
     <p class="note" style="margin:6px 0 0"><button class="linkbtn" data-guide type="button">New here? How to play (1 minute)</button></p>
-    <div class="row" style="margin:0 0 6px">${sndBtn()}</div>${progressHTML()}${dueHTML()}${badgesPanel()}
-    <ul class="proof">
-      <li><b>Adaptive</b>Rookie to Inspector as you go</li>
-      <li><b>Cited</b>Every answer quotes the regulation</li>
-      <li><b>Private</b>No league table. Your score is yours</li>
-    </ul>
+    <div class="row" style="margin:0">${sndBtn()}</div>
+    ${dueHTML()}
     <article class="folder startfile" data-tab="Open a new case">
       <div class="startgrid">
         <div><label for="name">Detective name</label><input type="text" id="name" maxlength="24" autocomplete="nickname" placeholder="e.g. Kishan S."></div>
@@ -920,6 +917,15 @@ function renderIntro(){
       <p class="err" id="nameErr"></p>
       <p class="note">There's no league table: your score is shown only to you. Your name and answers are saved privately after each answer so the game's creator can improve the cases.</p>
     </article>
+    <details class="more" ${(careerGet()>0||progressHTML())?"open":""}><summary>Your progress, badges and how it works</summary>
+    <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}${streakHTML()}</p>
+    ${progressHTML()}${badgesPanel()}
+    <ul class="proof">
+      <li><b>Adaptive</b>Rookie to Inspector as you go</li>
+      <li><b>Cited</b>Every answer quotes the regulation</li>
+      <li><b>Private</b>No league table. Your score is yours</li>
+    </ul>
+    </details>
   </section>`;
   $("name").value=S.name||"";
   if($("progClear"))$("progClear").onclick=()=>{if(confirm("Clear your chapter progress and the list of missed files on this device?")){const m=memGet();delete m.cs;delete m.cm;memSet(m);if(S.mode==="review")S.mode="classic";renderIntro();}};
