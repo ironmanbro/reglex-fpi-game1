@@ -57,7 +57,7 @@ h1 span{color:var(--amber)}
 .layout{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:26px;align-items:start}
 .layout.solo{grid-template-columns:minmax(0,1fr);max-width:860px;width:100%;margin:0 auto}
 @media (max-width:960px){.layout{grid-template-columns:minmax(0,1fr)}}
-.game{display:flex;flex-direction:column;gap:18px;min-width:0}
+.game{display:flex;flex-direction:column;gap:12px;min-width:0}
 /* buttons */
 .btn{font-family:var(--f-display);font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:15px;color:var(--night);background:var(--amber);border:0;padding:13px 22px;border-radius:2px;cursor:pointer;box-shadow:0 3px 0 var(--amber-dim);transition:transform .08s}
 .btn:active{transform:translateY(2px);box-shadow:0 1px 0 var(--amber-dim)}
@@ -84,26 +84,28 @@ input[type=text]{width:100%;max-width:360px;font:inherit;font-family:var(--f-typ
 .strip{display:flex;gap:4px}
 .strip i{flex:1;height:4px;background:#221c15;border:1px solid #2d251c}
 .strip i.ok{background:var(--moss);border-color:var(--moss)} .strip i.bad{background:var(--blood);border-color:var(--blood)} .strip i.cur{background:var(--amber);border-color:var(--amber)}
-.hud{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-type);font-size:13px;color:var(--smoke);margin:8px 0 0}
+.hud{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-type);font-size:13px;color:var(--smoke);margin:0}
 .hud .hudtools{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}.hud .linkbtn{min-height:44px;padding-inline:8px}
 .hud .combo.inl{margin:0}.hud .strikes.inl{margin:0}
+body[data-screen=play] .wrap{gap:12px;padding-block-start:12px}body[data-screen=play] .meter b{font-size:24px}
 body[data-screen=play] h1{font-size:28px;margin-top:0}body[data-screen=play] header .eyebrow{display:none}body[data-screen=play] header{padding-bottom:8px}
 .rankbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-type);font-size:13px;color:var(--smoke)}
 .chev{display:flex;gap:4px}
 .chev i{width:26px;height:10px;background:#221c15;clip-path:polygon(0 0,80% 0,100% 50%,80% 100%,0 100%,20% 50%)}
 .chev i.on{background:var(--amber)}
 /* folder */
-.folder{position:relative;margin-top:16px;background:linear-gradient(180deg,var(--manila),var(--manila-2));color:var(--ink);padding:26px 26px 30px;border-radius:2px 4px 4px 4px;box-shadow:0 22px 50px rgba(0,0,0,.6),inset 0 0 60px rgba(120,90,40,.18);transform:rotate(-.25deg)}
+.folder{position:relative;margin-top:16px;background:linear-gradient(180deg,var(--manila),var(--manila-2));color:var(--ink);padding:18px 22px 20px;border-radius:2px 4px 4px 4px;box-shadow:0 22px 50px rgba(0,0,0,.6),inset 0 0 60px rgba(120,90,40,.18);transform:rotate(-.25deg)}
 .folder::before{content:attr(data-tab);position:absolute;top:-24px;left:0;height:26px;padding:4px 16px 0;background:var(--manila);border-radius:4px 4px 0 0;font-family:var(--f-type);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-soft)}
 .clip{position:absolute;top:-18px;right:-6px;width:22px;height:56px;border:3px solid #8d8d8d;border-radius:12px;border-bottom-color:transparent;transform:rotate(8deg);opacity:.85}
 .fhead{display:flex;justify-content:space-between;align-items:center;gap:8px 12px;flex-wrap:wrap;padding-right:18px;font-family:var(--f-type);font-size:12.5px;letter-spacing:.1em;color:var(--ink-soft);text-transform:uppercase}
-.folder h2{font-family:var(--f-display);font-weight:700;text-transform:uppercase;letter-spacing:.03em;font-size:clamp(24px,3.4vw,32px);line-height:1.08;margin:10px 0 16px;color:var(--ink);text-wrap:balance}
+.folder h2{font-family:var(--f-display);font-weight:700;text-transform:uppercase;letter-spacing:.03em;font-size:clamp(24px,3.4vw,32px);line-height:1.08;margin:6px 0 10px;color:var(--ink);text-wrap:balance}
 .evidence{margin:0;display:grid;grid-template-columns:minmax(110px,auto) minmax(0,1fr);border-top:1px solid rgba(42,33,24,.25)}
-.evidence dt,.evidence dd{margin:0;padding:9px 0;border-bottom:1px solid rgba(42,33,24,.18)}
-.evidence dt{font-family:var(--f-type);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);padding-right:16px;padding-top:12px}
+.evidence dt,.evidence dd{margin:0;padding:6px 0;border-bottom:1px solid rgba(42,33,24,.18)}
+.evidence dt{font-family:var(--f-type);font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-soft);padding-right:16px;padding-top:9px}
 .evidence dd{font-family:var(--f-type);font-size:15.5px;line-height:1.5;color:var(--ink)}
 .fmeta{display:flex;gap:6px;flex-wrap:wrap}
-.folder{padding-bottom:72px}
+.folder{padding-bottom:20px}.folder:has(.stamp){padding-bottom:72px}.qmark{min-height:28px;min-width:28px;padding:0 6px;border:1px solid currentColor;border-radius:50%;font-size:12px}
+.ctlrow{display:flex;align-items:center;gap:8px 14px;flex-wrap:wrap}.ctlrow:empty{display:none}.ctlrow .oathrow,.ctlrow .lifes{margin:0}.lifes .lbl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .chip{font-family:var(--f-type);font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:3px 8px;border:1px solid currentColor;border-radius:2px}
 .chip.rk{color:var(--ink-soft)} .chip.ver{color:#8a5a00;background:rgba(224,166,63,.25)}
 .stamp{position:absolute;right:22px;bottom:22px;font-family:var(--f-display);font-weight:700;font-size:30px;letter-spacing:.12em;text-transform:uppercase;padding:4px 14px;border:4px solid currentColor;border-radius:4px;transform:rotate(-11deg);opacity:.85;mix-blend-mode:multiply;pointer-events:none}
@@ -134,9 +136,9 @@ body[data-screen=play] h1{font-size:28px;margin-top:0}body[data-screen=play] hea
 @media (prefers-reduced-motion:no-preference){.folder:has(.stamp.bad){animation:shake .38s .12s}@keyframes shake{20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(2px)}}}
 @media (prefers-reduced-motion:no-preference){.stamp{animation:thud .3s cubic-bezier(.2,1.7,.4,1)}@keyframes thud{from{transform:rotate(-11deg) scale(2.2);opacity:0}to{transform:rotate(-11deg) scale(1);opacity:.85}}}
 /* question + options */
-.q{font-family:var(--f-display);font-weight:500;font-size:22px;letter-spacing:.02em;line-height:1.3;margin:6px 0 0;text-wrap:balance}
+.q{font-family:var(--f-display);font-weight:500;font-size:20px;letter-spacing:.02em;line-height:1.3;margin:10px 0 0;text-wrap:balance}
 .opts{display:flex;flex-direction:column;gap:9px}
-.opt{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;width:100%;text-align:left;font:inherit;font-size:16px;line-height:1.45;color:var(--bone);background:var(--desk);border:1px solid var(--rule);border-left:3px solid var(--rule);padding:13px 14px;border-radius:2px;cursor:pointer;transition:border-color .12s,background .12s}
+.opt{display:grid;grid-template-columns:34px minmax(0,1fr);gap:12px;align-items:start;width:100%;text-align:left;font:inherit;font-size:16px;line-height:1.45;color:var(--bone);background:var(--desk);border:1px solid var(--rule);border-left:3px solid var(--rule);padding:8px 14px;border-radius:2px;cursor:pointer;transition:border-color .12s,background .12s}
 .opt:hover:not(:disabled){border-color:var(--amber-dim);border-left-color:var(--amber);background:var(--desk-2)}
 .opt kbd{font-family:var(--f-display);font-size:16px;color:var(--amber);border:1px solid var(--amber-dim);border-radius:2px;text-align:center;line-height:24px}
 .opt:disabled{cursor:default}
@@ -929,7 +931,7 @@ function lawHTML(c){
 function folderHTML(c,stamp,flags,clickable){flags=flags||[];
   return `<article class="folder" data-tab="${esc(CH[c.ch]||c.ch)}">
       <span class="clip" aria-hidden="true"></span>
-      <div class="fhead"><span>Case file ${esc(c.ref)}</span><span class="fmeta"><span class="chip rk">${RANK[c.d]}</span>${c.t===SEC?'<span class="chip ver">Verify</span>':""}</span></div>
+      <div class="fhead"><span>Case file ${esc(c.ref)}</span><span class="fmeta">${clickable&&lsGet("cdl-flaghint-seen")==="1"?`<button class="linkbtn qmark" type="button" aria-label="How flagging works" title="${esc(flagHintText(c))}">?</button>`:""}<span class="chip rk">${RANK[c.d]}</span>${c.t===SEC?'<span class="chip ver">Verify</span>':""}</span></div>
       <h2>${esc(c.title)}</h2>
       <dl class="evidence">${c.facts.map(([k,v],i)=>`<dt class="${flags.includes(i)?"flag":""}">${esc(k)}</dt><dd class="${flags.includes(i)?"flag":""}" ${clickable?`data-fi="${i}"`:""}>${clickable?`<span class="fl" tabindex="0" role="button" aria-pressed="${flags.includes(i)}">${esc(v)}</span>`:esc(v)}</dd>`).join("")}</dl>
       ${stamp===null?"":`<div class="stamp ${stamp?"ok":"bad"}">${stamp?"Cleared":"Escalated"}</div>`}
@@ -961,7 +963,9 @@ function hudHTML(c){
   const strikes=S.strikesOn&&!S.room?`<span class="strikes inl" aria-label="Regulatory strikes: ${S.strikeN} of 3">${[0,1,2].map(k=>`<i class="${k<S.strikeN?"hit":""}"></i>`).join("")}<span>${S.strikeN} of 3 strikes</span></span>`:"";
   return `<div class="hud"><span class="chev">${[1,2,3].map(l=>`<i class="${l<=c.d?"on":""}"></i>`).join("")}</span><span>${RANK[c.d]} file · worth ${PTS[c.d]}</span>${combo}${strikes}<span class="hudtools">${reviewableCount()?`<button class="linkbtn" id="toReview">← Previous files</button>`:""}${S.room&&S.room.paced&&S.room.st?"":'<button class="linkbtn" id="openBook">📖 Rulebook</button>'}${sndBtn()}</span></div>`;
 }
+function flagHintText(c){return `Tap any detail to flag it as suspicious. ${c.key!=null&&!S.room?"Flag the detail that decides this file, and at most one other, for a +25 trap bonus.":"Flags are your own notes and are not scored."}${c.d>=2&&!S.peeked?" Staying out of the rulebook on this file earns +50.":""}`;}
 function renderCase(){
+  const hintSeen=lsGet("cdl-flaghint-seen")==="1";
   const c=CASES[S.cur],done=S.picked!==null,right=done&&S.picked===c.ans,perm=S.perm;
   const RL=S.room&&S.room.paced&&S.room.st?S.room:null,hold=!!RL&&done&&RL.st.phase!=="reveal",show=done&&!hold;
   $("game").innerHTML=`
@@ -969,10 +973,10 @@ function renderCase(){
     ${hudHTML(c)}
     ${S.mode==="blitz"&&!done?`<div class="timer" id="timer"><i id="tbar"></i><span id="tsec"></span></div>`:""}
     ${folderHTML(c,show?right:null,S.flags[S.cur],!done)}
-    ${done?"":`<p class="flaghint">Tap any detail to flag it as suspicious. ${c.key!=null&&!S.room?"Flag the detail that decides this file, and at most one other, for a +25 trap bonus.":"Flags are your own notes and are not scored."}${c.d>=2&&!S.peeked?" Staying out of the rulebook on this file earns +50.":""}</p>`}
+    ${done||hintSeen?"":`<p class="flaghint">${flagHintText(c)}</p>`}
     <p class="q">${esc(c.q)}</p>
-    ${!done&&c.d===3&&!S.room?`<div class="oathrow"><button type="button" class="oath" id="oath" aria-pressed="${!!S.oath}">${S.oath?"Certified under oath":"Certify under oath (2x points)"}</button><small>${S.oath?"Right: +"+(PTS[3]*2)+" or more. Wrong: lose up to "+PTS[3]+".":"Optional. Right doubles the file. Wrong costs up to "+PTS[3]+"."}</small></div>`:""}
-    ${!done&&!S.room?lifeHTML():""}
+    <div class="ctlrow">${!done&&c.d===3&&!S.room?`<div class="oathrow"><button type="button" class="oath" id="oath" aria-pressed="${!!S.oath}">${S.oath?"Certified under oath":"Certify under oath (2x points)"}</button><small>${S.oath?"Right: +"+(PTS[3]*2)+" or more. Wrong: lose up to "+PTS[3]+".":"Optional. Right doubles the file. Wrong costs up to "+PTS[3]+"."}</small></div>`:""}
+    ${!done&&!S.room?lifeHTML():""}</div>
     <div class="opts">${perm.map((k,j)=>{const out=!done&&(S.hide||[]).includes(j);let cls="opt"+(out?" out":"");if(show)cls+=k===c.ans?" right":k===S.picked?" wrong":" dim";else if(hold)cls+=k===S.picked?" mine":" dim";
       return `<button class="${cls}" id="opt${j}" data-j="${j}" ${done||out?"disabled":""}><kbd>${j+1}</kbd><span>${esc(c.opts[k])}</span></button>`;}).join("")}</div>
     ${RL&&RL.role==="host"&&!done?`<div class="row"><button class="btn ghost small" id="rrev">Reveal now</button></div>`:""}
@@ -984,6 +988,7 @@ function renderCase(){
       ${notesHTML(c,perm,S.picked,"your call")}
       <div>${RL?(RL.role==="host"&&RL.st.host_plays?`<button class="btn" id="next">${RL.st.cur+1>=RL.st.n?"Final board":"Next file"}</button>`:`<p class="note" id="rwait">Waiting for the host to continue…</p>`):`<button class="btn" id="next">${S.hist.length>=S.len||OUT()?"File the round report":"Next file"}</button>`}</div>
     </section>`:""}`;
+  if(!hintSeen&&!done)lsSet("cdl-flaghint-seen","1");
   wireRoomBar();if($("rrev"))$("rrev").onclick=roomReveal;
   document.querySelectorAll(".opt:not(:disabled)").forEach(b=>b.onclick=()=>pick(+b.dataset.j));
   wireStrip();

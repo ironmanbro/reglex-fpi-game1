@@ -11,8 +11,9 @@ const start=async p=>{await p.fill('#name','Test');await p.click('#go');await p.
 const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexOf(CASES[S.cur].ans);return r?a:(a+1)%4;},right);await p.click('#opt'+j);await p.waitForTimeout(500);};
 
 let p=await open({width:1280,height:800});await start(p);
-const bottom=await p.evaluate(()=>Math.max(...[...document.querySelectorAll('.opts .opt')].map(e=>e.getBoundingClientRect().bottom)));
-ok('four answers fit on the first screen (laptop)',bottom<=800,'bottom='+Math.round(bottom));
+const dist=await p.evaluate(()=>{localStorage.setItem('cdl-flaghint-seen','1');const out=[];for(let i=0;i<CASES.length;i++){S.cur=i;S.picked=null;S.view=null;S.hide=[];S.perm=[0,1,2,3];renderCase();out.push(Math.max(...[...document.querySelectorAll('.opts .opt')].map(e=>e.getBoundingClientRect().bottom)));}S.cur=0;renderCase();return out;});
+const fit=dist.filter(x=>x<=800).length;
+ok('four answers fit on the first screen for 90%+ of files (laptop)',fit/dist.length>=.9,fit+'/'+dist.length+', worst '+Math.round(Math.max(...dist)));
 const hud=await p.evaluate(()=>{const h=document.querySelector('.hud');const f=document.querySelector('.folder').getBoundingClientRect().top;
   const old=[...document.querySelectorAll('.rankbar,.combo,.strikes,.flaghint')].filter(e=>!e.closest('.hud')&&e.getBoundingClientRect().top<f&&e.offsetParent);
   return {has:!!h,h:h?h.getBoundingClientRect().height:0,old:old.length};});
