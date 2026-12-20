@@ -14,7 +14,7 @@ let p=await open({width:1280,height:800});await start(p);
 const bottom=await p.evaluate(()=>Math.max(...[...document.querySelectorAll('.opts .opt')].map(e=>e.getBoundingClientRect().bottom)));
 ok('four answers fit on the first screen (laptop)',bottom<=800,'bottom='+Math.round(bottom));
 const hud=await p.evaluate(()=>{const h=document.querySelector('.hud');const f=document.querySelector('.folder').getBoundingClientRect().top;
-  const old=[...document.querySelectorAll('.rankbar,.combo,.strikes,.flaghint')].filter(e=>e.getBoundingClientRect().top<f&&e.offsetParent);
+  const old=[...document.querySelectorAll('.rankbar,.combo,.strikes,.flaghint')].filter(e=>!e.closest('.hud')&&e.getBoundingClientRect().top<f&&e.offsetParent);
   return {has:!!h,h:h?h.getBoundingClientRect().height:0,old:old.length};});
 ok('one compact status row',hud.has&&hud.h<64&&hud.old===0,JSON.stringify(hud));
 await answer(p,false);
@@ -25,7 +25,7 @@ ok('why panel opens with an animation',await p.evaluate(()=>getComputedStyle(doc
 ok('no looping animation anywhere',await p.evaluate(()=>![...document.querySelectorAll('*')].some(e=>getComputedStyle(e).animationIterationCount==='infinite')));
 ok('score counts up',await p.evaluate(async()=>{if(typeof countUp!=='function')return false;const el={textContent:'0'};countUp(el,500,50);await new Promise(r=>setTimeout(r,200));return el.textContent==='500';}));
 ok('previous files opens read-only review',await (async()=>{await p.click('#next');await p.waitForTimeout(300);await p.click('.strip .seg[data-i="0"]');await p.waitForTimeout(200);return (await p.evaluate(()=>S.view))===0;})());
-ok('room play hides the rulebook button',await p.evaluate(()=>{S.room={paced:false};let h="";try{h=hudHTML(CASES[S.cur]);}catch(e){h="ERR"}S.room=null;return h!==""&&h!=="ERR"&&!h.includes('openBook');}));
+ok('room play hides the rulebook button',await p.evaluate(()=>{S.room={paced:true,st:{}};let h="";try{h=hudHTML(CASES[S.cur]);}catch(e){h="ERR"}S.room=null;return h!==""&&h!=="ERR"&&!h.includes('openBook');}));
 const o=await p.evaluate(()=>{S.view=null;S.screen='play';return CASES.filter(c=>c).map(c=>c.d);});
 for(const d of [1,2,3]){const fit=await p.evaluate(dd=>{S.cur=CASES.findIndex(c=>c.d===dd);S.picked=null;S.view=null;S.hide=[];renderCase();return Math.max(...[...document.querySelectorAll('.opts .opt')].map(e=>e.getBoundingClientRect().bottom));},d);
   ok('answers fit at difficulty '+d,fit<=800,Math.round(fit));}

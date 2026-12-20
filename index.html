@@ -82,8 +82,12 @@ input[type=text]{width:100%;max-width:360px;font:inherit;font-family:var(--f-typ
 .bankline{font-family:var(--f-type);font-size:13px;color:var(--smoke);border-top:1px dashed var(--rule);padding-top:12px;margin-top:16px}
 /* progress */
 .strip{display:flex;gap:4px}
-.strip i{flex:1;height:7px;background:#221c15;border:1px solid #2d251c}
+.strip i{flex:1;height:4px;background:#221c15;border:1px solid #2d251c}
 .strip i.ok{background:var(--moss);border-color:var(--moss)} .strip i.bad{background:var(--blood);border-color:var(--blood)} .strip i.cur{background:var(--amber);border-color:var(--amber)}
+.hud{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-type);font-size:13px;color:var(--smoke);margin:8px 0 0}
+.hud .hudtools{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}.hud .linkbtn{min-height:44px;padding-inline:8px}
+.hud .combo.inl{margin:0}.hud .strikes.inl{margin:0}
+body[data-screen=play] h1{font-size:28px;margin-top:0}body[data-screen=play] header .eyebrow{display:none}body[data-screen=play] header{padding-bottom:8px}
 .rankbar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-family:var(--f-type);font-size:13px;color:var(--smoke)}
 .chev{display:flex;gap:4px}
 .chev i{width:26px;height:10px;background:#221c15;clip-path:polygon(0 0,80% 0,100% 50%,80% 100%,0 100%,20% 50%)}
@@ -225,7 +229,7 @@ footer details summary{cursor:pointer;color:var(--amber);font-family:var(--f-typ
 .panel.side{padding:18px 20px}
 .panel.side h2{font-size:20px}
 /* progress strip: answered segments are buttons you can revisit */
-.strip .seg{flex:1;height:9px;padding:0;margin-top:-1px;border:1px solid #2d251c;background:#221c15;cursor:pointer;border-radius:0;transition:transform .1s}
+.strip .seg{flex:1;height:4px;padding:0;margin-top:-1px;border:1px solid #2d251c;background:#221c15;cursor:pointer;border-radius:0;transition:transform .1s}
 .strip .seg:hover{transform:scaleY(1.5)}
 .strip .seg.ok{background:var(--moss);border-color:var(--moss)} .strip .seg.bad{background:var(--blood);border-color:var(--blood)}
 .strip .sel{outline:2px solid var(--bone);outline-offset:2px}
@@ -849,6 +853,7 @@ function finish(){
 }
 
 function render(){
+  document.body.dataset.screen=S.screen;
   $("meters").hidden=!(S.screen==="play"||S.screen==="end");
   $("score").textContent=S.score;
   $("correct").textContent=S.correct+"/"+S.hist.length;
@@ -950,14 +955,18 @@ function stripHTML(active){
     return `<i class="${cls}"></i>`;}).join("");
 }
 function wireStrip(){document.querySelectorAll(".strip .seg").forEach(b=>b.onclick=()=>openReview(+b.dataset.i));}
+function hudHTML(c){
+  const n=S.streak||0,nx=Math.min(100,25*n),max=n>=4;
+  const combo=n?`<span class="combo inl ${max?"max":""}" aria-label="Streak ${n}. Next right answer earns ${nx} streak bonus"><span class="pips">${[1,2,3,4].map(i=>`<i class="${i<=n?"on":""}"></i>`).join("")}</span><b>Streak ${n}</b></span>`:"";
+  const strikes=S.strikesOn&&!S.room?`<span class="strikes inl" aria-label="Regulatory strikes: ${S.strikeN} of 3">${[0,1,2].map(k=>`<i class="${k<S.strikeN?"hit":""}"></i>`).join("")}<span>${S.strikeN} of 3 strikes</span></span>`:"";
+  return `<div class="hud"><span class="chev">${[1,2,3].map(l=>`<i class="${l<=c.d?"on":""}"></i>`).join("")}</span><span>${RANK[c.d]} file · worth ${PTS[c.d]}</span>${combo}${strikes}<span class="hudtools">${reviewableCount()?`<button class="linkbtn" id="toReview">← Previous files</button>`:""}${S.room&&S.room.paced&&S.room.st?"":'<button class="linkbtn" id="openBook">📖 Rulebook</button>'}${sndBtn()}</span></div>`;
+}
 function renderCase(){
   const c=CASES[S.cur],done=S.picked!==null,right=done&&S.picked===c.ans,perm=S.perm;
   const RL=S.room&&S.room.paced&&S.room.st?S.room:null,hold=!!RL&&done&&RL.st.phase!=="reveal",show=done&&!hold;
   $("game").innerHTML=`
     ${S.room?roomBarHTML():""}<div class="strip">${stripHTML(null)}</div>
-    <div class="rankbar"><span class="chev">${[1,2,3].map(l=>`<i class="${l<=c.d?"on":""}"></i>`).join("")}</span><span>${RANK[c.d]} file · worth ${PTS[c.d]}</span>${reviewableCount()?`<button class="linkbtn" id="toReview">← Previous files</button>`:""}${RL?"":'<button class="linkbtn" id="openBook">📖 Rulebook</button>'}${sndBtn()}</div>
-    ${comboHTML()}
-    ${S.strikesOn&&!S.room?`<div class="strikes" aria-label="Regulatory strikes: ${S.strikeN} of 3">${[0,1,2].map(n=>`<i class="${n<S.strikeN?"hit":""}"></i>`).join("")}<span>${S.strikeN} of 3 strikes</span></div>`:""}
+    ${hudHTML(c)}
     ${S.mode==="blitz"&&!done?`<div class="timer" id="timer"><i id="tbar"></i><span id="tsec"></span></div>`:""}
     ${folderHTML(c,show?right:null,S.flags[S.cur],!done)}
     ${done?"":`<p class="flaghint">Tap any detail to flag it as suspicious. ${c.key!=null&&!S.room?"Flag the detail that decides this file, and at most one other, for a +25 trap bonus.":"Flags are your own notes and are not scored."}${c.d>=2&&!S.peeked?" Staying out of the rulebook on this file earns +50.":""}</p>`}
