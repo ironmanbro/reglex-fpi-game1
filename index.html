@@ -382,6 +382,9 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
 .due{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0;padding:12px 14px;border:1px solid var(--amber-dim);background:rgba(224,166,63,.08);border-radius:3px}.due small{display:block;color:var(--smoke)}
 #guide{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
 #guide[hidden]{display:none}
+.resume{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;border:1px solid var(--amber-dim);border-left:3px solid var(--amber);background:var(--desk);padding:10px 14px;border-radius:2px}
+.resume b{display:block;font-family:var(--f-display);letter-spacing:.06em;text-transform:uppercase;font-size:16px}.resume span{font-family:var(--f-type);font-size:13px;color:var(--smoke)}
+.resumebtns{display:flex;align-items:center;gap:8px}.resumebtns .btn{min-height:44px}.resumebtns .linkbtn{min-height:44px;padding-inline:8px}
 .homebtn{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-shadow:inherit;line-height:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;min-height:44px;text-align:left}
 .homebtn:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
 #dlg{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
@@ -752,6 +755,7 @@ function begin(ch){
   const lens=LENGTHS.filter(n=>n<=CASES.length);if(!lens.includes(S.len))S.len=Math.max(...lens);
   const v=($("name")?.value||"").trim().slice(0,24);
   if(!v){$("nameErr").textContent="Sign the duty roster first: enter your name.";$("name").focus();return;}
+  if(pausedGet()&&!S.replaceOk){askDialog({title:"Replace your saved round?",body:"You have a saved round. Starting a new one will delete it.",choices:[{id:"replace",label:"Replace it and start",primary:false},{id:"keep",label:"Keep the saved round",primary:true}],cancelId:"keep"}).then(id=>{if(id==="replace"){pausedClear();S.replaceOk=true;try{begin(ch);}finally{S.replaceOk=false;}}});return;}
   S.name=v;lsSet("cdl-name",v);lsSet("cdl-len",String(S.len));
   lsSet("cdl-mode",S.mode);
   if(S.chOnly){const cnt=CASES.filter(c=>c.ch===S.chOnly).length,ok=lens.filter(n=>n<=cnt);S.len=ok.length?Math.min(S.len,Math.max(...ok)):cnt;}
@@ -821,6 +825,9 @@ async function goHome(){
   S.screen="intro";S.view=null;render();window.scrollTo({top:0});
 }
 document.getElementById("homeBtn").addEventListener("click",goHome);
+const MODE_LABEL={classic:"Classic",blitz:"Market-open blitz",review:"Review my misses",daily:"File of the day",challenge:"Challenge a friend"};
+function continueHTML(){const p=pausedGet();if(!p)return "";
+  return `<section class="resume" aria-label="Saved round"><div><b>Continue your round</b><span>File ${Math.min(p.done+1,p.len)} of ${p.len} · ${esc(MODE_LABEL[p.mode]||"Classic")}</span></div><div class="resumebtns"><button class="btn" id="resumeGo" type="button">Continue</button><button class="linkbtn" id="resumeDrop" type="button">Discard</button></div></section>`;}
 function bonusStreakOf(pts,d){return pts-PTS[d];}
 /* Sound and buzz: off until the player turns it on. Web Audio, no files. */
 var SND=(function(){let ctx=null,on=lsGet("cdl-snd")==="1";
@@ -959,6 +966,7 @@ function renderIntro(){
     <p class="lede">Real situations from FPI custody desks: investor groups, category changes, KYC, investment limits, SWAGAT-FI and GS-FPI. Get one right and the next file is harder. Miss one and it eases off.</p>
     <p class="note" style="margin:6px 0 0"><button class="linkbtn" data-guide type="button">New here? How to play (1 minute)</button></p>
     <div class="row" style="margin:0">${sndBtn()}</div>
+    ${continueHTML()}
     <article class="folder startfile" data-tab="Open a new case">
       <div class="startgrid">
         <div><label for="name">Detective name</label><input type="text" id="name" maxlength="24" autocomplete="nickname" placeholder="e.g. Kishan S."></div>
@@ -1001,6 +1009,8 @@ function renderIntro(){
   document.querySelectorAll(".tog[data-st]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-strikes",lsGet("cdl-strikes")==="1"?"0":"1");renderIntro();});
   document.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{S.name=$("name").value;if(!(b.dataset.m==="challenge"&&S.mode==="challenge"))S.chIn=null;S.mode=b.dataset.m;lsSet("cdl-mode",S.mode);renderIntro();});
   $("go").onclick=()=>begin();
+  if($("resumeGo"))$("resumeGo").onclick=async()=>{await BANK.ready;applyBank();const r=resumeRound();if(r!=="ok"){S.screen="intro";render();const e=$("nameErr");if(e)e.textContent=r==="stale"?"That saved round is out of date.":"Nothing to continue.";}};
+  if($("resumeDrop"))$("resumeDrop").onclick=()=>{pausedClear();render();};
   if($("dueGo"))$("dueGo").onclick=()=>{S.mode="review";begin();};
   document.querySelectorAll("[data-wk]").forEach(b=>b.onclick=()=>{S.mode="classic";begin(b.dataset.wk);});
   $("hostRoom").onclick=()=>{S.name=$("name").value||S.name;S.screen="roomhost";render();window.scrollTo({top:0});};
