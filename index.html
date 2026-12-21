@@ -742,6 +742,7 @@ function dueHTML(){const n=dueSet().size;return n?`<div class="due"><span><b>${n
 function drawNext(){
   let avail=CASES.map((c,k)=>k).filter(k=>!S.used.includes(k));
   if(S.chOnly&&!S.room){const a=avail.filter(k=>CASES[k].ch===S.chOnly);if(a.length)avail=a;}
+  if(S.mode==="saved"){const have=new Set(bmList().map(x=>x.ref)),a=avail.filter(k=>have.has(CASES[k].ref));if(a.length)avail=a;}
   if(S.mode==="review"&&!S.room){const pool=new Set(reviewPool()),due=dueSet();let a=avail.filter(k=>due.has(k));if(!a.length)a=avail.filter(k=>pool.has(k));if(a.length)avail=a;}
   if(!avail.length)return 0;
   const mem=memGet(),ws=avail.map(k=>weightOf(k,mem));
@@ -756,15 +757,17 @@ function begin(ch){
   const lens=LENGTHS.filter(n=>n<=CASES.length);if(!lens.includes(S.len))S.len=Math.max(...lens);
   const v=($("name")?.value||"").trim().slice(0,24);
   if(!v){$("nameErr").textContent="Sign the duty roster first: enter your name.";$("name").focus();return;}
-  if(pausedGet()&&!S.replaceOk){askDialog({title:"Replace your saved round?",body:"You have a saved round. Starting a new one will delete it.",choices:[{id:"replace",label:"Replace it and start",primary:false},{id:"keep",label:"Keep the saved round",primary:true}],cancelId:"keep"}).then(id=>{if(id==="replace"){pausedClear();S.replaceOk=true;try{begin(ch);}finally{S.replaceOk=false;}}});return;}
+  if(pausedGet()&&!S.replaceOk){askDialog({title:"Replace your saved round?",body:"You have a saved round. Starting a new one will delete it.",choices:[{id:"replace",label:"Replace it and start",primary:false},{id:"keep",label:"Keep the saved round",primary:true}],cancelId:"keep"}).then(id=>{if(id!=="replace"){if(S.prevMode){S.mode=S.prevMode;S.prevMode=null;}return;}S.prevMode=null;if(id==="replace"){pausedClear();S.replaceOk=true;try{begin(ch);}finally{S.replaceOk=false;}}});return;}
   S.name=v;lsSet("cdl-name",v);lsSet("cdl-len",String(S.len));
-  lsSet("cdl-mode",S.mode);
+  lsSet("cdl-mode",S.mode==="saved"?"classic":S.mode);
   if(S.chOnly){const cnt=CASES.filter(c=>c.ch===S.chOnly).length,ok=lens.filter(n=>n<=cnt);S.len=ok.length?Math.min(S.len,Math.max(...ok)):cnt;}
   Object.assign(S,{ll:{f:1,t:1},screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId(),flags:{},promo:null,strikeN:0,strikesOn:lsGet("cdl-strikes")==="1",ended:false,suspended:false,oath:false});
   if(S.mode==="daily"){S.daily=dailyPlan();S.len=S.daily.list.length;}
   if(S.mode==="challenge"){S.chSeed=S.chIn?S.chIn.seed:newSeed();S.daily=Object.assign({key:S.chSeed},planFor("ch-"+S.chSeed,[1,1,2,2,2,2,3,3,3,3]));S.len=S.daily.list.length;}
   if(S.mode==="review"){const n=reviewPool().length;if(!n){S.mode="classic";$("nameErr").textContent="No missed files to review yet. Play a round first.";return;}S.len=Math.min(S.len,n);}
+  if(S.mode==="saved"){const n=bmList().length;if(!n){S.mode="classic";$("nameErr").textContent="No saved files yet.";return;}S.len=Math.min(S.len,n);}
   S.pos=posSeq(S.len,Math.random);
+  S.autoSaved=false;S.prevMode=null;
   draw();render();window.scrollTo({top:0});
 }
 /* ---------- pause and continue a single-player round (saved in this browser only) ---------- */
@@ -808,6 +811,7 @@ function askDialog(o){
 }
 async function goHome(){
   if(!S||S.screen==="intro"){window.scrollTo({top:0});return;}
+  closeBook();repClose();
   if(S.room){
     const id=await askDialog({title:"Leave this room?",body:"You will leave the room. The others carry on.",choices:[{id:"leave",label:"Leave room"},{id:"keep",label:"Stay in the room",primary:true}],cancelId:"keep"});
     if(id==="leave")roomLeave("");return;
@@ -826,7 +830,7 @@ async function goHome(){
   S.screen="intro";S.view=null;render();window.scrollTo({top:0});
 }
 document.getElementById("homeBtn").addEventListener("click",goHome);
-const MODE_LABEL={classic:"Classic",blitz:"Market-open blitz",review:"Review my misses",daily:"File of the day",challenge:"Challenge a friend"};
+const MODE_LABEL={saved:"Saved files quiz",classic:"Classic",blitz:"Market-open blitz",review:"Review my misses",daily:"File of the day",challenge:"Challenge a friend"};
 function continueHTML(){const p=pausedGet();if(!p)return "";
   return `<section class="resume" aria-label="Saved round"><div><b>Continue your round</b><span>File ${Math.min(p.done+1,p.len)} of ${p.len} · ${esc(MODE_LABEL[p.mode]||"Classic")}</span></div><div class="resumebtns"><button class="btn" id="resumeGo" type="button">Continue</button><button class="linkbtn" id="resumeDrop" type="button">Discard</button></div></section>`;}
 const BM_KEY="cdl-bookmarks";
@@ -837,13 +841,14 @@ function bmList(){const a=bmRaw();
   if(b.length!==a.length)lsSet(BM_KEY,JSON.stringify(b));
   return b;}
 function bmHas(ref){return bmRaw().some(x=>x.ref===ref);}
-function bmToggle(ref){const a=bmRaw(),i=a.findIndex(x=>x.ref===ref);
-  if(i>=0){a.splice(i,1);lsSet(BM_KEY,JSON.stringify(a));return false;}
-  a.push({ref,at:Date.now()});lsSet(BM_KEY,JSON.stringify(a));return true;}
+function bmToggle(ref){const a=bmRaw(),i=a.findIndex(x=>x.ref===ref),want=i<0;
+  if(want)a.push({ref,at:Date.now()});else a.splice(i,1);
+  lsSet(BM_KEY,JSON.stringify(a));
+  return bmHas(ref)===want?want:null;}
 function starHTML(c){if(S.room)return "";const on=bmHas(c.ref);
   return `<p class="reportp"><button class="linkbtn bmstar" type="button" data-ref="${esc(c.ref)}" aria-pressed="${on}">${on?"★ Saved":"★ Save this file"}</button></p>`;}
 function bookmarksHTML(){const a=bmList().map(x=>CASES.find(c=>c.ref===x.ref)).filter(Boolean);if(!a.length)return "";
-  return `<section class="savedlist" aria-label="Saved files"><h3>Saved files (${a.length})</h3>${a.map(c=>`<button class="linkbtn" type="button" data-study="${esc(c.ref)}"><b>${esc(c.title)}</b><span>${esc(c.ref)} · ${esc(CH[c.ch]||c.ch)}</span></button>`).join("")}</section>`;}
+  return `<section class="savedlist" aria-label="Saved files"><h3>Saved files (${a.length})</h3><p class="savedq"><button class="btn small" id="savedQuiz" type="button">Quiz me on these (${Math.min(a.length,25)})</button></p>${a.map(c=>`<button class="linkbtn" type="button" data-study="${esc(c.ref)}"><b>${esc(c.title)}</b><span>${esc(c.ref)} · ${esc(CH[c.ch]||c.ch)}</span></button>`).join("")}</section>`;}
 function openStudy(ref){S.studyRef=ref;S.screen="study";S.view=null;render();window.scrollTo({top:0});}
 function closeStudy(){S.screen="intro";S.studyRef=null;render();window.scrollTo({top:0});}
 function renderStudy(){
@@ -861,9 +866,14 @@ function renderStudy(){
 }
 document.addEventListener("click",e=>{
   const st=e.target.closest&&e.target.closest(".bmstar");
-  if(st){const on=bmToggle(st.dataset.ref);st.setAttribute("aria-pressed",on);st.textContent=on?"★ Saved":"★ Save this file";return;}
+  if(st){const on=bmToggle(st.dataset.ref);if(on===null){st.textContent="Could not save on this device";return;}st.setAttribute("aria-pressed",on);st.textContent=on?"★ Saved":"★ Save this file";return;}
   const sd=e.target.closest&&e.target.closest("[data-study]");
   if(sd)openStudy(sd.dataset.study);
+});
+document.addEventListener("visibilitychange",()=>{
+  if(!S)return;
+  if(document.visibilityState==="hidden"){if(S.screen==="play"&&!S.room&&!pausedGet()){S.autoSaved=pauseRound();}}
+  else if(S.autoSaved){S.autoSaved=false;if(S.screen==="play")pausedClear();}
 });
 function bonusStreakOf(pts,d){return pts-PTS[d];}
 /* Sound and buzz: off until the player turns it on. Web Audio, no files. */
@@ -998,6 +1008,7 @@ function render(){
 }
 function renderIntro(){
   if(S.mode==="review"&&!reviewPool().length)S.mode="classic";
+  if(S.mode==="saved")S.mode=lsGet("cdl-mode")||"classic";
   const lens=LENGTHS.filter(n=>n<=CASES.length);
   $("game").innerHTML=`<section class="hero">
     <h2>Every file hides a breach. <span>Find it before compliance does.</span></h2>
@@ -1049,9 +1060,10 @@ function renderIntro(){
   document.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{S.name=$("name").value;if(!(b.dataset.m==="challenge"&&S.mode==="challenge"))S.chIn=null;S.mode=b.dataset.m;lsSet("cdl-mode",S.mode);renderIntro();});
   $("go").onclick=()=>begin();
   if($("resumeGo"))$("resumeGo").onclick=async()=>{await BANK.ready;applyBank();const r=resumeRound();if(r!=="ok"){S.screen="intro";render();const e=$("nameErr");if(e)e.textContent=r==="stale"?"That saved round is out of date.":r==="retry"?"Could not load the question bank. Check your connection and try again.":"Nothing to continue.";}};
-  if($("resumeDrop"))$("resumeDrop").onclick=()=>{pausedClear();render();};
-  if($("dueGo"))$("dueGo").onclick=()=>{S.mode="review";begin();};
-  document.querySelectorAll("[data-wk]").forEach(b=>b.onclick=()=>{S.mode="classic";begin(b.dataset.wk);});
+  if($("resumeDrop"))$("resumeDrop").onclick=async()=>{const id=await askDialog({title:"Discard your saved round?",body:"You will not be able to continue it.",choices:[{id:"discard",label:"Discard it"},{id:"keep",label:"Keep it",primary:true}],cancelId:"keep"});if(id==="discard"){pausedClear();render();}};
+  if($("savedQuiz"))$("savedQuiz").onclick=()=>{S.prevMode=S.mode;S.mode="saved";begin();};
+  if($("dueGo"))$("dueGo").onclick=()=>{S.prevMode=S.mode;S.mode="review";begin();};
+  document.querySelectorAll("[data-wk]").forEach(b=>b.onclick=()=>{S.prevMode=S.mode;S.mode="classic";begin(b.dataset.wk);});
   $("hostRoom").onclick=()=>{S.name=$("name").value||S.name;S.screen="roomhost";render();window.scrollTo({top:0});};
   $("joinRoom").onclick=()=>{S.name=$("name").value||S.name;S.joinCode="";S.screen="roomjoin";render();window.scrollTo({top:0});};
   $("name").onkeydown=e=>{if(e.key==="Enter")begin();};
@@ -1195,7 +1207,7 @@ async function shareOut(text,url,btn){
   catch(e){if(btn)btn.textContent="Select and copy the card above";}
 }
 function shareText(){
-  const label=S.room?"Reglex room "+S.room.code:S.mode==="daily"?"Reglex Daily "+S.daily.key:S.mode==="challenge"?"Reglex challenge":S.mode==="blitz"?"Reglex Blitz":S.mode==="review"?"Reglex Review":"Reglex";
+  const label=S.room?"Reglex room "+S.room.code:S.mode==="daily"?"Reglex Daily "+S.daily.key:S.mode==="challenge"?"Reglex challenge":S.mode==="blitz"?"Reglex Blitz":S.mode==="review"?"Reglex Review":S.mode==="saved"?"Reglex Saved files":"Reglex";
   const grid=S.hist.map(h=>h.timeout?"⬛":h.ok?"🟩":"🟥").join("");
   const sk=!S.room?streakGet():null,daily=S.mode==="daily"&&!S.room;
   return label+"\n"+grid+"\n"+S.correct+"/"+S.hist.length+" cleared · "+S.score+" reputation · "+(S.career||titleOf(careerGet())).name+(sk&&sk.n>1?" · "+sk.n+"-day streak":"")
@@ -1209,7 +1221,7 @@ function scoreImage(){
   x.fillStyle="#e6d9bb";x.font="bold 190px Georgia,serif";x.fillText(String(S.score),84,330);
   x.font="38px 'Courier New',monospace";x.fillStyle="#e0a63f";x.fillText("REPUTATION",92,384);
   x.fillStyle="#e6d9bb";x.font="bold 54px Georgia,serif";
-  const lab=S.room?"Room "+S.room.code:S.mode==="daily"?"File of the day "+S.daily.key:S.mode==="challenge"?"Friend challenge":S.mode==="blitz"?"Market-open blitz":S.mode==="review"?"Review round":"Classic round";
+  const lab=S.room?"Room "+S.room.code:S.mode==="daily"?"File of the day "+S.daily.key:S.mode==="challenge"?"Friend challenge":S.mode==="blitz"?"Market-open blitz":S.mode==="review"?"Review round":S.mode==="saved"?"Saved files quiz":"Classic round";
   x.fillText(lab,84,480);x.font="40px Georgia,serif";x.fillStyle="#bfae8a";
   x.fillText(S.correct+" of "+S.hist.length+" files cleared · "+(S.career||titleOf(careerGet())).name,84,540);
   const n=S.hist.length,cols=Math.min(n,10),cell=Math.min(78,(W-168)/cols-8);let i=0;

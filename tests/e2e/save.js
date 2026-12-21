@@ -107,7 +107,7 @@ ok('Continue button is visible without scrolling (laptop)',rb<=800,Math.round(rb
 await p.click('#resumeGo');await p.waitForSelector('.folder');await p.waitForTimeout(300);
 ok('Continue brings the round back',await p.evaluate(()=>S.screen==='play'&&S.hist.length===3&&pausedGet()===null));
 p=await open();await start(p);await play3(p);await p.evaluate(()=>{pauseRound();S.screen='intro';render();});await p.waitForTimeout(200);
-await p.click('#resumeDrop');await p.waitForTimeout(200);
+await p.click('#resumeDrop');await p.waitForSelector('#dlg');await p.click('#dlg [data-choice=discard]');await p.waitForTimeout(200);
 ok('Discard clears the saved round',await p.evaluate(()=>pausedGet()===null&&!document.querySelector('.resume')));
 p=await open();await start(p);await play3(p);await p.evaluate(()=>{pauseRound();S.screen='intro';render();});await p.waitForTimeout(200);
 await p.fill('#name','Test');await p.click('#go');await p.waitForSelector('#dlg');
@@ -180,4 +180,44 @@ await p.click('#homeBtn');await p.waitForSelector('#dlg');
 ok('last-file debrief offers See results, not Leave',await p.evaluate(()=>!!document.querySelector('#dlg [data-choice=leave]')&&/See results/.test(document.querySelector('#dlg [data-choice=leave]').textContent)));
 await p.click('#dlg [data-choice=leave]');await p.waitForTimeout(500);
 ok('See results finishes the round',await p.evaluate(()=>S.screen==='end'));
+
+// ---- Round 2: minors, saved quiz, auto-save
+p=await open();await start(p);await answer(p,true);
+await p.evaluate(()=>{$('drawer').hidden=false;});
+await p.click('#homeBtn');await p.waitForSelector('#dlg');await p.click('#dlg [data-choice=leave]');await p.waitForTimeout(250);
+ok('Home closes the rulebook drawer',await p.evaluate(()=>$('drawer').hidden===true&&S.screen==='intro'));
+p=await open();await start(p);await answer(p,true);
+await p.click('#homeBtn');await p.waitForSelector('#dlg');await p.click('#dlg [data-choice=save]');await p.waitForSelector('#resumeDrop');
+await p.click('#resumeDrop');await p.waitForSelector('#dlg');
+ok('Discard asks first and Keep leaves the saved round',await p.evaluate(()=>!!pausedGet()));
+await p.click('#dlg [data-choice=keep]');await p.waitForTimeout(200);
+ok('after Keep the saved round remains',await p.evaluate(()=>!!pausedGet()&&!document.querySelector('#dlg')));
+await p.click('#resumeDrop');await p.waitForSelector('#dlg');await p.click('#dlg [data-choice=discard]');await p.waitForTimeout(250);
+ok('Discard confirmed deletes it',await p.evaluate(()=>pausedGet()===null&&!document.querySelector('.resume')));
+p=await open();await start(p);await answer(p,true);await p.click('#homeBtn');await p.waitForSelector('#dlg');await p.click('#dlg [data-choice=save]');await p.waitForSelector('#dueGo,.resume').catch(()=>{});
+await p.evaluate(()=>{S.mode='blitz';const m=memGet();m.cm=m.cm||{};m.cm[CASES[0].ref]={w:1,r:0,d:0};memSet(m);render();});
+await p.waitForSelector('#dueGo');await p.click('#dueGo');await p.waitForSelector('#dlg');await p.click('#dlg [data-choice=keep]');await p.waitForTimeout(200);
+ok('Keep in the replace prompt restores the chosen mode',await p.evaluate(()=>S.mode==='blitz'&&S.screen==='intro'));
+p=await open();
+ok('bmToggle reports failure when storage refuses',await p.evaluate(()=>{const o=Storage.prototype.setItem;Storage.prototype.setItem=()=>{throw new Error('full');};const r=bmToggle(CASES[0].ref);Storage.prototype.setItem=o;return r===null&&!bmHas(CASES[0].ref);}));
+// saved quiz
+p=await open();
+await p.evaluate(()=>{for(let i=0;i<4;i++)bmToggle(CASES[i].ref);S.name='T';render();});
+ok('saved list has a quiz button',await p.evaluate(()=>!!document.querySelector('#savedQuiz')));
+await p.fill('#name','Test');await p.click('#savedQuiz');await p.waitForSelector('.folder');await p.waitForTimeout(300);
+ok('quiz round uses only saved files and sizes to them',await p.evaluate(()=>{const ok=new Set([0,1,2,3]);return S.mode==='saved'&&S.len===4&&S.used.every(k=>ok.has(k));}));
+await p.evaluate(()=>{for(let i=0;i<S.len;i++){pick(S.perm.indexOf(CASES[S.cur].ans));if(S.hist.length<S.len)next();}next();});await p.waitForTimeout(400);
+ok('all four quiz files are distinct saved files',await p.evaluate(()=>S.screen==='end'&&new Set(S.hist.map(h=>h.k)).size===4&&S.hist.every(h=>h.k<4)));
+ok('saved mode is not persisted as the home mode',await p.evaluate(()=>lsGet('cdl-mode')!=='saved'));
+// autosave
+p=await open();await start(p);await answer(p,true);
+await p.evaluate(()=>{Object.defineProperty(document,'visibilityState',{value:'hidden',configurable:true});document.dispatchEvent(new Event('visibilitychange'));});
+ok('hiding the tab auto-saves the round',await p.evaluate(()=>{const x=pausedGet();return !!x&&x.done===1&&S.screen==='play';}));
+await p.evaluate(()=>{Object.defineProperty(document,'visibilityState',{value:'visible',configurable:true});document.dispatchEvent(new Event('visibilitychange'));});
+ok('coming back drops the auto-save',await p.evaluate(()=>pausedGet()===null&&S.screen==='play'));
+await p.evaluate(()=>{Object.defineProperty(document,'visibilityState',{value:'hidden',configurable:true});document.dispatchEvent(new Event('visibilitychange'));});
+await reload(p);
+ok('after a close the round can be continued',await p.evaluate(()=>!!document.querySelector('#resumeGo')));
+p=await open();
+ok('no auto-save on the home screen',await p.evaluate(()=>{Object.defineProperty(document,'visibilityState',{value:'hidden',configurable:true});document.dispatchEvent(new Event('visibilitychange'));return pausedGet()===null;}));
 await b.close();})();
