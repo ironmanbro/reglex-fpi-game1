@@ -384,6 +384,7 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
 #guide[hidden]{display:none}
 .resume{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;border:1px solid var(--amber-dim);border-left:3px solid var(--amber);background:var(--desk);padding:10px 14px;border-radius:2px}
 .resume b{display:block;font-family:var(--f-display);letter-spacing:.06em;text-transform:uppercase;font-size:16px}.resume span{font-family:var(--f-type);font-size:13px;color:var(--smoke)}
+.savedlist{margin:14px 0}.savedlist h3{margin:0 0 6px;font-size:15px}.savedlist .linkbtn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:44px;padding:8px 4px;text-align:left}.savedlist .linkbtn span{font-size:12px;opacity:.75}.bmstar{min-height:44px}
 .resumebtns{display:flex;align-items:center;gap:8px}.resumebtns .btn{min-height:44px}.resumebtns .linkbtn{min-height:44px;padding-inline:8px}
 .homebtn{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-shadow:inherit;line-height:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;min-height:44px;text-align:left}
 .homebtn:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
@@ -828,6 +829,42 @@ document.getElementById("homeBtn").addEventListener("click",goHome);
 const MODE_LABEL={classic:"Classic",blitz:"Market-open blitz",review:"Review my misses",daily:"File of the day",challenge:"Challenge a friend"};
 function continueHTML(){const p=pausedGet();if(!p)return "";
   return `<section class="resume" aria-label="Saved round"><div><b>Continue your round</b><span>File ${Math.min(p.done+1,p.len)} of ${p.len} · ${esc(MODE_LABEL[p.mode]||"Classic")}</span></div><div class="resumebtns"><button class="btn" id="resumeGo" type="button">Continue</button><button class="linkbtn" id="resumeDrop" type="button">Discard</button></div></section>`;}
+const BM_KEY="cdl-bookmarks";
+function bmRaw(){try{const a=JSON.parse(lsGet(BM_KEY)||"[]");return Array.isArray(a)?a.filter(x=>x&&typeof x.ref==="string"):[];}catch(e){return [];}}
+function bmList(){const a=bmRaw();
+  if(BANK.source!=="questions.csv")return a;
+  const have=new Set(CASES.map(c=>c.ref)),b=a.filter(x=>have.has(x.ref));
+  if(b.length!==a.length)lsSet(BM_KEY,JSON.stringify(b));
+  return b;}
+function bmHas(ref){return bmRaw().some(x=>x.ref===ref);}
+function bmToggle(ref){const a=bmRaw(),i=a.findIndex(x=>x.ref===ref);
+  if(i>=0){a.splice(i,1);lsSet(BM_KEY,JSON.stringify(a));return false;}
+  a.push({ref,at:Date.now()});lsSet(BM_KEY,JSON.stringify(a));return true;}
+function starHTML(c){if(S.room)return "";const on=bmHas(c.ref);
+  return `<p class="reportp"><button class="linkbtn bmstar" type="button" data-ref="${esc(c.ref)}" aria-pressed="${on}">${on?"★ Saved":"★ Save this file"}</button></p>`;}
+function bookmarksHTML(){const a=bmList().map(x=>CASES.find(c=>c.ref===x.ref)).filter(Boolean);if(!a.length)return "";
+  return `<section class="savedlist" aria-label="Saved files"><h3>Saved files (${a.length})</h3>${a.map(c=>`<button class="linkbtn" type="button" data-study="${esc(c.ref)}"><b>${esc(c.title)}</b><span>${esc(c.ref)} · ${esc(CH[c.ch]||c.ch)}</span></button>`).join("")}</section>`;}
+function openStudy(ref){S.studyRef=ref;S.screen="study";S.view=null;render();window.scrollTo({top:0});}
+function closeStudy(){S.screen="intro";S.studyRef=null;render();window.scrollTo({top:0});}
+function renderStudy(){
+  const c=CASES.find(x=>x.ref===S.studyRef);if(!c){closeStudy();return;}
+  const perm=[0,1,2,3];
+  $("game").innerHTML=`<div class="lockbar" role="status"><span>Saved file · read only</span><span class="locknav"><button class="btn small" id="studyBack" type="button">Back to home</button></span></div>
+    ${folderHTML(c,null,[],false)}
+    <p class="q">${esc(c.q)}</p>
+    <div class="opts">${perm.map((k,j)=>`<button class="opt locked${k===c.ans?" right":" dim"}" disabled aria-disabled="true"><kbd>${j+1}</kbd><span>${esc(c.opts[k])}</span></button>`).join("")}</div>
+    <section class="debrief ok"><h3>Right answer: ${perm.indexOf(c.ans)+1}</h3>${notesHTML(c,perm,-2,"")}
+      <div><button class="btn ghost" id="studyRemove" type="button">Remove from saved</button></div></section>`;
+  $("studyBack").onclick=closeStudy;
+  $("studyRemove").onclick=()=>{bmToggle(c.ref);closeStudy();};
+  $("studyBack").focus({preventScroll:true});
+}
+document.addEventListener("click",e=>{
+  const st=e.target.closest&&e.target.closest(".bmstar");
+  if(st){const on=bmToggle(st.dataset.ref);st.setAttribute("aria-pressed",on);st.textContent=on?"★ Saved":"★ Save this file";return;}
+  const sd=e.target.closest&&e.target.closest("[data-study]");
+  if(sd)openStudy(sd.dataset.study);
+});
 function bonusStreakOf(pts,d){return pts-PTS[d];}
 /* Sound and buzz: off until the player turns it on. Web Audio, no files. */
 var SND=(function(){let ctx=null,on=lsGet("cdl-snd")==="1";
@@ -953,6 +990,7 @@ function render(){
   if(S.screen==="roomconsole")return renderRoomConsole();
   if(S.screen==="roomreject")return renderRoomReject();
   if(S.screen==="roomerr")return renderRoomErr();
+  if(S.screen==="study")return renderStudy();
   if(S.screen==="intro")return renderIntro();
   if(S.screen==="end")return renderEnd();
   if(S.view!==null)return renderLocked();
@@ -992,6 +1030,7 @@ function renderIntro(){
       <p class="note">There's no league table: your score is shown only to you. Your name and answers are saved privately after each answer so the game's creator can improve the cases.</p>
     </article>
     ${dueHTML()}
+    ${bookmarksHTML()}
     <details class="more" ${(careerGet()>0||progressHTML())?"open":""}><summary>Your progress, badges and how it works</summary>
     <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}${streakHTML()}</p>
     ${progressHTML()}${badgesPanel()}
@@ -1036,6 +1075,7 @@ function notesHTML(c,perm,picked,mineLabel){
       <div><p class="sec">False leads</p><ul class="leads">${perm.filter(k=>k!==c.ans).map(k=>`<li class="${k===picked?"mine":""}"><b>${pos(k)}. ${esc(c.opts[k])}${k===picked?" ("+mineLabel+")":""}</b>${esc(c.no[k])}</li>`).join("")}</ul></div>
       <div class="law"><p class="sec">What the regulation says</p>${lawHTML(c)}</div>
       <span class="cite">Filed under: ${esc(c.cite)}</span>
+      ${picked===-2?"":starHTML(c)}
       <p class="reportp"><button class="linkbtn" type="button" data-rep="${esc(c.ref)}">Report a problem with this file</button></p>`;
 }
 /* answered files other than the live one can be revisited, read-only */
