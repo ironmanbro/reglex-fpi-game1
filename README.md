@@ -13,7 +13,7 @@
 - **End-of-round review:** every question, your answer vs the correct one, filters, copy as text, download as CSV.
 - **Live league table** (Supabase).
 - **Calm play screen:** one status row, the case and all four answers on one screen, and only short reaction animations (no looping motion). All motion switches off for reduced-motion settings.
-- **Home, pause and save:** the Reglex title goes home from any screen (asks first mid-round). Solo rounds can be saved and continued later on the same device; one saved round at a time, not for rooms. Star any answered file to keep it in Saved files on the home screen and re-read its regulation anytime.
+- **Home, pause and save:** the Reglex title goes home from any screen (asks first mid-round). Solo rounds can be saved and continued later on the same device; one saved round at a time, not for rooms. Star any answered file to keep it in Saved files on the home screen and re-read its regulation anytime. "Quiz me on these" replays only your saved files. A solo round is also auto-saved if you close or leave the tab, so you can continue it later.
 
 All entities are fictional. Built only from public SEBI material. Not legal advice.
 
