@@ -382,6 +382,14 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
 .due{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0;padding:12px 14px;border:1px solid var(--amber-dim);background:rgba(224,166,63,.08);border-radius:3px}.due small{display:block;color:var(--smoke)}
 #guide{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
 #guide[hidden]{display:none}
+.homebtn{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-shadow:inherit;line-height:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;min-height:44px;text-align:left}
+.homebtn:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+#dlg{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
+.din{background:var(--manila);color:var(--ink);max-width:460px;width:100%;padding:20px;border-radius:3px;display:grid;gap:12px}
+.din h2{margin:0;font-size:24px;line-height:1.1}.din p{margin:0;font-size:15.5px;line-height:1.5}.din .dch{display:grid;gap:8px}
+.din .btn{min-height:44px;width:100%}.din .btn.ghost{color:var(--ink);border:1px solid var(--ink-soft);background:transparent;box-shadow:none}
+.din .derr{color:#8a2d1f;font-weight:600}
+@media (prefers-reduced-motion:no-preference){.din{animation:dopen .25s ease-out both}}
 .gin{background:var(--manila);color:var(--ink);max-width:520px;width:100%;max-height:90vh;max-height:90dvh;overflow:auto;padding:20px;border-radius:3px;display:grid;gap:12px}
 .gin h2{margin:0;font-size:26px;line-height:1.1}.gtop{display:flex;justify-content:space-between;align-items:center}.gtop .eyebrow{color:var(--ink-soft)}.gtop .linkbtn{color:var(--ink-soft)}
 .gbody{display:grid;gap:10px;font-size:15.5px;line-height:1.5}.gbody p{margin:0}.gbody ul{margin:0;padding-left:18px;display:grid;gap:6px}
@@ -460,7 +468,7 @@ body{min-height:100vh;min-height:100dvh}
   <header>
     <div>
       <div class="eyebrow">The FPI regulation game</div>
-      <h1>Reg<span>lex</span></h1>
+      <h1><button type="button" id="homeBtn" class="homebtn" aria-label="Home">Reg<span>lex</span></button></h1>
     </div>
     <div class="meters" id="meters" hidden>
       <div class="meter rep"><span>Reputation</span><b id="score">0</b></div>
@@ -780,6 +788,39 @@ function resumeRound(){
     screen:"play",view:null,promo:null,room:null,deadline:Date.now()+s.leftMs,qStart:Date.now(),lastShown:null});
   pausedClear();render();window.scrollTo({top:0});return "ok";
 }
+/* ---------- shared confirm dialog and the Home button ---------- */
+function askDialog(o){
+  return new Promise(res=>{
+    const prev=document.activeElement,d=document.createElement("div");d.id="dlg";
+    d.innerHTML=`<div class="din" role="dialog" aria-modal="true" aria-labelledby="dlgT"><h2 id="dlgT">${esc(o.title)}</h2><p>${esc(o.body)}</p>${o.err?`<p class="derr" id="dlgErr" role="alert">${esc(o.err)}</p>`:""}<div class="dch">${o.choices.map(c=>`<button type="button" class="btn${c.primary?"":" ghost"}" data-choice="${esc(c.id)}">${esc(c.label)}</button>`).join("")}</div></div>`;
+    const done=id=>{document.removeEventListener("keydown",key,true);d.remove();try{if(prev&&prev.focus)prev.focus();}catch(e){}res(id);};
+    const key=e=>{if(e.key==="Escape"){e.preventDefault();done(o.cancelId);}
+      if(e.key==="Tab"){const b=[...d.querySelectorAll("button")],i=b.indexOf(document.activeElement);e.preventDefault();b[(i+(e.shiftKey?-1:1)+b.length)%b.length].focus();}};
+    d.addEventListener("click",e=>{const b=e.target.closest("[data-choice]");if(b)done(b.dataset.choice);else if(e.target===d)done(o.cancelId);});
+    document.addEventListener("keydown",key,true);document.body.appendChild(d);
+    const f=d.querySelector(".btn:not(.ghost)")||d.querySelector("button");if(f)f.focus();
+  });
+}
+async function goHome(){
+  if(!S||S.screen==="intro"){window.scrollTo({top:0});return;}
+  if(S.room){
+    const id=await askDialog({title:"Leave this room?",body:"You will leave the room. The others carry on.",choices:[{id:"leave",label:"Leave room"},{id:"keep",label:"Stay in the room",primary:true}],cancelId:"keep"});
+    if(id==="leave")roomLeave("");return;
+  }
+  if(S.screen==="play"){
+    const canSave=S.hist.length<S.len&&!S.ended;let err="";
+    for(;;){
+      const ch=[];if(canSave&&!err)ch.push({id:"save",label:"Save and go home",primary:true});
+      ch.push({id:"leave",label:err||!canSave?"Leave without saving":"Leave without saving"},{id:"keep",label:"Keep playing",primary:!canSave||!!err});
+      const id=await askDialog({title:"Leave this round?",body:canSave?"Save it to carry on later, or leave without saving.":"This round is finished. Leave without seeing your results?",choices:ch,cancelId:"keep",err});
+      if(id==="keep")return;if(id==="leave")break;
+      if(pauseRound())break;
+      err="Could not save on this device. Your round is still open.";
+    }
+  }
+  S.screen="intro";S.view=null;render();window.scrollTo({top:0});
+}
+document.getElementById("homeBtn").addEventListener("click",goHome);
 function bonusStreakOf(pts,d){return pts-PTS[d];}
 /* Sound and buzz: off until the player turns it on. Web Audio, no files. */
 var SND=(function(){let ctx=null,on=lsGet("cdl-snd")==="1";

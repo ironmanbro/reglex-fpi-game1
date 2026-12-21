@@ -63,4 +63,38 @@ ok('no saving in rooms',await p.evaluate(()=>{S.room={};const r=pauseRound();S.r
 ok('no saving on the home screen',await p.evaluate(()=>{S.screen='intro';const r=pauseRound();S.screen='play';return r===false;}));
 ok('storage failure returns false',await p.evaluate(()=>{const o=Storage.prototype.setItem;Storage.prototype.setItem=function(){throw new Error('full');};const r=pauseRound();Storage.prototype.setItem=o;return r===false;}));
 ok('no page errors (engine)',p.errs.length===0,p.errs.join('|'));
+
+// ---- Task 2: Home button and dialog
+p=await open();await start(p);await answer(p,true);await nextFile(p);
+ok('title is a Home button on the play screen',await p.isVisible('#homeBtn'));
+await p.click('#homeBtn');await p.waitForSelector('#dlg');
+ok('dialog offers save, leave and keep',await p.evaluate(()=>['save','leave','keep'].every(id=>!!document.querySelector('#dlg [data-choice='+id+']'))));
+await p.click('#dlg [data-choice=keep]');await p.waitForTimeout(200);
+ok('Keep playing leaves the round untouched',await p.evaluate(()=>S.screen==='play'&&S.hist.length===1&&!document.querySelector('#dlg')));
+await p.click('#homeBtn');await p.waitForSelector('#dlg');await p.keyboard.press('Escape');await p.waitForTimeout(200);
+ok('Escape keeps playing',await p.evaluate(()=>S.screen==='play'&&!document.querySelector('#dlg')));
+await p.click('#homeBtn');await p.waitForSelector('#dlg');await p.click('#dlg [data-choice=leave]');await p.waitForTimeout(300);
+ok('Leave without saving goes home and writes nothing',await p.evaluate(()=>S.screen==='intro'&&pausedGet()===null&&!document.querySelector('#dlg')));
+p=await open();await start(p);await answer(p,true);await nextFile(p);await answer(p,false);
+await p.click('#homeBtn');await p.waitForSelector('#dlg');await p.click('#dlg [data-choice=save]');await p.waitForTimeout(300);
+ok('Save and go home stores the round',await p.evaluate(()=>S.screen==='intro'&&!!pausedGet()&&pausedGet().done===2));
+p=await open();await start(p);await answer(p,true);
+await p.evaluate(()=>{window.__o=Storage.prototype.setItem;Storage.prototype.setItem=function(){throw new Error('full');};});
+await p.click('#homeBtn');await p.waitForSelector('#dlg');await p.click('#dlg [data-choice=save]');await p.waitForTimeout(300);
+ok('save failure keeps you in the round',await p.evaluate(()=>S.screen==='play'&&!!document.querySelector('#dlgErr')&&!document.querySelector('#dlg [data-choice=save]')));
+await p.click('#dlg [data-choice=keep]');await p.waitForTimeout(200);
+ok('after a failed save the round is intact',await p.evaluate(()=>{Storage.prototype.setItem=window.__o;return S.screen==='play'&&S.hist.length===1;}));
+p=await open();await start(p);
+await p.evaluate(()=>{for(let i=0;i<S.len;i++){const j=S.perm.indexOf(CASES[S.cur].ans);pick(j);if(S.hist.length<S.len)next();}next();});await p.waitForTimeout(500);
+ok('round reached the end screen',await p.evaluate(()=>S.screen==='end'));
+await p.evaluate(()=>{const r=document.getElementById('rankup');if(r)r.hidden=true;});
+await p.click('#homeBtn');await p.waitForTimeout(300);
+ok('finished round goes home without a dialog',await p.evaluate(()=>S.screen==='intro'&&!document.querySelector('#dlg')));
+await p.click('#homeBtn');await p.waitForTimeout(200);
+ok('Home on the intro screen does nothing visible',await p.evaluate(()=>S.screen==='intro'&&!document.querySelector('#dlg')));
+p=await open({width:390,height:844},'/',{isMobile:true,hasTouch:true});await start(p);
+await p.click('#homeBtn');await p.waitForSelector('#dlg');
+const dm=await p.evaluate(()=>({w:document.documentElement.scrollWidth,h:[...document.querySelectorAll('#dlg [data-choice]')].map(e=>e.getBoundingClientRect().height)}));
+ok('dialog fits a 390px phone with 44px buttons',dm.w<=390&&dm.h.length>=3&&Math.min(...dm.h)>=44,JSON.stringify(dm));
+ok('room play asks to confirm leaving',await p.evaluate(async()=>{await new Promise(r=>setTimeout(r,50));document.querySelector('#dlg [data-choice=keep]').click();S.room={code:'X'};S.screen='roomconsole';let ids;setTimeout(()=>{ids=[...document.querySelectorAll('#dlg [data-choice]')].map(e=>e.dataset.choice);document.querySelector('#dlg [data-choice=keep]').click();},60);await goHome();S.room=null;S.screen='play';return JSON.stringify(ids)==='["leave","keep"]';}));
 await b.close();})();
