@@ -754,6 +754,32 @@ function begin(ch){
   S.pos=posSeq(S.len,Math.random);
   draw();render();window.scrollTo({top:0});
 }
+/* ---------- pause and continue a single-player round (saved in this browser only) ---------- */
+const PAUSE_KEY="cdl-saved-round",PAUSE_VER=1;
+function pauseRound(){
+  if(!S||S.room||S.screen!=="play"||S.hist.length>=S.len||S.ended)return false;
+  const rf=k=>CASES[k].ref,pl=S.mode==="daily"||S.mode==="challenge";
+  const snap={v:PAUSE_VER,at:Date.now(),done:S.hist.length,mode:S.mode,len:S.len,level:S.level,name:S.name,score:S.score,correct:S.correct,streak:S.streak||0,strikeN:S.strikeN||0,strikesOn:!!S.strikesOn,ended:!!S.ended,suspended:!!S.suspended,rid:S.rid,pos:S.pos,oath:!!S.oath,peeked:!!S.peeked,picked:S.picked,perm:S.perm,hide:S.hide||[],f5:!!S.f5,fT:!!S.fT,ll:S.ll,chIn:S.chIn||null,chSeed:S.chSeed||null,chOnly:S.chOnly||null,
+    used:S.used.map(rf),cur:rf(S.cur),flags:{},hist:S.hist.map(h=>Object.assign({},h,{k:rf(h.k)})),
+    daily:pl&&S.daily?{key:S.daily.key,list:S.daily.list.map(rf),perms:S.daily.perms}:null,
+    leftMs:S.picked===null?Math.max(1000,S.deadline-Date.now()):0};
+  Object.keys(S.flags||{}).forEach(k=>{if(CASES[+k])snap.flags[rf(+k)]=S.flags[k];});
+  try{localStorage.setItem(PAUSE_KEY,JSON.stringify(snap));return localStorage.getItem(PAUSE_KEY)!==null;}catch(e){return false;}
+}
+function pausedGet(){try{const s=JSON.parse(localStorage.getItem(PAUSE_KEY)||"null");if(!s||s.v!==PAUSE_VER)return null;return {v:s.v,at:s.at,mode:s.mode,len:s.len,done:s.done};}catch(e){return null;}}
+function pausedClear(){try{localStorage.removeItem(PAUSE_KEY);}catch(e){}}
+function resumeRound(){
+  applyBank();
+  let s;try{s=JSON.parse(localStorage.getItem(PAUSE_KEY)||"null");}catch(e){s=null;}
+  if(!s||s.v!==PAUSE_VER)return "none";
+  const ix={};CASES.forEach((c,k)=>{ix[c.ref]=k;});
+  if([...s.used,s.cur,...s.hist.map(h=>h.k),...(s.daily?s.daily.list:[])].some(r=>ix[r]===undefined)){pausedClear();return "stale";}
+  const flags={};Object.keys(s.flags||{}).forEach(r=>{if(ix[r]!==undefined)flags[ix[r]]=s.flags[r];});
+  Object.assign(S,{mode:s.mode,len:s.len,level:s.level,name:s.name||S.name,score:s.score,correct:s.correct,streak:s.streak,strikeN:s.strikeN,strikesOn:s.strikesOn,ended:s.ended,suspended:s.suspended,rid:s.rid,pos:s.pos,oath:s.oath,peeked:s.peeked,picked:s.picked,perm:s.perm,hide:s.hide,f5:s.f5,fT:s.fT,ll:s.ll,chIn:s.chIn||undefined,chSeed:s.chSeed||undefined,chOnly:s.chOnly,
+    used:s.used.map(r=>ix[r]),cur:ix[s.cur],flags,hist:s.hist.map(h=>Object.assign({},h,{k:ix[h.k]})),daily:s.daily?{key:s.daily.key,list:s.daily.list.map(r=>ix[r]),perms:s.daily.perms}:undefined,
+    screen:"play",view:null,promo:null,room:null,deadline:Date.now()+s.leftMs,qStart:Date.now(),lastShown:null});
+  pausedClear();render();window.scrollTo({top:0});return "ok";
+}
 function bonusStreakOf(pts,d){return pts-PTS[d];}
 /* Sound and buzz: off until the player turns it on. Web Audio, no files. */
 var SND=(function(){let ctx=null,on=lsGet("cdl-snd")==="1";
