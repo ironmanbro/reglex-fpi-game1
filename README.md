@@ -12,6 +12,7 @@
 - **Look back during a round:** revisit earlier answers read-only; answers are locked.
 - **End-of-round review:** every question, your answer vs the correct one, filters, copy as text, download as CSV.
 - **Live league table** (Supabase).
+- **Calm play screen:** one status row, the case and all four answers on one screen, and only short reaction animations (no looping motion). All motion switches off for reduced-motion settings.
 
 All entities are fictional. Built only from public SEBI material. Not legal advice.
 
