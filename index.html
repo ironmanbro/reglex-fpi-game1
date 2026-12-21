@@ -786,7 +786,7 @@ function resumeRound(){
   let s;try{s=JSON.parse(localStorage.getItem(PAUSE_KEY)||"null");}catch(e){s=null;}
   if(!s||s.v!==PAUSE_VER)return "none";
   const ix={};CASES.forEach((c,k)=>{ix[c.ref]=k;});
-  if([...s.used,s.cur,...s.hist.map(h=>h.k),...(s.daily?s.daily.list:[])].some(r=>ix[r]===undefined)){pausedClear();return "stale";}
+  if([...s.used,s.cur,...s.hist.map(h=>h.k),...(s.daily?s.daily.list:[])].some(r=>ix[r]===undefined)){if(BANK.source!=="questions.csv")return "retry";pausedClear();return "stale";}
   const flags={};Object.keys(s.flags||{}).forEach(r=>{if(ix[r]!==undefined)flags[ix[r]]=s.flags[r];});
   Object.assign(S,{mode:s.mode,len:s.len,level:s.level,name:s.name||S.name,score:s.score,correct:s.correct,streak:s.streak,strikeN:s.strikeN,strikesOn:s.strikesOn,ended:s.ended,suspended:s.suspended,rid:s.rid,pos:s.pos,oath:s.oath,peeked:s.peeked,picked:s.picked,perm:s.perm,hide:s.hide,f5:s.f5,fT:s.fT,ll:s.ll,chIn:s.chIn||undefined,chSeed:s.chSeed||undefined,chOnly:s.chOnly,
     used:s.used.map(r=>ix[r]),cur:ix[s.cur],flags,hist:s.hist.map(h=>Object.assign({},h,{k:ix[h.k]})),daily:s.daily?{key:s.daily.key,list:s.daily.list.map(r=>ix[r]),perms:s.daily.perms}:undefined,
@@ -816,9 +816,9 @@ async function goHome(){
     const canSave=S.hist.length<S.len&&!S.ended;let err="";
     for(;;){
       const ch=[];if(canSave&&!err)ch.push({id:"save",label:"Save and go home",primary:true});
-      ch.push({id:"leave",label:err||!canSave?"Leave without saving":"Leave without saving"},{id:"keep",label:"Keep playing",primary:!canSave||!!err});
-      const id=await askDialog({title:"Leave this round?",body:canSave?"Save it to carry on later, or leave without saving.":"This round is finished. Leave without seeing your results?",choices:ch,cancelId:"keep",err});
-      if(id==="keep")return;if(id==="leave")break;
+      ch.push({id:"leave",label:!canSave&&!S.ended?"See results":"Leave without saving"},{id:"keep",label:"Keep playing",primary:!canSave||!!err});
+      const id=await askDialog({title:"Leave this round?",body:canSave?"Save it to carry on later, or leave without saving.":"This round is finished. See your results before you leave?",choices:ch,cancelId:"keep",err});
+      if(id==="keep")return;if(id==="leave"){if(!canSave&&!S.ended){finish();window.scrollTo({top:0});return;}break;}
       if(pauseRound())break;
       err="Could not save on this device. Your round is still open.";
     }
@@ -1048,7 +1048,7 @@ function renderIntro(){
   document.querySelectorAll(".tog[data-st]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-strikes",lsGet("cdl-strikes")==="1"?"0":"1");renderIntro();});
   document.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{S.name=$("name").value;if(!(b.dataset.m==="challenge"&&S.mode==="challenge"))S.chIn=null;S.mode=b.dataset.m;lsSet("cdl-mode",S.mode);renderIntro();});
   $("go").onclick=()=>begin();
-  if($("resumeGo"))$("resumeGo").onclick=async()=>{await BANK.ready;applyBank();const r=resumeRound();if(r!=="ok"){S.screen="intro";render();const e=$("nameErr");if(e)e.textContent=r==="stale"?"That saved round is out of date.":"Nothing to continue.";}};
+  if($("resumeGo"))$("resumeGo").onclick=async()=>{await BANK.ready;applyBank();const r=resumeRound();if(r!=="ok"){S.screen="intro";render();const e=$("nameErr");if(e)e.textContent=r==="stale"?"That saved round is out of date.":r==="retry"?"Could not load the question bank. Check your connection and try again.":"Nothing to continue.";}};
   if($("resumeDrop"))$("resumeDrop").onclick=()=>{pausedClear();render();};
   if($("dueGo"))$("dueGo").onclick=()=>{S.mode="review";begin();};
   document.querySelectorAll("[data-wk]").forEach(b=>b.onclick=()=>{S.mode="classic";begin(b.dataset.wk);});
@@ -1274,7 +1274,7 @@ function renderEnd(){
   if(S.room)roomPaintLive();
 }
 document.addEventListener("keydown",e=>{
-  if(!S||S.screen!=="play"||e.target.tagName==="INPUT"||!$("drawer").hidden)return;
+  if(!S||S.screen!=="play"||e.target.tagName==="INPUT"||!$("drawer").hidden||$("dlg"))return;
   if(S.view!==null){
     if(e.key==="ArrowLeft")openReview(S.view-1);
     else if(e.key==="ArrowRight")openReview(S.view+1);
@@ -1324,7 +1324,7 @@ let lastTick=Date.now();
 setInterval(()=>{
   const now=Date.now(),dt=now-lastTick;lastTick=now;
   if(!S||S.screen!=="play"||S.mode!=="blitz"||S.picked!==null)return;
-  if(S.view!==null||!$("drawer").hidden){S.deadline+=dt;return;}
+  if(S.view!==null||!$("drawer").hidden||$("dlg")){S.deadline+=dt;return;}
   const left=S.deadline-now,bar=$("tbar");
   if(bar){bar.style.width=Math.min(100,Math.max(0,100*left/BMS()))+"%";$("tsec").textContent=Math.max(0,Math.ceil(left/1000))+"s";$("timer").classList.toggle("low",left<15000);}
   if(left<=0)pick(-1);

@@ -157,4 +157,27 @@ await p.click('.savedlist [data-study]');await p.waitForSelector('#studyBack');a
 const w2=await p.evaluate(()=>document.documentElement.scrollWidth);
 ok('saved list and study view fit a 390px phone',w1<=390&&w2<=390,w1+','+w2);
 ok('study back button is 44px tall',await p.evaluate(()=>document.querySelector('#studyBack').getBoundingClientRect().height>=44));
+
+// ---- Final review fixes
+p=await open();await start(p);await answer(p,true);
+await p.click('#homeBtn');await p.waitForSelector('#dlg');await p.keyboard.press('Enter');await p.waitForTimeout(250);
+ok('Enter in the dialog saves at the debrief, not the next file',await p.evaluate(()=>{const x=pausedGet();return S.screen==='intro'&&!!x&&x.done===1&&S.used.length===1;}));
+p=await open();await start(p);
+await p.click('#homeBtn');await p.waitForSelector('#dlg');await p.keyboard.press('1');await p.waitForTimeout(250);
+ok('number key does not answer behind the dialog',await p.evaluate(()=>S.hist.length===0&&S.picked===null));
+p=await open();await start(p,'blitz');
+await p.click('#homeBtn');await p.waitForSelector('#dlg');
+await p.evaluate(()=>{S.deadline=Date.now()+300;});await p.waitForTimeout(1200);
+ok('blitz clock waits while the dialog is open',await p.evaluate(()=>S.hist.length===0&&S.picked===null));
+p=await open();await start(p);await p.evaluate(()=>{S.screen='play';});
+await p.evaluate(()=>{pauseRound();});
+await p.evaluate(()=>{window.__real=window.fetch;BANK.source='built-in';BANK.pending=null;const s=JSON.parse(localStorage.getItem(PAUSE_KEY));s.used=['ZZ/GONE/1'];s.cur='ZZ/GONE/1';localStorage.setItem(PAUSE_KEY,JSON.stringify(s));});
+ok('failed bank load does not delete the saved round',await p.evaluate(()=>{const r=resumeRound();return r==='retry'&&pausedGet()!==null;}));
+p=await open();await start(p);
+await p.evaluate(()=>{for(let i=0;i<S.len;i++){const j=S.perm.indexOf(CASES[S.cur].ans);pick(j);if(S.hist.length<S.len)next();}});await p.waitForTimeout(400);
+await p.evaluate(()=>{const r=document.getElementById('rankup');if(r)r.hidden=true;});
+await p.click('#homeBtn');await p.waitForSelector('#dlg');
+ok('last-file debrief offers See results, not Leave',await p.evaluate(()=>!!document.querySelector('#dlg [data-choice=leave]')&&/See results/.test(document.querySelector('#dlg [data-choice=leave]').textContent)));
+await p.click('#dlg [data-choice=leave]');await p.waitForTimeout(500);
+ok('See results finishes the round',await p.evaluate(()=>S.screen==='end'));
 await b.close();})();
