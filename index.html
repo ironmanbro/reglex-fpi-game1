@@ -382,6 +382,18 @@ footer .by{font-family:var(--f-type);white-space:nowrap}
 .due{display:flex;gap:12px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0;padding:12px 14px;border:1px solid var(--amber-dim);background:rgba(224,166,63,.08);border-radius:3px}.due small{display:block;color:var(--smoke)}
 #guide{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
 #guide[hidden]{display:none}
+.resume{display:flex;align-items:center;justify-content:space-between;gap:10px 16px;flex-wrap:wrap;border:1px solid var(--amber-dim);border-left:3px solid var(--amber);background:var(--desk);padding:10px 14px;border-radius:2px}
+.resume b{display:block;font-family:var(--f-display);letter-spacing:.06em;text-transform:uppercase;font-size:16px}.resume span{font-family:var(--f-type);font-size:13px;color:var(--smoke)}
+.savedlist{margin:14px 0}.savedlist h3{margin:0 0 6px;font-size:15px}.savedlist .linkbtn{display:flex;flex-direction:column;align-items:flex-start;gap:2px;width:100%;min-height:44px;padding:8px 4px;text-align:left}.savedlist .linkbtn span{font-size:12px;opacity:.75}.bmstar{min-height:44px}
+.resumebtns{display:flex;align-items:center;gap:8px}.resumebtns .btn{min-height:44px}.resumebtns .linkbtn{min-height:44px;padding-inline:8px}
+.homebtn{font:inherit;color:inherit;letter-spacing:inherit;text-transform:inherit;text-shadow:inherit;line-height:inherit;background:none;border:0;padding:0;margin:0;cursor:pointer;min-height:44px;text-align:left}
+.homebtn:focus-visible{outline:2px solid var(--amber);outline-offset:4px}
+#dlg{position:fixed;inset:0;z-index:80;background:rgba(0,0,0,.72);display:flex;align-items:center;justify-content:center;padding:16px}
+.din{background:var(--manila);color:var(--ink);max-width:460px;width:100%;padding:20px;border-radius:3px;display:grid;gap:12px}
+.din h2{margin:0;font-size:24px;line-height:1.1}.din p{margin:0;font-size:15.5px;line-height:1.5}.din .dch{display:grid;gap:8px}
+.din .btn{min-height:44px;width:100%}.din .btn.ghost{color:var(--ink);border:1px solid var(--ink-soft);background:transparent;box-shadow:none}
+.din .derr{color:#8a2d1f;font-weight:600}
+@media (prefers-reduced-motion:no-preference){.din{animation:dopen .25s ease-out both}}
 .gin{background:var(--manila);color:var(--ink);max-width:520px;width:100%;max-height:90vh;max-height:90dvh;overflow:auto;padding:20px;border-radius:3px;display:grid;gap:12px}
 .gin h2{margin:0;font-size:26px;line-height:1.1}.gtop{display:flex;justify-content:space-between;align-items:center}.gtop .eyebrow{color:var(--ink-soft)}.gtop .linkbtn{color:var(--ink-soft)}
 .gbody{display:grid;gap:10px;font-size:15.5px;line-height:1.5}.gbody p{margin:0}.gbody ul{margin:0;padding-left:18px;display:grid;gap:6px}
@@ -460,7 +472,7 @@ body{min-height:100vh;min-height:100dvh}
   <header>
     <div>
       <div class="eyebrow">The FPI regulation game</div>
-      <h1>Reg<span>lex</span></h1>
+      <h1><button type="button" id="homeBtn" class="homebtn" aria-label="Home">Reg<span>lex</span></button></h1>
     </div>
     <div class="meters" id="meters" hidden>
       <div class="meter rep"><span>Reputation</span><b id="score">0</b></div>
@@ -744,6 +756,7 @@ function begin(ch){
   const lens=LENGTHS.filter(n=>n<=CASES.length);if(!lens.includes(S.len))S.len=Math.max(...lens);
   const v=($("name")?.value||"").trim().slice(0,24);
   if(!v){$("nameErr").textContent="Sign the duty roster first: enter your name.";$("name").focus();return;}
+  if(pausedGet()&&!S.replaceOk){askDialog({title:"Replace your saved round?",body:"You have a saved round. Starting a new one will delete it.",choices:[{id:"replace",label:"Replace it and start",primary:false},{id:"keep",label:"Keep the saved round",primary:true}],cancelId:"keep"}).then(id=>{if(id==="replace"){pausedClear();S.replaceOk=true;try{begin(ch);}finally{S.replaceOk=false;}}});return;}
   S.name=v;lsSet("cdl-name",v);lsSet("cdl-len",String(S.len));
   lsSet("cdl-mode",S.mode);
   if(S.chOnly){const cnt=CASES.filter(c=>c.ch===S.chOnly).length,ok=lens.filter(n=>n<=cnt);S.len=ok.length?Math.min(S.len,Math.max(...ok)):cnt;}
@@ -754,6 +767,104 @@ function begin(ch){
   S.pos=posSeq(S.len,Math.random);
   draw();render();window.scrollTo({top:0});
 }
+/* ---------- pause and continue a single-player round (saved in this browser only) ---------- */
+const PAUSE_KEY="cdl-saved-round",PAUSE_VER=1;
+function pauseRound(){
+  if(!S||S.room||S.screen!=="play"||S.hist.length>=S.len||S.ended)return false;
+  const rf=k=>CASES[k].ref,pl=S.mode==="daily"||S.mode==="challenge";
+  const snap={v:PAUSE_VER,at:Date.now(),done:S.hist.length,mode:S.mode,len:S.len,level:S.level,name:S.name,score:S.score,correct:S.correct,streak:S.streak||0,strikeN:S.strikeN||0,strikesOn:!!S.strikesOn,ended:!!S.ended,suspended:!!S.suspended,rid:S.rid,pos:S.pos,oath:!!S.oath,peeked:!!S.peeked,picked:S.picked,perm:S.perm,hide:S.hide||[],f5:!!S.f5,fT:!!S.fT,ll:S.ll,chIn:S.chIn||null,chSeed:S.chSeed||null,chOnly:S.chOnly||null,
+    used:S.used.map(rf),cur:rf(S.cur),flags:{},hist:S.hist.map(h=>Object.assign({},h,{k:rf(h.k)})),
+    daily:pl&&S.daily?{key:S.daily.key,list:S.daily.list.map(rf),perms:S.daily.perms}:null,
+    leftMs:S.picked===null?Math.max(1000,S.deadline-Date.now()):0};
+  Object.keys(S.flags||{}).forEach(k=>{if(CASES[+k])snap.flags[rf(+k)]=S.flags[k];});
+  try{localStorage.setItem(PAUSE_KEY,JSON.stringify(snap));return localStorage.getItem(PAUSE_KEY)!==null;}catch(e){return false;}
+}
+function pausedGet(){try{const s=JSON.parse(localStorage.getItem(PAUSE_KEY)||"null");if(!s||s.v!==PAUSE_VER)return null;return {v:s.v,at:s.at,mode:s.mode,len:s.len,done:s.done};}catch(e){return null;}}
+function pausedClear(){try{localStorage.removeItem(PAUSE_KEY);}catch(e){}}
+function resumeRound(){
+  applyBank();
+  let s;try{s=JSON.parse(localStorage.getItem(PAUSE_KEY)||"null");}catch(e){s=null;}
+  if(!s||s.v!==PAUSE_VER)return "none";
+  const ix={};CASES.forEach((c,k)=>{ix[c.ref]=k;});
+  if([...s.used,s.cur,...s.hist.map(h=>h.k),...(s.daily?s.daily.list:[])].some(r=>ix[r]===undefined)){if(BANK.source!=="questions.csv")return "retry";pausedClear();return "stale";}
+  const flags={};Object.keys(s.flags||{}).forEach(r=>{if(ix[r]!==undefined)flags[ix[r]]=s.flags[r];});
+  Object.assign(S,{mode:s.mode,len:s.len,level:s.level,name:s.name||S.name,score:s.score,correct:s.correct,streak:s.streak,strikeN:s.strikeN,strikesOn:s.strikesOn,ended:s.ended,suspended:s.suspended,rid:s.rid,pos:s.pos,oath:s.oath,peeked:s.peeked,picked:s.picked,perm:s.perm,hide:s.hide,f5:s.f5,fT:s.fT,ll:s.ll,chIn:s.chIn||undefined,chSeed:s.chSeed||undefined,chOnly:s.chOnly,
+    used:s.used.map(r=>ix[r]),cur:ix[s.cur],flags,hist:s.hist.map(h=>Object.assign({},h,{k:ix[h.k]})),daily:s.daily?{key:s.daily.key,list:s.daily.list.map(r=>ix[r]),perms:s.daily.perms}:undefined,
+    screen:"play",view:null,promo:null,room:null,deadline:Date.now()+s.leftMs,qStart:Date.now(),lastShown:null});
+  pausedClear();render();window.scrollTo({top:0});return "ok";
+}
+/* ---------- shared confirm dialog and the Home button ---------- */
+function askDialog(o){
+  return new Promise(res=>{
+    const prev=document.activeElement,d=document.createElement("div");d.id="dlg";
+    d.innerHTML=`<div class="din" role="dialog" aria-modal="true" aria-labelledby="dlgT"><h2 id="dlgT">${esc(o.title)}</h2><p>${esc(o.body)}</p>${o.err?`<p class="derr" id="dlgErr" role="alert">${esc(o.err)}</p>`:""}<div class="dch">${o.choices.map(c=>`<button type="button" class="btn${c.primary?"":" ghost"}" data-choice="${esc(c.id)}">${esc(c.label)}</button>`).join("")}</div></div>`;
+    const done=id=>{document.removeEventListener("keydown",key,true);d.remove();try{if(prev&&prev.focus)prev.focus();}catch(e){}res(id);};
+    const key=e=>{if(e.key==="Escape"){e.preventDefault();done(o.cancelId);}
+      if(e.key==="Tab"){const b=[...d.querySelectorAll("button")],i=b.indexOf(document.activeElement);e.preventDefault();b[(i+(e.shiftKey?-1:1)+b.length)%b.length].focus();}};
+    d.addEventListener("click",e=>{const b=e.target.closest("[data-choice]");if(b)done(b.dataset.choice);else if(e.target===d)done(o.cancelId);});
+    document.addEventListener("keydown",key,true);document.body.appendChild(d);
+    const f=d.querySelector(".btn:not(.ghost)")||d.querySelector("button");if(f)f.focus();
+  });
+}
+async function goHome(){
+  if(!S||S.screen==="intro"){window.scrollTo({top:0});return;}
+  if(S.room){
+    const id=await askDialog({title:"Leave this room?",body:"You will leave the room. The others carry on.",choices:[{id:"leave",label:"Leave room"},{id:"keep",label:"Stay in the room",primary:true}],cancelId:"keep"});
+    if(id==="leave")roomLeave("");return;
+  }
+  if(S.screen==="play"){
+    const canSave=S.hist.length<S.len&&!S.ended;let err="";
+    for(;;){
+      const ch=[];if(canSave&&!err)ch.push({id:"save",label:"Save and go home",primary:true});
+      ch.push({id:"leave",label:!canSave&&!S.ended?"See results":"Leave without saving"},{id:"keep",label:"Keep playing",primary:!canSave||!!err});
+      const id=await askDialog({title:"Leave this round?",body:canSave?"Save it to carry on later, or leave without saving.":"This round is finished. See your results before you leave?",choices:ch,cancelId:"keep",err});
+      if(id==="keep")return;if(id==="leave"){if(!canSave&&!S.ended){finish();window.scrollTo({top:0});return;}break;}
+      if(pauseRound())break;
+      err="Could not save on this device. Your round is still open.";
+    }
+  }
+  S.screen="intro";S.view=null;render();window.scrollTo({top:0});
+}
+document.getElementById("homeBtn").addEventListener("click",goHome);
+const MODE_LABEL={classic:"Classic",blitz:"Market-open blitz",review:"Review my misses",daily:"File of the day",challenge:"Challenge a friend"};
+function continueHTML(){const p=pausedGet();if(!p)return "";
+  return `<section class="resume" aria-label="Saved round"><div><b>Continue your round</b><span>File ${Math.min(p.done+1,p.len)} of ${p.len} · ${esc(MODE_LABEL[p.mode]||"Classic")}</span></div><div class="resumebtns"><button class="btn" id="resumeGo" type="button">Continue</button><button class="linkbtn" id="resumeDrop" type="button">Discard</button></div></section>`;}
+const BM_KEY="cdl-bookmarks";
+function bmRaw(){try{const a=JSON.parse(lsGet(BM_KEY)||"[]");return Array.isArray(a)?a.filter(x=>x&&typeof x.ref==="string"):[];}catch(e){return [];}}
+function bmList(){const a=bmRaw();
+  if(BANK.source!=="questions.csv")return a;
+  const have=new Set(CASES.map(c=>c.ref)),b=a.filter(x=>have.has(x.ref));
+  if(b.length!==a.length)lsSet(BM_KEY,JSON.stringify(b));
+  return b;}
+function bmHas(ref){return bmRaw().some(x=>x.ref===ref);}
+function bmToggle(ref){const a=bmRaw(),i=a.findIndex(x=>x.ref===ref);
+  if(i>=0){a.splice(i,1);lsSet(BM_KEY,JSON.stringify(a));return false;}
+  a.push({ref,at:Date.now()});lsSet(BM_KEY,JSON.stringify(a));return true;}
+function starHTML(c){if(S.room)return "";const on=bmHas(c.ref);
+  return `<p class="reportp"><button class="linkbtn bmstar" type="button" data-ref="${esc(c.ref)}" aria-pressed="${on}">${on?"★ Saved":"★ Save this file"}</button></p>`;}
+function bookmarksHTML(){const a=bmList().map(x=>CASES.find(c=>c.ref===x.ref)).filter(Boolean);if(!a.length)return "";
+  return `<section class="savedlist" aria-label="Saved files"><h3>Saved files (${a.length})</h3>${a.map(c=>`<button class="linkbtn" type="button" data-study="${esc(c.ref)}"><b>${esc(c.title)}</b><span>${esc(c.ref)} · ${esc(CH[c.ch]||c.ch)}</span></button>`).join("")}</section>`;}
+function openStudy(ref){S.studyRef=ref;S.screen="study";S.view=null;render();window.scrollTo({top:0});}
+function closeStudy(){S.screen="intro";S.studyRef=null;render();window.scrollTo({top:0});}
+function renderStudy(){
+  const c=CASES.find(x=>x.ref===S.studyRef);if(!c){closeStudy();return;}
+  const perm=[0,1,2,3];
+  $("game").innerHTML=`<div class="lockbar" role="status"><span>Saved file · read only</span><span class="locknav"><button class="btn small" id="studyBack" type="button">Back to home</button></span></div>
+    ${folderHTML(c,null,[],false)}
+    <p class="q">${esc(c.q)}</p>
+    <div class="opts">${perm.map((k,j)=>`<button class="opt locked${k===c.ans?" right":" dim"}" disabled aria-disabled="true"><kbd>${j+1}</kbd><span>${esc(c.opts[k])}</span></button>`).join("")}</div>
+    <section class="debrief ok"><h3>Right answer: ${perm.indexOf(c.ans)+1}</h3>${notesHTML(c,perm,-2,"")}
+      <div><button class="btn ghost" id="studyRemove" type="button">Remove from saved</button></div></section>`;
+  $("studyBack").onclick=closeStudy;
+  $("studyRemove").onclick=()=>{bmToggle(c.ref);closeStudy();};
+  $("studyBack").focus({preventScroll:true});
+}
+document.addEventListener("click",e=>{
+  const st=e.target.closest&&e.target.closest(".bmstar");
+  if(st){const on=bmToggle(st.dataset.ref);st.setAttribute("aria-pressed",on);st.textContent=on?"★ Saved":"★ Save this file";return;}
+  const sd=e.target.closest&&e.target.closest("[data-study]");
+  if(sd)openStudy(sd.dataset.study);
+});
 function bonusStreakOf(pts,d){return pts-PTS[d];}
 /* Sound and buzz: off until the player turns it on. Web Audio, no files. */
 var SND=(function(){let ctx=null,on=lsGet("cdl-snd")==="1";
@@ -879,6 +990,7 @@ function render(){
   if(S.screen==="roomconsole")return renderRoomConsole();
   if(S.screen==="roomreject")return renderRoomReject();
   if(S.screen==="roomerr")return renderRoomErr();
+  if(S.screen==="study")return renderStudy();
   if(S.screen==="intro")return renderIntro();
   if(S.screen==="end")return renderEnd();
   if(S.view!==null)return renderLocked();
@@ -892,6 +1004,7 @@ function renderIntro(){
     <p class="lede">Real situations from FPI custody desks: investor groups, category changes, KYC, investment limits, SWAGAT-FI and GS-FPI. Get one right and the next file is harder. Miss one and it eases off.</p>
     <p class="note" style="margin:6px 0 0"><button class="linkbtn" data-guide type="button">New here? How to play (1 minute)</button></p>
     <div class="row" style="margin:0">${sndBtn()}</div>
+    ${continueHTML()}
     <article class="folder startfile" data-tab="Open a new case">
       <div class="startgrid">
         <div><label for="name">Detective name</label><input type="text" id="name" maxlength="24" autocomplete="nickname" placeholder="e.g. Kishan S."></div>
@@ -917,6 +1030,7 @@ function renderIntro(){
       <p class="note">There's no league table: your score is shown only to you. Your name and answers are saved privately after each answer so the game's creator can improve the cases.</p>
     </article>
     ${dueHTML()}
+    ${bookmarksHTML()}
     <details class="more" ${(careerGet()>0||progressHTML())?"open":""}><summary>Your progress, badges and how it works</summary>
     <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}${streakHTML()}</p>
     ${progressHTML()}${badgesPanel()}
@@ -934,6 +1048,8 @@ function renderIntro(){
   document.querySelectorAll(".tog[data-st]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-strikes",lsGet("cdl-strikes")==="1"?"0":"1");renderIntro();});
   document.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{S.name=$("name").value;if(!(b.dataset.m==="challenge"&&S.mode==="challenge"))S.chIn=null;S.mode=b.dataset.m;lsSet("cdl-mode",S.mode);renderIntro();});
   $("go").onclick=()=>begin();
+  if($("resumeGo"))$("resumeGo").onclick=async()=>{await BANK.ready;applyBank();const r=resumeRound();if(r!=="ok"){S.screen="intro";render();const e=$("nameErr");if(e)e.textContent=r==="stale"?"That saved round is out of date.":r==="retry"?"Could not load the question bank. Check your connection and try again.":"Nothing to continue.";}};
+  if($("resumeDrop"))$("resumeDrop").onclick=()=>{pausedClear();render();};
   if($("dueGo"))$("dueGo").onclick=()=>{S.mode="review";begin();};
   document.querySelectorAll("[data-wk]").forEach(b=>b.onclick=()=>{S.mode="classic";begin(b.dataset.wk);});
   $("hostRoom").onclick=()=>{S.name=$("name").value||S.name;S.screen="roomhost";render();window.scrollTo({top:0});};
@@ -959,6 +1075,7 @@ function notesHTML(c,perm,picked,mineLabel){
       <div><p class="sec">False leads</p><ul class="leads">${perm.filter(k=>k!==c.ans).map(k=>`<li class="${k===picked?"mine":""}"><b>${pos(k)}. ${esc(c.opts[k])}${k===picked?" ("+mineLabel+")":""}</b>${esc(c.no[k])}</li>`).join("")}</ul></div>
       <div class="law"><p class="sec">What the regulation says</p>${lawHTML(c)}</div>
       <span class="cite">Filed under: ${esc(c.cite)}</span>
+      ${picked===-2?"":starHTML(c)}
       <p class="reportp"><button class="linkbtn" type="button" data-rep="${esc(c.ref)}">Report a problem with this file</button></p>`;
 }
 /* answered files other than the live one can be revisited, read-only */
@@ -1157,7 +1274,7 @@ function renderEnd(){
   if(S.room)roomPaintLive();
 }
 document.addEventListener("keydown",e=>{
-  if(!S||S.screen!=="play"||e.target.tagName==="INPUT"||!$("drawer").hidden)return;
+  if(!S||S.screen!=="play"||e.target.tagName==="INPUT"||!$("drawer").hidden||$("dlg"))return;
   if(S.view!==null){
     if(e.key==="ArrowLeft")openReview(S.view-1);
     else if(e.key==="ArrowRight")openReview(S.view+1);
@@ -1207,7 +1324,7 @@ let lastTick=Date.now();
 setInterval(()=>{
   const now=Date.now(),dt=now-lastTick;lastTick=now;
   if(!S||S.screen!=="play"||S.mode!=="blitz"||S.picked!==null)return;
-  if(S.view!==null||!$("drawer").hidden){S.deadline+=dt;return;}
+  if(S.view!==null||!$("drawer").hidden||$("dlg")){S.deadline+=dt;return;}
   const left=S.deadline-now,bar=$("tbar");
   if(bar){bar.style.width=Math.min(100,Math.max(0,100*left/BMS()))+"%";$("tsec").textContent=Math.max(0,Math.ceil(left/1000))+"s";$("timer").classList.toggle("low",left<15000);}
   if(left<=0)pick(-1);
