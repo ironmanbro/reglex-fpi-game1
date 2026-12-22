@@ -1103,7 +1103,7 @@ function renderIntro(){
       <section class="pubwrap" aria-live="polite" aria-label="Open rooms"><div class="eyebrow">Open rooms <span id="pubcount"></span></div><div id="pubrooms"><p class="note">Looking for open rooms…</p></div></section>
       <p class="note">Rooms: play the same files with friends or colleagues and compete on a live board. No sign-in.</p>
       </details>
-      <p class="note">There's no league table: your score is shown only to you. Your name and answers are saved privately after each answer so the game's creator can improve the cases.</p>
+      <p class="note">No public scores. Your name (if you give one), answers, a random device ID and your role are saved privately to improve the game; Cloudflare counts visits without cookies.</p>
     </article>
     ${dueHTML()}
     ${bookmarksHTML()}
@@ -1962,6 +1962,8 @@ async function pubPoll(){
   S.pubT=setTimeout(pubPoll,6000);
 }
 
+/* visit counting: Cloudflare Web Analytics, cookieless, only when config.js holds a token */
+if(CFG_FILE.cfAnalyticsToken){const s=document.createElement("script");s.defer=true;s.src="https://static.cloudflareinsights.com/beacon.min.js";s.setAttribute("data-cf-beacon",JSON.stringify({token:CFG_FILE.cfAnalyticsToken}));document.head.appendChild(s);}
 start();BANK.ready=loadBank();roomBoot();
 
 /* change log, install prompt, service worker */

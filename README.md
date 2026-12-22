@@ -36,6 +36,14 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 
 **Where the right answer sits.** The position of the correct option (A to D) is planned for each round, not left to chance: never the same position three times in a row, no A,B,A,B pattern, no A,B,C staircase, and all four positions used about equally. Daily and room rounds plan it from the same seed, so everyone sees the same order.
 
+## Quick start and roles
+
+- **Play today's 5 files**: one tap, no name needed (saved as `Player-XXXX`). Same five files for everyone that day, difficulty 1, 1, 2, 2, 3. Other modes sit under "More ways to play".
+- **Roles** (optional): Custody/DDP, Global custodian/FPI, Fund/broker/adviser, Just learning. In Classic and Blitz the role's topics are drawn twice as often (`ROLE_TOPICS` in `index.html`). A first-time player's first two files are Rookie.
+- **Glossary**: `GLOSSARY` in `index.html`; every entry has its source. Add a term only with one.
+- **Database**: run `supabase/first5.sql` once, before deploying. It allows 5-file rounds and stores an anonymous device id and role.
+- **Visits**: put a Cloudflare Web Analytics token in `config.js` (`cfAnalyticsToken`). Empty means no beacon.
+
 ## How cases are picked and scored
 
 **Picker** (`drawNext` in `index.html`): weighted random draw over cases not yet used in the round. A case's weight is

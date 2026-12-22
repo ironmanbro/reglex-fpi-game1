@@ -98,4 +98,14 @@ const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexO
  ok('a term only in the facts is listed under the question',await p.evaluate(()=>[...document.querySelectorAll('.termline .term')].map(e=>e.textContent).join()==='PoA'));
  ok('no term inside facts or answers, whole words only, text stays escaped',await p.evaluate(()=>!document.querySelector('.fl .term,.opt .term')&&![...document.querySelectorAll('.term')].some(e=>e.textContent==='TM')&&!document.querySelector('.evidence b')));
  await p.context().close();}
+
+/* ---- task 7: visit counting, privacy line ---- */
+{const p=await open();const q=await p.evaluate(()=>document.querySelectorAll('script[src*="cloudflareinsights"]').length);
+ const txt=await p.textContent('.startfile');ok('no token, no beacon; privacy line says what is saved',q===0&&/random device ID/.test(txt)&&/Cloudflare/.test(txt),q);await p.context().close();}
+{const c=await b.newContext();await c.route('**/rest/v1/**',r=>r.fulfill({status:200,contentType:'application/json',body:'[]'}));
+ await c.route('**/config.js*',r=>r.fulfill({status:200,contentType:'application/javascript',body:'window.CDL_CONFIG={cfAnalyticsToken:"test-token"};'}));
+ await c.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({status:200,contentType:'application/javascript',body:''}));
+ const p=await c.newPage();const viol=[];p.on('console',m=>{if(/Content Security/i.test(m.text()))viol.push(m.text().slice(0,120));});await p.goto(BASE+'/');await p.waitForTimeout(800);
+ const s=await p.evaluate(()=>[...document.querySelectorAll('script[src*="cloudflareinsights"]')].map(e=>e.getAttribute('data-cf-beacon')));
+ ok('token loads the beacon without a CSP violation',s.length===1&&/test-token/.test(s[0])&&!viol.length,JSON.stringify([s,viol]));await c.close();}
 await b.close();})();
