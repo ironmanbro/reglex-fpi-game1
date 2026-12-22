@@ -11,7 +11,7 @@ pw.chromium.launch = async (...a) => {
     /* older scripts drive the controls folded under "More ways to play": open it for them. first5.js tests the fold itself. */
     if (!/first5\.js$/.test(process.argv[1] || '')) await c.addInitScript(() => {
       const seen = new WeakSet();
-      new MutationObserver(() => { const d = document.getElementById('ways'); if (d && !seen.has(d)) { seen.add(d); d.open = true; } }).observe(document, { childList: true, subtree: true });
+      new MutationObserver(() => { for (const id of ['ways', 'endmore']) { const d = document.getElementById(id); if (d && !seen.has(d)) { seen.add(d); d.open = true; } } }).observe(document, { childList: true, subtree: true });
     });
     return c;
   };

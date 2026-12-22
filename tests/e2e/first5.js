@@ -71,4 +71,17 @@ const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexO
  await p.click('#next');await p.waitForTimeout(250);
  ok('phone status row never spills off screen',await p.evaluate(()=>[...document.querySelectorAll('.hud *')].every(e=>e.getBoundingClientRect().right<=390.5)));
  ok('no page errors (phone)',p.errs.length===0,p.errs.join('|'));await p.context().close();}
+
+/* ---- task 5: end screen and readability ---- */
+{const p=await open({vp:{width:390,height:664},ctx:{isMobile:true,hasTouch:true}});await p.click('#quick');await p.waitForSelector('.folder:not(.startfile)');
+ for(let i=0;i<5;i++){await answer(p,true);await p.click('#next');await p.waitForTimeout(250);await p.keyboard.press('Escape');}
+ await p.waitForSelector('#again');
+ const vis=await p.evaluate(()=>[...document.querySelectorAll('.report button,.report a')].filter(e=>e.getClientRects().length&&e.checkVisibility()).map(e=>e.id));
+ ok('end screen leads with challenge and play again',vis.join()==='challengeBtn,again'&&await p.evaluate(()=>!document.getElementById('endmore').open),vis.join());
+ await p.evaluate(()=>{window.__sh=[];navigator.share=async d=>{window.__sh.push(d);};});await p.click('#challengeBtn');
+ ok('challenge shares the round with its link',await p.evaluate(()=>window.__sh.length===1&&/\?daily=1/.test(window.__sh[0].text)));
+ await p.click('#endmore>summary');await p.fill('#endname','Asha');await p.click('#endnameSave');
+ ok('a name can be added after the round',await p.evaluate(()=>S.name==='Asha'&&localStorage.getItem('cdl-name')==='Asha'&&document.querySelector('.report p').textContent.startsWith('Asha')));
+ ok('edge shading sits behind the page',await p.evaluate(()=>+getComputedStyle(document.body,'::after').zIndex<+getComputedStyle(document.querySelector('.wrap')).zIndex));
+ ok('no page errors (end)',p.errs.length===0,p.errs.join('|'));await p.context().close();}
 await b.close();})();

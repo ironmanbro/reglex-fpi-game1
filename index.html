@@ -39,7 +39,7 @@
 html{-webkit-text-size-adjust:100%;background:var(--night)}
 body{margin:0;min-height:100vh;background:radial-gradient(120% 80% at 50% -10%,#241d14 0%,var(--night) 60%) fixed,var(--night);color:var(--bone);font-family:var(--f-body);font-size:16.5px;line-height:1.6}
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
-body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:49;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55) 100%)}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.3) 100%)}
 [hidden]{display:none!important}
 .startfile .btn.quick{background:#b23a28;font-size:19px;min-height:56px;width:100%;max-width:380px}
 .others>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-family:var(--f-type);font-size:13px;color:var(--amber)}
@@ -490,6 +490,9 @@ body{min-height:100vh;min-height:100dvh}
   body[data-screen=play] .opt{padding-block:9px;font-size:15px;line-height:1.35}
   .nextrow{position:sticky;bottom:0;z-index:5;background:var(--night);padding:8px 0 max(8px,env(safe-area-inset-bottom,0px))}.nextrow .btn{width:100%}
 }
+/* typewriter stays for labels and case facts; running text is the serif */
+.linkbtn,.mode small,.flaghint,.cite{font-family:var(--f-body)}
+.endname{align-items:center}.endname input{min-height:44px;flex:1;min-width:140px;font:inherit;padding:6px 10px;background:var(--desk-2);color:var(--bone);border:1px solid var(--rule)}
 </style>
 </head>
 <body>
@@ -1313,7 +1316,10 @@ function renderEnd(){
     ${S.room?"":`${S.promo?`<p class="promo">Promoted: ${esc(S.promo)}</p>`:""}${S.newBadges&&S.newBadges.length?`<div class="newb"><div class="eyebrow">New badge${S.newBadges.length>1?"s":""}</div>${badgeChips(S.newBadges)}</div>`:""}<p class="career">Career rank: <b>${esc(S.career.name)}</b>${S.career.next?" · "+S.career.toNext+" reputation to "+esc(S.career.next):" · top rank"}</p>`}
     <pre class="grid" id="shareTxt" style="font-family:var(--f-type);white-space:pre-wrap;margin:8px 0">${esc(shareText())}</pre>
     ${S.mode==="challenge"&&!S.room?`<p class="note" id="chres">${S.chIn?esc(chResult())+" ":""}Share the card: your friend plays the same ten files.</p>`:""}
-    <div class="row"><button class="btn" id="share">Copy scorecard</button><button class="btn ghost" id="shareNative">Share</button><a class="btn ghost" id="shareWa" target="_blank" rel="noopener" href="${esc(WA(shareText()))}">WhatsApp</a><button class="btn ghost" id="shareImg">Save as image</button>${S.room?"":`<button class="btn" id="again">Play another round</button><button class="btn ghost" id="rename">Change name</button>`}</div>
+    ${(()=>{const tools=`<button class="btn" id="share">Copy scorecard</button><button class="btn ghost" id="shareNative">Share</button><a class="btn ghost" id="shareWa" target="_blank" rel="noopener" href="${esc(WA(shareText()))}">WhatsApp</a><button class="btn ghost" id="shareImg">Save as image</button>`;
+      return S.room?`<div class="row">${tools}</div>`:`<div class="row"><button class="btn" id="challengeBtn" type="button">Challenge a colleague</button><button class="btn ghost" id="again">Play again</button></div>
+    <details class="more" id="endmore"><summary>More</summary><div class="row">${tools}</div>
+      <div class="row endname"><label for="endname">Your name on shared cards</label><input type="text" id="endname" maxlength="24" autocomplete="nickname" value="${esc(typedName())}"><button class="btn ghost" id="endnameSave" type="button">Save name</button></div></details>`;})()}
   </section>
   ${S.room?roomEndPanel():""}
   <section class="panel review" aria-labelledby="revTitle">
@@ -1342,7 +1348,10 @@ function renderEnd(){
   $("shareNative").onclick=e=>shareOut(shareText(),"",e.currentTarget);
   $("share").onclick=async()=>{const t=shareText();try{await navigator.clipboard.writeText(t);$("share").textContent="Copied";}catch(e){$("share").textContent="Select and copy the card above";}};
   if($("again"))$("again").onclick=()=>{if(S.mode==="daily")S.mode=lsGet("cdl-mode")||"classic";S.screen="intro";render();setTimeout(()=>begin(),0);};
-  if($("rename"))$("rename").onclick=()=>{S.screen="intro";render();};
+  if($("challengeBtn"))$("challengeBtn").onclick=e=>shareOut(shareText(),"",e.currentTarget);
+  if($("endnameSave"))$("endnameSave").onclick=()=>{const v=$("endname").value.trim().slice(0,24);if(!v)return;const old=S.name;S.name=v;lsSet("cdl-name",v);
+    document.querySelector(".report>p").textContent=document.querySelector(".report>p").textContent.replace(old+",",()=>v+",");
+    $("shareTxt").textContent=shareText();$("shareWa").href=WA(shareText());$("endnameSave").textContent="Saved";};
   if($("rexit"))$("rexit").onclick=()=>roomLeave();
   if($("rrem"))$("rrem").onclick=roomRematch;
   wireExport();
