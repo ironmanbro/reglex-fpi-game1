@@ -8,6 +8,11 @@ pw.chromium.launch = async (...a) => {
   const prep = async c => {
     if (!process.env.LIVE_DB) await c.route('**/rest/v1/**', r => r.abort());
     if (!process.env.SHOW_GUIDE) await c.addInitScript(() => { try { localStorage.setItem('cdl-guide', '1'); } catch (e) {} });
+    /* older scripts drive the controls folded under "More ways to play": open it for them. first5.js tests the fold itself. */
+    if (!/first5\.js$/.test(process.argv[1] || '')) await c.addInitScript(() => {
+      const seen = new WeakSet();
+      new MutationObserver(() => { const d = document.getElementById('ways'); if (d && !seen.has(d)) { seen.add(d); d.open = true; } }).observe(document, { childList: true, subtree: true });
+    });
     return c;
   };
   b.newContext = async (...x) => prep(await nc(...x));

@@ -8,8 +8,9 @@ const fresh=async(vp,url,seed)=>{const c=await b.newContext({viewport:vp||{width
   const p=await c.newPage();p.viol=[];p.on('console',m=>{if(/Content Security/i.test(m.text()))p.viol.push(m.text().slice(0,100));});p.on('pageerror',e=>p.viol.push(e.message));
   if(seed)await p.addInitScript(seed);await p.goto(BASE+(url||'/'));await p.waitForSelector(/room=/.test(url||'')?'#game':'#go');return p;};
 let p=await fresh();
-await p.waitForSelector('#guide:not([hidden])',{timeout:4000}).catch(()=>{});
-ok('new visitor sees the guide automatically',await p.isVisible('#guide'));
+await p.waitForTimeout(1500);
+ok('new visitor is not interrupted',!(await p.isVisible('#guide')));
+await p.click('.hero [data-guide]');
 ok('starts at step 1 of 5, no Back button',/Step 1 of 5/.test(await p.textContent('#gstep'))&&!(await p.isVisible('#gback')));
 const pts=await p.evaluate(()=>PTS);
 let txt='';for(let i=0;i<4;i++){txt+=await p.textContent('#gbody');await p.click('#gnext');}
@@ -31,12 +32,12 @@ ok('returning player (saved name) is not interrupted',!(await p.isVisible('#guid
 p=await fresh(null,'/?room=BCDFG');await p.waitForTimeout(1500);
 ok('arriving through a room link is not interrupted',!(await p.isVisible('#guide')));await p.context().close();
 // focus stays inside the dialog
-p=await fresh();await p.waitForSelector('#guide:not([hidden])');
+p=await fresh();await p.click('.hero [data-guide]');
 await p.keyboard.press('Tab');await p.keyboard.press('Tab');await p.keyboard.press('Tab');await p.keyboard.press('Tab');
 ok('Tab keeps focus inside the guide',await p.evaluate(()=>document.getElementById('guide').contains(document.activeElement)));await p.context().close();
 // small phone
 for(const vp of [{width:360,height:640},{width:390,height:844}]){
-  p=await fresh(vp);await p.waitForSelector('#guide:not([hidden])');let allVisible=true,minH=999,over=false;
+  p=await fresh(vp);await p.click('.hero [data-guide]');let allVisible=true,minH=999,over=false;
   for(let i=0;i<5;i++){
     const r=await p.evaluate(()=>{const n=document.getElementById('gnext').getBoundingClientRect(),g=document.querySelector('.gin').getBoundingClientRect();return {nb:n.bottom,nh:n.height,vh:innerHeight,gb:g.bottom,sw:document.documentElement.scrollWidth,cw:document.documentElement.clientWidth};});
     if(r.nb>r.vh+1||r.nb<0)allVisible=false;minH=Math.min(minH,r.nh);if(r.sw>r.cw)over=true;

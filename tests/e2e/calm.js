@@ -43,7 +43,7 @@ const mv=await p.evaluate(()=>[...document.querySelectorAll('#game *')].filter(e
 ok('reduced motion removes all motion',mv===0,mv);
 
 p=await open({width:1280,height:800});
-const st=await p.evaluate(()=>document.querySelector('#go').getBoundingClientRect().bottom);
+const st=await p.evaluate(()=>document.querySelector('#quick').getBoundingClientRect().bottom);
 ok('start button visible without scrolling (laptop)',st<=800,Math.round(st));
 ok('progress and badges still reachable',await p.evaluate(()=>{const d=document.querySelector('details.more');return !!d&&d.querySelectorAll('*').length>3;}));
 // review fixes: hint stays on the file where it first showed; ? reopens it later; due banner sits below the start button
@@ -57,6 +57,6 @@ ok('? shows the hint again',await p.isVisible('.flaghint'));
 await p.click('.qmark');await p.waitForTimeout(150);
 ok('? hides the hint again',!(await p.isVisible('.flaghint')));
 p=await open({width:1280,height:800});
-const dueGo=await p.evaluate(()=>{window.dueHTML=()=>'<div class="due" style="height:70px"><button id="dueGo" class="btn">Review now</button></div>';renderIntro();return document.querySelector('#go').getBoundingClientRect().bottom;});
+const dueGo=await p.evaluate(()=>{window.dueHTML=()=>'<div class="due" style="height:70px"><button id="dueGo" class="btn">Review now</button></div>';renderIntro();return document.querySelector('#quick').getBoundingClientRect().bottom;});
 ok('start button stays on screen when files are due',dueGo<=800,Math.round(dueGo));
 await b.close();})();

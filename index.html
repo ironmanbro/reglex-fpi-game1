@@ -41,6 +41,9 @@ body{margin:0;min-height:100vh;background:radial-gradient(120% 80% at 50% -10%,#
 body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:49;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55) 100%)}
 [hidden]{display:none!important}
+.startfile .btn.quick{background:#b23a28;font-size:19px;min-height:56px;width:100%;max-width:380px}
+.roles{flex-wrap:wrap}.roles .tog{min-height:44px}.roles .tog[aria-pressed="true"]{background:var(--ink);color:var(--manila)}
+#ways>summary{color:var(--ink)}
 .wrap{max-width:1200px;margin:0 auto;padding-block:max(20px,env(safe-area-inset-top,0px)) 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:22px;position:relative;z-index:1}
 /* header */
 header{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 28px;padding-bottom:14px;border-bottom:1px solid var(--rule)}
@@ -594,7 +597,7 @@ function planFor(seedStr,plan,elig){
   });
   return {list,perms};
 }
-function dailyPlan(){const key=todayKey();return Object.assign({key},planFor("reglex-"+key,[1,1,2,2,2,2,3,3,3,3]));}
+function dailyPlan(){const key=todayKey();return Object.assign({key},planFor("reglex-"+key,[1,1,2,2,3]));}
 function pickTxt(h,c){return h.picked<0?"(time ran out)":(c.opts[h.picked]||"");}
 function progressHTML(){
   const cs=memGet().cs||{},rows=Object.keys(CH).filter(k=>cs[k]&&cs[k].a>0).map(k=>({k,a:cs[k].a,c:cs[k].c,p:Math.round(100*cs[k].c/cs[k].a)})).sort((x,y)=>x.p-y.p);
@@ -690,6 +693,11 @@ function newId(){
 const ROLES=["custody","global","fund","learn"];
 let pidMem="",roleMem="";
 function playerId(){let v=lsGet("cdl-pid")||pidMem;if(!/^[0-9a-f-]{36}$/i.test(v)){v=newId();lsSet("cdl-pid",v);}pidMem=v;return v;}
+const anonName=()=>"Player-"+playerId().slice(0,4).toUpperCase();
+/* what goes in a name box: never the automatic name */
+const typedName=()=>S.name===anonName()?"":(S.name||"");
+function roleSet(r){roleMem=r;lsSet("cdl-role",r);}
+const ROLE_LABEL={custody:"Custody/DDP",global:"Global custodian/FPI",fund:"Fund/broker/adviser",learn:"Just learning"};
 function roleGet(){const r=lsGet("cdl-role")||roleMem;return ROLES.includes(r)?r:"";}
 let saveQ=Promise.resolve();
 function saveRound(){
@@ -759,15 +767,21 @@ function drawNext(){
   return avail[avail.length-1];
 }
 function draw(){const P=S.room?S.room.plan:(S.mode==="daily"||S.mode==="challenge")?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.oath=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();if(!S.room){const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;S.hide=[];S.f5=false;S.fT=false;}
+/* the one-tap daily: waits for the real bank so everyone is dealt the same five files */
+async function quickStart(){
+  await BANK.ready;if(S.screen!=="intro")return;
+  S.name=($("name")&&$("name").value)||S.name;
+  S.prevMode=S.mode;S.mode="daily";S.quick=true;begin();
+}
 function begin(ch){
   S.chOnly=typeof ch==="string"?ch:null;
   applyBank();
-  const lens=LENGTHS.filter(n=>n<=CASES.length);if(!lens.includes(S.len))S.len=Math.max(...lens);
+  const lens=LENGTHS.filter(n=>n<=CASES.length);if(!lens.includes(S.len)){const want=+lsGet("cdl-len");S.len=lens.includes(want)?want:lens.includes(10)?10:Math.max(...lens);}
   const v=($("name")?.value||"").trim().slice(0,24);
-  if(!v){$("nameErr").textContent="Sign the duty roster first: enter your name.";$("name").focus();return;}
-  if(pausedGet()&&!S.replaceOk){askDialog({title:"Replace your saved round?",body:"You have a saved round. Starting a new one will delete it.",choices:[{id:"replace",label:"Replace it and start",primary:false},{id:"keep",label:"Keep the saved round",primary:true}],cancelId:"keep"}).then(id=>{if(id!=="replace"){if(S.prevMode){S.mode=S.prevMode;S.prevMode=null;}return;}S.prevMode=null;if(id==="replace"){pausedClear();S.replaceOk=true;try{begin(ch);}finally{S.replaceOk=false;}}});return;}
-  S.name=v;lsSet("cdl-name",v);lsSet("cdl-len",String(S.len));
-  lsSet("cdl-mode",S.mode==="saved"?"classic":S.mode);
+  if(pausedGet()&&!S.replaceOk){askDialog({title:"Replace your saved round?",body:"You have a saved round. Starting a new one will delete it.",choices:[{id:"replace",label:"Replace it and start",primary:false},{id:"keep",label:"Keep the saved round",primary:true}],cancelId:"keep"}).then(id=>{if(id!=="replace"){S.quick=false;if(S.prevMode){S.mode=S.prevMode;S.prevMode=null;}return;}S.prevMode=null;if(id==="replace"){pausedClear();S.replaceOk=true;try{begin(ch);}finally{S.replaceOk=false;}}});return;}
+  S.name=v||typedName()||anonName();if(S.name!==anonName())lsSet("cdl-name",S.name);lsSet("cdl-len",String(S.len));
+  if(!S.quick)lsSet("cdl-mode",S.mode==="saved"?"classic":S.mode);
+  S.quick=false;
   if(S.chOnly){const cnt=CASES.filter(c=>c.ch===S.chOnly).length,ok=lens.filter(n=>n<=cnt);S.len=ok.length?Math.min(S.len,Math.max(...ok)):cnt;}
   Object.assign(S,{ll:{f:1,t:1},screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId(),flags:{},promo:null,strikeN:0,strikesOn:lsGet("cdl-strikes")==="1",ended:false,suspended:false,oath:false});
   if(S.mode==="daily"){S.daily=dailyPlan();S.len=S.daily.list.length;}
@@ -1025,6 +1039,12 @@ function renderIntro(){
     <div class="row" style="margin:0">${sndBtn()}</div>
     ${continueHTML()}
     <article class="folder startfile" data-tab="Open a new case">
+      <div class="row" style="margin:0"><button class="btn quick" id="quick" type="button">Play today's 5 files</button></div>
+      <p class="note" style="margin:6px 0 0">No name needed · same files for everyone today${+lsGet("cdl-daily-"+todayKey())?" · your best "+lsGet("cdl-daily-"+todayKey()):""}</p>
+      <p class="err" id="nameErr"></p>
+      <div><span class="lab" id="roleLabel">I work in (optional)</span><div class="lens roles" id="roles" role="group" aria-labelledby="roleLabel">${ROLES.map(r=>`<button class="tog" type="button" data-role="${r}" aria-pressed="${roleGet()===r}">${ROLE_LABEL[r]}</button>`).join("")}</div></div>
+      <div class="row" style="margin-top:14px"><button class="btn ghost" id="hostRoom">Host a room</button><button class="btn ghost" id="joinRoom">Join a room</button></div>
+      <details class="more" id="ways" ${S.waysOpen||S.chIn?"open":""}><summary>More ways to play</summary>
       <div class="startgrid">
         <div><label for="name">Detective name</label><input type="text" id="name" maxlength="24" autocomplete="nickname" placeholder="e.g. Kishan S."></div>
         <div><span class="lab" id="lenLabel">Files this round</span>
@@ -1035,17 +1055,16 @@ function renderIntro(){
           <button class="mode" role="radio" aria-checked="${S.mode==="classic"}" data-m="classic">Classic<small>Take your time</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="blitz"}" data-m="blitz">Market-open blitz<small>${BMS()/1000} seconds a file, speed bonus</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="review"}" data-m="review" ${reviewPool().length?"":"disabled"}>Review my misses<small>${reviewPool().length?dueSet().size+" due today · "+reviewPool().length+" waiting in all":"Nothing to review yet. Missed files collect here"}</small></button>
-          <button class="mode" role="radio" aria-checked="${S.mode==="daily"}" data-m="daily">File of the day${+lsGet("cdl-daily-"+todayKey())?"":" <em class=\"newtag\">New today</em>"}<small>${todayKey()} · same 10 files for everyone${+lsGet("cdl-daily-"+todayKey())?" · your best "+lsGet("cdl-daily-"+todayKey()):""}</small></button>
+          <button class="mode" role="radio" aria-checked="${S.mode==="daily"}" data-m="daily">File of the day${+lsGet("cdl-daily-"+todayKey())?"":" <em class=\"newtag\">New today</em>"}<small>${todayKey()} · same 5 files for everyone${+lsGet("cdl-daily-"+todayKey())?" · your best "+lsGet("cdl-daily-"+todayKey()):""}</small></button>
           <button class="mode" role="radio" aria-checked="${S.mode==="challenge"}" data-m="challenge">${S.chIn?esc(S.chIn.by)+"'s challenge":"Challenge a friend"}<small>${S.chIn?"Same 10 files as "+esc(S.chIn.by)+". Beat "+S.chIn.s+" reputation":"10 set files. Share the link after, your friend plays the same ones"}</small></button>
         </div>
         ${S.chIn&&S.mode==="challenge"?`<p class="note" id="chnote" style="margin:10px 0 0"><b>${esc(S.chIn.by)}</b> cleared ${S.chIn.c} of 10 for ${S.chIn.s} reputation. Play the same ten files and beat it.</p>`:""}
         <div style="margin-top:12px"><span class="lab" id="stLabel">Stakes</span><div class="lens"><button class="tog" role="checkbox" aria-checked="${lsGet("cdl-strikes")==="1"}" data-st="1">Audit strikes: three wrong calls and your licence is suspended</button></div><p class="note" style="margin:6px 0 0">On Inspector files you can also certify under oath: right doubles the points, wrong costs up to 300.</p></div>
         ${S.mode==="blitz"?`<div style="margin-top:12px"><span class="lab" id="btLabel">Time per file</span><div class="lens" role="radiogroup" aria-labelledby="btLabel">${[60000,45000].map(v=>`<button class="len" role="radio" aria-checked="${BMS()===v}" data-bt="${v}">${v/1000}s</button>`).join("")}</div></div>`:""}</div>
-      <div class="row"><button class="btn" id="go">Open the first file</button></div>
-      <div class="row" style="margin-top:10px"><button class="btn ghost" id="hostRoom">Host a room</button><button class="btn ghost" id="joinRoom">Join a room</button></div>
+      <div class="row"><button class="btn ghost" id="go">Open the first file</button></div>
       <section class="pubwrap" aria-live="polite" aria-label="Open rooms"><div class="eyebrow">Open rooms <span id="pubcount"></span></div><div id="pubrooms"><p class="note">Looking for open rooms…</p></div></section>
       <p class="note">Rooms: play the same files with friends or colleagues and compete on a live board. No sign-in.</p>
-      <p class="err" id="nameErr"></p>
+      </details>
       <p class="note">There's no league table: your score is shown only to you. Your name and answers are saved privately after each answer so the game's creator can improve the cases.</p>
     </article>
     ${dueHTML()}
@@ -1060,7 +1079,10 @@ function renderIntro(){
     </ul>
     </details>
   </section>`;
-  $("name").value=S.name||"";
+  $("name").value=typedName();
+  $("ways").ontoggle=e=>{S.waysOpen=e.target.open;};
+  $("quick").onclick=()=>quickStart();
+  document.querySelectorAll("#roles button").forEach(b=>b.onclick=()=>{S.name=$("name").value;roleSet(roleGet()===b.dataset.role?"":b.dataset.role);renderIntro();});
   if($("progClear"))$("progClear").onclick=()=>{if(confirm("Clear your chapter progress and the list of missed files on this device?")){const m=memGet();delete m.cs;delete m.cm;memSet(m);if(S.mode==="review")S.mode="classic";renderIntro();}};
   document.querySelectorAll(".len[data-n]").forEach(b=>b.onclick=()=>{S.name=$("name").value;S.len=+b.dataset.n;lsSet("cdl-len",String(S.len));renderIntro();});
   document.querySelectorAll(".len[data-bt]").forEach(b=>b.onclick=()=>{S.name=$("name").value;lsSet("cdl-bt",b.dataset.bt);renderIntro();});
@@ -1286,7 +1308,7 @@ function renderEnd(){
   $("shareImg").onclick=e=>saveScoreImage(e.currentTarget);
   $("shareNative").onclick=e=>shareOut(shareText(),"",e.currentTarget);
   $("share").onclick=async()=>{const t=shareText();try{await navigator.clipboard.writeText(t);$("share").textContent="Copied";}catch(e){$("share").textContent="Select and copy the card above";}};
-  if($("again"))$("again").onclick=()=>{S.screen="intro";render();setTimeout(()=>begin(),0);};
+  if($("again"))$("again").onclick=()=>{if(S.mode==="daily")S.mode=lsGet("cdl-mode")||"classic";S.screen="intro";render();setTimeout(()=>begin(),0);};
   if($("rename"))$("rename").onclick=()=>{S.screen="intro";render();};
   if($("rexit"))$("rexit").onclick=()=>roomLeave();
   if($("rrem"))$("rrem").onclick=roomRematch;
@@ -1560,7 +1582,7 @@ function renderRoomHost(){
     <div class="row"><button class="btn" id="rcreate">Open the room</button><button class="btn ghost" id="rback">Back</button></div>
     <p class="err" id="rmsg"></p>
   </article></section>`;
-  if($("rname"))$("rname").value=S.name||lsGet("cdl-name")||"";
+  if($("rname"))$("rname").value=typedName()||lsGet("cdl-name")||"";
   document.querySelectorAll("#game .len").forEach(b=>b.onclick=()=>{S.name=$("rname")?$("rname").value:S.name;rs.n=+b.dataset.n;renderRoomHost();});
   document.querySelectorAll("#game .mode[data-ch]").forEach(b=>b.onclick=()=>{
     S.name=$("rname")?$("rname").value:S.name;const c=b.dataset.ch,at=rs.chs.indexOf(c);if(at<0)rs.chs.push(c);else rs.chs.splice(at,1);renderRoomHost();});
@@ -1579,7 +1601,7 @@ function renderRoomJoin(){
     <div class="row"><button class="btn" id="jgo">Ask to join</button><button class="btn ghost" id="jback">Back</button></div>
     <p class="err" id="rmsg"></p>
   </article></section>`;
-  $("jcode").value=S.joinCode||"";$("jname").value=S.name||lsGet("cdl-name")||"";
+  $("jcode").value=S.joinCode||"";$("jname").value=typedName()||lsGet("cdl-name")||"";
   $("jgo").onclick=roomJoin;$("jback").onclick=()=>{S.joinCode="";if(location.search.includes("room="))history.replaceState(null,"",location.pathname);S.screen="intro";render();};
   $(S.joinCode?"jname":"jcode").focus({preventScroll:true});
   $("jname").onkeydown=$("jcode").onkeydown=e=>{if(e.key==="Enter")roomJoin();};
@@ -1874,10 +1896,10 @@ start();BANK.ready=loadBank();roomBoot();
       <ul><li>Each extra right answer in a row: <b>+25</b>, up to +100.</li><li>First time you clear a topic: <b>+25</b>.</li><li>No Rulebook before answering, on Detective and Inspector files: <b>+50</b>.</li></ul>`},
     {t:"Two tools on every file",h:()=>`<p><span class="k">Flag</span>Tap any detail on the case folder to flag it as suspicious. On files with a deciding detail, flag that one (and at most one other) for a <b>+25</b> trap bonus.</p>
       <p><span class="k">Rulebook</span>Search the actual rules at any time. The catch: opening it before you answer a Detective or Inspector file gives up the +50 no-peek bonus.</p>`},
-    {t:"Ways to play",h:()=>`<ul><li><b>Classic</b>: take your time.</li><li><b>Market-open blitz</b>: 60 or 45 seconds a file, up to +50 for speed.</li><li><b>Review my misses</b>: files you got wrong come back after 1, 3 and 7 days.</li><li><b>File of the day</b>: the same 10 files for everyone.</li><li><b>Rooms</b>: host or join with a 5-letter code or QR and race friends or colleagues live. No sign-in.</li></ul>
+    {t:"Ways to play",h:()=>`<ul><li><b>Classic</b>: take your time.</li><li><b>Market-open blitz</b>: 60 or 45 seconds a file, up to +50 for speed.</li><li><b>Review my misses</b>: files you got wrong come back after 1, 3 and 7 days.</li><li><b>File of the day</b>: the same 5 files for everyone.</li><li><b>Rooms</b>: host or join with a 5-letter code or QR and race friends or colleagues live. No sign-in.</li></ul>
       <p>Optional stakes: <b>audit strikes</b> end your round after three wrong calls, and <b>certify under oath</b> on an Inspector file doubles a right answer but costs ${PTS[3]} if you are wrong.</p>`},
-    {t:"Ready when you are",h:()=>`<p>Type a name, choose how many files, and press <b>Open the first file</b>.</p>
-      <p>There is no public league table: your score is shown only to you, and your career rank grows as you play. Your name and answers are saved privately so the cases can be improved. Signing in is optional and only keeps your progress across devices.</p>
+    {t:"Ready when you are",h:()=>`<p>Press <b>Play today's 5 files</b>, or open <b>More ways to play</b> to choose your own round.</p>
+      <p>There is no public league table: your score is shown only to you, and your career rank grows as you play. Your name and answers are saved privately so the cases can be improved.</p>
       <p>Not sure about a case? Use <b>Report a problem</b> on any file. You can reopen this guide from <b>How to play</b> on the start screen.</p>`}
   ];
   let i=0,opener=null;
@@ -1900,9 +1922,6 @@ start();BANK.ready=loadBank();roomBoot();
     if(e.key==="Escape")close();else if(e.key==="ArrowRight"&&i<STEPS.length-1){i++;paint();}else if(e.key==="ArrowLeft"&&i>0){i--;paint();}
     else if(e.key==="Tab"){const f=[...box.querySelectorAll("button:not([hidden])")];if(!f.length)return;const a=document.activeElement,k=f.indexOf(a);
       if(e.shiftKey&&(k<=0)){e.preventDefault();f[f.length-1].focus();}else if(!e.shiftKey&&(k===f.length-1||k<0)){e.preventDefault();f[0].focus();}}});
-  /* only brand-new visitors: no saved name, progress or rank, not arriving through a room link, never seen it */
-  const fresh=()=>{try{return !localStorage.getItem("cdl-guide")&&!localStorage.getItem("cdl-name")&&!localStorage.getItem("cdl-mem")&&!(+localStorage.getItem("cdl-career"))&&!/[?&]room=/.test(location.search);}catch(e){return false;}};
-  if(fresh())setTimeout(()=>{if(typeof S!=="undefined"&&S&&S.screen==="intro"&&box.hidden)open();},700);
 })();
 </script>
 </body>
