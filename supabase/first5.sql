@@ -5,6 +5,15 @@ alter table public.rounds add constraint rounds_total_check check (total in (5, 
 alter table public.rounds add column if not exists player_id uuid;
 alter table public.rounds add column if not exists role text check (role in ('custody', 'global', 'fund', 'learn'));
 
+-- The old score check (100 to 525 points per right answer) rejects honest rounds: a lost oath takes
+-- points away, and a certified Inspector file with every bonus is worth 1100.
+do $$ declare c text; begin
+  for c in select conname from pg_constraint
+    where conrelid = 'public.rounds'::regclass and contype = 'c' and pg_get_constraintdef(oid) ilike '%score%'
+  loop execute format('alter table public.rounds drop constraint %I', c); end loop;
+end $$;
+alter table public.rounds add constraint rounds_score_check check (score between 0 and correct * 1100);
+
 -- The old 8-argument function must go, or calls from cached pages become ambiguous.
 drop function if exists public.save_round(uuid, text, integer, integer, integer, integer, boolean, jsonb);
 create or replace function public.save_round(

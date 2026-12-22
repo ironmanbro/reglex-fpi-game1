@@ -692,7 +692,8 @@ function rowsToCases(rows){
 /* bank problems are for the maintainer, so they go to the console rather than the page */
 async function loadBank(){
   try{
-    const r=await fetch("questions.csv",{cache:"no-store"});
+    const stop=window.AbortController?new AbortController():null,timer=stop&&setTimeout(()=>stop.abort(),15000);
+    const r=await fetch("questions.csv",{cache:"no-store",signal:stop?stop.signal:undefined}).finally(()=>clearTimeout(timer));
     if(!r.ok)throw new Error(r.status===404?"file not found":"HTTP "+r.status);
     const res=rowsToCases(parseCSV(await r.text()));
     if(res.error)throw new Error(res.error);
@@ -801,15 +802,27 @@ function drawNext(){
   return avail[avail.length-1];
 }
 function draw(){const P=S.room?S.room.plan:(S.mode==="daily"||S.mode==="challenge")?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.oath=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();if(!S.room){const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;S.hide=[];S.f5=false;S.fT=false;}
-/* the one-tap daily: waits for the real bank so everyone is dealt the same five files */
-async function quickStart(){
-  await BANK.ready;if(S.screen!=="intro")return;
+/* the one-tap daily: everyone is dealt the same five files */
+function quickStart(){
+  if(S.loading||$("dlg"))return;
   S.name=($("name")&&$("name").value)||S.name;
-  S.prevMode=S.mode;S.mode="daily";S.quick=true;begin();
+  S.prevMode=S.mode;S.mode=S.chIn?"challenge":"daily";S.quick=true;begin();
+}
+/* daily and challenge are the same set for everyone, so they are never dealt from the built-in cases */
+async function waitForBank(ch){
+  if(S.loading)return;
+  const mine=S,q=$("quick");mine.loading=true;if(q){q.disabled=true;q.textContent="Loading today's files…";}
+  await BANK.ready;applyBank();
+  if(BANK.source!=="questions.csv"){BANK.ready=loadBank();await BANK.ready;applyBank();}
+  mine.loading=false;if(S!==mine||S.screen!=="intro")return;
+  if(BANK.source==="questions.csv")return begin(ch);
+  S.quick=false;if(S.prevMode){S.mode=S.prevMode;S.prevMode=null;}
+  renderIntro();$("nameErr").textContent="Could not load the question bank. Check your connection and try again.";
 }
 function begin(ch){
   S.chOnly=typeof ch==="string"?ch:null;
   applyBank();
+  if((S.mode==="daily"||S.mode==="challenge")&&BANK.source!=="questions.csv"){waitForBank(ch);return;}
   const lens=LENGTHS.filter(n=>n<=CASES.length);if(!lens.includes(S.len)){const want=+lsGet("cdl-len");S.len=lens.includes(want)?want:lens.includes(10)?10:Math.max(...lens);}
   const v=($("name")?.value||"").trim().slice(0,24);
   if(pausedGet()&&!S.replaceOk){askDialog({title:"Replace your saved round?",body:"You have a saved round. Starting a new one will delete it.",choices:[{id:"replace",label:"Replace it and start",primary:false},{id:"keep",label:"Keep the saved round",primary:true}],cancelId:"keep"}).then(id=>{if(id!=="replace"){S.quick=false;if(S.prevMode){S.mode=S.prevMode;S.prevMode=null;}return;}S.prevMode=null;if(id==="replace"){pausedClear();S.replaceOk=true;try{begin(ch);}finally{S.replaceOk=false;}}});return;}
@@ -1077,8 +1090,8 @@ function renderIntro(){
     <div class="row" style="margin:0">${sndBtn()}</div>
     ${continueHTML()}
     <article class="folder startfile" data-tab="Open a new case">
-      <div class="row" style="margin:0"><button class="btn quick" id="quick" type="button">Play today's 5 files</button></div>
-      <p class="note" style="margin:6px 0 0">No name needed · same files for everyone today${+lsGet("cdl-daily-"+todayKey())?" · your best "+lsGet("cdl-daily-"+todayKey()):""}</p>
+      <div class="row" style="margin:0"><button class="btn quick" id="quick" type="button" ${S.loading?"disabled":""}>${S.loading?"Loading today's files…":S.chIn?"Play "+esc(S.chIn.by)+"'s challenge":"Play today's 5 files"}</button></div>
+      <p class="note" style="margin:6px 0 0">${S.chIn?"No name needed · the same ten files · beat "+S.chIn.s+" reputation":"No name needed · same files for everyone today"+(+lsGet("cdl-daily-"+todayKey())?" · your best "+lsGet("cdl-daily-"+todayKey()):"")}</p>
       <p class="err" id="nameErr"></p>
       <div><span class="lab" id="roleLabel">I work in (optional)</span><div class="lens roles" id="roles" role="group" aria-labelledby="roleLabel">${ROLES.map(r=>`<button class="tog" type="button" data-role="${r}" aria-pressed="${roleGet()===r}">${ROLE_LABEL[r]}</button>`).join("")}</div></div>
       <div class="row" style="margin-top:14px"><button class="btn ghost" id="hostRoom">Host a room</button><button class="btn ghost" id="joinRoom">Join a room</button></div>
@@ -1161,7 +1174,7 @@ const GLOSSARY={
   "IFSC":"International Financial Services Centre, as defined in the Special Economic Zones Act, 2005.",/* R 2(1)(l) */
   "NRI":"Non-resident Indian, as defined under the FEMA (Non-debt Instruments) Rules, 2019.",/* R 2(1)(n) */
   "OCI":"Overseas citizen of India, as defined under the FEMA (Non-debt Instruments) Rules, 2019.",/* R 2(1)(n) */
-  "SWAGAT-FI":"Single Window Automatic and Generalised Access for Trusted Foreign Investor: covers certain government-related investors and public retail funds.",/* R 2(1)(r) */
+  "SWAGAT-FI":"Single Window Automatic and Generalised Access for Trusted Foreign Investor: a simpler registration route for certain low-risk foreign investors.",/* R 2(1)(r) */
   "GS-FPI":"An FPI that invests only in Government Securities.",/* R 4(c) proviso; circular of 10 Sep 2025 */
   "investor group":"FPIs with common ownership above 50% or common control, treated as one group for investment limits, subject to exceptions.",/* R 22(3) */
   "IOSCO":"International Organization of Securities Commissions. SEBI looks at whether a home regulator has signed its memorandum of understanding.",/* R 4(d) */
@@ -1176,12 +1189,13 @@ const GLOSSARY={
   "CAF":"Common Application Form, used for FPI registration, KYC and account opening.",/* B ONB/LEI/266 */
   "CDSSF":"Custodians and Designated Depository Participants Standards Setting Forum."/* B SWG/ELG/201 */
 };
-const TERM_RE=new RegExp("(?<![A-Za-z0-9-])("+Object.keys(GLOSSARY).sort((a,b)=>b.length-a.length).join("|")+")(s?)(?![A-Za-z0-9-])","g");
+const TERM_RE=new RegExp("(^|[^A-Za-z0-9-])("+Object.keys(GLOSSARY).sort((a,b)=>b.length-a.length).join("|")+")(s?)(?![A-Za-z0-9-])","g");
 const termBtn=(k,label)=>`<button type="button" class="term" data-t="${k}">${label}</button>`;
-function termsHTML(text){return esc(text).replace(TERM_RE,(m,k)=>termBtn(k,m));}
+/* "global custodian" is not the Indian registered custodian the definition describes */
+function termsHTML(text){return esc(text).replace(TERM_RE,(m,pre,k,s,at,all)=>k==="custodian"&&/global\s$/i.test(all.slice(0,at+pre.length))?m:pre+termBtn(k,k+s));}
 /* terms that appear only in the facts: the facts are already flag buttons, so list them under the question */
 function termLineHTML(c){
-  const found=s=>Array.from(String(s).matchAll(TERM_RE),m=>m[1]),inQ=new Set(found(c.q));
+  const found=s=>Array.from(String(s).replace(/global custodians?/gi,"").matchAll(TERM_RE),m=>m[2]),inQ=new Set(found(c.q));
   const only=[...new Set(c.facts.flatMap(f=>found(f[1])))].filter(k=>!inQ.has(k));
   return only.length?`<p class="termline">In the facts: ${only.map(k=>termBtn(k,k)).join(" ")}</p>`:"";
 }
@@ -1400,7 +1414,7 @@ function renderEnd(){
   $("shareImg").onclick=e=>saveScoreImage(e.currentTarget);
   $("shareNative").onclick=e=>shareOut(shareText(),"",e.currentTarget);
   $("share").onclick=async()=>{const t=shareText();try{await navigator.clipboard.writeText(t);$("share").textContent="Copied";}catch(e){$("share").textContent="Select and copy the card above";}};
-  if($("again"))$("again").onclick=()=>{if(S.mode==="daily")S.mode=lsGet("cdl-mode")||"classic";S.screen="intro";render();setTimeout(()=>begin(),0);};
+  if($("again"))$("again").onclick=()=>{if(S.mode==="daily"){const m=lsGet("cdl-mode");S.mode=m&&m!=="daily"?m:"classic";}S.screen="intro";render();setTimeout(()=>begin(),0);};
   if($("challengeBtn"))$("challengeBtn").onclick=e=>shareOut(shareText(),"",e.currentTarget);
   if($("endnameSave"))$("endnameSave").onclick=()=>{const v=$("endname").value.trim().slice(0,24);if(!v)return;const old=S.name;S.name=v;lsSet("cdl-name",v);
     document.querySelector(".report>p").textContent=document.querySelector(".report>p").textContent.replace(old+",",()=>v+",");
@@ -1419,7 +1433,7 @@ document.addEventListener("keydown",e=>{
     return;
   }
   if(S.picked===null&&/^[1-4]$/.test(e.key))pick(+e.key-1);
-  else if(S.picked!==null&&e.key==="Enter"&&document.activeElement?.id!=="next")next();
+  else if(S.picked!==null&&e.key==="Enter"&&!(e.target.closest&&e.target.closest("summary,button,a")))next();
 });
 /* ---- report a problem with a file ---- */
 const REPORTED={};let repRef="";

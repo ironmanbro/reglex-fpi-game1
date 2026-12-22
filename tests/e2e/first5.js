@@ -108,4 +108,31 @@ const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexO
  const p=await c.newPage();const viol=[];p.on('console',m=>{if(/Content Security/i.test(m.text()))viol.push(m.text().slice(0,120));});await p.goto(BASE+'/');await p.waitForTimeout(800);
  const s=await p.evaluate(()=>[...document.querySelectorAll('script[src*="cloudflareinsights"]')].map(e=>e.getAttribute('data-cf-beacon')));
  ok('token loads the beacon without a CSP violation',s.length===1&&/test-token/.test(s[0])&&!viol.length,JSON.stringify([s,viol]));await c.close();}
+
+/* ---- review fixes ---- */
+{const p=await open({nowait:true,pre:['**/questions.csv',r=>r.abort()]});await p.waitForTimeout(500);
+ await p.click('#quick');await p.waitForTimeout(800);
+ ok('no bank: the daily is not dealt from the built-in cases',await p.evaluate(()=>S.screen==='intro'&&/Could not load/.test(document.getElementById('nameErr').textContent)));
+ await p.context().unroute('**/questions.csv');await p.click('#quick');await p.waitForSelector('.folder:not(.startfile)',{timeout:8000}).catch(()=>{});
+ ok('and works on the next tap once the bank loads',await p.evaluate(()=>S.screen==='play'&&BANK.source==='questions.csv'));await p.context().close();}
+{const slow=['**/questions.csv',async r=>{await new Promise(z=>setTimeout(z,2000));r.continue();}];
+ const p=await open({nowait:true,pre:slow,url:'/?daily=1'});await ways(p);await p.click('#go');await p.waitForSelector('.folder:not(.startfile)',{timeout:8000});
+ ok('the normal start button also waits for the bank for set files',await p.evaluate(()=>BANK.source==='questions.csv'));await p.context().close();}
+{const p=await open({nowait:true,pre:['**/questions.csv',async r=>{await new Promise(z=>setTimeout(z,2000));r.continue();}],seed:()=>localStorage.setItem('cdl-saved-round',JSON.stringify({v:1,at:1,mode:'classic',len:10,done:1}))});
+ await p.evaluate(()=>{const q=document.getElementById('quick');q.click();q.click();});
+ ok('loading is shown and the button is disabled',await p.evaluate(()=>{const q=document.getElementById('quick');return q.disabled&&/Loading/.test(q.textContent);}));
+ await p.waitForTimeout(3000);ok('double tap opens one dialog only',await p.evaluate(()=>document.querySelectorAll('#dlg').length===1&&(document.body.innerText.match(/Replace your saved round\?/gi)||[]).length===1));await p.context().close();}
+{const p=await open({seed:()=>{const R=window.RegExp;window.RegExp=function(a,b){if(String(a).includes('(?<'))throw new SyntaxError('no lookbehind');return new R(a,b);};window.RegExp.prototype=R.prototype;},nowait:true});
+ await p.waitForTimeout(800);ok('a browser without lookbehind still gets the game',await p.isVisible('#quick')&&!p.errs.length,p.errs.join('|'));await p.context().close();}
+{const p=await open();await start(p);await answer(p,false);await p.focus('.debrief details.others summary');await p.keyboard.press('Enter');await p.waitForTimeout(250);
+ ok('Enter opens the folded reasons instead of skipping the file',await p.evaluate(()=>S.picked!==null&&document.querySelector('.debrief details.others').open));
+ await p.evaluate(()=>{const c=CASES[S.cur];c.q='Who is the global custodian and the custodian?';S.picked=null;S.lastShown=S.cur;renderCase();});
+ ok('global custodian is not given the Indian custodian definition',await p.evaluate(()=>document.querySelectorAll('.q .term').length===1));
+ ok('SWAGAT-FI definition does not name who is eligible',await p.evaluate(()=>!/public retail|government/i.test(GLOSSARY['SWAGAT-FI'])));await p.context().close();}
+{const p=await open({url:'/?ch=abcd1234&by=Ravi&s=900&c=5',vp:{width:390,height:664},ctx:{isMobile:true,hasTouch:true}});
+ ok("challenge link: the big button plays Ravi's challenge",/Ravi's challenge/.test(await p.textContent('#quick')));await p.click('#quick');await p.waitForSelector('.folder:not(.startfile)');
+ ok('and it starts the challenge, not the daily',await p.evaluate(()=>S.mode==='challenge'&&S.len===10));await p.context().close();}
+{const p=await open({seed:()=>localStorage.setItem('cdl-mode','daily')});await p.click('#quick');await p.waitForSelector('.folder:not(.startfile)');
+ for(let i=0;i<5;i++){await answer(p,true);await p.click('#next');await p.waitForTimeout(250);await p.keyboard.press('Escape');}
+ await p.click('#again');await p.waitForSelector('.folder:not(.startfile)');ok('play again never repeats the same daily',await p.evaluate(()=>S.mode==='classic'));await p.context().close();}
 await b.close();})();
