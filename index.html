@@ -42,6 +42,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;op
 body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:49;background:radial-gradient(ellipse at center,transparent 55%,rgba(0,0,0,.55) 100%)}
 [hidden]{display:none!important}
 .startfile .btn.quick{background:#b23a28;font-size:19px;min-height:56px;width:100%;max-width:380px}
+.others>summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-family:var(--f-type);font-size:13px;color:var(--amber)}
 .roles{flex-wrap:wrap}.roles .tog{min-height:44px}.roles .tog[aria-pressed="true"]{background:var(--ink);color:var(--manila)}
 #ways>summary{color:var(--ink)}
 .wrap{max-width:1200px;margin:0 auto;padding-block:max(20px,env(safe-area-inset-top,0px)) 56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:flex;flex-direction:column;gap:22px;position:relative;z-index:1}
@@ -468,6 +469,27 @@ body{min-height:100vh;min-height:100dvh}
   .strip .seg,.strip i{transition:background-color .25s}.combo .pips i{transition:background-color .15s}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+/* phone play screen: the question and the first answer on the first screen */
+.nextrow{display:flex}
+@media (max-width:640px){
+  body[data-screen=play] .wrap{gap:6px;padding-block-start:max(6px,env(safe-area-inset-top,0px))}
+  body[data-screen=play] header{padding-bottom:4px;align-items:center;gap:4px 12px}
+  body[data-screen=play] h1{font-size:21px}
+  body[data-screen=play] .meters{gap:12px}body[data-screen=play] .meter{display:flex;align-items:baseline;gap:4px}
+  body[data-screen=play] .meter span{font-size:9px;letter-spacing:.06em}body[data-screen=play] .meter b{font-size:17px}
+  body[data-screen=play] .game{gap:6px}
+  body[data-screen=play] .hud{gap:4px 8px;font-size:11px}body[data-screen=play] .hud .linkbtn{font-size:11px;padding-inline:4px;white-space:nowrap}
+  body[data-screen=play] .folder{margin-top:22px;padding:8px 12px 10px}body[data-screen=play] .folder:has(.stamp){padding-bottom:56px}
+  body[data-screen=play] .folder h2{font-size:18px;margin:2px 0 4px}
+  body[data-screen=play] .evidence{grid-template-columns:78px minmax(0,1fr)}
+  body[data-screen=play] .evidence dt{font-size:9.5px;letter-spacing:.06em;padding:4px 8px 3px 0;overflow-wrap:anywhere}
+  body[data-screen=play] .evidence dd{font-size:13px;line-height:1.35;padding:3px 0}
+  body[data-screen=play] .flaghint{font-size:11px;line-height:1.35}
+  body[data-screen=play] .q{font-size:16.5px;margin-top:2px;line-height:1.25}
+  body[data-screen=play] .ctlrow{order:1}
+  body[data-screen=play] .opt{padding-block:9px;font-size:15px;line-height:1.35}
+  .nextrow{position:sticky;bottom:0;z-index:5;background:var(--night);padding:8px 0 max(8px,env(safe-area-inset-bottom,0px))}.nextrow .btn{width:100%}
+}
 </style>
 </head>
 <body>
@@ -1121,10 +1143,12 @@ function folderHTML(c,stamp,flags,clickable){flags=flags||[];
     </article>`;
 }
 function notesHTML(c,perm,picked,mineLabel){
-  const pos=k=>perm.indexOf(k)+1;
-  return `<div><p class="sec">Detective's notes · why ${pos(c.ans)} is right</p><p>${esc(c.why)}</p></div>
-      <div><p class="sec">False leads</p><ul class="leads">${perm.filter(k=>k!==c.ans).map(k=>`<li class="${k===picked?"mine":""}"><b>${pos(k)}. ${esc(c.opts[k])}${k===picked?" ("+mineLabel+")":""}</b>${esc(c.no[k])}</li>`).join("")}</ul></div>
+  const pos=k=>perm.indexOf(k)+1,mine=picked>=0&&picked!==c.ans;
+  const lead=k=>`<li class="${k===picked?"mine":""}"><b>${pos(k)}. ${esc(c.opts[k])}${k===picked?" ("+mineLabel+")":""}</b>${esc(c.no[k])}</li>`;
+  return `<div class="why"><p class="sec">Detective's notes · why ${pos(c.ans)} is right</p><p>${esc(c.why)}</p></div>
+      ${mine?`<div class="picked"><p class="sec">Where ${esc(mineLabel)} went wrong</p><ul class="leads">${lead(picked)}</ul></div>`:""}
       <div class="law"><p class="sec">What the regulation says</p>${lawHTML(c)}</div>
+      <details class="others"><summary>Why the other options fail</summary><ul class="leads">${perm.filter(k=>k!==c.ans&&k!==picked).map(lead).join("")}</ul></details>
       <span class="cite">Filed under: ${esc(c.cite)}</span>
       ${picked===-2?"":starHTML(c)}
       <p class="reportp"><button class="linkbtn" type="button" data-rep="${esc(c.ref)}">Report a problem with this file</button></p>`;
@@ -1147,7 +1171,7 @@ function hudHTML(c){
   const strikes=S.strikesOn&&!S.room?`<span class="strikes inl" aria-label="Regulatory strikes: ${S.strikeN} of 3">${[0,1,2].map(k=>`<i class="${k<S.strikeN?"hit":""}"></i>`).join("")}<span>${S.strikeN} of 3 strikes</span></span>`:"";
   return `<div class="hud"><span class="chev">${[1,2,3].map(l=>`<i class="${l<=c.d?"on":""}"></i>`).join("")}</span><span>${RANK[c.d]} file · worth ${PTS[c.d]}</span>${combo}${strikes}<span class="hudtools">${reviewableCount()?`<button class="linkbtn" id="toReview">← Previous files</button>`:""}${S.room&&S.room.paced&&S.room.st?"":'<button class="linkbtn" id="openBook">📖 Rulebook</button>'}${sndBtn()}</span></div>`;
 }
-function flagHintText(c){return `Tap any detail to flag it as suspicious. ${c.key!=null&&!S.room?"Flag the detail that decides this file, and at most one other, for a +25 trap bonus.":"Flags are your own notes and are not scored."}${c.d>=2&&!S.peeked?" Staying out of the rulebook on this file earns +50.":""}`;}
+function flagHintText(c){return `Tap a detail to flag it. ${c.key!=null&&!S.room?"Flag the deciding one (and at most one other) for +25.":"Flags are not scored."}${c.d>=2&&!S.peeked?" Staying out of the rulebook on this file earns +50.":""}`;}
 function renderCase(){
   if(lsGet("cdl-flaghint-seen")!=="1"&&S.hintFile==null){S.hintFile=S.cur;lsSet("cdl-flaghint-seen","1");}
   if(S.lastShown!==S.cur)S.hintOpen=false;
@@ -1171,8 +1195,8 @@ function renderCase(){
       <h3>${S.picked<0?(S.hist[S.hist.length-1].oathLoss?"Time ran out. Escalated, -"+S.hist[S.hist.length-1].oathLoss+" under oath":"Time ran out. Escalated, no points"):right?"Cleared. +"+(S.hist[S.hist.length-1].pts||PTS[c.d])+" reputation"+((S.hist[S.hist.length-1].pts||PTS[c.d])>PTS[c.d]?" (base "+PTS[c.d]+" + bonus "+((S.hist[S.hist.length-1].pts||PTS[c.d])-PTS[c.d])+")":"")+(S.hist[S.hist.length-1].trap?" · trap spotted +25":"")+(S.hist[S.hist.length-1].oath?" · certified under oath, doubled":""):(S.hist[S.hist.length-1].oathLoss?"Escalated. -"+S.hist[S.hist.length-1].oathLoss+" for certifying under oath":"Escalated. No points this time")}</h3>
       ${show&&S.hist[S.hist.length-1].strike?`<div class="notice" role="alert"><b>SEBI show-cause notice</b><span>${OUT()?"Third strike. Your licence is suspended.":"Strike "+S.strikeN+" of 3. "+(3-S.strikeN)+" left before suspension."}</span></div>`:""}
       ${notesHTML(c,perm,S.picked,"your call")}
-      <div>${RL?(RL.role==="host"&&RL.st.host_plays?`<button class="btn" id="next">${RL.st.cur+1>=RL.st.n?"Final board":"Next file"}</button>`:`<p class="note" id="rwait">Waiting for the host to continue…</p>`):`<button class="btn" id="next">${S.hist.length>=S.len||OUT()?"File the round report":"Next file"}</button>`}</div>
-    </section>`:""}`;
+    </section>
+    <div class="nextrow">${RL?(RL.role==="host"&&RL.st.host_plays?`<button class="btn" id="next">${RL.st.cur+1>=RL.st.n?"Final board":"Next file"}</button>`:`<p class="note" id="rwait">Waiting for the host to continue…</p>`):`<button class="btn" id="next">${S.hist.length>=S.len||OUT()?"File the round report":"Next file"}</button>`}</div>`:""}`;
   S.lastShown=S.cur;
   document.querySelectorAll(".qmark").forEach(b=>b.onclick=()=>{S.hintOpen=!S.hintOpen;renderCase();});
   wireRoomBar();if($("rrev"))$("rrev").onclick=roomReveal;

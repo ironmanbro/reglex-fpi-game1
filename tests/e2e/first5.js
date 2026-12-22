@@ -58,4 +58,17 @@ const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexO
  await p.context().close();}
 {const p=await open();await start(p);await answer(p,true);await p.evaluate(()=>{pauseRound();});await p.reload();await p.waitForSelector('#resumeGo');await p.click('#resumeGo');await p.waitForSelector('#next');
  await p.click('#next');await p.waitForTimeout(250);ok('warm-up survives pause',await p.evaluate(()=>S.warm===true&&CASES[S.cur].d===1));await p.context().close();}
+
+/* ---- task 4: phone play screen and the after-answer panel ---- */
+{const p=await open({vp:{width:390,height:664},ctx:{isMobile:true,hasTouch:true}});await start(p);
+ const d=await p.evaluate(()=>{localStorage.setItem('cdl-flaghint-seen','1');S.hintFile=-1;S.hintOpen=false;const y=CASES.map((c,i)=>{S.cur=i;S.picked=null;S.view=null;S.hide=[];S.perm=[0,1,2,3];S.lastShown=i;renderCase();window.scrollTo(0,0);return document.getElementById('opt0').getBoundingClientRect().bottom;});return {share:y.filter(v=>v<=664).length/y.length,median:Math.round(y.sort((a,b)=>a-b)[y.length>>1]),w:document.documentElement.scrollWidth};});
+ ok('phone: question and first answer visible on 70%+ of files',d.share>=.7&&d.w<=390,JSON.stringify(d));
+ await p.evaluate(()=>{S.cur=0;S.lastShown=null;renderCase();window.scrollTo(0,0);});await answer(p,false);await p.evaluate(()=>window.scrollTo(0,0));
+ ok('wrong answer: why, your call and the rule show; the rest is folded',await p.evaluate(()=>{const d=document.querySelector('.debrief'),o=d.querySelector('details.others');return !!d.querySelector('.why')&&!!d.querySelector('.picked li.mine')&&!!d.querySelector('.law')&&!!o&&!o.open&&o.querySelectorAll('li').length===2;}));
+ const y=await p.evaluate(()=>document.getElementById('next').getBoundingClientRect().bottom);ok('Next file is on screen without scrolling',y>0&&y<=664,Math.round(y));
+ await p.click('#next');await p.waitForTimeout(250);await p.evaluate(()=>window.scrollTo(0,0));await answer(p,true);
+ ok('right answer folds all three others',await p.evaluate(()=>document.querySelectorAll('.debrief details.others li').length===3&&!document.querySelector('.debrief .picked')));
+ await p.click('#next');await p.waitForTimeout(250);
+ ok('phone status row never spills off screen',await p.evaluate(()=>[...document.querySelectorAll('.hud *')].every(e=>e.getBoundingClientRect().right<=390.5)));
+ ok('no page errors (phone)',p.errs.length===0,p.errs.join('|'));await p.context().close();}
 await b.close();})();
