@@ -734,8 +734,12 @@ function start(){
 function topicOf(c){return c.ref.split("/").slice(0,2).join("/");}
 function memGet(){try{return JSON.parse(lsGet("cdl-mem")||"{}");}catch(e){return {};}}
 function memSet(m){lsSet("cdl-mem",JSON.stringify(m));}
+/* topics (first part of a case ref) that each role sees twice as often */
+const ROLE_TOPICS={custody:["DDO","DDP","KYC","ONB","CMD","SET"],global:["ONB","KYC","SWG","GSF","FEE"],fund:["INV","OBL","MON","CMD"],learn:[]};
+/* a first-time player's first two files are Rookie */
+const warmNow=()=>!!S.warm&&!S.room&&S.used.length<2;
 function weightOf(k,mem){
-  const c=CASES[k],t=topicOf(c),off=Math.abs(c.d-S.level);
+  const c=CASES[k],t=topicOf(c),off=Math.abs(c.d-(warmNow()?1:S.level));
   let w=off===0?1:off===1?0.35:0.08;
   const recent=S.used.slice(-4).map(i=>topicOf(CASES[i]));
   const gap=recent.length-1-recent.lastIndexOf(t);              /* 0 = asked last turn */
@@ -748,6 +752,7 @@ function weightOf(k,mem){
   w/=Math.pow(1+seen,1.5);                                      /* prefer files not shown before */
   const miss=Math.min(2,((mem.miss||{})[t]||0));
   w*=1+0.5*miss;                                                /* revisit topics previously missed */
+  if((S.mode==="classic"||S.mode==="blitz")&&!S.room&&(ROLE_TOPICS[roleGet()]||[]).includes(c.ref.split("/")[0]))w*=2;
   return w;
 }
 /* files you got wrong and have not yet got right twice in a row (browser memory only) */
@@ -760,6 +765,7 @@ function drawNext(){
   if(S.chOnly&&!S.room){const a=avail.filter(k=>CASES[k].ch===S.chOnly);if(a.length)avail=a;}
   if(S.mode==="saved"){const have=new Set(bmList().map(x=>x.ref)),a=avail.filter(k=>have.has(CASES[k].ref));if(a.length)avail=a;}
   if(S.mode==="review"&&!S.room){const pool=new Set(reviewPool()),due=dueSet();let a=avail.filter(k=>due.has(k));if(!a.length)a=avail.filter(k=>pool.has(k));if(a.length)avail=a;}
+  if(warmNow()){const a=avail.filter(k=>CASES[k].d===1);if(a.length)avail=a;}
   if(!avail.length)return 0;
   const mem=memGet(),ws=avail.map(k=>weightOf(k,mem));
   let r=Math.random()*ws.reduce((a,b)=>a+b,0);
@@ -788,6 +794,9 @@ function begin(ch){
   if(S.mode==="challenge"){S.chSeed=S.chIn?S.chIn.seed:newSeed();S.daily=Object.assign({key:S.chSeed},planFor("ch-"+S.chSeed,[1,1,2,2,2,2,3,3,3,3]));S.len=S.daily.list.length;}
   if(S.mode==="review"){const n=reviewPool().length;if(!n){S.mode="classic";$("nameErr").textContent="No missed files to review yet. Play a round first.";return;}S.len=Math.min(S.len,n);}
   if(S.mode==="saved"){const n=bmList().length;if(!n){S.mode="classic";$("nameErr").textContent="No saved files yet.";return;}S.len=Math.min(S.len,n);}
+  const casual=S.mode==="classic"||S.mode==="blitz";
+  S.warm=casual&&!memGet().seen;
+  if(casual&&roleGet()==="learn")S.level=1;
   S.pos=posSeq(S.len,Math.random);
   S.autoSaved=false;S.prevMode=null;
   draw();render();window.scrollTo({top:0});
@@ -797,7 +806,7 @@ const PAUSE_KEY="cdl-saved-round",PAUSE_VER=1;
 function pauseRound(){
   if(!S||S.room||S.screen!=="play"||S.hist.length>=S.len||S.ended)return false;
   const rf=k=>CASES[k].ref,pl=S.mode==="daily"||S.mode==="challenge";
-  const snap={v:PAUSE_VER,at:Date.now(),done:S.hist.length,mode:S.mode,len:S.len,level:S.level,name:S.name,score:S.score,correct:S.correct,streak:S.streak||0,strikeN:S.strikeN||0,strikesOn:!!S.strikesOn,ended:!!S.ended,suspended:!!S.suspended,rid:S.rid,pos:S.pos,oath:!!S.oath,peeked:!!S.peeked,picked:S.picked,perm:S.perm,hide:S.hide||[],f5:!!S.f5,fT:!!S.fT,ll:S.ll,chIn:S.chIn||null,chSeed:S.chSeed||null,chOnly:S.chOnly||null,
+  const snap={v:PAUSE_VER,at:Date.now(),done:S.hist.length,mode:S.mode,len:S.len,level:S.level,name:S.name,score:S.score,correct:S.correct,streak:S.streak||0,strikeN:S.strikeN||0,strikesOn:!!S.strikesOn,ended:!!S.ended,suspended:!!S.suspended,rid:S.rid,pos:S.pos,oath:!!S.oath,peeked:!!S.peeked,picked:S.picked,perm:S.perm,hide:S.hide||[],f5:!!S.f5,fT:!!S.fT,ll:S.ll,chIn:S.chIn||null,chSeed:S.chSeed||null,chOnly:S.chOnly||null,warm:!!S.warm,
     used:S.used.map(rf),cur:rf(S.cur),flags:{},hist:S.hist.map(h=>Object.assign({},h,{k:rf(h.k)})),
     daily:pl&&S.daily?{key:S.daily.key,list:S.daily.list.map(rf),perms:S.daily.perms}:null,
     leftMs:S.picked===null?Math.max(1000,S.deadline-Date.now()):0};
@@ -813,7 +822,7 @@ function resumeRound(){
   const ix={};CASES.forEach((c,k)=>{ix[c.ref]=k;});
   if([...s.used,s.cur,...s.hist.map(h=>h.k),...(s.daily?s.daily.list:[])].some(r=>ix[r]===undefined)){if(BANK.source!=="questions.csv")return "retry";pausedClear();return "stale";}
   const flags={};Object.keys(s.flags||{}).forEach(r=>{if(ix[r]!==undefined)flags[ix[r]]=s.flags[r];});
-  Object.assign(S,{mode:s.mode,len:s.len,level:s.level,name:s.name||S.name,score:s.score,correct:s.correct,streak:s.streak,strikeN:s.strikeN,strikesOn:s.strikesOn,ended:s.ended,suspended:s.suspended,rid:s.rid,pos:s.pos,oath:s.oath,peeked:s.peeked,picked:s.picked,perm:s.perm,hide:s.hide,f5:s.f5,fT:s.fT,ll:s.ll,chIn:s.chIn||undefined,chSeed:s.chSeed||undefined,chOnly:s.chOnly,
+  Object.assign(S,{mode:s.mode,len:s.len,level:s.level,name:s.name||S.name,score:s.score,correct:s.correct,streak:s.streak,strikeN:s.strikeN,strikesOn:s.strikesOn,ended:s.ended,suspended:s.suspended,rid:s.rid,pos:s.pos,oath:s.oath,peeked:s.peeked,picked:s.picked,perm:s.perm,hide:s.hide,f5:s.f5,fT:s.fT,ll:s.ll,chIn:s.chIn||undefined,chSeed:s.chSeed||undefined,chOnly:s.chOnly,warm:!!s.warm,
     used:s.used.map(r=>ix[r]),cur:ix[s.cur],flags,hist:s.hist.map(h=>Object.assign({},h,{k:ix[h.k]})),daily:s.daily?{key:s.daily.key,list:s.daily.list.map(r=>ix[r]),perms:s.daily.perms}:undefined,
     screen:"play",view:null,promo:null,room:null,deadline:Date.now()+s.leftMs,qStart:Date.now(),lastShown:null});
   pausedClear();render();window.scrollTo({top:0});return "ok";

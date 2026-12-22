@@ -43,4 +43,19 @@ const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexO
  await p.click('#roles [data-role="fund"]');ok('role chosen and remembered',await p.evaluate(()=>localStorage.getItem('cdl-role')==='fund'&&document.querySelector('#roles [data-role="fund"]').getAttribute('aria-pressed')==='true'));
  await p.click('#roles [data-role="fund"]');ok('tapping it again clears it',await p.evaluate(()=>roleGet()===''));
  ok('targets at least 44px, no sideways scroll',await p.evaluate(()=>[...document.querySelectorAll('#quick,#roles button,#ways>summary')].every(e=>e.getBoundingClientRect().height>=44)&&document.documentElement.scrollWidth<=390));await p.context().close();}
+
+/* ---- task 3: roles and a gentle start ---- */
+{const p=await open();
+ const r=await p.evaluate(()=>{const k=CASES.findIndex(c=>c.ref.startsWith('KYC/'));S.used=[];S.level=CASES[k].d;S.room=null;
+  const w=(role,mode,room)=>{localStorage.setItem('cdl-role',role);S.mode=mode;S.room=room||null;const v=weightOf(k,{});S.room=null;return v;};
+  return [w('custody','classic')/w('','classic'),w('custody','blitz')/w('','blitz'),w('custody','review')/w('','review'),w('custody','classic',{})/w('','classic',{})];});
+ ok('role doubles the weight in classic and blitz only',r.join()==='2,2,1,1',r.join());
+ ok('daily ignores role',await p.evaluate(()=>{const f=x=>{localStorage.setItem('cdl-role',x);return dailyPlan().list.join();};const a=f('');return ['custody','global','fund','learn'].every(x=>f(x)===a);}));
+ const two=await p.evaluate(()=>{let bad=0;for(let i=0;i<30;i++){localStorage.clear();S.mode='classic';S.name='';S.screen='intro';render();begin();if(CASES[S.cur].d!==1)bad++;pick(S.perm.indexOf(CASES[S.cur].ans));next();if(CASES[S.cur].d!==1)bad++;}return bad;});
+ ok('new player gets two Rookie files',two===0,two);
+ ok('returning player starts where they did before',await p.evaluate(()=>{localStorage.setItem('cdl-mem',JSON.stringify({seen:{x:1}}));S.screen='intro';render();begin();return S.level===2&&!S.warm;}));
+ ok('learner starts at Rookie',await p.evaluate(()=>{localStorage.setItem('cdl-role','learn');S.screen='intro';render();begin();return S.level===1;}));
+ await p.context().close();}
+{const p=await open();await start(p);await answer(p,true);await p.evaluate(()=>{pauseRound();});await p.reload();await p.waitForSelector('#resumeGo');await p.click('#resumeGo');await p.waitForSelector('#next');
+ await p.click('#next');await p.waitForTimeout(250);ok('warm-up survives pause',await p.evaluate(()=>S.warm===true&&CASES[S.cur].d===1));await p.context().close();}
 await b.close();})();
