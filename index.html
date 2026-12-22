@@ -493,6 +493,9 @@ body{min-height:100vh;min-height:100dvh}
 /* typewriter stays for labels and case facts; running text is the serif */
 .linkbtn,.mode small,.flaghint,.cite{font-family:var(--f-body)}
 .endname{align-items:center}.endname input{min-height:44px;flex:1;min-width:140px;font:inherit;padding:6px 10px;background:var(--desk-2);color:var(--bone);border:1px solid var(--rule)}
+.term{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:help;text-decoration:underline dotted;text-underline-offset:3px;letter-spacing:inherit;text-transform:none}
+.termline{margin:0;font-size:13px;color:var(--smoke);line-height:1.5}.termline .term{padding:2px 6px}
+#termtip{position:fixed;left:12px;right:12px;bottom:76px;z-index:60;max-width:520px;margin:0 auto;background:var(--manila);color:var(--ink);padding:12px 14px;border-radius:4px;box-shadow:0 8px 30px rgba(0,0,0,.5);font-size:14.5px;line-height:1.45}
 </style>
 </head>
 <body>
@@ -1044,6 +1047,7 @@ function countUp(el,to,ms){ms=ms||350;const from=parseInt(el.textContent,10)||0;
   if(from===to||(window.matchMedia&&matchMedia("(prefers-reduced-motion:reduce)").matches)){el.textContent=to;return;}
   const t0=performance.now();const step=t=>{const k=Math.min(1,(t-t0)/ms);el.textContent=Math.round(from+(to-from)*k);if(k<1)requestAnimationFrame(step);};requestAnimationFrame(step);}
 function render(){
+  termHide();
   document.body.dataset.screen=S.screen;
   $("meters").hidden=!(S.screen==="play"||S.screen==="end");
   countUp($("score"),S.score);
@@ -1145,10 +1149,59 @@ function folderHTML(c,stamp,flags,clickable){flags=flags||[];
       ${stamp===null?"":`<div class="stamp ${stamp?"ok":"bad"}">${stamp?"Cleared":"Escalated"}</div>`}
     </article>`;
 }
+/* ---- glossary: tap a term to read what it means ----
+   Sources: [R] SEBI (FPI) Regulations, 2019, consolidated to 7 July 2026 (sebi.gov.in/sebi_data/attachdocs/aug-2026/1785911821382.pdf);
+   [B] a regulation or circular quote already in the question bank. Add a term only with its source. */
+const GLOSSARY={
+  "FPI":"Foreign portfolio investor: a person registered under Chapter II of the FPI Regulations.",/* R 2(1)(j) */
+  "DDP":"Designated depository participant: approved by SEBI under Chapter III to grant FPI registration.",/* R 2(1)(i), 3(1) */
+  "custodian":"A person registered under the SEBI (Custodian) Regulations, 1996.",/* R 2(1)(g) */
+  "designated bank":"A scheduled bank in India authorised by the RBI to act as banker to FPIs.",/* R 2(1)(h) */
+  "ODI":"Offshore derivative instrument: an instrument an FPI issues overseas against securities it holds in India.",/* R 2(1)(o) */
+  "IFSC":"International Financial Services Centre, as defined in the Special Economic Zones Act, 2005.",/* R 2(1)(l) */
+  "NRI":"Non-resident Indian, as defined under the FEMA (Non-debt Instruments) Rules, 2019.",/* R 2(1)(n) */
+  "OCI":"Overseas citizen of India, as defined under the FEMA (Non-debt Instruments) Rules, 2019.",/* R 2(1)(n) */
+  "SWAGAT-FI":"Single Window Automatic and Generalised Access for Trusted Foreign Investor: covers certain government-related investors and public retail funds.",/* R 2(1)(r) */
+  "GS-FPI":"An FPI that invests only in Government Securities.",/* R 4(c) proviso; circular of 10 Sep 2025 */
+  "investor group":"FPIs with common ownership above 50% or common control, treated as one group for investment limits, subject to exceptions.",/* R 22(3) */
+  "IOSCO":"International Organization of Securities Commissions. SEBI looks at whether a home regulator has signed its memorandum of understanding.",/* R 4(d) */
+  "BIS":"Bank for International Settlements. A bank applicant's home central bank is expected to be a member.",/* R 4(e) */
+  "FATF":"Financial Action Task Force. Its member list and public statements affect eligibility and category.",/* R 4(f), 5 */
+  "AIF":"Alternative Investment Fund.",/* R 4(c) */
+  "FVCI":"Foreign venture capital investor.",/* B SWG/EVD/209 */
+  "KYC":"Know your client: the identity and due-diligence checks on an investor.",/* R 21; B KYC/BO/332 */
+  "PoA":"Power of Attorney.",/* B KYC/POA/356 */
+  "TM":"Trading member of an exchange.",/* B INV/CMD/430 */
+  "TCM":"Trading-cum-clearing member of an exchange.",/* B INV/CMD/430 */
+  "CAF":"Common Application Form, used for FPI registration, KYC and account opening.",/* B ONB/LEI/266 */
+  "CDSSF":"Custodians and Designated Depository Participants Standards Setting Forum."/* B SWG/ELG/201 */
+};
+const TERM_RE=new RegExp("(?<![A-Za-z0-9-])("+Object.keys(GLOSSARY).sort((a,b)=>b.length-a.length).join("|")+")(s?)(?![A-Za-z0-9-])","g");
+const termBtn=(k,label)=>`<button type="button" class="term" data-t="${k}">${label}</button>`;
+function termsHTML(text){return esc(text).replace(TERM_RE,(m,k)=>termBtn(k,m));}
+/* terms that appear only in the facts: the facts are already flag buttons, so list them under the question */
+function termLineHTML(c){
+  const found=s=>Array.from(String(s).matchAll(TERM_RE),m=>m[1]),inQ=new Set(found(c.q));
+  const only=[...new Set(c.facts.flatMap(f=>found(f[1])))].filter(k=>!inQ.has(k));
+  return only.length?`<p class="termline">In the facts: ${only.map(k=>termBtn(k,k)).join(" ")}</p>`:"";
+}
+function termHide(){const t=$("termtip");if(t)t.hidden=true;}
+document.addEventListener("click",e=>{
+  const b=e.target.closest&&e.target.closest(".term");
+  if(!b){termHide();return;}
+  let t=$("termtip");if(!t){t=document.createElement("div");t.id="termtip";t.setAttribute("role","status");t.hidden=true;document.body.appendChild(t);}
+  const same=!t.hidden&&t.dataset.t===b.dataset.t;t.hidden=same;
+  if(!same){t.dataset.t=b.dataset.t;t.textContent=b.dataset.t+": "+GLOSSARY[b.dataset.t];}
+});
+/* capture phase, so Enter on a term never reaches the game's keyboard shortcuts */
+document.addEventListener("keydown",e=>{
+  if(e.target.classList&&e.target.classList.contains("term")&&(e.key==="Enter"||e.key===" "))e.stopPropagation();
+  if(e.key==="Escape"&&$("termtip")&&!$("termtip").hidden){termHide();e.stopPropagation();}
+},true);
 function notesHTML(c,perm,picked,mineLabel){
   const pos=k=>perm.indexOf(k)+1,mine=picked>=0&&picked!==c.ans;
   const lead=k=>`<li class="${k===picked?"mine":""}"><b>${pos(k)}. ${esc(c.opts[k])}${k===picked?" ("+mineLabel+")":""}</b>${esc(c.no[k])}</li>`;
-  return `<div class="why"><p class="sec">Detective's notes · why ${pos(c.ans)} is right</p><p>${esc(c.why)}</p></div>
+  return `<div class="why"><p class="sec">Detective's notes · why ${pos(c.ans)} is right</p><p>${termsHTML(c.why)}</p></div>
       ${mine?`<div class="picked"><p class="sec">Where ${esc(mineLabel)} went wrong</p><ul class="leads">${lead(picked)}</ul></div>`:""}
       <div class="law"><p class="sec">What the regulation says</p>${lawHTML(c)}</div>
       <details class="others"><summary>Why the other options fail</summary><ul class="leads">${perm.filter(k=>k!==c.ans&&k!==picked).map(lead).join("")}</ul></details>
@@ -1186,7 +1239,7 @@ function renderCase(){
     ${S.mode==="blitz"&&!done?`<div class="timer" id="timer"><i id="tbar"></i><span id="tsec"></span></div>`:""}
     ${folderHTML(c,show?right:null,S.flags[S.cur],!done).replace("class=\"folder\"",S.lastShown!==S.cur&&!done?"class=\"folder enter\"":"class=\"folder\"")}
     ${!done&&(S.hintFile===S.cur||S.hintOpen)?`<p class="flaghint" id="flaghint">${flagHintText(c)}</p>`:""}
-    <p class="q">${esc(c.q)}</p>
+    <p class="q">${termsHTML(c.q)}</p>${termLineHTML(c)}
     <div class="ctlrow">${!done&&c.d===3&&!S.room?`<div class="oathrow"><button type="button" class="oath" id="oath" aria-pressed="${!!S.oath}">${S.oath?"Certified under oath":"Certify under oath (2x points)"}</button><small>${S.oath?"Right: +"+(PTS[3]*2)+" or more. Wrong: lose up to "+PTS[3]+".":"Optional. Right doubles the file. Wrong costs up to "+PTS[3]+"."}</small></div>`:""}
     ${!done&&!S.room?lifeHTML():""}</div>
     <div class="opts">${perm.map((k,j)=>{const out=!done&&(S.hide||[]).includes(j);let cls="opt"+(out?" out":"");if(show)cls+=k===c.ans?" right":k===S.picked?" wrong":" dim";else if(hold)cls+=k===S.picked?" mine":" dim";

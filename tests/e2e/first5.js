@@ -84,4 +84,18 @@ const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexO
  ok('a name can be added after the round',await p.evaluate(()=>S.name==='Asha'&&localStorage.getItem('cdl-name')==='Asha'&&document.querySelector('.report p').textContent.startsWith('Asha')));
  ok('edge shading sits behind the page',await p.evaluate(()=>+getComputedStyle(document.body,'::after').zIndex<+getComputedStyle(document.querySelector('.wrap')).zIndex));
  ok('no page errors (end)',p.errs.length===0,p.errs.join('|'));await p.context().close();}
+
+/* ---- task 6: glossary ---- */
+{const p=await open();await start(p);
+ const set=(q,facts,why)=>p.evaluate(([q,f,w])=>{const c=CASES[S.cur];c.q=q;c.facts=f.map(v=>['Fact',v]);c.why=w;S.picked=null;S.view=null;S.lastShown=S.cur;renderCase();},[q,facts,why||'x']);
+ await set('Can the DDP register two FPIs?',['Has a PoA','Uses an ATM <b>now</b>']);
+ ok('terms in the question are tappable, plurals too',await p.evaluate(()=>[...document.querySelectorAll('.q .term')].map(e=>e.textContent).join()==='DDP,FPIs'));
+ await p.click('.q .term');ok('tap shows the definition',await p.isVisible('#termtip')&&/Chapter III/.test(await p.textContent('#termtip')));
+ ok('tapping a term answers nothing',await p.evaluate(()=>S.picked===null));
+ await p.click('.q .term');ok('tap again hides it',!(await p.isVisible('#termtip')));
+ await p.focus('.q .term');await p.keyboard.press('Enter');ok('keyboard opens it',await p.isVisible('#termtip')&&await p.evaluate(()=>S.picked===null));
+ await p.keyboard.press('Escape');ok('Escape hides it',!(await p.isVisible('#termtip')));
+ ok('a term only in the facts is listed under the question',await p.evaluate(()=>[...document.querySelectorAll('.termline .term')].map(e=>e.textContent).join()==='PoA'));
+ ok('no term inside facts or answers, whole words only, text stays escaped',await p.evaluate(()=>!document.querySelector('.fl .term,.opt .term')&&![...document.querySelectorAll('.term')].some(e=>e.textContent==='TM')&&!document.querySelector('.evidence b')));
+ await p.context().close();}
 await b.close();})();
