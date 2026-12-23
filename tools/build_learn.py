@@ -5,6 +5,9 @@ root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://reglex.ironmanbro.workers.dev"
 AREAS = [  # chapter, slug, title, one-line summary
  ("CUS", "domestic-custody", "Domestic custody rules in India", "Custodian registration, net worth, client assets, records, SEBI's March 2026 guidelines, and custodians for mutual funds, AIFs and portfolio managers."),
+ ("MF", "mutual-funds", "Mutual fund custody and operations rules", "Scheme accounts, settlement, borrowing limits, gold and silver ETFs, NAV and redemptions."),
+ ("IPO", "ipo-rules", "IPO rules for institutional investors", "Who can bid, anchor investors, lock-ins, allotment and the T+3 listing timeline."),
+ ("AIF", "aif-rules", "Alternative investment fund rules", "Minimum investment, tenure, investment limits, custodians, valuation and winding up."),
  ("II", "fpi-registration", "FPI registration and categories", "Who can register as a foreign portfolio investor, Category I and II, KYC and beneficial owners."),
  ("III", "ddp-approval", "Approval of designated depository participants", "Who can be a DDP and how SEBI approves one."),
  ("IV", "fpi-investment-limits", "FPI investment conditions and limits", "What FPIs can buy, the 10% limit, investor groups and offshore derivative instruments."),

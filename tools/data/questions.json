@@ -2899,7 +2899,7 @@
    "No. One per depository, unless for VRR-type schemes"
   ],
   "ans": 3,
-  "why": "Under Reg 31(2)(c), the DDP checks before opening an account that the applicant holds no other FPI account at that depository. Separate accounts are allowed for the Voluntary Retention Route or other schemes RBI or SEBI specify. An FPI may hold an account at both NSDL and CDSL, but with only one custodian.",
+  "why": "Under Reg 31(2)(c), the DDP checks before opening an account that the applicant holds no other FPI account at that depository. Separate accounts are allowed for the Voluntary Retention Route or other schemes RBI or SEBI specify. An FPI may hold an account at both NSDL and CDSL, but with only one custodian. RBI closed the Voluntary Retention Route to new investment on 4 December 2026. Existing commitments run on until their retention period ends.",
   "no": [
    "The DDP and the custodian must be the same entity, and the one-account rule applies anyway.",
    "There's no notification route around Reg 31(2)(c).",
@@ -5628,95 +5628,6 @@
   "t": null,
   "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 8",
   "q1": "The trades of FPIs shall be margined on a T+1 basis as specified by SEBI. b) However, the trades of Category II FPIs who are corporate bodies, Individuals or Family offices shall be margined on an upfront basis as per the extant margining framework for the non-institutional trades.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026"
- },
- {
-  "ref": "INV/DBT/410",
-  "ch": "IV",
-  "d": 2,
-  "title": "Bond that never lists",
-  "facts": [
-   [
-    "FPI",
-    "Category I fund"
-   ],
-   [
-    "Bought",
-    "To-be-listed corporate bonds without end-use checks"
-   ],
-   [
-    "Day 35",
-    "Bonds still not listed"
-   ]
-  ],
-  "q": "What must the FPI do?",
-  "opts": [
-   "Nothing; listing can come later",
-   "Sell them at once to a domestic buyer or issuer",
-   "Convert them to FDI",
-   "Hold them but stop coupon receipts"
-  ],
-  "ans": 1,
-  "why": "FPIs can buy to-be-listed corporate debt without the end-use restrictions for unlisted debt. If listing doesn't happen within 30 days, or the issue fails the end-use restriction, the FPI must immediately dispose of it to a domestic investor or the issuer.",
-  "no": [
-   "The 30-day window has passed.",
-   null,
-   "Debt doesn't convert to FDI.",
-   "There's no rule about stopping coupons."
-  ],
-  "cite": "Master Circular (30 May 2024) Part C para 9",
-  "verify": "",
-  "status": "live",
-  "t": null,
-  "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 9",
-  "q1": "FPIs are eligible to invest in corporate debt issues which are “to be listed” without any end-use restriction as applicable to unlisted debt securities. However, if the listing does not happen within 30 days or the issue is not meeting end use restriction, FPI shall immediately dispose such investment to either domestic investor or issuer",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "ref": "INV/DBT/411",
-  "ch": "IV",
-  "d": 3,
-  "title": "Debt mutual fund units",
-  "facts": [
-   [
-    "FPI",
-    "Category II fund"
-   ],
-   [
-    "Investment",
-    "Units of an Indian debt-oriented mutual fund"
-   ],
-   [
-    "Assumption",
-    "Mutual fund units don't use corporate debt limits"
-   ]
-  ],
-  "q": "How are these units counted?",
-  "opts": [
-   "As government securities",
-   "As equity investment",
-   "As corporate debt",
-   "Outside all FPI limits"
-  ],
-  "ans": 2,
-  "why": "FPI investments in debt-oriented mutual fund schemes are reckoned as investments in corporate debt.",
-  "no": [
-   "They aren't treated as G-Secs.",
-   "They count as corporate debt, not equity.",
-   null,
-   "They're inside the corporate debt limits."
-  ],
-  "cite": "Master Circular (30 May 2024) Part C para 9",
-  "verify": "",
-  "status": "live",
-  "t": null,
-  "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 9",
-  "q1": "The investments by FPIs in debt oriented mutual fund schemes shall be reckoned as investments in corporate debt.",
   "q2s": "",
   "q2": "",
   "as_of": "Dec 2026"
@@ -10829,7 +10740,7 @@
    "Yes, a second account is allowed at the same depository on payment of a higher fee"
   ],
   "ans": 0,
-  "why": "The DDP carries out due diligence that no other depository account per depository is held by the applicant as an FPI. A proviso allows separate accounts for the Voluntary Retention Route or other RBI or SEBI schemes.",
+  "why": "The DDP carries out due diligence that no other depository account per depository is held by the applicant as an FPI. A proviso allows separate accounts for the Voluntary Retention Route or other RBI or SEBI schemes. RBI closed the Voluntary Retention Route to new investment on 4 December 2026. Existing commitments run on until their retention period ends.",
   "no": [
    null,
    "Only one depository account per depository is allowed for general trading.",
@@ -10849,39 +10760,39 @@
   "ch": "VI",
   "d": 3,
   "ref": "DDO/ACC/625",
-  "title": "Separate account for the Voluntary Retention Route",
+  "title": "An old Voluntary Retention Route commitment",
   "facts": [
    [
     "FPI",
-    "Linden Fund holds a general FPI depository account"
+    "Linden Fund, with a general FPI depository account"
    ],
    [
-    "Plan",
-    "Open a separate account to hold VRR securities"
+    "Commitment",
+    "Voluntary Retention Route (VRR), made in 2025"
    ],
    [
-    "Custodian",
-    "Asks if a second account is a breach"
+    "Retention period",
+    "Still running"
    ],
    [
-    "Scheme",
-    "Voluntary Retention Route"
+    "Custodian asks",
+    "Is the separate VRR account a breach?"
    ]
   ],
-  "q": "Is a separate depository account for VRR securities a breach?",
+  "q": "Is the separate VRR account a breach?",
   "opts": [
-   "Yes. An FPI may hold securities in one depository account only, whether under the Voluntary Retention Route or otherwise",
-   "No. A proviso lets an FPI open separate depository accounts for the Voluntary Retention Route or other schemes specified by RBI or SEBI",
-   "Yes, unless the RBI approves each separate depository account opened for the Voluntary Retention Route",
-   "Yes. An FPI may hold only one depository account, whether under the Voluntary Retention Route or any scheme specified by RBI or SEBI"
+   "Yes. An FPI can have only one depository account of any kind",
+   "No. The regulation allows a separate account for VRR holdings",
+   "Yes, because RBI closed the route in December 2026",
+   "Yes, unless RBI approved this particular account"
   ],
   "ans": 1,
-  "why": "An FPI can open separate depository accounts for holding securities under the Voluntary Retention Route or any other scheme specified by RBI or SEBI.",
+  "why": "An FPI can hold VRR securities in a separate depository account. RBI closed the Voluntary Retention Route to new investment on 4 December 2026. Existing commitments run on until their retention period ends.",
   "no": [
-   "A proviso lets an FPI open separate depository accounts for the Voluntary Retention Route.",
+   "One account per depository is the general rule. VRR holdings are an exception.",
    null,
-   "No RBI approval is needed for each account under the proviso.",
-   "The proviso allows separate depository accounts for the Voluntary Retention Route or other schemes specified by RBI or SEBI."
+   "The route closed to new investment. Existing commitments continue until the retention period ends.",
+   "The proviso asks for no approval of each account."
   ],
   "cite": "FPI Regs 2019, Reg 31(2)(c) proviso",
   "status": "live",
@@ -10890,7 +10801,7 @@
   "q2s": "",
   "q2": "",
   "as_of": "Dec 2026",
-  "key": 3
+  "key": 2
  },
  {
   "ch": "VI",
@@ -18302,98 +18213,6 @@
  },
  {
   "ch": "IV",
-  "d": 3,
-  "ref": "INV/DBT/433",
-  "title": "A bond that does not list",
-  "facts": [
-   [
-    "FPI",
-    "Umber Fund bought a to-be-listed corporate bond"
-   ],
-   [
-    "Listing",
-    "Does not happen within 30 days"
-   ],
-   [
-    "Custodian",
-    "Flags the position"
-   ],
-   [
-    "Question",
-    "What must it do?"
-   ]
-  ],
-  "q": "What must Umber do when the bond does not list within 30 days?",
-  "opts": [
-   "Hold it until the listing happens, with a report to the DDP",
-   "Wait a further 90 days for the listing before disposing of it to anyone",
-   "Report it to SEBI at continuance and hold it until then",
-   "Immediately dispose of it to a domestic investor or the issuer"
-  ],
-  "ans": 3,
-  "why": "FPIs may invest in to-be-listed corporate debt without end-use restriction, but if listing does not happen within 30 days or the end-use restriction is not met, they must immediately dispose to a domestic investor or the issuer.",
-  "no": [
-   "If listing does not happen within 30 days, the FPI must dispose of it immediately.",
-   "There is no extra 90 days. Disposal must be immediate.",
-   "The FPI must dispose of it immediately, not wait until continuance.",
-   null
-  ],
-  "cite": "Master Circular (30 May 2024) Part C para 9",
-  "status": "live",
-  "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 9",
-  "q1": "However, if the listing does not happen within 30 days or the issue is not meeting end use restriction, FPI shall immediately dispose such investment to either domestic investor or issuer",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026"
- },
- {
-  "ch": "IV",
-  "d": 2,
-  "ref": "INV/DBT/434",
-  "title": "Debt mutual funds",
-  "facts": [
-   [
-    "FPI",
-    "Vesper Fund invests in a debt-oriented mutual fund scheme"
-   ],
-   [
-    "Custodian",
-    "Asks how it is counted against limits"
-   ],
-   [
-    "Options",
-    "Equity, government securities, corporate debt, not counted"
-   ],
-   [
-    "Question",
-    "How is it counted?"
-   ]
-  ],
-  "q": "How is Vesper's investment counted?",
-  "opts": [
-   "As investment in corporate debt",
-   "As equity",
-   "Not counted",
-   "As government securities"
-  ],
-  "ans": 0,
-  "why": "Investments by FPIs in debt-oriented mutual fund schemes are reckoned as investments in corporate debt.",
-  "no": [
-   null,
-   "Not equity. The rule points to \"As investment in corporate debt\" instead.",
-   "It is counted. The rule points to \"As investment in corporate debt\" instead.",
-   "Not G-Sec. The rule points to \"As investment in corporate debt\" instead."
-  ],
-  "cite": "Master Circular (30 May 2024) Part C para 9",
-  "status": "live",
-  "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 9",
-  "q1": "The investments by FPIs in debt oriented mutual fund schemes shall be reckoned as investments in corporate debt.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026"
- },
- {
-  "ch": "IV",
   "d": 1,
   "ref": "INV/DBT/435",
   "title": "Government bonds and RBI",
@@ -18618,52 +18437,6 @@
   "status": "live",
   "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 16",
   "q1": "The FPIs shall disclose to the Debenture Trustees, the terms of their offer to the existing debenture holders/beneficial owners of such NCDs/bonds under default",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026"
- },
- {
-  "ch": "IV",
-  "d": 2,
-  "ref": "INV/DFL/444",
-  "title": "Defaulted bonds and the debt limit",
-  "facts": [
-   [
-    "FPI",
-    "Zephyr Fund bought defaulted bonds"
-   ],
-   [
-    "Custodian",
-    "Counts them toward limits"
-   ],
-   [
-    "Options",
-    "Corporate debt limit, a special limit, no limit"
-   ],
-   [
-    "Question",
-    "Against which limit?"
-   ]
-  ],
-  "q": "Against which limit do the defaulted bonds count?",
-  "opts": [
-   "None",
-   "The prevalent corporate debt limit",
-   "The equity limit",
-   "The G-Sec limit"
-  ],
-  "ans": 1,
-  "why": "All FPI investments in such bonds are reckoned against the prevalent corporate debt limit.",
-  "no": [
-   "They are counted. The rule points to \"The prevalent corporate debt limit\" instead.",
-   null,
-   "Not equity. The rule points to \"The prevalent corporate debt limit\" instead.",
-   "Not G-Sec. The rule points to \"The prevalent corporate debt limit\" instead."
-  ],
-  "cite": "Master Circular (30 May 2024) Part C para 16",
-  "status": "live",
-  "q1s": "SEBI Master Circular for FPIs, DDPs and EFIs (30 May 2024), Part C para 16",
-  "q1": "All investments by FPIs in such bonds shall be reckoned against the prevalent corporate debt limit.",
   "q2s": "",
   "q2": "",
   "as_of": "Dec 2026"
@@ -21075,7 +20848,7 @@
     "Circular is in force"
    ]
   ],
-  "q": "By when must the framework be implemented?",
+  "q": "What deadline did SEBI set for the framework?",
   "opts": [
    "On or before 31 December 2026",
    "1 April 2026",
@@ -21083,12 +20856,12 @@
    "31 March 2027"
   ],
   "ans": 0,
-  "why": "The provisions are to be implemented on or before 31 December 2026.",
+  "why": "SEBI's circular says the provisions are to be implemented on or before 31 December 2026.",
   "no": [
    null,
-   "That is before the circular date.",
-   "Earlier than the deadline. The rule points to \"On or before 31 December 2026\" instead.",
-   "Later than the deadline. The rule points to \"On or before 31 December 2026\" instead."
+   "That is before the circular was issued.",
+   "SEBI allowed until the end of the year.",
+   "SEBI's deadline is three months earlier."
   ],
   "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 9",
   "status": "live",
@@ -21102,7 +20875,7 @@
   "ch": "VI",
   "d": 2,
   "ref": "SET/NET/709",
-  "title": "Why FPIs settle gross today",
+  "title": "How custodians settle deliveries",
   "facts": [
    [
     "Rule",
@@ -21131,10 +20904,10 @@
   "ans": 1,
   "why": "Transactions are grossed at custodian level, but custodians settle their deliveries net with the clearing corporations.",
   "no": [
-   "Custodians already net with the CC.",
+   "Client trades are grossed at the custodian. The custodian's own deliveries are netted.",
    null,
-   "Mode is not cash only. The rule points to \"On a net basis\" instead.",
-   "Settlement does occur. The rule points to \"On a net basis\" instead."
+   "The circular describes how deliveries are settled, not cash only.",
+   "Custodians do settle with the clearing corporation."
   ],
   "cite": "SEBI circular 24 Apr 2026 (net settlement of funds, cash market), HO/(1)2026-AFD-POD2/I/10157/2026, para 1",
   "status": "live",
@@ -25054,5 +24827,3649 @@
   "q2": "",
   "as_of": "Dec 2026",
   "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "INV/DFL/444",
+  "title": "Defaulted bonds and the old debt limit",
+  "facts": [
+   [
+    "FPI",
+    "Zephyr Fund is buying corporate bonds in default"
+   ],
+   [
+    "Desk note",
+    "\"Check headroom in the corporate debt limit first\""
+   ],
+   [
+    "Date",
+    "15 December 2026"
+   ]
+  ],
+  "q": "Is the desk note still right?",
+  "opts": [
+   "Yes. The 15 per cent limit still applies",
+   "Yes, but only the issue-wise limit applies",
+   "No. The corporate debt limit has gone",
+   "No. Defaulted bonds count against the equity limit"
+  ],
+  "ans": 2,
+  "why": "On 4 December 2026 RBI withdrew the overall 15 per cent limit on FPI holdings of corporate bonds, and the issue-wise limit with it. The other conditions for corporate debt still apply.",
+  "no": [
+   "RBI withdrew that limit on 4 December 2026.",
+   "The issue-wise limit was withdrawn at the same time.",
+   null,
+   "They are corporate debt, not equity."
+  ],
+  "cite": "RBI circular 4 Dec 2026, A.P. (DIR Series) Circular No. 31, RBI/2026-27/325",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "RBI circular 4 Dec 2026, A.P. (DIR Series) Circular No. 31, RBI/2026-27/325",
+  "q1": "The investment limit of 15 per cent of the outstanding stock of corporate bonds stands withdrawn as do the issue-wise limit and the minimum residual maturity requirement.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/DBT/410",
+  "title": "Bond that never lists",
+  "facts": [
+   [
+    "FPI",
+    "Category I fund"
+   ],
+   [
+    "Bought",
+    "A \"to be listed\" corporate bond"
+   ],
+   [
+    "Now",
+    "The time SEBI allows for listing has run out"
+   ]
+  ],
+  "q": "What must the FPI do?",
+  "opts": [
+   "Sell it at once",
+   "Nothing. Listing can come later",
+   "Convert it to FDI",
+   "Hold it but refuse the coupons"
+  ],
+  "ans": 0,
+  "why": "An FPI may buy corporate debt that is about to be listed. If it isn't listed within the period SEBI prescribes, the FPI must sell it immediately.",
+  "no": [
+   null,
+   "Once SEBI's period has passed, the FPI can't simply wait.",
+   "A bond doesn't become FDI because it failed to list.",
+   "The Directions ask for a sale. They say nothing about refusing coupons."
+  ],
+  "cite": "RBI Debt Directions 2026, para 20(3)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "RBI (Non-resident Investment in Debt Instruments) Directions, 2026, para 20(3)",
+  "q1": "If the corporate debt security is not listed within such period prescribed by Securities and Exchange Board of India (SEBI) for the purpose, the FPI shall immediately sell the corporate debt security to the issuer or to a third party.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "INV/DBT/433",
+  "title": "Who can take the unlisted bond?",
+  "facts": [
+   [
+    "FPI",
+    "Umber Fund must sell a bond that missed its listing date"
+   ],
+   [
+    "Issuer",
+    "Says it is short of cash"
+   ],
+   [
+    "Offer",
+    "Another investor will buy the bond today"
+   ]
+  ],
+  "q": "Can Umber sell to the other investor?",
+  "opts": [
+   "No. Only the issuer may take it back",
+   "No. It must wait until the issuer has cash",
+   "Yes, but only after SEBI approves the buyer",
+   "Yes. The buyer can be the issuer or a third party"
+  ],
+  "ans": 3,
+  "why": "RBI's December 2026 Directions let the FPI sell to the issuer or to a third party. The offer terms must also oblige the issuer to buy the bond back in this situation.",
+  "no": [
+   "The Directions name the issuer or a third party.",
+   "The sale must be immediate. Another buyer is allowed.",
+   "The paragraph asks for no approval of the buyer.",
+   null
+  ],
+  "cite": "RBI Debt Directions 2026, para 20(3)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "RBI (Non-resident Investment in Debt Instruments) Directions, 2026, para 20(3)",
+  "q1": "the FPI shall immediately sell the corporate debt security to the issuer or to a third party. For this purpose, the terms of offer to an FPI investing in such securities shall contain a clause requiring the issuer to immediately redeem / buyback the corporate debt security in such an eventuality.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "INV/DBT/411",
+  "title": "The very short debt fund",
+  "facts": [
+   [
+    "FPI",
+    "Category II fund"
+   ],
+   [
+    "Wants to buy",
+    "Units of a debt mutual fund scheme"
+   ],
+   [
+    "Scheme portfolio",
+    "Macaulay duration of seven months"
+   ],
+   [
+    "Date",
+    "After 4 December 2026"
+   ]
+  ],
+  "q": "Can the FPI buy these units?",
+  "opts": [
+   "Yes. Debt fund units have no conditions",
+   "No. The duration is under one year",
+   "Yes, because the corporate debt limit has gone",
+   "No. FPIs can't buy mutual fund units at all"
+  ],
+  "ans": 1,
+  "why": "The overall limit was withdrawn, but some instruments stay off the list. A debt scheme whose maturity or Macaulay duration is under one year is one of them.",
+  "no": [
+   "The Directions rule out short debt schemes by name.",
+   null,
+   "The limit has gone, but this restriction has not.",
+   "Only debt schemes with maturity or duration under one year are ruled out here."
+  ],
+  "cite": "RBI Debt Directions 2026, para 20(1)(ii)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "RBI (Non-resident Investment in Debt Instruments) Directions, 2026, para 20(1)(ii)",
+  "q1": "debt mutual fund schemes with maturity or Macaulay duration of the portfolio less than one year",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "INV/DBT/434",
+  "title": "A fresh request for the Voluntary Retention Route",
+  "facts": [
+   [
+    "FPI",
+    "Vesper Fund"
+   ],
+   [
+    "Request",
+    "Put new money in under the Voluntary Retention Route"
+   ],
+   [
+    "Date",
+    "20 December 2026"
+   ]
+  ],
+  "q": "What should the custodian say?",
+  "opts": [
+   "Yes, if Vesper commits for three years",
+   "New VRR investment is closed",
+   "Yes, within the corporate debt limit",
+   "Existing VRR investments must be sold too"
+  ],
+  "ans": 1,
+  "why": "RBI withdrew the Voluntary Retention Route on 4 December 2026. New corporate debt investment goes through the Single Access Route. Existing commitments run on under the old terms.",
+  "no": [
+   "A retention promise no longer opens the route.",
+   null,
+   "That limit has gone, and the route is closed to new money.",
+   "Existing commitments continue under the old terms until the retention period ends."
+  ],
+  "cite": "RBI circular 4 Dec 2026, A.P. (DIR Series) Circular No. 31, RBI/2026-27/325",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "RBI circular 4 Dec 2026, A.P. (DIR Series) Circular No. 31, RBI/2026-27/325",
+  "q1": "The VRR stands withdrawn and further investments under this Route shall not be permitted. Existing commitments under the VRR shall continue to be governed by the extant provisions till the completion of the applicable retention period.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "MFU/AST/001",
+  "title": "Two schemes, one account",
+  "facts": [
+   [
+    "Mutual fund",
+    "Marigold Mutual Fund"
+   ],
+   [
+    "Schemes",
+    "An equity scheme and a debt scheme"
+   ],
+   [
+    "Request",
+    "One shared securities account to save effort"
+   ]
+  ],
+  "q": "Should the custodian set it up?",
+  "opts": [
+   "Yes, both schemes belong to one mutual fund",
+   "Yes, if the fund manager keeps a split in a spreadsheet",
+   "No, unless the schemes share a fund manager",
+   "No. Each scheme needs its own account"
+  ],
+  "ans": 3,
+  "why": "Each scheme's assets and liabilities are kept apart from the others. That covers bank accounts and securities accounts.",
+  "no": [
+   "Belonging to the same fund isn't enough. Schemes are kept apart.",
+   "The rule separates the accounts themselves, not just the records.",
+   "A shared manager makes no difference.",
+   null
+  ],
+  "cite": "MF Regs 2026, Fourth Schedule, Part A, para 7",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Fourth Schedule, Part A, para 7",
+  "q1": "The trustees and asset management companies shall ensure that the assets and liabilities of each scheme are segregated and ring-fenced from other schemes of the mutual fund; and bank accounts and securities accounts of each scheme are segregated and ring-fenced.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "MFU/AST/002",
+  "title": "Whose name goes on the shares?",
+  "facts": [
+   [
+    "Buyer",
+    "Marigold Equity Scheme"
+   ],
+   [
+    "Run by",
+    "Marigold Asset Management Ltd"
+   ],
+   [
+    "Trade",
+    "10,000 listed shares"
+   ]
+  ],
+  "q": "In whose name are the shares held?",
+  "opts": [
+   "The mutual fund, for that scheme",
+   "The asset management company",
+   "The custodian",
+   "The fund manager"
+  ],
+  "ans": 0,
+  "why": "Securities a mutual fund buys are placed in the mutual fund's name on account of the scheme concerned.",
+  "no": [
+   null,
+   "The company manages the money. It doesn't own the securities.",
+   "The custodian keeps the securities safe for the fund.",
+   "A fund manager never holds scheme assets personally."
+  ],
+  "cite": "MF Regs 2026, Sixth Schedule, para 7",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Sixth Schedule, para 7",
+  "q1": "Every mutual fund shall get the securities purchased or transferred in the name of the mutual fund on account of the concerned scheme except in respect of such securities as may be specified by the board from time to time.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "MFU/SET/011",
+  "title": "Bought, but never delivered",
+  "facts": [
+   [
+    "Scheme",
+    "Buys shares on the exchange in the morning"
+   ],
+   [
+    "Dealer's idea",
+    "Settle only the price difference, take no shares"
+   ],
+   [
+    "Trade type",
+    "Ordinary cash purchase, no derivative"
+   ]
+  ],
+  "q": "Is the dealer's idea allowed?",
+  "opts": [
+   "Yes, if the difference is a profit",
+   "Yes, for large schemes only",
+   "No. The scheme must take delivery",
+   "No, unless the custodian agrees"
+  ],
+  "ans": 2,
+  "why": "Mutual funds buy and sell on the basis of deliveries. When a scheme buys, it takes the securities. When it sells, it delivers them.",
+  "no": [
+   "The rule doesn't depend on profit.",
+   "Scheme size makes no difference.",
+   null,
+   "A custodian can't waive the rule."
+  ],
+  "cite": "MF Regs 2026, Sixth Schedule, para 6",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Sixth Schedule, para 6",
+  "q1": "Every mutual fund shall buy and sell securities on the basis of deliveries and shall in all cases of purchases, take delivery of relevant securities and in all cases of sale, deliver the securities:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "MFU/SET/012",
+  "title": "Paper certificates at the counter",
+  "facts": [
+   [
+    "Scheme",
+    "Agreed to buy listed shares"
+   ],
+   [
+    "Seller",
+    "Offers paper share certificates"
+   ],
+   [
+    "Exception",
+    "SEBI has specified none for these shares"
+   ]
+  ],
+  "q": "Can the trade settle this way?",
+  "opts": [
+   "Yes, if the certificates are genuine",
+   "Yes, if the custodian has a vault",
+   "No. Paper needs the trustees' consent",
+   "No. It must settle in demat form"
+  ],
+  "ans": 3,
+  "why": "Mutual funds settle only in dematerialised securities, apart from instruments SEBI specifies.",
+  "no": [
+   "Genuine or not, paper isn't the form the rule asks for.",
+   "A vault doesn't change how the fund must settle.",
+   "Trustee consent isn't an exception. Only SEBI can specify one.",
+   null
+  ],
+  "cite": "MF Regs 2026, Reg 41(3)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 41(3)",
+  "q1": "The mutual fund shall settle their transactions only in dematerialised securities except for such instruments as may be specified by the Board from time to time.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "MFU/SET/013",
+  "title": "A quiet short sale",
+  "facts": [
+   [
+    "Scheme",
+    "Wants to short sell a listed share"
+   ],
+   [
+    "Buyer",
+    "A private counterparty, off the exchange"
+   ],
+   [
+    "Reason",
+    "Better price than on screen"
+   ]
+  ],
+  "q": "Can the short sale go ahead off the exchange?",
+  "opts": [
+   "Yes. A better price justifies it",
+   "No. It must be on a recognised stock exchange",
+   "Yes, if the scheme borrows the shares first",
+   "No. Mutual funds can never short sell"
+  ],
+  "ans": 1,
+  "why": "A scheme's short sale is executed on a recognised stock exchange and follows SEBI's framework for short selling and securities lending.",
+  "no": [
+   "Price isn't an exception to the rule.",
+   null,
+   "Borrowing may be part of a short sale, but the trade still belongs on the exchange.",
+   "They can, on an exchange and within SEBI's framework."
+  ],
+  "cite": "MF Regs 2026, Reg 41(7)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 41(7)",
+  "q1": "Any short selling transaction for the mutual fund schemes shall be executed on a recognized stock exchange and shall be subject to the framework for short selling and securities lending and borrowing specified by the Board from time to time.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "MFU/SET/014",
+  "title": "Moving bonds between sister schemes",
+  "facts": [
+   [
+    "From",
+    "Marigold Short Debt Scheme"
+   ],
+   [
+    "To",
+    "Marigold Bond Scheme, same mutual fund"
+   ],
+   [
+    "Instruction",
+    "Transfer ₹40 crore of bonds"
+   ]
+  ],
+  "q": "Is a transfer between two schemes allowed?",
+  "opts": [
+   "Yes, freely, because the owner is the same fund",
+   "No. Schemes can never deal with each other",
+   "Yes, subject to SEBI's conditions",
+   "Only if the custodian sets the price"
+  ],
+  "ans": 2,
+  "why": "Transfers between schemes of one mutual fund are allowed, but only under the conditions SEBI specifies. The instruction isn't just an internal book entry.",
+  "no": [
+   "Schemes are kept apart, so moves between them carry conditions.",
+   "The regulation permits these transfers, with conditions.",
+   null,
+   "The regulation gives the custodian no such role."
+  ],
+  "cite": "MF Regs 2026, Reg 41(8)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 41(8)",
+  "q1": "Any transfers of investments between schemes within the same mutual fund shall be permitted subject to such conditions as specified by the Board from time to time.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "MFU/BOR/021",
+  "title": "How much can the scheme borrow?",
+  "facts": [
+   [
+    "Scheme net assets",
+    "₹1,000 crore"
+   ],
+   [
+    "Need",
+    "₹250 crore to pay redemptions"
+   ],
+   [
+    "Plan",
+    "Borrow all of it from a bank for one month"
+   ]
+  ],
+  "q": "Is the plan within the limit?",
+  "opts": [
+   "No. The most is ₹200 crore",
+   "Yes. There is no cap for redemptions",
+   "No. The most is ₹100 crore",
+   "Yes, because it is for under six months"
+  ],
+  "ans": 0,
+  "why": "A scheme may borrow up to 20 per cent of its net assets for needs like redemptions. 20 per cent of ₹1,000 crore is ₹200 crore.",
+  "no": [
+   null,
+   "The purpose is allowed, but the cap still applies.",
+   "That would be 10 per cent. The cap is 20 per cent.",
+   "The time limit is a second test. The amount must pass too."
+  ],
+  "cite": "MF Regs 2026, Reg 42(1)(a)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 42(1)(a)",
+  "q1": "such borrowing not exceeding twenty per cent of the net assets of the scheme; and",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "MFU/BOR/022",
+  "title": "The loan that keeps rolling",
+  "facts": [
+   [
+    "Scheme",
+    "Borrowed 10 per cent of net assets to pay redemptions"
+   ],
+   [
+    "Taken",
+    "1 January"
+   ],
+   [
+    "Bank offers",
+    "To extend the loan to 31 August"
+   ]
+  ],
+  "q": "Can the scheme accept the extension?",
+  "opts": [
+   "No. Six months is the longest it can borrow",
+   "Yes. The amount is under 20 per cent",
+   "Yes, if the trustees approve",
+   "No. Three months is the maximum"
+  ],
+  "ans": 0,
+  "why": "Borrowing for redemptions has two limits: 20 per cent of net assets, and six months. January to the end of August is eight months.",
+  "no": [
+   null,
+   "The amount is fine, but the time limit is separate.",
+   "The regulation has no trustee exception to the six months.",
+   "The limit is six months, not three."
+  ],
+  "cite": "MF Regs 2026, Reg 42(1)(b)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 42(1)(b)",
+  "q1": "duration of such borrowing not exceeding a period of six months.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "MFU/BOR/023",
+  "title": "Borrowing to buy the dip",
+  "facts": [
+   [
+    "Market",
+    "Down 8 per cent this week"
+   ],
+   [
+    "Fund manager",
+    "Wants to borrow 5 per cent of net assets"
+   ],
+   [
+    "Use",
+    "Buy more shares while they are cheap"
+   ]
+  ],
+  "q": "Can the scheme borrow for this?",
+  "opts": [
+   "Yes. It is well under 20 per cent",
+   "Yes, if it is repaid within six months",
+   "No. Buying more shares isn't a permitted purpose",
+   "No. Mutual funds can never borrow"
+  ],
+  "ans": 2,
+  "why": "Ordinary borrowing is allowed for temporary cash needs such as redemptions, interest or payouts to unitholders. Investing more isn't on the list.",
+  "no": [
+   "The cap matters only once the purpose is allowed.",
+   "The time limit doesn't fix a purpose that isn't allowed.",
+   null,
+   "They can, for temporary needs such as redemptions."
+  ],
+  "cite": "MF Regs 2026, Reg 42(1)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 42(1)",
+  "q1": "The mutual fund shall not borrow except to meet temporary liquidity needs for the purpose of repurchase or redemption of units or payment of interest or Income Distribution cum Capital Withdrawal payout to the unitholders",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "MFU/BOR/024",
+  "title": "Out by noon, in by four",
+  "facts": [
+   [
+    "Morning",
+    "Scheme must pay out ₹300 crore"
+   ],
+   [
+    "Afternoon",
+    "₹300 crore arrives from bond maturities, same day"
+   ],
+   [
+    "Net assets",
+    "₹1,000 crore"
+   ],
+   [
+    "Plan",
+    "Borrow ₹300 crore for a few hours"
+   ]
+  ],
+  "q": "Does the 20 per cent cap block this?",
+  "opts": [
+   "Yes. ₹300 crore is 30 per cent of net assets",
+   "No. The usual limits don't restrict intraday borrowing for a timing gap",
+   "Yes. Mutual funds can't borrow within the day",
+   "No, because redemptions are always exempt"
+  ],
+  "ans": 1,
+  "why": "Borrowing within the day to cover a gap between money going out and coming in isn't restricted by the ordinary limits. SEBI's conditions for it still apply.",
+  "no": [
+   "The cap is in sub-regulation (1), which doesn't restrict intraday borrowing of this kind.",
+   null,
+   "The regulation expressly allows for it.",
+   "Redemption borrowing is normally capped. The same-day gap is what matters."
+  ],
+  "cite": "MF Regs 2026, Reg 42(2)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 42(2)",
+  "q1": "Nothing in sub-regulation (1) shall restrict the mutual funds from intraday borrowing for addressing timing mismatch between outflows and inflows of a scheme, subject to such conditions as specified by the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "MFU/BOR/025",
+  "title": "A loan to a friendly company",
+  "facts": [
+   [
+    "Scheme",
+    "Has ₹50 crore of idle cash"
+   ],
+   [
+    "Company",
+    "Asks for a three-month loan at 11 per cent"
+   ],
+   [
+    "Security",
+    "It offers to pledge shares"
+   ]
+  ],
+  "q": "Can the scheme lend the money?",
+  "opts": [
+   "Yes. The pledge protects the scheme",
+   "Yes, for up to six months",
+   "No, unless the rate is above 12 per cent",
+   "No. A mutual fund can't give loans"
+  ],
+  "ans": 3,
+  "why": "Unless the regulations expressly say otherwise, a mutual fund doesn't advance loans for any purpose.",
+  "no": [
+   "Security doesn't turn a banned loan into an allowed one.",
+   "Six months is the limit on the scheme's own borrowing.",
+   "No interest rate makes it acceptable.",
+   null
+  ],
+  "cite": "MF Regs 2026, Reg 42(3)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 42(3)",
+  "q1": "Save as otherwise expressly provided under these regulations, the mutual fund shall not advance any loans for any purpose.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "MFU/BOR/026",
+  "title": "Lending shares, not money",
+  "facts": [
+   [
+    "Scheme",
+    "Holds 5 lakh listed shares it won't sell soon"
+   ],
+   [
+    "Idea",
+    "Lend them for a fee through securities lending"
+   ],
+   [
+    "Objection",
+    "\"Mutual funds can't lend anything\""
+   ]
+  ],
+  "q": "Is the objection right?",
+  "opts": [
+   "Yes. All lending is banned",
+   "Yes, unless the shares are unlisted",
+   "No. It can lend securities under SEBI's framework",
+   "No. It may lend shares on any terms"
+  ],
+  "ans": 2,
+  "why": "A mutual fund can't advance loans, but it may lend and borrow securities under SEBI's short selling and securities lending framework.",
+  "no": [
+   "The ban is on loans of money. Securities lending has its own rule.",
+   "Being unlisted wouldn't help. The framework is what allows it.",
+   null,
+   "The lending must follow SEBI's framework."
+  ],
+  "cite": "MF Regs 2026, Reg 42(4)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 42(4)",
+  "q1": "The mutual fund may lend and borrow securities in accordance with the framework relating to short selling and securities lending and borrowing specified by the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "MFU/GLD/031",
+  "title": "The gold fund that fancied a bank",
+  "facts": [
+   [
+    "Scheme",
+    "A gold exchange traded fund"
+   ],
+   [
+    "Order",
+    "Buy ₹5 crore of a bank's shares"
+   ],
+   [
+    "Reason",
+    "\"Gold looks expensive today\""
+   ]
+  ],
+  "q": "Does the order fit the scheme?",
+  "opts": [
+   "No. Its money goes into gold and related instruments",
+   "Yes. Any listed share is allowed",
+   "Yes, up to 20 per cent",
+   "No, unless the shares are of a mining company"
+  ],
+  "ans": 0,
+  "why": "A gold ETF invests only in gold or gold related instruments, apart from what it needs to keep ready for redemptions.",
+  "no": [
+   null,
+   "That is the rule for other schemes, not a gold ETF.",
+   "No 20 per cent allowance for shares appears in this rule.",
+   "A mining company's share isn't mentioned as an exception."
+  ],
+  "cite": "MF Regs 2026, Reg 41(4)(a)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 41(4)(a)",
+  "q1": "the funds of any such scheme shall be invested only in gold or gold related instruments or silver or silver related instruments, as the case may be, in accordance with its investment objective, except to the extent necessary to meet the liquidity requirements for honouring redemptions requests",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "MFU/GLD/032",
+  "title": "Cash waiting to become gold",
+  "facts": [
+   [
+    "Scheme",
+    "Silver exchange traded fund"
+   ],
+   [
+    "Cash",
+    "₹12 crore received today"
+   ],
+   [
+    "Silver purchase",
+    "Planned for next week"
+   ]
+  ],
+  "q": "Where can the cash wait?",
+  "opts": [
+   "In shares of a silver producer",
+   "With the asset management company",
+   "In a loan to the silver supplier",
+   "In a short-term deposit with a scheduled commercial bank"
+  ],
+  "ans": 3,
+  "why": "Until the money is invested in the metal, the scheme may place it in short-term deposits of scheduled commercial banks.",
+  "no": [
+   "This rule offers bank deposits for waiting money, not shares.",
+   "Scheme money doesn't sit with the manager.",
+   "A mutual fund can't advance loans.",
+   null
+  ],
+  "cite": "MF Regs 2026, Reg 41(4)(b)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 41(4)(b)",
+  "q1": "pending deployment of funds in accordance with clause (a), the mutual fund may invest such funds in short-term deposits of scheduled commercial banks.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "MFU/NAV/041",
+  "title": "Once a week is easier",
+  "facts": [
+   [
+    "Fund house",
+    "Calculates scheme NAV every Friday"
+   ],
+   [
+    "Reason",
+    "Prices rarely move much"
+   ],
+   [
+    "Schemes",
+    "Twelve"
+   ]
+  ],
+  "q": "Is a weekly NAV enough?",
+  "opts": [
+   "Yes, for schemes with steady prices",
+   "No. NAV is worked out daily",
+   "Yes, if unitholders are told",
+   "No. NAV is worked out twice a week"
+  ],
+  "ans": 1,
+  "why": "The asset management company works out each scheme's net asset value every day.",
+  "no": [
+   "The rule covers each scheme, steady or not.",
+   null,
+   "Telling them doesn't replace the calculation.",
+   "The rule says daily."
+  ],
+  "cite": "MF Regs 2026, Reg 43",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 43",
+  "q1": "Every asset management company shall compute the Net Asset Value of each scheme, on a daily basis, by dividing the net assets of the scheme, computed in terms of valuation norms specified by the Board, by the number of units outstanding on the date of valuation.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "MFU/NAV/042",
+  "title": "Who keeps the exit load?",
+  "facts": [
+   [
+    "Investor",
+    "Leaves an open-ended scheme early"
+   ],
+   [
+    "Exit load",
+    "₹18,000"
+   ],
+   [
+    "AMC accounts team",
+    "Wants to book it as fee income"
+   ]
+  ],
+  "q": "Where does the ₹18,000 go?",
+  "opts": [
+   "To the asset management company as a fee",
+   "Back into the scheme",
+   "To the distributor",
+   "To the custodian for handling the exit"
+  ],
+  "ans": 1,
+  "why": "An exit load charged to an investor is credited to the scheme, so the investors who stay get the benefit.",
+  "no": [
+   "The load belongs to the scheme, not the manager.",
+   null,
+   "Nothing in this rule sends the load to a distributor.",
+   "Custody fees are a separate expense."
+  ],
+  "cite": "MF Regs 2026, Reg 44(3)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 44(3)",
+  "q1": "Any exit load charged to the investors shall be credited to the respective scheme.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "MFU/NAV/043",
+  "title": "A steep price for leaving",
+  "facts": [
+   [
+    "Scheme",
+    "Open-ended equity scheme"
+   ],
+   [
+    "Proposed exit load",
+    "4 per cent of NAV in the first year"
+   ],
+   [
+    "Purpose",
+    "Discourage early exits"
+   ]
+  ],
+  "q": "Is the proposed load allowed?",
+  "opts": [
+   "Yes. The scheme can choose any load",
+   "Yes, if it falls to zero after a year",
+   "No. The maximum is 1 per cent",
+   "No. The maximum is 3 per cent"
+  ],
+  "ans": 3,
+  "why": "An open-ended scheme's exit load can't be more than 3 per cent of its net asset value.",
+  "no": [
+   "The regulation sets a ceiling.",
+   "The first-year load would still be over the ceiling.",
+   "The ceiling is 3 per cent of NAV.",
+   null
+  ],
+  "cite": "MF Regs 2026, Reg 44(4)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 44(4)",
+  "q1": "The exit load of an open-ended mutual fund scheme shall not exceed three per cent of the Net Asset Value of the scheme.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "MFU/UNT/051",
+  "title": "No demat account, no units?",
+  "facts": [
+   [
+    "Investor",
+    "First-time buyer of a mutual fund"
+   ],
+   [
+    "Has",
+    "A bank account and PAN, but no demat account"
+   ],
+   [
+    "Told by a friend",
+    "\"You must open a demat account first\""
+   ]
+  ],
+  "q": "Is the friend right?",
+  "opts": [
+   "No. A statement of account is also an option",
+   "Yes. Units exist only in demat form",
+   "Yes, for equity schemes",
+   "No, but the units then can't be redeemed"
+  ],
+  "ans": 0,
+  "why": "An investor can choose to receive units in a statement of account or in demat form.",
+  "no": [
+   null,
+   "The investor can choose either form.",
+   "The choice isn't limited by scheme type here.",
+   "Units held by statement can be redeemed."
+  ],
+  "cite": "MF Regs 2026, Reg 33(1)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 33(1)",
+  "q1": "An applicant under a scheme whose application has been accepted shall have the option to receive units either in the statement of accounts mode or in the dematerialized mode.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "MFU/UNT/052",
+  "title": "Selling units on the exchange",
+  "facts": [
+   [
+    "Investor",
+    "Holds listed fund units by statement of account"
+   ],
+   [
+    "Wants to",
+    "Sell them on the stock exchange"
+   ],
+   [
+    "Demat account",
+    "None"
+   ]
+  ],
+  "q": "What does the investor need first?",
+  "opts": [
+   "Only a sell order through a broker",
+   "A letter from the custodian",
+   "The units in demat form",
+   "SEBI's permission"
+  ],
+  "ans": 2,
+  "why": "To trade listed units on an exchange, the unitholder must hold them in dematerialised form.",
+  "no": [
+   "An order alone isn't enough while the units are held by statement.",
+   "The scheme's custodian doesn't clear an investor's own sale.",
+   null,
+   "No permission is needed. The form of holding is the issue."
+  ],
+  "cite": "MF Regs 2026, Reg 35(2)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 35(2)",
+  "q1": "A unitholder who desires to trade in units listed on a recognized stock exchange shall hold such units in dematerialised form.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "MFU/UNT/053",
+  "title": "The late redemption cheque",
+  "facts": [
+   [
+    "Redemption due",
+    "₹10 lakh"
+   ],
+   [
+    "Paid",
+    "73 days after the period SEBI allows"
+   ],
+   [
+    "Assume",
+    "Simple interest, 365-day year"
+   ]
+  ],
+  "q": "How much interest does the asset management company owe?",
+  "opts": [
+   "Nothing, because the full amount was paid",
+   "₹20,000",
+   "₹1,50,000",
+   "₹30,000"
+  ],
+  "ans": 3,
+  "why": "The rate is 15 per cent a year for the delay. 73 days is one fifth of a year, so 15 ÷ 5 = 3 per cent of ₹10 lakh, which is ₹30,000.",
+  "no": [
+   "Paying late triggers interest even if the amount is right.",
+   "That is 10 per cent a year. The rate is 15 per cent.",
+   "That is a full year's interest. The delay was 73 days.",
+   null
+  ],
+  "cite": "MF Regs 2026, Reg 46(2)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 46(2)",
+  "q1": "within the specified period, the asset management company shall be liable to pay interest to the unitholder, as the case may be, at the rate of fifteen per cent per annum for the period of such delay.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "MFU/INV/061",
+  "title": "Shares that may never list",
+  "facts": [
+   [
+    "Scheme",
+    "An equity mutual fund scheme"
+   ],
+   [
+    "Offer",
+    "Shares of a private company"
+   ],
+   [
+    "Listing plan",
+    "None"
+   ]
+  ],
+  "q": "Can the scheme buy them?",
+  "opts": [
+   "Yes, up to 10 per cent of the scheme",
+   "No. Shares must be listed or about to be",
+   "Yes, if the custodian can hold them",
+   "No, unless the price is at a discount"
+  ],
+  "ans": 1,
+  "why": "A scheme's equity investments are limited to listed or to be listed securities. The listed exceptions are for certain debt, not unlisted shares.",
+  "no": [
+   "This rule has no 10 per cent allowance for unlisted shares.",
+   null,
+   "Being able to hold them doesn't make the purchase allowed.",
+   "Price makes no difference."
+  ],
+  "cite": "MF Regs 2026, Sixth Schedule, para 1",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Sixth Schedule, para 1",
+  "q1": "Mutual fund scheme’s investment in equity shares, equity related instruments and debt instruments shall only be made in listed or to be listed securities",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "MFU/INV/062",
+  "title": "A fund of a fund of funds",
+  "facts": [
+   [
+    "Buyer",
+    "Marigold Fund of Funds"
+   ],
+   [
+    "Target",
+    "Units of another fund of funds scheme"
+   ],
+   [
+    "Size",
+    "2 per cent of the buyer's assets"
+   ]
+  ],
+  "q": "Is the investment allowed?",
+  "opts": [
+   "Yes. It is under 5 per cent",
+   "Yes. Investing in schemes is its whole purpose",
+   "No. A fund of funds can't buy another one",
+   "No. It can buy only its own fund house's schemes"
+  ],
+  "ans": 2,
+  "why": "A fund of funds invests in mutual fund schemes, but not in another fund of funds.",
+  "no": [
+   "The ban doesn't depend on size.",
+   "It may invest in schemes, but not in other funds of funds.",
+   null,
+   "It may invest in schemes of mutual funds generally."
+  ],
+  "cite": "MF Regs 2026, Sixth Schedule, para 5(a)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Sixth Schedule, para 5(a)",
+  "q1": "a fund of funds scheme shall not invest in any other fund of funds scheme; and",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "MFU/WND/071",
+  "title": "Can investors close the scheme?",
+  "facts": [
+   [
+    "Scheme",
+    "Open-ended, poor returns"
+   ],
+   [
+    "Vote",
+    "78 per cent of unitholders pass a winding up resolution"
+   ],
+   [
+    "Trustees",
+    "Would rather keep it open"
+   ]
+  ],
+  "q": "Must the scheme be wound up?",
+  "opts": [
+   "Yes. 75 per cent of unitholders is enough",
+   "No. Only the trustees can decide",
+   "No. All the unitholders must agree",
+   "Yes. A simple majority is enough"
+  ],
+  "ans": 0,
+  "why": "A scheme is wound up if 75 per cent of its unitholders pass a resolution for it, even if the trustees would prefer otherwise.",
+  "no": [
+   null,
+   "Trustees can start it too, but unitholders have their own route.",
+   "The regulation asks for 75 per cent.",
+   "The outcome is right, but this route needs 75 per cent."
+  ],
+  "cite": "MF Regs 2026, Reg 36(2)(b)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 36(2)(b)",
+  "q1": "if seventy-five per cent of the unit holders of a scheme pass a resolution for its winding up; or",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "MFU/WND/072",
+  "title": "One last redemption",
+  "facts": [
+   [
+    "Scheme",
+    "Winding up notice published yesterday"
+   ],
+   [
+    "Request",
+    "A large investor asks to redeem today"
+   ],
+   [
+    "Instruction",
+    "The AMC asks the custodian to sell and pay"
+   ]
+  ],
+  "q": "Can the redemption go ahead?",
+  "opts": [
+   "No. Redemptions stop once the notice is published",
+   "Yes. Requests are honoured until the assets are sold",
+   "Yes, if the investor accepts today's NAV",
+   "No, unless the investor is a retail investor"
+  ],
+  "ans": 0,
+  "why": "From the date the winding up notice is published, the scheme stops issuing and redeeming units. All investors are then paid from the wind-up proceeds.",
+  "no": [
+   null,
+   "Redemption stops at the notice, not at the final sale.",
+   "The price isn't the problem. The scheme has stopped redeeming.",
+   "The rule makes no exception for any type of investor."
+  ],
+  "cite": "MF Regs 2026, Reg 37(c)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 37(c)",
+  "q1": "cease to issue or redeem units of the scheme; and",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "MFU/CUS/081",
+  "title": "Appointed and forgotten",
+  "facts": [
+   [
+    "Trustees",
+    "Appointed the custodian three years ago"
+   ],
+   [
+    "Since then",
+    "Haven't looked at its work"
+   ],
+   [
+    "Their view",
+    "\"That is the asset manager's job\""
+   ]
+  ],
+  "q": "Are the trustees right?",
+  "opts": [
+   "Yes. Their duty ended at the appointment",
+   "Yes, if the custodian is registered with SEBI",
+   "No. They must keep oversight of the custodian",
+   "No. They must run the custody accounts themselves"
+  ],
+  "ans": 2,
+  "why": "The trustees appoint the custodian and must then maintain oversight of its work for the mutual fund.",
+  "no": [
+   "Appointing is only the first step.",
+   "Registration doesn't remove the trustees' duty.",
+   null,
+   "They oversee the custodian. They don't do its job."
+  ],
+  "cite": "MF Regs 2026, Reg 13(2)",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 13(2)",
+  "q1": "The trustees shall maintain oversight of the activities of the custodian in relation to the mutual fund.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/BID/001",
+  "title": "The family office at the door",
+  "facts": [
+   [
+    "Bidder",
+    "A registered FPI set up as a family office"
+   ],
+   [
+    "Bid",
+    "₹30 crore in an IPO"
+   ],
+   [
+    "Form ticked",
+    "Qualified institutional buyer (QIB)"
+   ]
+  ],
+  "q": "Is it a QIB?",
+  "opts": [
+   "Yes. Every registered FPI is a QIB",
+   "No. Family offices are left out",
+   "Yes. The bid is above ₹10 crore",
+   "No. FPIs can never be QIBs"
+  ],
+  "ans": 1,
+  "why": "FPIs count as QIBs unless they are individuals, corporate bodies or family offices. This one has to bid in another category.",
+  "no": [
+   "The definition leaves out three types of FPI.",
+   null,
+   "The size of a bid doesn't make a bidder a QIB.",
+   "Other FPIs are QIBs."
+  ],
+  "cite": "ICDR Regs 2018, Reg 2(1)(ss)(ii)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 2(1)(ss)(ii)",
+  "q1": "foreign portfolio investor other than individuals, corporate bodies and family offices",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/BID/002",
+  "title": "Which queue does it join?",
+  "facts": [
+   [
+    "Client",
+    "A foreign venture capital investor (FVCI) registered with SEBI"
+   ],
+   [
+    "Wants to",
+    "Bid in an IPO"
+   ],
+   [
+    "Bid size",
+    "₹25 crore"
+   ]
+  ],
+  "q": "Which IPO category fits this client?",
+  "opts": [
+   "Retail individual investor",
+   "Employee",
+   "Anchor investor, automatically",
+   "Qualified institutional buyer"
+  ],
+  "ans": 3,
+  "why": "Mutual funds, venture capital funds, AIFs and FVCIs registered with SEBI are all qualified institutional buyers.",
+  "no": [
+   "That is for individuals bidding up to ₹2 lakh.",
+   "An FVCI isn't an employee of the company.",
+   "An anchor is a QIB that applies as one. It isn't automatic.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 2(1)(ss)(i)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 2(1)(ss)(i)",
+  "q1": "a mutual fund, venture capital fund, alternative investment fund and foreign venture capital investor registered with the Board;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/BID/003",
+  "title": "Is this a retail bid?",
+  "facts": [
+   [
+    "Bidder",
+    "An individual"
+   ],
+   [
+    "Bid",
+    "₹3 lakh in an IPO"
+   ],
+   [
+    "Category ticked",
+    "Retail"
+   ]
+  ],
+  "q": "Is the category right?",
+  "opts": [
+   "Yes. All individuals are retail",
+   "Yes. Retail goes up to ₹5 lakh",
+   "No. Retail stops at ₹2 lakh",
+   "No. Retail stops at ₹1 lakh"
+  ],
+  "ans": 2,
+  "why": "A retail individual investor is an individual who bids for ₹2 lakh or less.",
+  "no": [
+   "Individuals are retail only up to a value limit.",
+   "₹5 lakh isn't the retail limit. It is ₹2 lakh.",
+   null,
+   "The limit is ₹2 lakh."
+  ],
+  "cite": "ICDR Regs 2018, Reg 2(1)(vv)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 2(1)(vv)",
+  "q1": "“retail individual investor” means an individual investor who applies or bids for specified securities for a value of not more than two lakhs rupees;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "IPO/BID/004",
+  "title": "Second thoughts on day two",
+  "facts": [
+   [
+    "Bidder",
+    "A mutual fund, bidding as a QIB"
+   ],
+   [
+    "Bid",
+    "₹40 crore, placed on day one"
+   ],
+   [
+    "Day two",
+    "Wants to cut the bid to ₹20 crore"
+   ]
+  ],
+  "q": "Can it cut the bid?",
+  "opts": [
+   "No. A QIB can't lower its bid",
+   "Yes, until the issue closes",
+   "Yes, once only",
+   "No, but it can withdraw completely"
+  ],
+  "ans": 0,
+  "why": "Once placed, a QIB's bid can't be withdrawn or made smaller at any stage of the issue. The desk should check the size before it goes in.",
+  "no": [
+   null,
+   "That freedom is for retail investors.",
+   "There is no one-time allowance.",
+   "QIBs can't withdraw either."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 12(i)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 12(i)",
+  "q1": "The qualified institutional buyers and the non-institutional investors shall not be permitted to withdraw or lower the size of their bids at any stage of the issue.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/BID/005",
+  "title": "The small investor changes course",
+  "facts": [
+   [
+    "Bidder",
+    "Retail individual investor"
+   ],
+   [
+    "Bid",
+    "₹1.5 lakh"
+   ],
+   [
+    "Last day",
+    "Wants to withdraw before the issue closes"
+   ]
+  ],
+  "q": "Can the bid be withdrawn?",
+  "opts": [
+   "No. Bids are final once placed",
+   "No. Only an increase is allowed",
+   "Yes, even after shares are allotted",
+   "Yes, until the issue closes"
+  ],
+  "ans": 3,
+  "why": "Retail individual investors may withdraw or revise their bids until the issue closes. Larger investors don't have that choice.",
+  "no": [
+   "That is the rule for QIBs and non-institutional investors.",
+   "Retail investors may withdraw or revise.",
+   "The right ends when the issue closes.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 12(h)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 12(h)",
+  "q1": "The retail individual investors may either withdraw or revise their bids until the closure of the issue.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/BID/006",
+  "title": "Who may carry the QIB's bid?",
+  "facts": [
+   [
+    "Bidder",
+    "A pension fund that is a QIB"
+   ],
+   [
+    "Plan",
+    "Hand its bid form to a depository participant"
+   ],
+   [
+    "Issue",
+    "Book-built IPO"
+   ]
+  ],
+  "q": "Is that the right channel?",
+  "opts": [
+   "Yes. Any bidder can use a depository participant",
+   "No. A QIB bids only through a stock broker",
+   "Yes, if the participant is also the custodian",
+   "No. It must bid directly with the registrar"
+  ],
+  "ans": 1,
+  "why": "QIBs place bids only through stock brokers, who have the right to vet them.",
+  "no": [
+   "Others may. QIBs have a narrower rule.",
+   null,
+   "Being the custodian doesn't change the channel.",
+   "The rule names stock brokers."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 12(f)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 12(f)",
+  "q1": "The qualified institutional buyers shall place their bids only through the stock broker(s) who shall have the right to vet the bids;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/BID/007",
+  "title": "Pay a little now?",
+  "facts": [
+   [
+    "Bidder",
+    "An insurance company, bidding as a QIB"
+   ],
+   [
+    "Bid",
+    "₹60 crore"
+   ],
+   [
+    "Offer to pay",
+    "10 per cent now, the rest on allotment"
+   ]
+  ],
+  "q": "Is 10 per cent enough?",
+  "opts": [
+   "Yes. Institutions pay 10 per cent first",
+   "No. The full amount is due with the bid",
+   "No. Institutions pay 25 per cent first",
+   "Yes, if its custodian guarantees the rest"
+  ],
+  "ans": 1,
+  "why": "Every applicant must put up the entire application money as margin. The desk needs to fund the whole bid, not part of it.",
+  "no": [
+   "All applicants pay the full amount as margin.",
+   null,
+   "The margin is the entire application money.",
+   "A guarantee doesn't replace the margin."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 11(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 11(a)",
+  "q1": "The entire application money shall be payable as margin money by all the applicants.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "IPO/BID/008",
+  "title": "A cheque for the IPO",
+  "facts": [
+   [
+    "Bidder",
+    "A mutual fund, not an anchor investor"
+   ],
+   [
+    "Payment",
+    "Wants to send a cheque"
+   ],
+   [
+    "Issue",
+    "Book-built IPO"
+   ]
+  ],
+  "q": "How should the money be handled?",
+  "opts": [
+   "By cheque to the lead manager",
+   "By transfer to the company in advance",
+   "Paid to the custodian after listing",
+   "Blocked in its bank account"
+  ],
+  "ans": 3,
+  "why": "Bids go in through ASBA, which means Application Supported by Blocked Amount. The bank blocks the money, and it leaves the account only for shares allotted.",
+  "no": [
+   "Bids are accepted only through the blocked-amount facility.",
+   "The money stays in the bidder's own account until allotment.",
+   "The amount is blocked when the bid is made, not after listing.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 35",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 35",
+  "q1": "The issuer shall accept bids using only the ASBA facility in the manner specified by the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "IPO/ANC/021",
+  "title": "Small for an anchor",
+  "facts": [
+   [
+    "Investor",
+    "A QIB that wants to be an anchor"
+   ],
+   [
+    "Application",
+    "₹6 crore"
+   ],
+   [
+    "Issue",
+    "Main board, book-built"
+   ]
+  ],
+  "q": "Is the application big enough?",
+  "opts": [
+   "No. An anchor needs at least ₹10 crore",
+   "Yes. The minimum is ₹5 crore",
+   "Yes. The minimum is ₹2 crore",
+   "No. An anchor needs at least ₹100 crore"
+  ],
+  "ans": 0,
+  "why": "On the main board an anchor investor applies for at least ₹10 crore. On the SME exchange the figure is ₹2 crore.",
+  "no": [
+   null,
+   "₹5 crore is the smallest allotment, not the smallest application.",
+   "₹2 crore is for issues on the SME exchange.",
+   "The figure is ₹10 crore."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(a)",
+  "q1": "An anchor investor shall make an application of a value of at least ten crore rupees in a public issue on the main board made through the book building process",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "IPO/ANC/022",
+  "title": "How long is the anchor tied in?",
+  "facts": [
+   [
+    "Client",
+    "Anchor investor in an IPO"
+   ],
+   [
+    "Allotted",
+    "4 lakh shares"
+   ],
+   [
+    "Sell order",
+    "For all of them on listing day"
+   ]
+  ],
+  "q": "What should the custody desk do?",
+  "opts": [
+   "Settle it. Lock-in is only for promoters",
+   "Settle half of it",
+   "Reject it. The shares are locked in",
+   "Settle it if the price is above the issue price"
+  ],
+  "ans": 2,
+  "why": "Half of an anchor's shares are locked in for 90 days from allotment and the other half for 30 days. On listing day none can be sold.",
+  "no": [
+   "Anchor shares have their own lock-in.",
+   "Neither half is free on listing day.",
+   null,
+   "Price has no effect on a lock-in."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(j)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(j)",
+  "q1": "There shall be a lock-in of 90 days on fifty per cent of the shares allotted to the anchor investors from the date of allotment, and a lock-in of 30 days on the remaining fifty per cent of the shares allotted to the anchor investors from the date of allotment.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ANC/023",
+  "title": "Day 45",
+  "facts": [
+   [
+    "Client",
+    "Anchor investor"
+   ],
+   [
+    "Allotted",
+    "2,00,000 shares"
+   ],
+   [
+    "Today",
+    "45 days after allotment"
+   ],
+   [
+    "Sell order",
+    "1,50,000 shares"
+   ]
+  ],
+  "q": "How many shares are free to deliver?",
+  "opts": [
+   "None",
+   "1,50,000",
+   "2,00,000",
+   "1,00,000"
+  ],
+  "ans": 3,
+  "why": "After 30 days half the allotment is free, which is 1,00,000 shares. The other 1,00,000 stays locked until day 90, so this order is too big.",
+  "no": [
+   "The 30-day half is already free.",
+   "Only half the allotment has come out of lock-in.",
+   "The second half stays locked until 90 days have passed.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(j)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(j)",
+  "q1": "There shall be a lock-in of 90 days on fifty per cent of the shares allotted to the anchor investors from the date of allotment, and a lock-in of 30 days on the remaining fifty per cent",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ANC/024",
+  "title": "The price went up",
+  "facts": [
+   [
+    "Anchor paid",
+    "₹200 a share"
+   ],
+   [
+    "Final issue price",
+    "₹210 a share"
+   ],
+   [
+    "Anchor's view",
+    "\"Our price was agreed already\""
+   ]
+  ],
+  "q": "What happens?",
+  "opts": [
+   "The anchor keeps the ₹200 price",
+   "The anchor pays ₹10 more a share",
+   "The anchor's shares are cancelled",
+   "The lead manager pays the gap"
+  ],
+  "ans": 1,
+  "why": "If book building gives a price above what the anchor was allocated at, the anchor pays the additional amount.",
+  "no": [
+   "If the final price is higher, the anchor pays the gap.",
+   null,
+   "The shares stand. More money is due.",
+   "The extra amount falls on the anchor."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(h)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(h)",
+  "q1": "If the price fixed as a result of book building is higher than the price at which the allocation is made to the anchor investors, the anchor investors shall pay the additional amount.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ANC/025",
+  "title": "The price came down",
+  "facts": [
+   [
+    "Anchor paid",
+    "₹200 a share"
+   ],
+   [
+    "Final issue price",
+    "₹190 a share"
+   ],
+   [
+    "Anchor asks for",
+    "₹10 a share back"
+   ]
+  ],
+  "q": "Does the anchor get a refund?",
+  "opts": [
+   "Yes. Everyone pays the final price",
+   "Yes, half of the difference",
+   "No. It keeps the shares at ₹200",
+   "No, but it gets extra shares instead"
+  ],
+  "ans": 2,
+  "why": "The rule works one way. If the final price is higher the anchor pays more, but if it is lower there is no refund.",
+  "no": [
+   "Other bidders do. The anchor stays at its allocation price.",
+   "No part of the difference is returned.",
+   null,
+   "Nothing in the rule gives extra shares."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(h)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(h)",
+  "q1": "if the price fixed as a result of book building is lower than the price at which the allocation is made to the anchor investors, the excess amount shall not be refunded to the anchor investors",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ANC/026",
+  "title": "Two bids, one mutual fund",
+  "facts": [
+   [
+    "Mutual fund",
+    "Applied as an anchor investor"
+   ],
+   [
+    "Next day",
+    "Also bids in the ordinary QIB portion"
+   ],
+   [
+    "Registrar's query",
+    "\"Is this a duplicate?\""
+   ]
+  ],
+  "q": "Are these multiple applications?",
+  "opts": [
+   "No. The two aren't treated as multiple",
+   "Yes. The second must be rejected",
+   "Yes. Both must be rejected",
+   "No, if the second bid is smaller"
+  ],
+  "ans": 0,
+  "why": "A QIB may apply as an anchor and also bid in the non-anchor category. The two aren't counted as multiple applications.",
+  "no": [
+   null,
+   "The rule expressly allows both.",
+   "Neither fails on this ground.",
+   "The size of the second bid makes no difference."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(l)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(l)",
+  "q1": "Applications made by a qualified institutional buyer under the anchor investor category and under the non anchor Investor category shall not be considered as multiple applications.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ANC/027",
+  "title": "The insurers' slice",
+  "facts": [
+   [
+    "Anchor portion",
+    "₹300 crore"
+   ],
+   [
+    "Reserved",
+    "For life insurers and pension funds"
+   ],
+   [
+    "Question from the desk",
+    "How big is their reserve?"
+   ]
+  ],
+  "q": "How much is reserved for them?",
+  "opts": [
+   "About ₹20 crore",
+   "About ₹100 crore",
+   "About ₹120 crore",
+   "Nothing. Only mutual funds have a reserve"
+  ],
+  "ans": 0,
+  "why": "40 per cent of the anchor portion is reserved: 33.33 per cent for domestic mutual funds and 6.67 per cent for life insurers and pension funds. 6.67 per cent of ₹300 crore is about ₹20 crore.",
+  "no": [
+   null,
+   "That is the 33.33 per cent kept for domestic mutual funds.",
+   "That is the full 40 per cent reserve, for both groups together.",
+   "That was the old rule. Insurers and pension funds now have their own share."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(d)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(d)",
+  "q1": "(i) 33.33 per cent for domestic mutual funds; and (ii) 6.67 per cent for life insurance companies and pension funds:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ANC/028",
+  "title": "When do anchors bid?",
+  "facts": [
+   [
+    "Issue opens",
+    "Wednesday"
+   ],
+   [
+    "Client",
+    "Approved to apply as an anchor investor"
+   ],
+   [
+    "Desk plan",
+    "Fund the bid on Wednesday morning"
+   ]
+  ],
+  "q": "Is the plan on time?",
+  "opts": [
+   "Yes. Anchors bid with everyone else",
+   "Yes, but only before noon",
+   "No. Anchor bidding opens a day earlier",
+   "No. Anchor bidding opens a week earlier"
+  ],
+  "ans": 2,
+  "why": "Anchor bidding opens one day before the issue opens, and allocation is completed that same day. The money must be ready on Tuesday.",
+  "no": [
+   "Anchors go first.",
+   "The anchor date is the day before, not the same morning.",
+   null,
+   "It opens one day before the issue."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(e)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(e)",
+  "q1": "The bidding for anchor investors shall open one day before the issue opening date.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ANC/029",
+  "title": "How big can the anchor book be?",
+  "facts": [
+   [
+    "QIB portion of the IPO",
+    "₹500 crore"
+   ],
+   [
+    "Company wants",
+    "₹350 crore from anchors"
+   ],
+   [
+    "Issue",
+    "Main board, book-built"
+   ]
+  ],
+  "q": "Can anchors take ₹350 crore?",
+  "opts": [
+   "Yes. Anchors can take the whole QIB portion",
+   "No. The most is ₹300 crore",
+   "No. The most is ₹250 crore",
+   "Yes, if there are at least five anchors"
+  ],
+  "ans": 1,
+  "why": "Anchors can be given up to 60 per cent of the portion for QIBs. 60 per cent of ₹500 crore is ₹300 crore.",
+  "no": [
+   "The anchor share of the QIB portion is capped.",
+   null,
+   "That would be half. The cap is 60 per cent.",
+   "The number of anchors is a separate test."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(b)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(b)",
+  "q1": "Up to sixty per cent. of the portion available for allocation to qualified institutional buyers shall be available for allocation/allotment (“anchor investor portion”) to the anchor investor(s).",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/LCK/041",
+  "title": "An early investor wants out",
+  "facts": [
+   [
+    "Client",
+    "A company that bought shares years before the IPO"
+   ],
+   [
+    "Status",
+    "Not a promoter, not a fund or an employee"
+   ],
+   [
+    "Sell order",
+    "One month after allotment in the IPO"
+   ]
+  ],
+  "q": "Can the shares be delivered?",
+  "opts": [
+   "Yes. Lock-in covers promoters only",
+   "Yes. It held them for years before the IPO",
+   "No. They are locked in for three years",
+   "No. They are locked in for six months"
+  ],
+  "ans": 3,
+  "why": "Shares held before the IPO by people other than promoters are locked in for six months from allotment. Some holders, such as certain funds and employees, have their own rules.",
+  "no": [
+   "Pre-IPO shares of other holders are locked in too.",
+   "This holder's lock-in runs from the IPO allotment.",
+   "For these holders the period is six months.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 17(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 17(1)",
+  "q1": "The entire pre-issue capital held by persons other than the promoters shall be locked-in for a period of six months from the date of allotment in the initial public offer:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "IPO/LCK/042",
+  "title": "The FVCI that came in early",
+  "facts": [
+   [
+    "Client",
+    "Foreign venture capital investor (FVCI)"
+   ],
+   [
+    "Bought",
+    "Equity shares, fully paid, ten months before the IPO allotment"
+   ],
+   [
+    "Sell order",
+    "Two weeks after allotment"
+   ],
+   [
+    "Desk note",
+    "\"Six months from allotment, reject\""
+   ]
+  ],
+  "q": "Is the desk note right?",
+  "opts": [
+   "Yes. All pre-IPO shares wait six months from allotment",
+   "No. FVCIs have no lock-in at all",
+   "No. Its six months ran from the purchase date",
+   "Yes. FVCIs wait one year from allotment"
+  ],
+  "ans": 2,
+  "why": "For an FVCI, or a Category I or II AIF, the lock-in is six months from the date it bought the shares. Ten months have passed, so this lock-in is over.",
+  "no": [
+   "FVCIs and Category I or II AIFs are an exception to that rule.",
+   "They do. It is counted from the purchase.",
+   null,
+   "The period is six months, and it starts at purchase."
+  ],
+  "cite": "ICDR Regs 2018, Reg 17(1)(c), proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 17(1)(c), proviso",
+  "q1": "Provided that such equity shares shall be locked in for a period of at least six months from the date of purchase by the venture capital fund or alternative investment fund of Category I or Category II or foreign venture capital investor.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/LCK/043",
+  "title": "Where does the lock-in show up?",
+  "facts": [
+   [
+    "Shares",
+    "Held in demat form, locked in after an IPO"
+   ],
+   [
+    "Custodian",
+    "Wants to be sure the lock shows in the system"
+   ],
+   [
+    "Company",
+    "Asks what it has to do"
+   ]
+  ],
+  "q": "What must the company ensure?",
+  "opts": [
+   "The depository records the lock-in",
+   "The custodian keeps a paper note",
+   "The shares go back to paper form",
+   "The broker blocks all sell orders"
+  ],
+  "ans": 0,
+  "why": "For demat shares, the company must make sure the depository records the lock-in. Paper certificates carry the words non-transferable instead.",
+  "no": [
+   null,
+   "The lock-in must be recorded by the depository.",
+   "Demat shares stay in demat form, with the lock recorded.",
+   "The regulation points to the depository's record."
+  ],
+  "cite": "ICDR Regs 2018, Reg 20",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 20",
+  "q1": "in case such specified securities are dematerialised, the issuer shall ensure that the lock-in is recorded by the depository.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/LCK/044",
+  "title": "The bank takes the pledged shares",
+  "facts": [
+   [
+    "Lender",
+    "A bank holding a promoter's locked-in shares as security"
+   ],
+   [
+    "Event",
+    "The company defaults and the bank invokes the pledge"
+   ],
+   [
+    "Lock-in left",
+    "Four months"
+   ],
+   [
+    "Bank's plan",
+    "Sell the shares this week"
+   ]
+  ],
+  "q": "Can the bank sell this week?",
+  "opts": [
+   "Yes. The lock-in binds only the promoter",
+   "Yes. Invoking a pledge ends a lock-in",
+   "No. Locked-in shares can't be pledged at all",
+   "No. The lock-in carries on after the pledge is invoked"
+  ],
+  "ans": 3,
+  "why": "The lender steps into the lock-in. It can't transfer the shares until the lock-in period has run out.",
+  "no": [
+   "The person who receives the shares is bound too.",
+   "The proviso says the lock-in continues.",
+   "They can be pledged to certain lenders, on conditions.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 21, proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 21, proviso",
+  "q1": "Provided that such lock-in shall continue pursuant to the invocation of the pledge and such transferee shall not be eligible to transfer the specified securities till the lock-in period stipulated in these regulations has expired.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "IPO/ALT/051",
+  "title": "When will the shares list?",
+  "facts": [
+   [
+    "Issue closes",
+    "Monday"
+   ],
+   [
+    "Client asks",
+    "\"When can I sell on the exchange?\""
+   ],
+   [
+    "Holidays",
+    "None this week"
+   ]
+  ],
+  "q": "By when should the shares list?",
+  "opts": [
+   "Tuesday, one working day later",
+   "Thursday, three working days later",
+   "The Tuesday after next",
+   "A month later"
+  ],
+  "ans": 1,
+  "why": "Listing happens within three working days of the issue closing, known as T+3. Monday plus three working days is Thursday.",
+  "no": [
+   "T+1 is ordinary trade settlement, not IPO listing.",
+   null,
+   "Six working days was the old timeline.",
+   "IPO shares list within days, not weeks."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 11, para 1",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 11, para 1",
+  "q1": "it was decided to reduce the time taken for listing of specified securities after the closure of public issue to 3 working days (T+3 days) as against the present requirement of 6 working days (T+6 days); ‘T’ being issue closing date.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALT/052",
+  "title": "Not enough takers",
+  "facts": [
+   [
+    "Offer",
+    "₹200 crore of new shares, no offer for sale"
+   ],
+   [
+    "Bids received",
+    "₹170 crore"
+   ],
+   [
+    "Company",
+    "Wants to go ahead with ₹170 crore"
+   ]
+  ],
+  "q": "Can it go ahead?",
+  "opts": [
+   "Yes. Any amount above half is enough",
+   "No. It needs at least ₹180 crore",
+   "Yes, if the lead manager agrees",
+   "No. It needs the full ₹200 crore"
+  ],
+  "ans": 1,
+  "why": "The minimum subscription is 90 per cent of the offer. 90 per cent of ₹200 crore is ₹180 crore, so the application money goes back.",
+  "no": [
+   "The minimum is 90 per cent of the offer.",
+   null,
+   "The lead manager can't waive the minimum.",
+   "90 per cent is enough."
+  ],
+  "cite": "ICDR Regs 2018, Reg 45(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 45(1)",
+  "q1": "The minimum subscription to be received in the issue shall be at least ninety per cent. of the offer through the offer document, except in case of an offer for sale of specified securities:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALT/054",
+  "title": "First come, first served?",
+  "facts": [
+   [
+    "QIB portion",
+    "Bid four times over, after the anchors"
+   ],
+   [
+    "Client",
+    "A QIB that bid in the first hour"
+   ],
+   [
+    "Client expects",
+    "Its full amount, for being early"
+   ]
+  ],
+  "q": "How are the QIB shares shared out?",
+  "opts": [
+   "To the earliest bidders first",
+   "Equally among all QIBs",
+   "As the lead manager chooses",
+   "In proportion to the bids"
+  ],
+  "ans": 3,
+  "why": "Outside the anchor portion, QIBs are allotted shares in proportion. At four times demand, each gets roughly a quarter of its bid.",
+  "no": [
+   "The time of the bid gives no priority.",
+   "The split follows bid size, not a head count.",
+   "That discretion exists for anchors, not the rest of the QIB portion.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 15(b)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 15(b)",
+  "q1": "The allotment/allocation to qualified institutional buyers, other than the anchor investors, shall be made on a proportionate basis as illustrated in this Schedule.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALT/055",
+  "title": "Money still blocked",
+  "facts": [
+   [
+    "Client",
+    "Got no shares in the IPO"
+   ],
+   [
+    "Application money",
+    "Still blocked after the time SEBI allows"
+   ],
+   [
+    "Company",
+    "Says sorry for the delay"
+   ]
+  ],
+  "q": "Is an apology enough?",
+  "opts": [
+   "No. Interest is due at 15 per cent a year",
+   "Yes. No shares means no loss",
+   "No. Interest is due at 6 per cent a year",
+   "Yes, if the money is released within a month"
+  ],
+  "ans": 0,
+  "why": "If money isn't refunded or unblocked in time, the issuer undertakes to pay investors interest at 15 per cent a year.",
+  "no": [
+   null,
+   "Late release of money carries interest.",
+   "The rate is 15 per cent.",
+   "Interest runs once the allowed period has passed."
+  ],
+  "cite": "ICDR Regs 2018, Reg 50(3)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 50(3)",
+  "q1": "Where the specified securities are not allotted and/or application monies are not refunded or unblocked within the period stipulated in sub-regulation (1) above, the issuer shall undertake to pay interest at the rate of fifteen per cent. per annum to the investors",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "IPO/ALT/056",
+  "title": "A one-day IPO",
+  "facts": [
+   [
+    "Company",
+    "Wants its IPO open for one day only"
+   ],
+   [
+    "Reason",
+    "Demand looks strong"
+   ],
+   [
+    "Issue",
+    "Main board"
+   ]
+  ],
+  "q": "Is one day allowed?",
+  "opts": [
+   "Yes, if it is fully subscribed that day",
+   "Yes, if anchors have already bid",
+   "No. It must stay open at least three working days",
+   "No. It must stay open at least ten working days"
+  ],
+  "ans": 2,
+  "why": "An IPO stays open for at least three working days and not more than ten.",
+  "no": [
+   "Demand doesn't shorten the minimum period.",
+   "The anchor day doesn't replace the public period.",
+   null,
+   "Ten is the maximum, not the minimum."
+  ],
+  "cite": "ICDR Regs 2018, Reg 46(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 46(1)",
+  "q1": "an initial public offer shall be kept open for at least three working days and not more than ten working days.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ALT/058",
+  "title": "The mutual funds' extra chance",
+  "facts": [
+   [
+    "QIB portion",
+    "₹400 crore, after the anchors"
+   ],
+   [
+    "Set aside for mutual funds",
+    "5 per cent, ₹20 crore"
+   ],
+   [
+    "Client",
+    "A mutual fund bidding ₹60 crore"
+   ]
+  ],
+  "q": "Is the client limited to a share of the ₹20 crore?",
+  "opts": [
+   "Yes. The 5 per cent is their maximum",
+   "Yes, unless other QIBs don't bid",
+   "No. Mutual funds are served before all other QIBs",
+   "No. Mutual funds share in the rest of the QIB portion too"
+  ],
+  "ans": 3,
+  "why": "Mutual funds have 5 per cent of the QIB portion kept for them and are also eligible for the balance with everyone else.",
+  "no": [
+   "It is a floor for them, not a ceiling.",
+   "Mutual funds compete for the balance in any case.",
+   "Only the 5 per cent is kept for them. The rest is shared.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 32(1), second proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 32(1), second proviso",
+  "q1": "Provided further that in addition to five per cent. allocation available in terms of clause (c), mutual funds shall be eligible for allocation under the balance available for qualified institutional buyers.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/GSO/061",
+  "title": "Buying to steady the price",
+  "facts": [
+   [
+    "IPO",
+    "Has a green shoe option"
+   ],
+   [
+    "Stabilising agent",
+    "Buys shares when the price dips"
+   ],
+   [
+    "Day 40 after trading began",
+    "The agent wants to keep buying"
+   ]
+  ],
+  "q": "Can stabilisation carry on?",
+  "opts": [
+   "Yes, for as long as the price is weak",
+   "No. It ends within 30 days",
+   "Yes, for up to 90 days",
+   "No. It ends when trading begins"
+  ],
+  "ans": 1,
+  "why": "A green shoe option lets an agent steady the price after listing, for no more than 30 days from the date trading permission is given.",
+  "no": [
+   "The period is fixed, whatever the price.",
+   null,
+   "90 days belongs to an anchor lock-in, not to this.",
+   "It starts then. It doesn't end then."
+  ],
+  "cite": "ICDR Regs 2018, Reg 57(3)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 57(3)",
+  "q1": "The stabilisation process shall be available for a period not exceeding thirty days from the date on which trading permission is given by the stock exchanges in respect of the specified securities allotted in the public issue.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "AIF/INV/001",
+  "title": "The smallest cheque",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF"
+   ],
+   [
+    "Investor",
+    "An individual, not an accredited investor"
+   ],
+   [
+    "Offer to invest",
+    "₹60 lakh"
+   ]
+  ],
+  "q": "Can the fund accept it?",
+  "opts": [
+   "Yes. The minimum is ₹50 lakh",
+   "Yes. The minimum is ₹25 lakh",
+   "No. The minimum is ₹1 crore",
+   "No. Individuals can't invest in an AIF"
+  ],
+  "ans": 2,
+  "why": "An AIF can't accept less than ₹1 crore from an investor. There are exceptions for employees, directors and accredited investors.",
+  "no": [
+   "₹50 lakh isn't the AIF minimum. It is ₹1 crore.",
+   "₹25 lakh is for the fund's or manager's own employees and directors.",
+   null,
+   "They can, with the minimum amount."
+  ],
+  "cite": "AIF Regs 2012, Reg 10(c)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 10(c)",
+  "q1": "the Alternative Investment Fund shall not accept from an investor, an investment of value less than one crore rupees:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "AIF/INV/002",
+  "title": "The manager's analyst joins in",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF"
+   ],
+   [
+    "Investor",
+    "An employee of the fund's manager"
+   ],
+   [
+    "Offer to invest",
+    "₹30 lakh"
+   ]
+  ],
+  "q": "Is ₹30 lakh enough?",
+  "opts": [
+   "Yes. Employees of the manager need ₹25 lakh",
+   "No. Everyone needs ₹1 crore",
+   "No. Employees can't invest in the fund",
+   "Yes. Employees have no minimum"
+  ],
+  "ans": 0,
+  "why": "Employees and directors of the AIF or its manager can invest from ₹25 lakh instead of ₹1 crore.",
+  "no": [
+   null,
+   "Employees and directors have a lower minimum.",
+   "The regulation expressly provides for them.",
+   "They do. It is ₹25 lakh."
+  ],
+  "cite": "AIF Regs 2012, Reg 10(c), first proviso",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 10(c), first proviso",
+  "q1": "Provided that in case of investors who are employees or directors of the Alternative Investment Fund or employees or directors of the Manager, the minimum value of investment shall be twenty five lakh rupees",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "AIF/INV/003",
+  "title": "The accredited exception",
+  "facts": [
+   [
+    "Fund",
+    "Category III AIF"
+   ],
+   [
+    "Investor",
+    "An accredited investor"
+   ],
+   [
+    "Offer to invest",
+    "₹40 lakh"
+   ],
+   [
+    "Desk note",
+    "\"Below ₹1 crore, reject\""
+   ]
+  ],
+  "q": "Is the desk note right?",
+  "opts": [
+   "No. The minimum doesn't apply to accredited investors",
+   "Yes. ₹1 crore applies to everyone",
+   "Yes. Accredited investors need ₹2 crore",
+   "No. Category III funds have no minimum for anyone"
+  ],
+  "ans": 0,
+  "why": "The ₹1 crore minimum doesn't apply to an accredited investor. The desk should ask for proof of that status, not reject on size.",
+  "no": [
+   null,
+   "A proviso lifts it for accredited investors.",
+   "There is no higher figure for them here.",
+   "The minimum covers all categories. The investor's status is what matters."
+  ],
+  "cite": "AIF Regs 2012, Reg 10(c), second proviso",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 10(c), second proviso",
+  "q1": "Provided further that this clause shall not apply to an accredited investor",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "AIF/INV/004",
+  "title": "A very small scheme",
+  "facts": [
+   [
+    "Fund",
+    "Category I AIF, not a social impact fund"
+   ],
+   [
+    "New scheme corpus",
+    "₹12 crore"
+   ],
+   [
+    "Investors",
+    "Eight, each above the minimum"
+   ]
+  ],
+  "q": "Is the scheme big enough?",
+  "opts": [
+   "Yes. The minimum is ₹5 crore",
+   "Yes. ₹1 crore an investor is all that matters",
+   "No. It needs at least ₹20 crore",
+   "No. It needs at least ₹100 crore"
+  ],
+  "ans": 2,
+  "why": "Each scheme of an AIF needs a corpus of at least ₹20 crore. For a social impact fund it is ₹5 crore.",
+  "no": [
+   "₹5 crore is for social impact funds.",
+   "The scheme has its own minimum size.",
+   null,
+   "The figure is ₹20 crore."
+  ],
+  "cite": "AIF Regs 2012, Reg 10(b)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 10(b)",
+  "q1": "each scheme of the Alternative Investment Fund shall have corpus of at least twenty crore rupees",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "AIF/INV/005",
+  "title": "Counting to a thousand",
+  "facts": [
+   [
+    "Scheme",
+    "Category II AIF"
+   ],
+   [
+    "Investors",
+    "1,060 in total"
+   ],
+   [
+    "Of these",
+    "80 are accredited investors"
+   ]
+  ],
+  "q": "Is the scheme over the limit?",
+  "opts": [
+   "Yes. 1,060 is more than 1,000",
+   "No. It counts as 980",
+   "Yes. The limit is 200 investors",
+   "No. AIF schemes have no investor limit"
+  ],
+  "ans": 1,
+  "why": "A scheme can have up to 1,000 investors, not counting accredited ones. 1,060 less 80 is 980.",
+  "no": [
+   "Accredited investors are left out of the count.",
+   null,
+   "The limit for an AIF scheme is 1,000.",
+   "There is a limit of 1,000."
+  ],
+  "cite": "AIF Regs 2012, Reg 10(f), first proviso",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 10(f), first proviso",
+  "q1": "Provided that accredited investors shall be excluded while computing the number of investor in a scheme of an Alternative Investment Fund:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "AIF/INV/006",
+  "title": "A paper certificate, please",
+  "facts": [
+   [
+    "Investor",
+    "Joining an AIF"
+   ],
+   [
+    "Asks for",
+    "Printed unit certificates"
+   ],
+   [
+    "Reason",
+    "No demat account"
+   ]
+  ],
+  "q": "How are the units issued?",
+  "opts": [
+   "On paper, if the investor asks",
+   "As an email from the manager",
+   "However the custodian prefers",
+   "In demat form"
+  ],
+  "ans": 3,
+  "why": "AIF units are issued in dematerialised form, under conditions SEBI specifies.",
+  "no": [
+   "The investor doesn't choose the form here.",
+   "An email isn't a unit in demat form.",
+   "The regulation sets the form.",
+   null
+  ],
+  "cite": "AIF Regs 2012, Reg 10(aa)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 10(aa)",
+  "q1": "The Alternative Investment Fund shall issue units in dematerialised form subject to the conditions specified by the Board from time to time.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "AIF/INV/007",
+  "title": "Money from abroad",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF"
+   ],
+   [
+    "Investor",
+    "A foreign pension fund"
+   ],
+   [
+    "Colleague says",
+    "\"AIFs are for Indian money only\""
+   ]
+  ],
+  "q": "Is the colleague right?",
+  "opts": [
+   "Yes. Only residents can invest",
+   "Yes, except for non-resident Indians",
+   "No. Foreign investors can buy units",
+   "No, but only in Category III funds"
+  ],
+  "ans": 2,
+  "why": "An AIF may raise money from Indian, foreign or non-resident Indian investors by issuing units. Exchange control rules apply to the foreign money.",
+  "no": [
+   "The regulation names foreign investors and non-resident Indians.",
+   "Other foreign investors are allowed as well.",
+   null,
+   "The rule covers all categories."
+  ],
+  "cite": "AIF Regs 2012, Reg 10(a)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 10(a)",
+  "q1": "the Alternative Investment Fund may raise funds from any investor whether Indian, foreign or non-resident Indians by way of issue of units",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "AIF/TEN/011",
+  "title": "Can this fund stay open?",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF"
+   ],
+   [
+    "Plan",
+    "Open-ended, investors come and go"
+   ],
+   [
+    "Term",
+    "No end date"
+   ]
+  ],
+  "q": "Does the plan work?",
+  "opts": [
+   "No. Category II funds are close-ended",
+   "Yes. Any AIF can be open-ended",
+   "Yes, with a minimum of ₹1 crore each",
+   "No. Only Category I funds can be open-ended"
+  ],
+  "ans": 0,
+  "why": "Category I and II funds are close-ended, with a set term. Category III schemes may be open-ended or close-ended.",
+  "no": [
+   null,
+   "That choice exists only for Category III.",
+   "The minimum investment doesn't change the structure.",
+   "Category I funds are close-ended too."
+  ],
+  "cite": "AIF Regs 2012, Reg 13(1)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 13(1)",
+  "q1": "Category I Alternative Investment Fund and Category II Alternative Investment Fund shall be close ended and the tenure of fund or scheme shall be determined at the time of application",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "AIF/TEN/012",
+  "title": "A two-year fund",
+  "facts": [
+   [
+    "Fund",
+    "Category I AIF"
+   ],
+   [
+    "Proposed term",
+    "Two years"
+   ],
+   [
+    "Investors",
+    "All agree"
+   ]
+  ],
+  "q": "Is two years long enough?",
+  "opts": [
+   "Yes, because all the investors agree",
+   "Yes. There is no minimum term",
+   "No. The minimum is five years",
+   "No. The minimum is three years"
+  ],
+  "ans": 3,
+  "why": "Category I and II funds and their schemes run for at least three years.",
+  "no": [
+   "Their agreement doesn't change the minimum.",
+   "There is one for Category I and II.",
+   "The figure is three years.",
+   null
+  ],
+  "cite": "AIF Regs 2012, Reg 13(2)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 13(2)",
+  "q1": "Category I and II Alternative Investment Fund or schemes launched by such funds shall have a minimum tenure of three years.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "AIF/TEN/013",
+  "title": "A little more time",
+  "facts": [
+   [
+    "Scheme",
+    "Close-ended Category II, term ending"
+   ],
+   [
+    "Wants",
+    "A two-year extension"
+   ],
+   [
+    "Votes in favour",
+    "60 per cent of holders by value"
+   ]
+  ],
+  "q": "Is the vote enough?",
+  "opts": [
+   "Yes. A simple majority is enough",
+   "No. It needs two-thirds by value",
+   "Yes. An extension needs no vote",
+   "No. It needs every investor"
+  ],
+  "ans": 1,
+  "why": "A close-ended AIF can be extended by up to two years if two-thirds of unitholders, by value, approve. 60 per cent falls short.",
+  "no": [
+   "An extension needs two-thirds.",
+   null,
+   "The approval of unitholders is required.",
+   "Two-thirds by value is enough."
+  ],
+  "cite": "AIF Regs 2012, Reg 13(5)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 13(5)",
+  "q1": "Extension of the tenure of the close ended Alternative Investment Fund may be permitted up to two years subject to approval of two-thirds of the unit holders by value of their investment in the Alternative Investment Fund",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "AIF/TEN/014",
+  "title": "Listing the units early",
+  "facts": [
+   [
+    "Scheme",
+    "Close-ended AIF"
+   ],
+   [
+    "Stage",
+    "First close done, still raising money"
+   ],
+   [
+    "Request",
+    "List the units on an exchange now"
+   ]
+  ],
+  "q": "Can the units be listed now?",
+  "opts": [
+   "Yes. The first close is enough",
+   "No. Listing waits for the final close",
+   "Yes, with a lot size of ₹1 crore",
+   "No. AIF units can never be listed"
+  ],
+  "ans": 1,
+  "why": "Units of a close-ended AIF may be listed only after the final close, with a minimum trading lot of ₹1 crore.",
+  "no": [
+   "The regulation says final close.",
+   null,
+   "The lot size is right, but the timing isn't.",
+   "Close-ended units may be listed, after the final close."
+  ],
+  "cite": "AIF Regs 2012, Reg 14(2)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 14(2)",
+  "q1": "Listing of Alternative Investment Fund units shall be permitted only after final close of the fund or scheme.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "AIF/LIM/021",
+  "title": "Too much in one company",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF, not a large value or accredited-only fund"
+   ],
+   [
+    "Investable funds",
+    "₹400 crore"
+   ],
+   [
+    "Plan",
+    "Put ₹120 crore in one company"
+   ]
+  ],
+  "q": "Is the investment within the limit?",
+  "opts": [
+   "Yes. The limit is 50 per cent",
+   "No. The most is ₹40 crore",
+   "Yes. A Category II fund has no limit",
+   "No. The most is ₹100 crore"
+  ],
+  "ans": 3,
+  "why": "Category I and II funds can invest up to 25 per cent of investable funds in one company. 25 per cent of ₹400 crore is ₹100 crore.",
+  "no": [
+   "50 per cent is for large value funds for accredited investors.",
+   "10 per cent is the general Category III limit.",
+   "It does: 25 per cent in one investee company.",
+   null
+  ],
+  "cite": "AIF Regs 2012, Reg 15(1)(c)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 15(1)(c)",
+  "q1": "Category I and II of Alternative Investment Funds shall invest not more than twenty five per cent of the investable funds in an Investee Company directly or through investment in the units of other Alternative Investment Funds",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "AIF/LIM/022",
+  "title": "The same bet, a different category",
+  "facts": [
+   [
+    "Fund",
+    "Category III AIF, not a large value fund"
+   ],
+   [
+    "Investable funds",
+    "₹400 crore"
+   ],
+   [
+    "Plan",
+    "Put ₹60 crore in one unlisted company"
+   ]
+  ],
+  "q": "Is the investment within the limit?",
+  "opts": [
+   "No. The most is ₹40 crore",
+   "Yes. The most is ₹100 crore",
+   "Yes. The most is ₹80 crore",
+   "No. Category III can't buy unlisted shares"
+  ],
+  "ans": 0,
+  "why": "A Category III fund can put up to 10 per cent of investable funds in one company. 10 per cent of ₹400 crore is ₹40 crore.",
+  "no": [
+   null,
+   "25 per cent is the limit for Category I and II.",
+   "20 per cent is for Category III large value funds.",
+   "It may invest in listed or unlisted companies."
+  ],
+  "cite": "AIF Regs 2012, Reg 15(1)(d)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 15(1)(d)",
+  "q1": "Category III Alternative Investment Funds shall invest not more than ten per cent of the investable funds in an Investee Company, directly or through investment in units of other Alternative Investment Funds",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "AIF/LIM/023",
+  "title": "Share certificates in a drawer",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF"
+   ],
+   [
+    "Buying",
+    "Shares that can be held in demat form"
+   ],
+   [
+    "Manager's plan",
+    "Keep paper certificates in the office"
+   ]
+  ],
+  "q": "Is the plan acceptable?",
+  "opts": [
+   "Yes, if the office has a safe",
+   "Yes, for unlisted companies",
+   "No. They must be held in demat form",
+   "No. They must be held in the manager's name"
+  ],
+  "ans": 2,
+  "why": "AIFs hold their investments in demat form. Exceptions include instruments that can't be dematerialised.",
+  "no": [
+   "A safe doesn't replace demat holding.",
+   "The general rule doesn't exempt unlisted shares that can be demat.",
+   null,
+   "The fund's holdings aren't the manager's."
+  ],
+  "cite": "AIF Regs 2012, Reg 15(1)(i)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 15(1)(i)",
+  "q1": "Alternative Investment Funds shall hold their investments in dematerialised form, subject to such conditions as may be specified by the Board from time to time:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "AIF/LIM/024",
+  "title": "Cash between deals",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF"
+   ],
+   [
+    "Cash",
+    "₹35 crore, waiting for the next deal"
+   ],
+   [
+    "Manager",
+    "Wants to earn something on it"
+   ]
+  ],
+  "q": "Where can the cash go for now?",
+  "opts": [
+   "Listed shares, for a quick gain",
+   "A loan to the manager",
+   "Nowhere. It must sit in a current account",
+   "Liquid mutual funds or bank deposits"
+  ],
+  "ans": 3,
+  "why": "Money waiting to be invested may be placed in liquid mutual funds, bank deposits and other high quality liquid assets.",
+  "no": [
+   "The rule points to liquid assets of higher quality.",
+   "The fund's idle money isn't for the manager.",
+   "The regulation allows several liquid options.",
+   null
+  ],
+  "cite": "AIF Regs 2012, Reg 15(1)(f)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 15(1)(f)",
+  "q1": "Un-invested portion of the investable funds and divestment proceeds pending distribution to investors may be invested in liquid mutual funds or bank deposits or other liquid assets of higher quality",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "AIF/LIM/025",
+  "title": "Borrowing to do the deal",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF"
+   ],
+   [
+    "Deal",
+    "₹50 crore stake in a company"
+   ],
+   [
+    "Plan",
+    "Borrow half from a bank"
+   ]
+  ],
+  "q": "Can the fund borrow for this?",
+  "opts": [
+   "Yes, up to half of the deal",
+   "No. It can't borrow to invest",
+   "Yes, if the investors agree",
+   "No, unless the loan is for under a year"
+  ],
+  "ans": 1,
+  "why": "Category I and II funds can't borrow to make investments. They may borrow small amounts for a short time to cover temporary needs.",
+  "no": [
+   "No share of a deal can be funded by borrowing.",
+   null,
+   "Investor consent opens leverage only for Category III.",
+   "The time limit is 30 days, and only for temporary needs."
+  ],
+  "cite": "AIF Regs 2012, Reg 17(c)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 17(c)",
+  "q1": "Category II Alternative Investment Funds shall not borrow funds directly or indirectly or engage in any leverage for the purpose of making investments or otherwise, except for borrowing funds to meet temporary funding requirements",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "AIF/LIM/026",
+  "title": "Buying from the family",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF scheme"
+   ],
+   [
+    "Seller",
+    "An associate of the fund's manager"
+   ],
+   [
+    "Investor approval",
+    "70 per cent by value"
+   ],
+   [
+    "Price",
+    "Fair, says an independent valuer"
+   ]
+  ],
+  "q": "Can the scheme buy?",
+  "opts": [
+   "Yes. The price is independently checked",
+   "Yes. A two-thirds vote is enough",
+   "No. It needs 75 per cent approval",
+   "No. Deals with associates are banned"
+  ],
+  "ans": 2,
+  "why": "A scheme can't buy from or sell to associates without approval from 75 per cent of its investors by value. 70 per cent isn't enough.",
+  "no": [
+   "A fair price doesn't replace the vote.",
+   "Two-thirds is the test for extending the term.",
+   null,
+   "They are allowed with approval and SEBI's conditions."
+  ],
+  "cite": "AIF Regs 2012, Reg 15(1)(ea)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 15(1)(ea)",
+  "q1": "Except with the approval of seventy five percent of the investors by value of their investment in the scheme of Alternative Investment Fund and subject to the conditions specified by the Board, a scheme of an Alternative Investment Fund shall not buy or sell investments, from or to - (a) associates; or",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "AIF/CAT/031",
+  "title": "Name the category",
+  "facts": [
+   [
+    "Fund",
+    "Trades listed shares and derivatives"
+   ],
+   [
+    "Style",
+    "Complex strategies, uses leverage"
+   ],
+   [
+    "Investors",
+    "Can leave every quarter"
+   ]
+  ],
+  "q": "Which AIF category is this?",
+  "opts": [
+   "Category III",
+   "Category I",
+   "Category II",
+   "None. AIFs can't use leverage"
+  ],
+  "ans": 0,
+  "why": "Category III is for funds with diverse or complex trading strategies, which may use leverage. Hedge funds sit here.",
+  "no": [
+   null,
+   "That is for areas such as start-ups, small companies and infrastructure.",
+   "That is for funds such as private equity and debt funds, without this leverage.",
+   "Category III funds may."
+  ],
+  "cite": "AIF Regs 2012, Reg 3(4)(c)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 3(4)(c)",
+  "q1": "“Category III Alternative Investment Fund” which employs diverse or complex trading strategies and may employ leverage including through investment in listed or unlisted derivatives.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "AIF/CAT/032",
+  "title": "Open for business, papers to follow",
+  "facts": [
+   [
+    "Manager",
+    "Has investors ready for a new AIF"
+   ],
+   [
+    "Registration",
+    "Applied for, not yet granted"
+   ],
+   [
+    "Request",
+    "Open custody accounts and start investing"
+   ]
+  ],
+  "q": "Can the fund start now?",
+  "opts": [
+   "No. It needs SEBI registration first",
+   "Yes. An application is enough to start",
+   "Yes, if a custodian is appointed",
+   "No. It needs RBI registration first"
+  ],
+  "ans": 0,
+  "why": "Nobody can act as an AIF without a certificate of registration from SEBI. The desk should ask for it before opening accounts.",
+  "no": [
+   null,
+   "The certificate must be granted first.",
+   "A custodian doesn't replace registration.",
+   "AIFs register with SEBI."
+  ],
+  "cite": "AIF Regs 2012, Reg 3(1)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 3(1)",
+  "q1": "no entity or person shall act as an Alternative Investment Fund unless it has obtained a certificate of registration from the Board:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "AIF/CUS/041",
+  "title": "One account for all the schemes",
+  "facts": [
+   [
+    "AIF",
+    "Runs three schemes"
+   ],
+   [
+    "Manager",
+    "Asks for one bank and one securities account"
+   ],
+   [
+    "Reason",
+    "\"It is one fund\""
+   ]
+  ],
+  "q": "Should the custodian agree?",
+  "opts": [
+   "Yes. One fund can have one set of accounts",
+   "Yes, if the investors are the same",
+   "No. Each scheme's accounts are kept apart",
+   "No, but only the bank accounts must be separate"
+  ],
+  "ans": 2,
+  "why": "Each AIF scheme's assets and liabilities are kept apart from the others, including its bank and securities accounts.",
+  "no": [
+   "The separation is between schemes, not just funds.",
+   "Common investors don't remove the rule.",
+   null,
+   "Securities accounts must be separate as well."
+  ],
+  "cite": "AIF Regs 2012, Reg 20(16)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 20(16)",
+  "q1": "shall ensure that the assets and liabilities of each scheme of an Alternative Investment Fund are segregated and ring-fenced from other schemes of the Alternative Investment Fund; and bank accounts and securities accounts of each scheme are segregated and ring-fenced.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "AIF/CUS/042",
+  "title": "The manager's own custodian",
+  "facts": [
+   [
+    "Proposed custodian",
+    "An associate of the fund's manager"
+   ],
+   [
+    "Sponsor and manager net worth",
+    "₹8,000 crore at most"
+   ],
+   [
+    "Directors",
+    "None in common, mostly independent"
+   ]
+  ],
+  "q": "Can it act for this fund?",
+  "opts": [
+   "Yes. Independent directors are enough",
+   "No. The net worth falls short of ₹20,000 crore",
+   "No. An associate can never be the custodian",
+   "Yes, if the two sign an independence undertaking"
+  ],
+  "ans": 1,
+  "why": "An associate can be the custodian only if all five conditions are met. One is that the sponsor or manager has a net worth of at least ₹20,000 crore at all times.",
+  "no": [
+   "That is one of five conditions. All must be met.",
+   null,
+   "It can, if every condition is met.",
+   "The undertaking is another condition, not a substitute."
+  ],
+  "cite": "AIF Regs 2012, Reg 20(11A)(a)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 20(11A)(a)",
+  "q1": "the Sponsor or Manager has a net worth of at least twenty thousand crore rupees at all points of time;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "AIF/CUS/043",
+  "title": "Delivery of a truckload of metal",
+  "facts": [
+   [
+    "Fund",
+    "Category III AIF"
+   ],
+   [
+    "Trade",
+    "Commodity derivative, settled by physical delivery"
+   ],
+   [
+    "Received",
+    "Metal in a warehouse"
+   ]
+  ],
+  "q": "Who keeps custody of the goods?",
+  "opts": [
+   "The commodity exchange",
+   "The fund manager",
+   "Nobody. Goods aren't securities",
+   "The fund's custodian"
+  ],
+  "ans": 3,
+  "why": "A Category III fund's custodian keeps its securities and also goods received when a commodity derivative settles physically.",
+  "no": [
+   "The regulation gives this job to the custodian.",
+   "Safekeeping sits with the custodian, not the manager.",
+   "The rule covers goods as well as securities.",
+   null
+  ],
+  "cite": "AIF Regs 2012, Reg 20(11), first proviso",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 20(11), first proviso",
+  "q1": "shall keep the custody of the securities and goods received in delivery against the physical settlement of commodity derivative:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "AIF/VAL/051",
+  "title": "The value from two years ago",
+  "facts": [
+   [
+    "Fund",
+    "Category II AIF"
+   ],
+   [
+    "Last valuation",
+    "Two years ago"
+   ],
+   [
+    "Investor vote on valuation",
+    "None held"
+   ]
+  ],
+  "q": "How often should it be valued?",
+  "opts": [
+   "Every day, like a mutual fund",
+   "Every three years",
+   "At least once every six months",
+   "Only when it sells"
+  ],
+  "ans": 2,
+  "why": "Category I and II funds are valued by an independent valuer at least every six months. Investors holding 75 per cent by value can agree to make it yearly.",
+  "no": [
+   "Daily NAV is a mutual fund rule.",
+   "That is far longer than the regulation allows.",
+   null,
+   "Valuation is periodic, not just at exit."
+  ],
+  "cite": "AIF Regs 2012, Reg 23(2)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 23(2)",
+  "q1": "Category I and Category II Alternative Investment Funds shall undertake valuation of their investments, atleast once in every six months, by an independent valuer appointed by the Alternative Investment Fund:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "AIF/END/061",
+  "title": "The fund's time is up",
+  "facts": [
+   [
+    "Scheme",
+    "Term ended on 31 March 2026, no extension"
+   ],
+   [
+    "Still holds",
+    "Shares in three companies"
+   ],
+   [
+    "Manager asks",
+    "\"How long to sell?\""
+   ]
+  ],
+  "q": "How long is the liquidation period?",
+  "opts": [
+   "One year from the end of the term",
+   "Thirty days from the end of the term",
+   "Three years from the end of the term",
+   "As long as the manager needs"
+  ],
+  "ans": 0,
+  "why": "The liquidation period is one year after the term, or the extended term, expires. The assets are to be sold and the proceeds paid out within it.",
+  "no": [
+   null,
+   "The regulations allow one year.",
+   "Three years is the minimum life of a Category I or II fund.",
+   "The period is fixed in the definition."
+  ],
+  "cite": "AIF Regs 2012, Reg 2(1)(pb)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 2(1)(pb)",
+  "q1": "“liquidation period” means a period of one year following the expiry of tenure or extended tenure of the scheme",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "AIF/END/062",
+  "title": "Shares nobody will buy",
+  "facts": [
+   [
+    "Scheme",
+    "In its liquidation period"
+   ],
+   [
+    "Left over",
+    "Unlisted shares with no buyer"
+   ],
+   [
+    "Plan",
+    "Hand the shares to the investors instead of cash"
+   ],
+   [
+    "Investor approval",
+    "80 per cent by value"
+   ]
+  ],
+  "q": "Can the shares be handed over?",
+  "opts": [
+   "No. Investors must always get cash",
+   "No. Every investor must agree",
+   "Yes. The manager can decide alone",
+   "Yes. Approval of 75 per cent by value is met"
+  ],
+  "ans": 3,
+  "why": "Investments that can't be sold may be distributed in specie, meaning as they are, if at least 75 per cent of investors by value approve. SEBI's conditions apply.",
+  "no": [
+   "Unsold investments may be distributed as they are, with approval.",
+   "75 per cent by value is enough.",
+   "The outcome is right, but it needs the investors' approval.",
+   null
+  ],
+  "cite": "AIF Regs 2012, Reg 29(9)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 29(9)",
+  "q1": "after obtaining approval of at least seventy five percent of the investors by value of their investment in the scheme of the Alternative Investment Fund, in the manner and subject to conditions specified by the Board from time to time:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 3
+ },
+ {
+  "d": 3,
+  "ref": "AIF/COI/071",
+  "title": "One vehicle, two companies",
+  "facts": [
+   [
+    "Scheme",
+    "A co-investment scheme of a Category II AIF"
+   ],
+   [
+    "Already holds",
+    "Shares in Company A"
+   ],
+   [
+    "Plan",
+    "Add Company B to the same scheme"
+   ]
+  ],
+  "q": "Can the scheme add Company B?",
+  "opts": [
+   "Yes, up to 25 per cent in each",
+   "No. Each co-investment scheme invests in one company",
+   "Yes, if the investors are accredited",
+   "No. Co-investment is banned for AIFs"
+  ],
+  "ans": 1,
+  "why": "A co-investment scheme holds a single investee company. A second company needs a second scheme.",
+  "no": [
+   "The 25 per cent limit doesn't govern these schemes.",
+   null,
+   "They must be accredited, but the one-company rule still applies.",
+   "It is allowed through a separate scheme for each company."
+  ],
+  "cite": "AIF Regs 2012, Reg 17A(5)",
+  "ch": "AIF",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 17A(5)",
+  "q1": "Each co-investment scheme shall invest in only one investee company.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
  }
 ]

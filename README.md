@@ -6,7 +6,7 @@
 
 ## What it does
 
-- **Case files** built from public SEBI material, covering Chapters II–VI and the Second Schedule of the SEBI (FPI) Regulations 2019, plus SWAGAT-FI, GS-FPI and 44 domestic custody cases.
+- **Case files** built from public SEBI and RBI material, covering Chapters II–VI and the Second Schedule of the SEBI (FPI) Regulations 2019, plus SWAGAT-FI, GS-FPI, 44 domestic custody cases, and mutual fund, AIF and IPO cases.
 - **Adaptive difficulty:** a right answer brings a harder case (Easy → Medium → Hard); a wrong answer an easier one. Rounds of 10, 15, 20 or 25.
 - **After every answer:** why the right option is right, why each other option is wrong, and **the exact wording of the regulation** behind it.
 - **Look back during a round:** revisit earlier answers read-only; answers are locked.
@@ -41,13 +41,14 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 - **Roles** (optional): Custody/DDP, Global custodian/FPI, Fund/broker/adviser, Just learning. In Classic and Blitz the role's topics are drawn twice as often (`ROLE_TOPICS` in `index.html`). A first-time player's first two files are Rookie.
 - **Coming back**: the daily set turns over at midnight India time. The first result of each day is kept on the device (`cdl-days`, 14 days) and shown on the start card. "Remind me on weekdays" downloads a calendar file; nothing is sent anywhere.
 - **One area**: "Practise one area", or a link such as `?area=CUS` (codes are the keys of `CH`).
+- **Products**: seven cards on the home page (FPI, FDI, FVCI, MF, AIF, PMS, IPO), each with its own page and link, such as `?product=mf`. `PRODUCTS` in `index.html` decides which files belong to each; a file can sit in more than one. The first round on a product is five of its easiest files. `cdl-prod` counts finished rounds per product on the device. PMS is marked "Coming next" until its files are written on the 2026 regulations.
 - **Glossary**: `GLOSSARY` in `index.html`; every entry has its source. Add a term only with one.
 - **Database**: run `supabase/first5.sql` once, before deploying. It allows 5-file rounds and stores an anonymous device id and role.
 - **Visits**: put a Cloudflare Web Analytics token in `config.js` (`cfAnalyticsToken`). Empty means no beacon.
 
 ## Adding cases and rebuilding
 
-1. Put the cases in `tools/data/<name>.py` (see `domestic.py`), then `python3 -I tools/add_cases.py <name>`.
+1. Put the cases in `tools/data/<name>.py` (see `domestic.py`, or `release1.py`, which places the right answers evenly for you), then `python3 -I tools/add_cases.py <name>`.
 2. Check quotes against the source text: `python3 -I tools/check_quotes.py <name> <folder of .txt files>`.
 3. Rebuild: `cd tools && python3 build_question_bank.py`, then from the root `python3 -I tools/sync_fallback.py` and `python3 -I tools/build_learn.py`.
 
@@ -97,7 +98,7 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 
 - **Own pace:** everyone plays at their own speed; a live board shows progress and score.
 - **Host-paced:** the host reveals each answer and moves the room on. The reveal shows how many picked each option, who was right and the scoreboard, so the group can discuss before the next file.
-- The host can limit a room to chosen regulation chapters (default: all). The page shows how many files the selection holds and blocks a count the selection cannot fill. First-clear bonus is off in rooms; the no-peek bonus and the rulebook drawer apply to own-pace rooms only. Room scores do not change career rank.
+- The host can limit a room to chosen regulation chapters (default: all). The page shows how many files the selection holds and blocks a count the selection cannot fill. The database takes at most eight chapter codes, or all of them, so the page refuses anything between. First-clear bonus is off in rooms; the no-peek bonus and the rulebook drawer apply to own-pace rooms only. Room scores do not change career rank.
 - **Public or private.** A host can list the room on the home page ("Open rooms", newest flagged "new"). Anyone can ask to join; the host still accepts or rejects each player. Private rooms are never listed. Listed rooms disappear once play starts. Cap: 40 listed rooms.
 - **Player streaks.** Tap any name on the board to see that player's current and best streak and a right/wrong tick for each file. Files nobody should see yet stay hidden (host-paced: unrevealed files; own pace: files you have not answered yet) until the room is finished.
 - **Winner.** When a room ends, the winner gets a podium, a score count-up and confetti (no animation if the device asks for reduced motion). Ties are decided on most right, then fastest.
