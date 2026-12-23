@@ -50049,5 +50049,4266 @@
   "q2": "",
   "as_of": "Dec 2026",
   "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ELG/101",
+  "title": "The barred director",
+  "facts": [
+   [
+    "Director",
+    "Also sits on a second company that SEBI has barred today"
+   ],
+   [
+    "Issuer",
+    "Clean record"
+   ],
+   [
+    "Filing",
+    "Draft offer document next week"
+   ]
+  ],
+  "q": "Can the issuer file for its IPO?",
+  "opts": [
+   "Yes. The issuer itself is clean",
+   "No. The other company's bar counts",
+   "Yes, if the director owns no shares",
+   "Yes, with a disclosure"
+  ],
+  "ans": 1,
+  "why": "An issuer can't make an IPO if its promoter or director is a promoter or director of another company that SEBI has barred.",
+  "no": [
+   "The rule looks at the directors' other companies too.",
+   null,
+   "Being a director is enough.",
+   "Disclosure doesn't cure it."
+  ],
+  "cite": "ICDR Regs 2018, Reg 5(1)(b)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 5(1)(b)",
+  "q1": "is a promoter or director of any other company which is debarred from accessing the capital market by the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ELG/102",
+  "title": "The bar that ended",
+  "facts": [
+   [
+    "Promoter",
+    "Barred by SEBI until March 2026"
+   ],
+   [
+    "Bar now",
+    "Over"
+   ],
+   [
+    "Draft offer document",
+    "Filed in November 2026"
+   ]
+  ],
+  "q": "Does the old bar stop the IPO?",
+  "opts": [
+   "Yes. A past bar always counts",
+   "Yes, for three years after it ends",
+   "No, but only if SEBI writes a letter",
+   "No. It was over before the filing"
+  ],
+  "ans": 3,
+  "why": "The ban on barred persons doesn't apply once the bar is over on the day the draft is filed.",
+  "no": [
+   "Bars that are over are left out.",
+   "No such waiting time applies.",
+   "No letter is asked for.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 5, Explanation",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 5, Explanation",
+  "q1": "the period of debarment is already over as on the date of filing of the draft offer document with the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "IPO/ELG/103",
+  "title": "A fugitive on the board",
+  "facts": [
+   [
+    "Director",
+    "Declared a fugitive economic offender"
+   ],
+   [
+    "Company",
+    "Profitable for ten years"
+   ],
+   [
+    "Plan",
+    "Main board IPO"
+   ]
+  ],
+  "q": "Can the IPO go ahead?",
+  "opts": [
+   "No. One such director blocks it",
+   "Yes. The company is profitable",
+   "Yes, if the director isn't a promoter",
+   "Yes, through book building only"
+  ],
+  "ans": 0,
+  "why": "An issuer can't make an IPO if any promoter or director is a fugitive economic offender.",
+  "no": [
+   null,
+   "Profit doesn't matter here.",
+   "Directors count as well as promoters.",
+   "The issue method doesn't help."
+  ],
+  "cite": "ICDR Regs 2018, Reg 5(1)(d)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 5(1)(d)",
+  "q1": "if any of its promoters or directors is a fugitive economic offender.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ELG/104",
+  "title": "Warrants still open",
+  "facts": [
+   [
+    "Private investor holds",
+    "Warrants to buy shares later"
+   ],
+   [
+    "Employee options",
+    "None"
+   ],
+   [
+    "Filing",
+    "Draft offer document today"
+   ]
+  ],
+  "q": "Is the open warrant a problem for the IPO?",
+  "opts": [
+   "No. Warrants are only an option",
+   "No, if they are disclosed",
+   "Yes. Open share rights bar it",
+   "Yes, but only for employees' options"
+  ],
+  "ans": 2,
+  "why": "With a few exceptions, such as employee stock options, no one may hold an outstanding right to receive the issuer's shares.",
+  "no": [
+   "An option to receive shares is exactly what is caught.",
+   "Disclosure isn't enough.",
+   null,
+   "Employee options are the exception, not the target."
+  ],
+  "cite": "ICDR Regs 2018, Reg 5(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 5(2)",
+  "q1": "any other right which would entitle any person with any option to receive equity shares of the issuer:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ELG/105",
+  "title": "Three years of assets",
+  "facts": [
+   [
+    "Net tangible assets",
+    "₹5 crore, ₹4 crore and ₹2.5 crore in the last three years"
+   ],
+   [
+    "Profit test",
+    "Met"
+   ],
+   [
+    "Net worth test",
+    "Met"
+   ]
+  ],
+  "q": "Does it pass the profit-route asset test?",
+  "opts": [
+   "Yes. The average is above ₹3 crore",
+   "Yes. The latest year decides",
+   "No. Each year needs ₹3 crore",
+   "No. Each year needs ₹15 crore"
+  ],
+  "ans": 2,
+  "why": "On this route net tangible assets must be at least ₹3 crore in each of the three preceding full years.",
+  "no": [
+   "The test is for each year, not the average.",
+   "All three years count.",
+   null,
+   "That figure is for average operating profit."
+  ],
+  "cite": "ICDR Regs 2018, Reg 6(1)(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 6(1)(a)",
+  "q1": "it has net tangible assets of at least three crore rupees, calculated on a restated and consolidated basis, in each of the preceding three full years",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ELG/106",
+  "title": "Good average, one bad year",
+  "facts": [
+   [
+    "Operating profit",
+    "₹30 crore, ₹25 crore and a loss of ₹2 crore"
+   ],
+   [
+    "Average",
+    "About ₹17.7 crore"
+   ],
+   [
+    "Route",
+    "Regulation 6(1)"
+   ]
+  ],
+  "q": "Does it pass the profit test?",
+  "opts": [
+   "No. Every year needs a profit",
+   "Yes. The average is above ₹15 crore",
+   "Yes, if the loss was in the first year",
+   "No. The average must be ₹20 crore"
+  ],
+  "ans": 0,
+  "why": "The average must be at least ₹15 crore, and there must be an operating profit in each of the three years.",
+  "no": [
+   null,
+   "The loss year still fails the test.",
+   "The order of the years doesn't matter.",
+   "The average needed is ₹15 crore."
+  ],
+  "cite": "ICDR Regs 2018, Reg 6(1)(b)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 6(1)(b)",
+  "q1": "with operating profit in each of these preceding three years;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ELG/107",
+  "title": "No profits yet",
+  "facts": [
+   [
+    "Issuer",
+    "A technology company with losses"
+   ],
+   [
+    "Profit test",
+    "Not met"
+   ],
+   [
+    "Banker",
+    "\"Then no main board IPO\""
+   ]
+  ],
+  "q": "Is the banker right?",
+  "opts": [
+   "Yes. Profit is a must",
+   "No. It can use a fixed price issue",
+   "No. SEBI can waive the test for a fee",
+   "No. Another route needs 75% for QIBs"
+  ],
+  "ans": 3,
+  "why": "A company that fails the profit test can use book building if at least 75 per cent of the net offer goes to QIBs.",
+  "no": [
+   "There is a second route.",
+   "The second route needs book building.",
+   "The rules offer a route, not a paid waiver.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 6(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 6(2)",
+  "q1": "the issuer undertakes to allot at least seventy five per cent. of the net offer to qualified institutional buyers",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ELG/108",
+  "title": "The QIBs didn't come",
+  "facts": [
+   [
+    "Route",
+    "Regulation 6(2), no profit record"
+   ],
+   [
+    "Allotted to QIBs",
+    "60% of the net offer"
+   ],
+   [
+    "Retail",
+    "Heavily oversubscribed"
+   ]
+  ],
+  "q": "Can retail investors take the gap?",
+  "opts": [
+   "Yes. Retail demand is strong",
+   "No. The full money must be refunded",
+   "Yes, up to half the gap",
+   "No. The date is just extended until QIBs come"
+  ],
+  "ans": 1,
+  "why": "On this route the issuer undertakes to refund the full subscription money if it can't allot 75 per cent to QIBs.",
+  "no": [
+   "The QIB portion can't move to others here.",
+   null,
+   "No part of it can move.",
+   "The rule asks for a refund."
+  ],
+  "cite": "ICDR Regs 2018, Reg 6(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 6(2)",
+  "q1": "to refund the full subscription money if it fails to do so.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ELG/109",
+  "title": "A new name",
+  "facts": [
+   [
+    "Name changed",
+    "Eight months ago, to \"Nova Solar\""
+   ],
+   [
+    "Last full year's revenue",
+    "30% from solar, 70% from textiles"
+   ],
+   [
+    "Route",
+    "Regulation 6(1)"
+   ]
+  ],
+  "q": "Does the name change cause a problem?",
+  "opts": [
+   "No. A name is the company's choice",
+   "No. The change is over six months old",
+   "Yes. No name change is allowed for five years",
+   "Yes. Half the revenue must be solar"
+  ],
+  "ans": 3,
+  "why": "If the name changed in the last year, at least 50 per cent of the last full year's revenue must come from the activity in the new name.",
+  "no": [
+   "A recent change brings a revenue test.",
+   "The test looks back one year.",
+   "Only the last year matters.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 6(1)(d)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 6(1)(d)",
+  "q1": "has been earned by it from the activity indicated by its new name.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ELG/110",
+  "title": "Paper shares before the filing",
+  "facts": [
+   [
+    "Holder",
+    "A key manager with 5,000 shares on paper"
+   ],
+   [
+    "Draft offer document",
+    "Goes in tomorrow"
+   ],
+   [
+    "Promoters' shares",
+    "All in demat"
+   ]
+  ],
+  "q": "Can the draft be filed?",
+  "opts": [
+   "Yes. Only promoters' shares matter",
+   "No. These must be in demat too",
+   "Yes, if they go to demat before listing",
+   "Yes. 5,000 shares is too few to count"
+  ],
+  "ans": 1,
+  "why": "Promoters, directors, key managers, QIBs, employees and others must hold their shares in demat before the draft is filed.",
+  "no": [
+   "The list was widened in 2025.",
+   null,
+   "They must be in demat before the filing.",
+   "There is no small-holding exception."
+  ],
+  "cite": "ICDR Regs 2018, Reg 7(1)(c)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 7(1)(c)",
+  "q1": "are in the dematerialised form prior to the filing of the draft offer document;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/ELG/111",
+  "title": "Shares half paid",
+  "facts": [
+   [
+    "Existing shares",
+    "Some are only partly paid"
+   ],
+   [
+    "IPO",
+    "Planned this quarter"
+   ],
+   [
+    "Company secretary",
+    "\"We can clean that up after listing\""
+   ]
+  ],
+  "q": "Is that plan allowed?",
+  "opts": [
+   "Yes. The new shares are fully paid",
+   "Yes, with a note in the prospectus",
+   "No. They must be paid up or forfeited first",
+   "No. They must all be bought back"
+  ],
+  "ans": 2,
+  "why": "Before an IPO, all existing partly paid shares must be fully paid up or forfeited.",
+  "no": [
+   "The rule is about the existing shares.",
+   "A note isn't enough.",
+   null,
+   "Payment or forfeiture settles it."
+  ],
+  "cite": "ICDR Regs 2018, Reg 7(1)(d)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 7(1)(d)",
+  "q1": "all its existing partly paid-up equity shares have either been fully paid-up or have been forfeited;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ELG/112",
+  "title": "For general purposes",
+  "facts": [
+   [
+    "Issue",
+    "₹400 crore"
+   ],
+   [
+    "\"General corporate purposes\"",
+    "₹120 crore"
+   ],
+   [
+    "Rest",
+    "A new plant"
+   ]
+  ],
+  "q": "Is the general purposes amount allowed?",
+  "opts": [
+   "No. The most is ₹100 crore",
+   "Yes. The limit is half the issue",
+   "Yes. It only needs to be disclosed",
+   "No. General purposes aren't allowed at all"
+  ],
+  "ans": 0,
+  "why": "General corporate purposes can't be more than 25 per cent of the amount raised.",
+  "no": [
+   null,
+   "The limit is a quarter.",
+   "There is a hard limit too.",
+   "They are, up to 25 per cent."
+  ],
+  "cite": "ICDR Regs 2018, Reg 7(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 7(2)",
+  "q1": "shall not exceed twenty five per cent. of the amount being raised by the issuer.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/OFS/113",
+  "title": "Bought in June, sold in the IPO",
+  "facts": [
+   [
+    "Seller",
+    "A fund that bought ordinary shares in June 2026"
+   ],
+   [
+    "Draft offer document",
+    "Filed in December 2026"
+   ],
+   [
+    "Plan",
+    "Sell them in the offer for sale"
+   ]
+  ],
+  "q": "Can the fund sell these shares in the offer?",
+  "opts": [
+   "No. It needs a year's holding",
+   "Yes. Six months is enough",
+   "Yes, if they are fully paid",
+   "No. Funds can't sell in an IPO"
+  ],
+  "ans": 0,
+  "why": "Shares in an offer for sale must be fully paid and held for at least one year before the draft is filed.",
+  "no": [
+   null,
+   "The holding period is one year.",
+   "They must be fully paid and held for a year.",
+   "They can, after one year's holding."
+  ],
+  "cite": "ICDR Regs 2018, Reg 8",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 8",
+  "q1": "which have been held by the sellers for a period of at least one year prior to the filing of the draft offer document:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/OFS/114",
+  "title": "The preference shares count",
+  "facts": [
+   [
+    "Fund bought",
+    "Fully paid compulsorily convertible preference shares"
+   ],
+   [
+    "Held for",
+    "10 months, then converted"
+   ],
+   [
+    "Shares held since",
+    "4 months, when the draft is filed"
+   ]
+  ],
+  "q": "Do the shares meet the one-year test for the offer for sale?",
+  "opts": [
+   "No. Only the four months count",
+   "No. Only the ten months count",
+   "Yes. Both holding periods are added",
+   "Yes. Converted shares have no holding test"
+  ],
+  "ans": 2,
+  "why": "For fully paid compulsorily convertible securities, the time before and after conversion is added together.",
+  "no": [
+   "The time in convertible form counts too.",
+   "Both periods count.",
+   null,
+   "The test applies, on the combined period."
+  ],
+  "cite": "ICDR Regs 2018, Reg 8, proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 8, proviso",
+  "q1": "as well as that of resultant equity shares together shall be considered for the purpose of calculation of one year period",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "IPO/OFS/115",
+  "title": "How much can a big holder sell?",
+  "facts": [
+   [
+    "Issuer's route",
+    "Regulation 6(2), no profit record"
+   ],
+   [
+    "Seller holds",
+    "24% before the issue"
+   ],
+   [
+    "Wants to sell",
+    "All of it"
+   ]
+  ],
+  "q": "Can it sell everything in the offer?",
+  "opts": [
+   "Yes. An offer for sale has no limit",
+   "No. It can sell half of its stake",
+   "No. It can sell 10% of the company",
+   "No. It can't sell anything"
+  ],
+  "ans": 1,
+  "why": "On this route a holder of more than 20 per cent can sell no more than half of its pre-issue holding.",
+  "no": [
+   "On this route there is one.",
+   null,
+   "That limit is for holders below 20 per cent.",
+   "It can sell up to half."
+  ],
+  "cite": "ICDR Regs 2018, Reg 8A(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 8A(a)",
+  "q1": "shall not exceed more than fifty per cent of their pre-issue shareholding on fully diluted basis;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/OFS/116",
+  "title": "The smaller seller",
+  "facts": [
+   [
+    "Issuer's route",
+    "Regulation 6(2), no profit record"
+   ],
+   [
+    "Seller holds",
+    "14% before the issue"
+   ],
+   [
+    "Wants to sell",
+    "12% of the company"
+   ]
+  ],
+  "q": "Is that within the limit?",
+  "opts": [
+   "Yes. Small holders can sell it all",
+   "No. It can sell 7%, half its stake",
+   "Yes, if it is a registered fund",
+   "No. It can sell 10% of the company"
+  ],
+  "ans": 3,
+  "why": "On this route a holder of less than 20 per cent can sell shares equal to at most 10 per cent of the pre-issue capital.",
+  "no": [
+   "They have a limit too.",
+   "The half limit is for holders above 20 per cent.",
+   "The type of seller doesn't matter.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 8A(b)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 8A(b)",
+  "q1": "shall not exceed more than ten per cent of pre-issue shareholding of the issuer on fully diluted basis;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/PRO/117",
+  "title": "The founders are thin on shares",
+  "facts": [
+   [
+    "Promoters after the issue",
+    "15%"
+   ],
+   [
+    "An AIF offers",
+    "5% to fill the gap"
+   ],
+   [
+    "Banker",
+    "\"Only promoters can do that\""
+   ]
+  ],
+  "q": "Can the AIF fill the gap?",
+  "opts": [
+   "No. Only promoters can contribute",
+   "Yes. It may add up to 10%",
+   "Yes, up to the full 20%",
+   "Yes, but it then becomes a promoter"
+  ],
+  "ans": 1,
+  "why": "Promoters must hold 20 per cent after the issue. AIFs, FVCIs, banks, insurers and some others can fill a gap of up to 10 per cent.",
+  "no": [
+   "Several kinds of investors may help.",
+   null,
+   "The most is 10 per cent.",
+   "It isn't named as a promoter."
+  ],
+  "cite": "ICDR Regs 2018, Reg 14(1), proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 14(1), proviso",
+  "q1": "subject to a maximum of ten per cent. of the post-issue capital without being identified as promoter(s).",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/PRO/118",
+  "title": "A company with no promoter",
+  "facts": [
+   [
+    "Issuer",
+    "Run by professionals, no identifiable promoter"
+   ],
+   [
+    "Shareholders",
+    "40 funds"
+   ],
+   [
+    "Banker",
+    "\"Someone must hold the 20%\""
+   ]
+  ],
+  "q": "Is the banker right?",
+  "opts": [
+   "No. The rule doesn't apply here",
+   "Yes. The largest fund must hold it",
+   "Yes. The directors must hold it",
+   "No. The figure drops to 10%"
+  ],
+  "ans": 0,
+  "why": "The minimum promoters' contribution isn't needed when the issuer has no identifiable promoter.",
+  "no": [
+   null,
+   "No fund has to step in.",
+   "The rule isn't moved to directors.",
+   "It falls away entirely."
+  ],
+  "cite": "ICDR Regs 2018, Reg 14(1), second proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 14(1), second proviso",
+  "q1": "shall not apply in case an issuer does not have any identifiable promoter.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/PRO/119",
+  "title": "Pledged shares in the 20%",
+  "facts": [
+   [
+    "Promoter's shares",
+    "22% after the issue"
+   ],
+   [
+    "Of these",
+    "6% are pledged with a lender"
+   ],
+   [
+    "Banker counts",
+    "All 22%"
+   ]
+  ],
+  "q": "Can all 22% count towards the minimum?",
+  "opts": [
+   "Yes. The promoter still owns them",
+   "Yes, if the lender agrees",
+   "No. None of the 22% counts now",
+   "No. Pledged shares don't count"
+  ],
+  "ans": 3,
+  "why": "Shares pledged with a creditor can't be counted in the minimum promoters' contribution.",
+  "no": [
+   "Ownership isn't enough. Pledged shares don't count.",
+   "Consent doesn't change it.",
+   "Only the pledged part is left out.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 15(1)(d)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 15(1)(d)",
+  "q1": "specified securities pledged with any creditor.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/PRO/120",
+  "title": "One day before",
+  "facts": [
+   [
+    "Issue opens",
+    "Wednesday"
+   ],
+   [
+    "Promoters still have to bring in",
+    "Part of their contribution"
+   ],
+   [
+    "Promoter",
+    "\"I'll pay on Wednesday morning\""
+   ]
+  ],
+  "q": "Is that in time?",
+  "opts": [
+   "Yes. The opening day is fine",
+   "Yes. It is due by the closing day",
+   "No. It is due a day earlier",
+   "No. It was due a month ago"
+  ],
+  "ans": 2,
+  "why": "Promoters must meet their contribution at least one day before the issue opens.",
+  "no": [
+   "It must be in place a day earlier.",
+   "It is due before the opening.",
+   null,
+   "One day before the opening is the limit."
+  ],
+  "cite": "ICDR Regs 2018, Reg 14(3)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 14(3)",
+  "q1": "at least one day prior to the date of opening of the issue.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/LCK/121",
+  "title": "How long are the promoters tied in?",
+  "facts": [
+   [
+    "Shares",
+    "The promoters' minimum 20%"
+   ],
+   [
+    "Issue money",
+    "Mostly to repay working capital loans"
+   ],
+   [
+    "Allotment",
+    "1 July 2026"
+   ]
+  ],
+  "q": "Until when are these shares locked in?",
+  "opts": [
+   "6 months from allotment",
+   "18 months from allotment",
+   "1 year from allotment",
+   "3 years from allotment"
+  ],
+  "ans": 1,
+  "why": "The minimum contribution is locked in for 18 months, or three years if most of the money goes into capital expenditure.",
+  "no": [
+   "That is for what they hold above the minimum.",
+   null,
+   "That applies to the excess when the money goes mostly into capital spending.",
+   "That needs most of the money to go into capital spending."
+  ],
+  "cite": "ICDR Regs 2018, Reg 16(1)(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 16(1)(a)",
+  "q1": "eighteen months from the date of allotment in the initial public offer",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/LCK/122",
+  "title": "Building a plant",
+  "facts": [
+   [
+    "Shares",
+    "The promoters' minimum 20%"
+   ],
+   [
+    "Issue money",
+    "80% goes into a new plant"
+   ],
+   [
+    "Desk",
+    "\"18 months, then free\""
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "Yes. It is always 18 months",
+   "No. It is six months",
+   "No. It lasts until the plant opens",
+   "No. This lock-in is three years"
+  ],
+  "ans": 3,
+  "why": "If most of the fresh money is for capital expenditure, the lock-in on the minimum contribution is three years.",
+  "no": [
+   "Capital spending makes it longer.",
+   "That is for shares above the minimum.",
+   "The clock runs from allotment.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 16(1)(a), proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 16(1)(a), proviso",
+  "q1": "then the lock-in period shall be three years from the date of allotment in the initial public offer.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/LCK/123",
+  "title": "Above the 20%",
+  "facts": [
+   [
+    "Promoters hold after the issue",
+    "55%"
+   ],
+   [
+    "Minimum contribution",
+    "20%"
+   ],
+   [
+    "Issue money",
+    "Not mainly for capital spending"
+   ]
+  ],
+  "q": "How long is the extra 35% locked in?",
+  "opts": [
+   "Six months from allotment",
+   "Not at all",
+   "18 months from allotment",
+   "One year from allotment"
+  ],
+  "ans": 0,
+  "why": "What promoters hold above the minimum is locked in for six months, or one year if the money is mostly for capital expenditure.",
+  "no": [
+   null,
+   "The excess is locked in too.",
+   "That is for the 20 per cent.",
+   "That needs capital spending as the main use."
+  ],
+  "cite": "ICDR Regs 2018, Reg 16(1)(b)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 16(1)(b)",
+  "q1": "holding in excess of minimum promoters’ contribution shall be locked-in for a period of",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/LCK/124",
+  "title": "Shares from an option scheme",
+  "facts": [
+   [
+    "Holder",
+    "A former employee"
+   ],
+   [
+    "Shares came from",
+    "The company's option scheme, before the IPO"
+   ],
+   [
+    "Scheme",
+    "Fully disclosed in the offer document"
+   ]
+  ],
+  "q": "Are these shares under the six-month IPO lock-in?",
+  "opts": [
+   "Yes. All pre-issue shares are locked",
+   "Yes. The person has left the company",
+   "No. Option shares are let off",
+   "No, if under 1,000 shares"
+  ],
+  "ans": 2,
+  "why": "Shares from a disclosed employee option or purchase scheme are outside the six-month lock-in. Any lock-in in the scheme's own rules still applies.",
+  "no": [
+   "Employee scheme shares are an exception.",
+   "Former employees are covered as well.",
+   null,
+   "The number doesn't matter."
+  ],
+  "cite": "ICDR Regs 2018, Reg 17(1)(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 17(1)(a)",
+  "q1": "equity shares allotted to employees, whether currently an employee or not, under an employee stock option",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/LCK/125",
+  "title": "The lock-in the system can't create",
+  "facts": [
+   [
+    "Shares",
+    "Pre-issue shares that can't be locked in the system"
+   ],
+   [
+    "Depository gets",
+    "The issuer's instruction"
+   ],
+   [
+    "Clerk",
+    "\"Then they stay free\""
+   ]
+  ],
+  "q": "What should the depository do?",
+  "opts": [
+   "Leave them free",
+   "Send them back to paper",
+   "Record them as \"non-transferable\"",
+   "Move them to the registrar's account"
+  ],
+  "ans": 2,
+  "why": "Since March 2026, where a lock-in can't be created, the depositories mark the shares as non-transferable for that period.",
+  "no": [
+   "The lock-in must still work.",
+   "They stay in demat.",
+   null,
+   "No change of holder is asked for."
+  ],
+  "cite": "ICDR Regs 2018, Reg 17(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 17(2)",
+  "q1": "record such securities as “non-transferable” for the duration of the applicable lock-in period.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/LCK/126",
+  "title": "Selling to another locked-in holder",
+  "facts": [
+   [
+    "Seller",
+    "A fund whose pre-issue shares are locked in"
+   ],
+   [
+    "Buyer",
+    "Another fund that also holds locked-in shares"
+   ],
+   [
+    "Months left",
+    "Four"
+   ]
+  ],
+  "q": "Can the transfer take place?",
+  "opts": [
+   "Yes. The lock-in moves too",
+   "No. Locked-in shares can never move",
+   "Yes, and the buyer gets them free",
+   "Yes, with a fresh six months"
+  ],
+  "ans": 0,
+  "why": "Locked-in shares of other holders may go to someone who also holds locked-in shares. The buyer waits out the rest.",
+  "no": [
+   null,
+   "They may go to another locked-in holder.",
+   "The rest of the lock-in still applies.",
+   "Only the remaining period carries over."
+  ],
+  "cite": "ICDR Regs 2018, Reg 22",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 22",
+  "q1": "may be transferred to any other person holding the specified securities which are locked-in",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/LCK/127",
+  "title": "Lent for the green shoe",
+  "facts": [
+   [
+    "Promoter lends",
+    "Locked-in shares to the stabilising agent"
+   ],
+   [
+    "Returned after",
+    "30 days"
+   ],
+   [
+    "Desk",
+    "\"The lock-in is over once they were lent\""
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "Yes. Lending ends the lock-in",
+   "No. Locked-in shares can't be lent",
+   "No. A new full lock-in starts",
+   "No. The rest runs on return"
+  ],
+  "ans": 3,
+  "why": "The lock-in is lifted while the shares are with the stabilising agent. The remaining period applies after they return.",
+  "no": [
+   "It is only paused.",
+   "They can be, for the green shoe.",
+   "Only the remaining period applies.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 18, proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 18, proviso",
+  "q1": "shall be locked-in for the remaining period from the date on which they are returned to the lender.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "IPO/DOC/128",
+  "title": "Time for comments",
+  "facts": [
+   [
+    "Draft offer document",
+    "Filed and made public"
+   ],
+   [
+    "Banker wants to close comments",
+    "After 10 days"
+   ],
+   [
+    "Reason",
+    "\"Nobody has written\""
+   ]
+  ],
+  "q": "Can comments close after 10 days?",
+  "opts": [
+   "Yes. No one has commented",
+   "No. It is at least 21 days",
+   "Yes, with SEBI's email",
+   "No. The public gets 60 days"
+  ],
+  "ans": 1,
+  "why": "The draft must stay open for public comments for at least 21 days from the public announcement.",
+  "no": [
+   "The period doesn't depend on that.",
+   null,
+   "The rule sets a minimum.",
+   "The minimum is 21 days."
+  ],
+  "cite": "ICDR Regs 2018, Reg 26(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 26(1)",
+  "q1": "shall be made public for comments, if any, for a period of at least twenty one days",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/DOC/129",
+  "title": "Stale numbers",
+  "facts": [
+   [
+    "Issue opens",
+    "1 December 2026"
+   ],
+   [
+    "Latest audited figures",
+    "Up to 31 March 2026"
+   ],
+   [
+    "Banker",
+    "\"They're this year's figures\""
+   ]
+  ],
+  "q": "Are the figures fresh enough?",
+  "opts": [
+   "Yes. They are from this year",
+   "Yes. One year is allowed",
+   "No. They must be from last month",
+   "No. Six months is the limit"
+  ],
+  "ans": 3,
+  "why": "The financial details in the offer document can't be more than six months old when the issue opens.",
+  "no": [
+   "The age is counted from the opening date.",
+   "The limit is six months.",
+   "Up to six months is fine.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 24(5)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 24(5)",
+  "q1": "are not more than six months old from the issue opening date.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/DOC/130",
+  "title": "Observations in hand",
+  "facts": [
+   [
+    "SEBI's observations",
+    "Issued on 10 January 2026"
+   ],
+   [
+    "Issue plans to open",
+    "5 March 2027"
+   ],
+   [
+    "Issuer",
+    "\"We already have our letter\""
+   ]
+  ],
+  "q": "Can it open on that date?",
+  "opts": [
+   "Yes. The letter doesn't expire",
+   "No. It had 12 months to open",
+   "Yes, if nothing has changed",
+   "No. It had three months"
+  ],
+  "ans": 1,
+  "why": "A public issue may open within twelve months from the date SEBI issues its observations.",
+  "no": [
+   "It lasts twelve months.",
+   null,
+   "The time limit still applies.",
+   "The window is twelve months."
+  ],
+  "cite": "ICDR Regs 2018, Reg 44(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 44(1)",
+  "q1": "a public issue may be opened within twelve months from the date of issuance of the observations by the Board",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/DOC/131",
+  "title": "An outside eye",
+  "facts": [
+   [
+    "Lead managers",
+    "Two, both associates of the issuer"
+   ],
+   [
+    "Both are",
+    "Registered merchant bankers"
+   ],
+   [
+    "Issuer",
+    "\"They know us best\""
+   ]
+  ],
+  "q": "Is this line-up allowed?",
+  "opts": [
+   "Yes. Both are registered",
+   "Yes, if their link is disclosed",
+   "No. One must not be an associate",
+   "No. Associates can't take part at all"
+  ],
+  "ans": 2,
+  "why": "At least one lead manager must not be an associate. A lead manager that is one can only market the issue.",
+  "no": [
+   "Registration isn't enough.",
+   "An outsider is still needed.",
+   null,
+   "They can, but only in marketing."
+  ],
+  "cite": "ICDR Regs 2018, Reg 23(3)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 23(3)",
+  "q1": "At least one lead manager to the issue shall not be an associate",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/DOC/132",
+  "title": "Wearing two hats",
+  "facts": [
+   [
+    "Lead manager",
+    "Handles the work after the issue"
+   ],
+   [
+    "Also offers",
+    "To act as registrar to the same issue"
+   ],
+   [
+    "Price",
+    "Half the usual fee"
+   ]
+  ],
+  "q": "Can it take both jobs?",
+  "opts": [
+   "No. It can't be the registrar too",
+   "Yes. It knows the issue well",
+   "Yes, if it is a registered registrar",
+   "Yes, with the issuer's consent"
+  ],
+  "ans": 0,
+  "why": "A lead manager handling post-issue work can't also act as registrar to that issue.",
+  "no": [
+   null,
+   "The roles must be kept apart.",
+   "Registration doesn't remove the bar.",
+   "Consent doesn't help."
+  ],
+  "cite": "ICDR Regs 2018, Reg 23(7), second proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 23(7), second proviso",
+  "q1": "the lead manager shall not act as a registrar to the issue in which it is also handling the post-issue responsibilities.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/PRC/133",
+  "title": "A wide price band",
+  "facts": [
+   [
+    "Floor price",
+    "₹100"
+   ],
+   [
+    "Cap price",
+    "₹130"
+   ],
+   [
+    "Issue type",
+    "Book built"
+   ]
+  ],
+  "q": "Is the band allowed?",
+  "opts": [
+   "No. The cap can't pass ₹120",
+   "Yes. The issuer sets the band",
+   "Yes, if it is disclosed early",
+   "No. The cap can't pass ₹105"
+  ],
+  "ans": 0,
+  "why": "The cap can be at most 120 per cent of the floor price.",
+  "no": [
+   null,
+   "The gap has a limit.",
+   "The limit still applies.",
+   "That is the lowest cap, not the highest."
+  ],
+  "cite": "ICDR Regs 2018, Reg 29(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 29(2)",
+  "q1": "shall be less than or equal to one hundred and twenty per cent. of the floor price.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/PRC/134",
+  "title": "A very narrow band",
+  "facts": [
+   [
+    "Floor price",
+    "₹200"
+   ],
+   [
+    "Cap price",
+    "₹204"
+   ],
+   [
+    "Banker",
+    "\"Narrow bands are safer\""
+   ]
+  ],
+  "q": "Is the band allowed?",
+  "opts": [
+   "Yes. Only wide bands are limited",
+   "Yes. Any cap above the floor works",
+   "No. The cap must be at least ₹210",
+   "No. The cap must be at least ₹240"
+  ],
+  "ans": 2,
+  "why": "The cap must be at least 105 per cent of the floor price.",
+  "no": [
+   "There is a lowest cap as well.",
+   "It must be at least 5 per cent above.",
+   null,
+   "That is the highest cap allowed."
+  ],
+  "cite": "ICDR Regs 2018, Reg 29(2), proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 29(2), proviso",
+  "q1": "the cap of the price band shall be at least one hundred and five percent of the floor price.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/PRC/135",
+  "title": "Told the night before",
+  "facts": [
+   [
+    "Issue opens",
+    "Thursday"
+   ],
+   [
+    "Price band announced",
+    "Wednesday evening"
+   ],
+   [
+    "Issuer",
+    "\"Everyone will see it online\""
+   ]
+  ],
+  "q": "Was the band announced in time?",
+  "opts": [
+   "Yes. One day is enough",
+   "No. Two working days are needed",
+   "Yes. It can come on opening day",
+   "No. It needs seven days' notice"
+  ],
+  "ans": 1,
+  "why": "The floor price or price band must be announced at least two working days before the issue opens.",
+  "no": [
+   "That is for follow-on offers in some cases.",
+   null,
+   "It must come before.",
+   "Two working days are needed."
+  ],
+  "cite": "ICDR Regs 2018, Reg 29(4)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 29(4)",
+  "q1": "at least two working days before the opening of the issue in the pre-issue and price band advertisement",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/PRC/136",
+  "title": "A discount for small investors",
+  "facts": [
+   [
+    "Issue price for others",
+    "₹500"
+   ],
+   [
+    "Price for retail",
+    "₹430"
+   ],
+   [
+    "Issuer",
+    "\"We want small investors in\""
+   ]
+  ],
+  "q": "Is the retail discount allowed?",
+  "opts": [
+   "Yes. Any retail discount is fine",
+   "No. Everyone must pay one price",
+   "No. The retail price can't be under ₹475",
+   "No. The retail price can't be under ₹450"
+  ],
+  "ans": 3,
+  "why": "Retail investors and eligible employees can be offered a price up to 10 per cent lower than others.",
+  "no": [
+   "The limit is 10 per cent.",
+   "A discount of up to 10 per cent is allowed.",
+   "The limit is 10 per cent, not 5.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 30(1)(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 30(1)(a)",
+  "q1": "at a price not lower than by more than ten per cent. of the price at which net offer is made",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/PRC/137",
+  "title": "A better price for the anchor?",
+  "facts": [
+   [
+    "Anchor asks for",
+    "₹10 less than other bidders"
+   ],
+   [
+    "Its order",
+    "₹200 crore"
+   ],
+   [
+    "Reason",
+    "\"We come in early\""
+   ]
+  ],
+  "q": "Can the issuer agree?",
+  "opts": [
+   "Yes. Big orders earn a discount",
+   "No. Anchors get no discount",
+   "Yes, up to 10 per cent",
+   "Yes, if the anchor holds for 90 days"
+  ],
+  "ans": 1,
+  "why": "The price offered to anchor investors can't be lower than the price offered to other applicants.",
+  "no": [
+   "Size doesn't matter.",
+   null,
+   "That discount is for retail and employees.",
+   "The lock-in doesn't buy a discount."
+  ],
+  "cite": "ICDR Regs 2018, Reg 30(1)(b)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 30(1)(b)",
+  "q1": "offered to the anchor investors shall not be lower than the price offered to other applicants;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/PRC/138",
+  "title": "The band moves",
+  "facts": [
+   [
+    "Bidding",
+    "Open since Monday, closes today, Wednesday"
+   ],
+   [
+    "Today",
+    "The issuer raises the price band"
+   ],
+   [
+    "Desk",
+    "\"It still closes tonight\""
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "No. It gets 3 more working days",
+   "Yes. The closing date is fixed",
+   "No. Bidding gets one more day",
+   "No. Bidding must start all over"
+  ],
+  "ans": 0,
+  "why": "When the price band changes, bidding is extended by at least three working days, up to ten in total.",
+  "no": [
+   null,
+   "A new band needs more time.",
+   "One day is for things like a bank strike.",
+   "It is extended, not restarted."
+  ],
+  "cite": "ICDR Regs 2018, Reg 46(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 46(2)",
+  "q1": "for a minimum period of three working days, subject to the provisions of sub-regulation (1).",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/PRC/139",
+  "title": "The banks are on strike",
+  "facts": [
+   [
+    "Event",
+    "A bank strike on the closing day"
+   ],
+   [
+    "Price band",
+    "Unchanged"
+   ],
+   [
+    "Issuer wants",
+    "One more working day of bidding"
+   ]
+  ],
+  "q": "Can it add just one day?",
+  "opts": [
+   "No. At least three days are needed",
+   "No. The closing date can't move",
+   "Yes, without recording a reason",
+   "Yes. One day is enough here"
+  ],
+  "ans": 3,
+  "why": "For a bank strike or a similar unforeseen event, the issue can be extended by at least one working day, with reasons recorded.",
+  "no": [
+   "That is for a change in the price band.",
+   "It can, with written reasons.",
+   "The reasons must be written down.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 46(3)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 46(3)",
+  "q1": "In case of force majeure, banking strike or similar … circumstances, the issuer may, for reasons to be recorded in writing, extend the bidding",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALC/140",
+  "title": "The split in a normal book-built IPO",
+  "facts": [
+   [
+    "Route",
+    "Regulation 6(1), with a profit record"
+   ],
+   [
+    "Net offer",
+    "₹1,000 crore"
+   ],
+   [
+    "Question",
+    "The least that goes to retail"
+   ]
+  ],
+  "q": "How much must be set aside for retail investors?",
+  "opts": [
+   "At least ₹100 crore",
+   "At least ₹150 crore",
+   "At least ₹350 crore",
+   "At least ₹500 crore"
+  ],
+  "ans": 2,
+  "why": "On this route retail gets at least 35 per cent, non-institutional investors at least 15 per cent, and QIBs at most 50 per cent.",
+  "no": [
+   "10 per cent is the most for retail on the no-profit route.",
+   "That is for non-institutional investors.",
+   null,
+   "50 per cent is the most for QIBs."
+  ],
+  "cite": "ICDR Regs 2018, Reg 32(1)(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 32(1)(a)",
+  "q1": "not less than thirty five per cent. to retail individual investors;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALC/141",
+  "title": "Retail in a loss-making company's IPO",
+  "facts": [
+   [
+    "Route",
+    "Regulation 6(2), no profit record"
+   ],
+   [
+    "Net offer",
+    "₹1,000 crore"
+   ],
+   [
+    "Retail demand",
+    "Very high"
+   ]
+  ],
+  "q": "What is the most retail investors can be allocated?",
+  "opts": [
+   "₹350 crore",
+   "₹100 crore",
+   "₹150 crore",
+   "₹750 crore"
+  ],
+  "ans": 1,
+  "why": "On this route retail investors get at most 10 per cent of the net offer.",
+  "no": [
+   "That share is for issuers with a profit record.",
+   null,
+   "That is the most for non-institutional investors.",
+   "That is the least for QIBs."
+  ],
+  "cite": "ICDR Regs 2018, Reg 32(2)(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 32(2)(a)",
+  "q1": "not more than ten per cent. to retail individual investors;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ALC/142",
+  "title": "A ₹6 lakh bid",
+  "facts": [
+   [
+    "Bidder",
+    "An individual"
+   ],
+   [
+    "Bid",
+    "₹6 lakh"
+   ],
+   [
+    "Category",
+    "Non-institutional"
+   ]
+  ],
+  "q": "Which part of the category does the bid fall in?",
+  "opts": [
+   "The two-thirds for bigger bids",
+   "The retail part, as it is an individual",
+   "There are no parts. All bids share equally",
+   "The one-third for ₹2 lakh to ₹10 lakh"
+  ],
+  "ans": 3,
+  "why": "One third of the non-institutional portion is for bids above ₹2 lakh and up to ₹10 lakh. The rest is for larger bids.",
+  "no": [
+   "That is for bids above ₹10 lakh.",
+   "Retail stops at ₹2 lakh.",
+   "The category is split in two.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 32(3A)(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 32(3A)(a)",
+  "q1": "with application size of more than two lakh rupees and up to ten lakh rupees;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALC/143",
+  "title": "Staff at the lead manager",
+  "facts": [
+   [
+    "Applicant",
+    "An employee of the lead manager"
+   ],
+   [
+    "Asks for",
+    "A place in the issuer's reserved employee quota"
+   ],
+   [
+    "Reason",
+    "\"I worked on this IPO\""
+   ]
+  ],
+  "q": "Can a quota be set aside for them?",
+  "opts": [
+   "No. They can't have a quota",
+   "Yes. They are employees too",
+   "Yes, up to ₹2 lakh",
+   "Yes, if it is disclosed"
+  ],
+  "ans": 0,
+  "why": "The issuer can't reserve shares for the lead managers, registrar, syndicate members or their employees.",
+  "no": [
+   null,
+   "The quota is for the issuer's own employees.",
+   "That limit is for the issuer's employees.",
+   "Disclosure doesn't allow it."
+  ],
+  "cite": "ICDR Regs 2018, Reg 33(1), proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 33(1), proviso",
+  "q1": "shall not make any reservation for the lead manager(s), registrar, syndicate member(s), their promoters, directors and employees",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ALC/144",
+  "title": "The parent's shareholders",
+  "facts": [
+   [
+    "Issue size",
+    "₹2,000 crore"
+   ],
+   [
+    "Set aside for shareholders of the listed parent",
+    "₹300 crore"
+   ],
+   [
+    "Banker",
+    "\"The parent built this business\""
+   ]
+  ],
+  "q": "Is that reservation within the limit?",
+  "opts": [
+   "Yes. The parent is listed",
+   "No. The most is ₹100 crore",
+   "No. The most is ₹200 crore",
+   "No. Shareholders can't have a quota"
+  ],
+  "ans": 2,
+  "why": "A reservation for shareholders of a listed parent or subsidiary can't be more than 10 per cent of the issue size.",
+  "no": [
+   "That makes a reservation possible, but with a limit.",
+   "The 5 per cent limit is for employees, and is measured differently.",
+   null,
+   "They can, up to 10 per cent."
+  ],
+  "cite": "ICDR Regs 2018, Reg 33(2)(b)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 33(2)(b)",
+  "q1": "reservation for shareholders shall not exceed ten per cent. of the issue size;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALC/145",
+  "title": "Gifts for bidders",
+  "facts": [
+   [
+    "A broker offers",
+    "A gift card for every IPO application"
+   ],
+   [
+    "Paid by",
+    "The issuer's marketing budget"
+   ],
+   [
+    "Value",
+    "₹500"
+   ]
+  ],
+  "q": "Is this allowed?",
+  "opts": [
+   "Yes. It is a small amount",
+   "Yes. It isn't cash",
+   "No. Rewards are barred",
+   "Yes, if every applicant gets one"
+  ],
+  "ans": 2,
+  "why": "No one connected with the issue may offer a reward, in cash, kind or services, for making an application.",
+  "no": [
+   "There is no small-gift exception.",
+   "Rewards in kind are barred too.",
+   null,
+   "Treating all alike doesn't help."
+  ],
+  "cite": "ICDR Regs 2018, Reg 37",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 37",
+  "q1": "whether in cash or kind or services or otherwise to any person for making an application in the initial public offer",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/ALC/146",
+  "title": "\"Almost sold out!\"",
+  "facts": [
+   [
+    "Issue",
+    "Still open"
+   ],
+   [
+    "Planned advertisement",
+    "\"Subscribed 12 times. Hurry!\""
+   ],
+   [
+    "Marketing head",
+    "\"The number is true\""
+   ]
+  ],
+  "q": "Can the advertisement run?",
+  "opts": [
+   "No. Not while the issue is open",
+   "Yes. The number is true",
+   "Yes, if the exchange data is shown",
+   "Yes, on the last day"
+  ],
+  "ans": 0,
+  "why": "While the issue is open, no advertisement may suggest it is fully subscribed or show how investors are responding.",
+  "no": [
+   null,
+   "Truth isn't the test here.",
+   "The advertisement is still barred.",
+   "The issue is still open then."
+  ],
+  "cite": "ICDR Regs 2018, Reg 43(4)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 43(4)",
+  "q1": "no advertisement shall be released giving an impression that the issue has been fully subscribed or oversubscribed",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ALC/147",
+  "title": "Too few allottees",
+  "facts": [
+   [
+    "Money raised",
+    "100% of the issue"
+   ],
+   [
+    "Prospective allottees",
+    "700"
+   ],
+   [
+    "Issue",
+    "Main board IPO"
+   ]
+  ],
+  "q": "Can the issuer allot the shares?",
+  "opts": [
+   "Yes. The issue is fully covered",
+   "Yes. The minimum is 200",
+   "No. It needs at least 5,000 allottees",
+   "No. It needs at least 1,000 allottees"
+  ],
+  "ans": 3,
+  "why": "A main board public issue can't be allotted if there would be fewer than 1,000 allottees.",
+  "no": [
+   "The number of allottees matters too.",
+   "That is the minimum for an SME issue.",
+   "The minimum is 1,000.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 49(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 49(1)",
+  "q1": "if the number of prospective allottees is less than one thousand.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALC/148",
+  "title": "The smallest application",
+  "facts": [
+   [
+    "Issuer plans",
+    "A minimum application of ₹25,000"
+   ],
+   [
+    "Issue",
+    "Main board"
+   ],
+   [
+    "Reason",
+    "\"Fewer forms to handle\""
+   ]
+  ],
+  "q": "Is that minimum allowed?",
+  "opts": [
+   "Yes. The issuer sets the minimum",
+   "No. It must be ₹10,000 to ₹15,000",
+   "No. It must be above ₹2 lakh",
+   "No. There can be no minimum"
+  ],
+  "ans": 1,
+  "why": "On the main board the minimum application value must be between ₹10,000 and ₹15,000.",
+  "no": [
+   "The rules give a range.",
+   null,
+   "That is the SME rule.",
+   "There has to be one."
+  ],
+  "cite": "ICDR Regs 2018, Reg 47(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 47(2)",
+  "q1": "minimum application value of ten thousand rupees to fifteen thousand rupees.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALC/149",
+  "title": "Every retail bidder's share",
+  "facts": [
+   [
+    "Retail portion",
+    "Oversubscribed three times"
+   ],
+   [
+    "A retail bidder asked for",
+    "Ten lots"
+   ],
+   [
+    "Clerk",
+    "\"Give a third of ten lots\""
+   ]
+  ],
+  "q": "How does retail allotment work first?",
+  "opts": [
+   "In proportion to each bid",
+   "The largest bids first",
+   "The earliest bids first",
+   "One minimum lot each"
+  ],
+  "ans": 3,
+  "why": "Each retail investor should get at least the minimum bid lot, if shares are available. The rest goes out in proportion.",
+  "no": [
+   "That comes later, for any shares left over.",
+   "Size gives no priority.",
+   "Timing gives no priority.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 49(4)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 49(4)",
+  "q1": "shall not be less than the minimum bid lot, subject to the availability of shares in retail individual investor category",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ALC/150",
+  "title": "Who watches the money?",
+  "facts": [
+   [
+    "Fresh issue",
+    "₹350 crore"
+   ],
+   [
+    "Issuer",
+    "A manufacturing company"
+   ],
+   [
+    "CFO",
+    "\"Our auditor will check the spending\""
+   ]
+  ],
+  "q": "Is the auditor enough?",
+  "opts": [
+   "Yes. Auditors check the accounts anyway",
+   "No. A rating agency must monitor it",
+   "No. SEBI monitors it directly",
+   "Yes. Monitoring starts at ₹500 crore"
+  ],
+  "ans": 1,
+  "why": "Above ₹100 crore, leaving out the offer for sale, a SEBI-registered rating agency must monitor how the money is used.",
+  "no": [
+   "A separate monitoring agency is needed.",
+   null,
+   "The issuer must appoint an agency.",
+   "It starts above ₹100 crore."
+  ],
+  "cite": "ICDR Regs 2018, Reg 41(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 41(1)",
+  "q1": "exceeds one hundred crore rupees, the issuer shall make arrangements for the use of proceeds of the issue to be monitored",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ALC/151",
+  "title": "A promoter trade before the issue closes",
+  "facts": [
+   [
+    "Promoter group member",
+    "Sells shares privately on Monday"
+   ],
+   [
+    "Draft offer document",
+    "Filed last month"
+   ],
+   [
+    "Company plans to report",
+    "At month end"
+   ]
+  ],
+  "q": "When must the sale be reported to the exchanges?",
+  "opts": [
+   "At month end",
+   "Within seven days",
+   "Within 24 hours of the trade",
+   "Only in the final prospectus"
+  ],
+  "ans": 2,
+  "why": "Trades by promoters and their group between the draft and the issue's close must be reported within 24 hours.",
+  "no": [
+   "It can't wait that long.",
+   "The limit is 24 hours.",
+   null,
+   "It must also be reported right away."
+  ],
+  "cite": "ICDR Regs 2018, Reg 54(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 54(1)",
+  "q1": "shall be reported to the stock exchange(s), within twenty-four hours of such transactions.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ALC/152",
+  "title": "Listing refused",
+  "facts": [
+   [
+    "Issue",
+    "Closed and subscribed"
+   ],
+   [
+    "Exchange",
+    "Refuses the listing application"
+   ],
+   [
+    "Issuer",
+    "\"We will refund next month\""
+   ]
+  ],
+  "q": "How fast must the money go back?",
+  "opts": [
+   "Within four days of the refusal",
+   "Within 15 days",
+   "Within 30 days",
+   "When the issuer finds another exchange"
+  ],
+  "ans": 0,
+  "why": "If listing is refused, all money must be refunded within four days of hearing from the exchange.",
+  "no": [
+   null,
+   "The limit is four days.",
+   "The limit is four days.",
+   "The refund can't wait."
+  ],
+  "cite": "ICDR Regs 2018, Reg 53(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 53(2)",
+  "q1": "rejecting the application for listing of specified securities",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/GSO/153",
+  "title": "How many extra shares?",
+  "facts": [
+   [
+    "Issue",
+    "1 crore shares"
+   ],
+   [
+    "Extra shares planned under the green shoe",
+    "20 lakh"
+   ],
+   [
+    "Lender of the shares",
+    "The promoters"
+   ]
+  ],
+  "q": "Is the extra amount allowed?",
+  "opts": [
+   "No. The most is 15 lakh shares",
+   "Yes. The promoters agreed",
+   "Yes. The limit is 25 per cent",
+   "No. No extra shares are allowed"
+  ],
+  "ans": 0,
+  "why": "Extra shares under a green shoe option can't be more than 15 per cent of the issue size.",
+  "no": [
+   null,
+   "Consent doesn't lift the limit.",
+   "It is 15 per cent.",
+   "Up to 15 per cent is fine."
+  ],
+  "cite": "ICDR Regs 2018, Reg 57(1)(d)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 57(1)(d)",
+  "q1": "which shall not be in excess of fifteen per cent. of the issue size;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/GSO/154",
+  "title": "Returning the borrowed shares",
+  "facts": [
+   [
+    "Stabilisation ended",
+    "Friday"
+   ],
+   [
+    "Shares bought back",
+    "Held in the special demat account"
+   ],
+   [
+    "Agent",
+    "\"I'll return them next month\""
+   ]
+  ],
+  "q": "By when must they go back to the lenders?",
+  "opts": [
+   "Within five working days",
+   "Within 30 days",
+   "Within two working days",
+   "When the lock-in ends"
+  ],
+  "ans": 2,
+  "why": "Shares bought for stabilisation go back to the lenders no later than two working days after the period ends.",
+  "no": [
+   "The limit is two.",
+   "That is the longest stabilisation period.",
+   null,
+   "The return doesn't wait for that."
+  ],
+  "cite": "ICDR Regs 2018, Reg 57(5)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 57(5)",
+  "q1": "not later than two working days after the end of the stabilization period.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/GSO/155",
+  "title": "What is left in the account",
+  "facts": [
+   [
+    "Special bank account",
+    "₹40 lakh left after all payments and costs"
+   ],
+   [
+    "Stabilising agent",
+    "\"That is our profit\""
+   ]
+  ],
+  "q": "Who gets the ₹40 lakh?",
+  "opts": [
+   "The stabilising agent",
+   "SEBI's investor protection fund",
+   "The promoters who lent shares",
+   "The issuer"
+  ],
+  "ans": 1,
+  "why": "Money left after paying the issuer and the costs goes to the Investor Protection and Education Fund.",
+  "no": [
+   "It gets its costs, not what is left.",
+   null,
+   "They get their shares back.",
+   "It has already been paid for any new shares."
+  ],
+  "cite": "ICDR Regs 2018, Reg 57(9)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 57(9)",
+  "q1": "shall be transferred to the Investor Protection and Education Fund established by the Board",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ANC/156",
+  "title": "How many anchors?",
+  "facts": [
+   [
+    "Anchor portion",
+    "₹200 crore, main board"
+   ],
+   [
+    "Banker plans",
+    "20 anchor investors"
+   ],
+   [
+    "Each gets",
+    "₹10 crore"
+   ]
+  ],
+  "q": "Is the plan allowed?",
+  "opts": [
+   "Yes. Each gets over ₹5 crore",
+   "Yes. There is no limit on numbers",
+   "No. At most 2 for this size",
+   "No. At most 15 for this size"
+  ],
+  "ans": 3,
+  "why": "Up to ₹250 crore, there must be 2 to 15 anchors, with at least ₹5 crore each.",
+  "no": [
+   "The number is limited too.",
+   "There is one.",
+   "Two is the minimum.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(c)(I)(i)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(c)(I)(i)",
+  "q1": "minimum of 2 and maximum of 15 such investors shall be permitted for allocation up to two hundred fifty crore rupees",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ANC/157",
+  "title": "The banker's sister fund",
+  "facts": [
+   [
+    "Lead manager's associate",
+    "A trading company, not a fund"
+   ],
+   [
+    "Wants to be",
+    "An anchor investor"
+   ],
+   [
+    "Money",
+    "Ready"
+   ]
+  ],
+  "q": "Can it come in as an anchor?",
+  "opts": [
+   "Yes. It has the money",
+   "No. This associate is barred",
+   "Yes, if it waits until day two",
+   "No. No associate of any kind can"
+  ],
+  "ans": 1,
+  "why": "Associates of the lead managers can't be anchors. There are exceptions, such as mutual funds, insurers, AIFs, pension funds and most FPIs.",
+  "no": [
+   "Money isn't the test.",
+   null,
+   "Anchors bid before the issue opens.",
+   "Funds linked to the lead manager can."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(k)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(k)",
+  "q1": "shall apply under the Anchor Investors category.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ANC/158",
+  "title": "A seat on the board",
+  "facts": [
+   [
+    "Investor",
+    "A QIB"
+   ],
+   [
+    "Right it holds",
+    "To name a director at the issuer"
+   ],
+   [
+    "Wants to be",
+    "An anchor investor"
+   ]
+  ],
+  "q": "Can it be an anchor?",
+  "opts": [
+   "No. It is tied to the promoters",
+   "Yes. QIBs can always be anchors",
+   "Yes. It isn't a promoter itself",
+   "Yes, if it gives up the discount"
+  ],
+  "ans": 0,
+  "why": "A QIB that can name a director, has veto rights or has a pact with the promoters is treated as related to them.",
+  "no": [
+   null,
+   "Not when they have rights like this.",
+   "The right makes it a related person.",
+   "Anchors get no discount anyway."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(k), Explanation",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(k), Explanation",
+  "q1": "right to appoint any nominee director on the board of the issuer.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ANC/159",
+  "title": "Allocation can wait?",
+  "facts": [
+   [
+    "Anchor bids came in",
+    "Tuesday"
+   ],
+   [
+    "Lead manager",
+    "\"We'll decide who gets what on Friday\""
+   ],
+   [
+    "Issue opens",
+    "Wednesday"
+   ]
+  ],
+  "q": "Is that allowed?",
+  "opts": [
+   "Yes. Anchor allocation is flexible",
+   "Yes, before the issue closes",
+   "No. It is due by Thursday",
+   "No. It must be done on Tuesday"
+  ],
+  "ans": 3,
+  "why": "Allocation to anchors must be finished on the day they bid.",
+  "no": [
+   "The choice is flexible. The timing isn't.",
+   "It is due on the anchor bidding day.",
+   "It is due the same day.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(g)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(g)",
+  "q1": "shall be completed on the day of the bidding by the anchor investors.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/BID/160",
+  "title": "Which bids are in the running?",
+  "facts": [
+   [
+    "Final price",
+    "₹250"
+   ],
+   [
+    "Bid A",
+    "₹255"
+   ],
+   [
+    "Bid B",
+    "₹250"
+   ],
+   [
+    "Bid C",
+    "₹245"
+   ]
+  ],
+  "q": "Which bids are considered for allotment?",
+  "opts": [
+   "Only A",
+   "Only B",
+   "A and B",
+   "A, B and C"
+  ],
+  "ans": 2,
+  "why": "All bids at or above the final price are considered for allotment.",
+  "no": [
+   "A bid at the final price counts as well.",
+   "Higher bids count too.",
+   null,
+   "C is below the final price."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 13(b)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 13(b)",
+  "q1": "all bidders whose bids have been at and above the final price shall be considered for allotment",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/BID/161",
+  "title": "\"Any price is fine\"",
+  "facts": [
+   [
+    "Bidder",
+    "A retail investor"
+   ],
+   [
+    "Instruction",
+    "\"Put me down at the cut-off price\""
+   ],
+   [
+    "Clerk",
+    "\"You must name a price\""
+   ]
+  ],
+  "q": "Can the bid go in at cut-off?",
+  "opts": [
+   "No. Every bid needs a price",
+   "Yes. Retail bidders may",
+   "No. Only QIBs may do that",
+   "Yes, but on the last day only"
+  ],
+  "ans": 1,
+  "why": "Retail investors can bid at the cut-off price instead of naming a price.",
+  "no": [
+   "Retail bidders don't have to name one.",
+   null,
+   "It is for retail bidders.",
+   "It works on any bidding day."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 12(o)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 12(o)",
+  "q1": "The retail individual investors may bid at the \"cut off\" price instead of a specific bid price.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/BID/162",
+  "title": "The QIB window shuts early",
+  "facts": [
+   [
+    "Issue",
+    "Open for four working days"
+   ],
+   [
+    "Red herring prospectus",
+    "Says QIB bidding ends a day early"
+   ],
+   [
+    "FPI client sends its bid",
+    "On the last day"
+   ]
+  ],
+  "q": "Can the client's QIB bid still go in?",
+  "opts": [
+   "Yes. All bidders have the same last day",
+   "Yes, if it goes through a stock broker",
+   "No. QIBs can only bid on day one",
+   "No. Its window closed a day earlier"
+  ],
+  "ans": 3,
+  "why": "An issuer may close QIB bidding one day early if it says so in advance and everyone gets at least three days.",
+  "no": [
+   "The issuer can close QIB bids a day early.",
+   "The channel doesn't reopen the window.",
+   "They can bid until their window closes.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 12(m)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 12(m)",
+  "q1": "may decide to close the bidding by the qualified institutional buyers one day prior to the closure of the issue",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/BID/163",
+  "title": "Who is bidding?",
+  "facts": [
+   [
+    "Journalist asks",
+    "Which funds have bid so far"
+   ],
+   [
+    "Lead manager has",
+    "The full list"
+   ],
+   [
+    "Issue",
+    "Still open"
+   ]
+  ],
+  "q": "Can the lead manager share the names of the QIB bidders?",
+  "opts": [
+   "No. The names stay private",
+   "Yes. The bid data is public",
+   "Yes, after the first day",
+   "Yes, for foreign bidders only"
+  ],
+  "ans": 0,
+  "why": "The names of QIBs making bids can't be made public.",
+  "no": [
+   null,
+   "The totals are public. The names aren't.",
+   "The names stay private.",
+   "No QIB names are shared."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 12(n)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 12(n)",
+  "q1": "The names of the qualified institutional buyers making the bids shall not be made public.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/SME/164",
+  "title": "Too big for the SME board",
+  "facts": [
+   [
+    "Paid-up capital after the issue",
+    "₹32 crore"
+   ],
+   [
+    "Plan",
+    "IPO on an SME exchange"
+   ],
+   [
+    "Issuer",
+    "\"We are a medium business\""
+   ]
+  ],
+  "q": "Can it use the SME chapter?",
+  "opts": [
+   "Yes. The issuer decides what it is",
+   "Yes, if profits are small",
+   "No. The ceiling is ₹25 crore",
+   "No. The ceiling is ₹10 crore"
+  ],
+  "ans": 2,
+  "why": "The SME chapter is open to issuers with post-issue paid-up capital of up to ₹25 crore.",
+  "no": [
+   "The capital decides.",
+   "The test is capital, not profit.",
+   null,
+   "Issuers up to ₹25 crore may use it."
+  ],
+  "cite": "ICDR Regs 2018, Reg 229(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 229(2)",
+  "q1": "capital is more than ten crore rupees and upto twenty five crore rupees, may also issue specified securities in accordance with provisions of this Chapter.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/SME/165",
+  "title": "A small bid in an SME issue",
+  "facts": [
+   [
+    "Issue",
+    "SME IPO"
+   ],
+   [
+    "Investor wants to apply for",
+    "₹1 lakh"
+   ],
+   [
+    "Broker",
+    "\"That's within the retail limit\""
+   ]
+  ],
+  "q": "Can the investor apply for ₹1 lakh?",
+  "opts": [
+   "Yes. It is a retail bid",
+   "Yes. The minimum is ₹15,000",
+   "No. The minimum is above ₹2 lakh",
+   "No. The minimum is ₹10 lakh"
+  ],
+  "ans": 2,
+  "why": "In an SME IPO the smallest application is two lots, and it must be worth more than ₹2 lakh.",
+  "no": [
+   "SME issues work differently.",
+   "That is the main board range.",
+   null,
+   "It is two lots, worth more than ₹2 lakh."
+  ],
+  "cite": "ICDR Regs 2018, Reg 267(2), proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 267(2), proviso",
+  "q1": "the minimum application size shall be above ₹2 lakhs.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/SME/166",
+  "title": "Allottees in an SME issue",
+  "facts": [
+   [
+    "Issue",
+    "SME IPO, fully subscribed"
+   ],
+   [
+    "Allottees",
+    "150"
+   ],
+   [
+    "Banker",
+    "\"The SME minimum is 50\""
+   ]
+  ],
+  "q": "Can the shares be allotted?",
+  "opts": [
+   "No. It needs at least 200 allottees",
+   "Yes. The minimum is 50",
+   "Yes. It is fully subscribed",
+   "No. It needs at least 1,000 allottees"
+  ],
+  "ans": 0,
+  "why": "An SME IPO can't be allotted with fewer than 200 allottees.",
+  "no": [
+   null,
+   "That was the older figure.",
+   "The number of allottees matters too.",
+   "That is the main board figure."
+  ],
+  "cite": "ICDR Regs 2018, Reg 268(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 268(1)",
+  "q1": "if the number of allottees in an initial public offer is less than … two hundred",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/SME/167",
+  "title": "How long must someone quote prices?",
+  "facts": [
+   [
+    "Issue",
+    "Just listed on an SME exchange"
+   ],
+   [
+    "Market maker asks",
+    "To stop after one year"
+   ],
+   [
+    "Reason",
+    "\"Trading is thin\""
+   ]
+  ],
+  "q": "Can market making stop after one year?",
+  "opts": [
+   "Yes. One year is the minimum",
+   "Yes, if the issuer agrees",
+   "No. It must last as long as it is listed",
+   "No. It must last at least three years"
+  ],
+  "ans": 3,
+  "why": "Compulsory market making lasts at least three years from listing on the SME exchange.",
+  "no": [
+   "The minimum is three years.",
+   "Agreement doesn't shorten it.",
+   "Three years is the minimum.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 261(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 261(1)",
+  "q1": "for a minimum period of three years from the date of listing of the specified securities",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/SME/168",
+  "title": "Mostly an exit",
+  "facts": [
+   [
+    "SME issue",
+    "₹50 crore"
+   ],
+   [
+    "Offer for sale part",
+    "₹20 crore"
+   ],
+   [
+    "Fresh issue part",
+    "₹30 crore"
+   ]
+  ],
+  "q": "Is the offer for sale part too big?",
+  "opts": [
+   "No. The fresh part is larger",
+   "Yes. The most is ₹10 crore",
+   "No. The most is half the issue",
+   "Yes. No offer for sale is allowed"
+  ],
+  "ans": 1,
+  "why": "In an SME IPO the offer for sale can't be more than 20 per cent of the total issue.",
+  "no": [
+   "That isn't the test.",
+   null,
+   "Half is the limit on each seller's own holding.",
+   "Up to 20 per cent is fine."
+  ],
+  "cite": "ICDR Regs 2018, Reg 230(1)(f)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 230(1)(f)",
+  "q1": "shall not exceed twenty per cent of the total issue size;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/SME/169",
+  "title": "Paying back the founder",
+  "facts": [
+   [
+    "SME issuer's plan",
+    "Use ₹8 crore of the issue to repay a loan"
+   ],
+   [
+    "Lender",
+    "The promoter"
+   ],
+   [
+    "Disclosure",
+    "Full"
+   ]
+  ],
+  "q": "Is this use of the money allowed?",
+  "opts": [
+   "Yes. It is fully disclosed",
+   "Yes. Repaying loans is always fine",
+   "Yes, up to ₹10 crore",
+   "No. Not to repay a promoter's loan"
+  ],
+  "ans": 3,
+  "why": "An SME issuer can't use issue money to repay loans from promoters, their group or related parties.",
+  "no": [
+   "Disclosure doesn't help.",
+   "Not when the lender is a promoter or related party.",
+   "No amount is allowed.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 230(1)(h)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 230(1)(h)",
+  "q1": "its objects of the issue should not consist of repayment of loan taken from promoter",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/SME/170",
+  "title": "Small anchor on the SME board",
+  "facts": [
+   [
+    "Issue",
+    "SME IPO, book built"
+   ],
+   [
+    "Investor applies for",
+    "₹3 crore as an anchor"
+   ],
+   [
+    "Desk",
+    "\"Anchors need ₹10 crore\""
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "Yes. The minimum never changes",
+   "No. Here ₹2 crore is enough",
+   "No. Here ₹1 crore is enough",
+   "Yes. SME issues have no anchors"
+  ],
+  "ans": 1,
+  "why": "An anchor must apply for at least ₹10 crore on the main board and ₹2 crore on the SME exchange.",
+  "no": [
+   "₹10 crore is for the main board.",
+   null,
+   "That is the minimum allotment, not the application.",
+   "They can have them."
+  ],
+  "cite": "ICDR Regs 2018, Schedule XIII, Part A, para 10(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Schedule XIII, Part A, para 10(a)",
+  "q1": "an application for a value of at least two crore rupees in case of a public issue on the SME exchange",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/SME/171",
+  "title": "Moving up to the main board",
+  "facts": [
+   [
+    "Company",
+    "Listed on an SME exchange, paid-up capital ₹15 crore"
+   ],
+   [
+    "Votes of non-promoters",
+    "60 lakh for, 40 lakh against"
+   ],
+   [
+    "Resolution",
+    "Special, by postal ballot"
+   ]
+  ],
+  "q": "Can the company move to the main board?",
+  "opts": [
+   "Yes. Most of them voted for it",
+   "Yes. The promoters also voted for it",
+   "No. It needs a two-to-one vote",
+   "No. SME companies can't move"
+  ],
+  "ans": 2,
+  "why": "Among shareholders other than promoters, votes for the move must be at least two times the votes against.",
+  "no": [
+   "A simple majority of them isn't enough.",
+   "Their votes don't count for this test.",
+   null,
+   "They can, with the right vote."
+  ],
+  "cite": "ICDR Regs 2018, Reg 277, proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 277, proviso",
+  "q1": "amount to at least two times the number of votes cast",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/RTS/172",
+  "title": "The entitlement arrives",
+  "facts": [
+   [
+    "Client holds",
+    "1,000 shares on the record date"
+   ],
+   [
+    "Rights issue opens",
+    "Monday"
+   ],
+   [
+    "Rights entitlements",
+    "Not in the demat account yet, on Friday evening"
+   ]
+  ],
+  "q": "When should the entitlements be credited?",
+  "opts": [
+   "Before the issue opens",
+   "When the issue closes",
+   "After the client applies",
+   "On the day the new shares list"
+  ],
+  "ans": 0,
+  "why": "Rights entitlements must be in the shareholders' demat accounts before the issue opens.",
+  "no": [
+   null,
+   "Holders need them to apply or sell.",
+   "The credit comes first.",
+   "By then the entitlements are gone."
+  ],
+  "cite": "ICDR Regs 2018, Reg 77A(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 77A(1)",
+  "q1": "shall be credited to the demat account of the shareholders before the date of opening of the issue.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/RTS/173",
+  "title": "Second thoughts after the record date",
+  "facts": [
+   [
+    "Company",
+    "Announced a record date for its rights issue"
+   ],
+   [
+    "Now",
+    "Wants to withdraw the issue"
+   ],
+   [
+    "CFO",
+    "\"We'll do a preferential issue next month and list it\""
+   ]
+  ],
+  "q": "What follows if it withdraws?",
+  "opts": [
+   "A 12-month bar on new listings",
+   "Nothing. It can go ahead",
+   "A fine of 1% of the issue",
+   "Its shares are delisted"
+  ],
+  "ans": 0,
+  "why": "A company that withdraws after announcing the record date can't apply to list most new securities for twelve months.",
+  "no": [
+   null,
+   "A withdrawal has a cost.",
+   "The rule sets a listing bar instead.",
+   "The existing listing isn't touched."
+  ],
+  "cite": "ICDR Regs 2018, Reg 68(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 68(2)",
+  "q1": "shall not be eligible to make an application for listing of any of its specified securities on any stock exchange for a period of twelve months",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/RTS/174",
+  "title": "No form came",
+  "facts": [
+   [
+    "Shareholder",
+    "Never received the rights application form"
+   ],
+   [
+    "Issue",
+    "Still open"
+   ],
+   [
+    "Has",
+    "A plain sheet of paper and the money"
+   ]
+  ],
+  "q": "Can they still apply?",
+  "opts": [
+   "No. The printed form is a must",
+   "No. They must sell the entitlement",
+   "Yes. A plain paper application is allowed",
+   "Yes, but only after the issue closes"
+  ],
+  "ans": 2,
+  "why": "A shareholder who didn't get the form can apply in writing on plain paper, with the details asked for.",
+  "no": [
+   "Plain paper is allowed.",
+   "They can still apply.",
+   null,
+   "They must apply while it is open."
+  ],
+  "cite": "ICDR Regs 2018, Reg 78(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 78(1)",
+  "q1": "may make an application in writing on a plain paper, along with the requisite application money.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/BNS/175",
+  "title": "Bonus from a revaluation",
+  "facts": [
+   [
+    "Company",
+    "Revalued its land and booked a ₹50 crore gain"
+   ],
+   [
+    "Plan",
+    "Issue bonus shares out of that gain"
+   ],
+   [
+    "Free reserves",
+    "Nil"
+   ]
+  ],
+  "q": "Can the bonus come from this gain?",
+  "opts": [
+   "Yes. It is a reserve in the books",
+   "No. That reserve can't be used",
+   "Yes, if a valuer signs",
+   "Yes, for half the gain"
+  ],
+  "ans": 1,
+  "why": "Bonus shares come from genuine profits or premium received in cash. Revaluation reserves can't be used.",
+  "no": [
+   "This kind is left out.",
+   null,
+   "A valuation doesn't change that.",
+   "No part can be used."
+  ],
+  "cite": "ICDR Regs 2018, Reg 294(3)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 294(3)",
+  "q1": "reserves created by revaluation of fixed assets shall not be capitalised for this purpose.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/BNS/176",
+  "title": "Bonus instead of dividend",
+  "facts": [
+   [
+    "Company",
+    "Short of cash this year"
+   ],
+   [
+    "Idea",
+    "\"Give bonus shares in place of the dividend\""
+   ],
+   [
+    "Reserves",
+    "Plenty"
+   ]
+  ],
+  "q": "Can bonus shares replace the dividend?",
+  "opts": [
+   "Yes. Reserves are plenty",
+   "Yes, if shareholders vote for it",
+   "Yes, for one year only",
+   "No. That swap isn't allowed"
+  ],
+  "ans": 3,
+  "why": "Bonus shares can't be issued in lieu of dividends.",
+  "no": [
+   "The purpose is the problem.",
+   "A vote doesn't allow it.",
+   "It isn't allowed in any year.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 294(4)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 294(4)",
+  "q1": "bonus shares shall not be issued in lieu of dividends.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/BNS/177",
+  "title": "Calling off the bonus",
+  "facts": [
+   [
+    "Company",
+    "Announced a 1:1 bonus last week"
+   ],
+   [
+    "Since then",
+    "The share price fell"
+   ],
+   [
+    "Board wants to",
+    "Cancel it"
+   ]
+  ],
+  "q": "Can it cancel the bonus?",
+  "opts": [
+   "Yes. The board decides",
+   "No. It can't be withdrawn",
+   "Yes, before the record date",
+   "Yes, with the exchange's approval"
+  ],
+  "ans": 1,
+  "why": "Once announced, a bonus issue can't be withdrawn.",
+  "no": [
+   "Not once it has been announced.",
+   null,
+   "The announcement is what counts.",
+   "The rule has no such exception."
+  ],
+  "cite": "ICDR Regs 2018, Reg 295(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 295(2)",
+  "q1": "A bonus issue, once announced, shall not be withdrawn.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/BNS/178",
+  "title": "Bonus shares on paper",
+  "facts": [
+   [
+    "Shareholder",
+    "Holds paper shares"
+   ],
+   [
+    "Asks for",
+    "Bonus shares on paper too"
+   ],
+   [
+    "Registrar",
+    "\"We can print them\""
+   ]
+  ],
+  "q": "Can the bonus shares be issued on paper?",
+  "opts": [
+   "No. They come in demat only",
+   "Yes. The old holding is on paper",
+   "Yes, on a written request",
+   "Yes, for under 100 shares"
+  ],
+  "ans": 0,
+  "why": "Shares in a bonus issue can only be allotted in demat form.",
+  "no": [
+   null,
+   "The new shares still come in demat.",
+   "A request doesn't change it.",
+   "There is no small-lot exception."
+  ],
+  "cite": "ICDR Regs 2018, Reg 294(6)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 294(6)",
+  "q1": "The allotment of shares in a bonus issue shall be made only in the dematerialised form.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/QIP/179",
+  "title": "Selling QIP shares early",
+  "facts": [
+   [
+    "Client",
+    "A fund that got shares in a QIP"
+   ],
+   [
+    "Months since allotment",
+    "Three"
+   ],
+   [
+    "Buyer",
+    "Another fund, in an off-market deal"
+   ]
+  ],
+  "q": "Can the custodian deliver the shares off market?",
+  "opts": [
+   "Yes. QIP shares have no limits",
+   "No. They can't be sold at all for a year",
+   "Yes, if the buyer is a QIB",
+   "No. For a year, only on an exchange"
+  ],
+  "ans": 3,
+  "why": "For one year from allotment, QIP shares can only be sold on a recognised stock exchange.",
+  "no": [
+   "They do, for one year.",
+   "They can be sold on an exchange.",
+   "The buyer's type doesn't matter.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 178",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 178",
+  "q1": "shall not be sold by the allottee for a period of one year from the date of allotment, except on a recognised stock exchange.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/QIP/180",
+  "title": "One big buyer",
+  "facts": [
+   [
+    "QIP size",
+    "₹200 crore"
+   ],
+   [
+    "Planned allotment",
+    "₹140 crore to one fund, ₹60 crore to another"
+   ],
+   [
+    "Allottees",
+    "Two, not related"
+   ]
+  ],
+  "q": "Is the split allowed?",
+  "opts": [
+   "Yes. Two allottees are enough",
+   "No. It needs five allottees",
+   "No. Half is the most for one",
+   "Yes, if shareholders approve"
+  ],
+  "ans": 2,
+  "why": "A QIP of up to ₹250 crore needs at least two allottees, and none can get more than 50 per cent.",
+  "no": [
+   "The number is fine. The share isn't.",
+   "Five are needed above ₹250 crore.",
+   null,
+   "The limit still applies."
+  ],
+  "cite": "ICDR Regs 2018, Reg 180(1), proviso",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 180(1), proviso",
+  "q1": "no single allottee shall be allotted more than fifty per cent. of the issue size.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/QIP/181",
+  "title": "Mutual funds in a QIP",
+  "facts": [
+   [
+    "QIP",
+    "₹500 crore"
+   ],
+   [
+    "Mutual funds bid for",
+    "₹100 crore"
+   ],
+   [
+    "Issuer wants to give them",
+    "Nothing"
+   ]
+  ],
+  "q": "How much must be allotted to mutual funds?",
+  "opts": [
+   "Nothing. The issuer picks",
+   "At least ₹50 crore",
+   "At least ₹25 crore",
+   "All ₹100 crore"
+  ],
+  "ans": 1,
+  "why": "At least 10 per cent of a QIP goes to mutual funds. What they don't take can go to other QIBs.",
+  "no": [
+   "Mutual funds have a minimum share.",
+   null,
+   "The 5 per cent share is from the IPO rules.",
+   "The minimum is 10 per cent."
+  ],
+  "cite": "ICDR Regs 2018, Reg 179(2)(a)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 179(2)(a)",
+  "q1": "minimum of ten per cent. of eligible securities shall be allotted to mutual funds",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/QIP/182",
+  "title": "Back so soon",
+  "facts": [
+   [
+    "First QIP",
+    "Closed on 1 December"
+   ],
+   [
+    "Second QIP planned",
+    "9 December"
+   ],
+   [
+    "Shareholder approval",
+    "Covers both"
+   ]
+  ],
+  "q": "Can the second QIP go ahead on that date?",
+  "opts": [
+   "Yes. The approval covers both",
+   "No. There must be a six-month gap",
+   "Yes, if it is smaller",
+   "No. There must be a two-week gap"
+  ],
+  "ans": 3,
+  "why": "A company must wait two weeks from one QIP before making the next.",
+  "no": [
+   "The gap is still needed.",
+   "That was the rule until 2020.",
+   "Size doesn't matter.",
+   null
+  ],
+  "cite": "ICDR Regs 2018, Reg 172(3)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 172(3)",
+  "q1": "shall not make any subsequent qualified institutions placement until the expiry of … two weeks",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/PRF/183",
+  "title": "The preferential allottee's lock-in",
+  "facts": [
+   [
+    "Client",
+    "An FPI, not a promoter"
+   ],
+   [
+    "Got",
+    "Shares in a preferential issue"
+   ],
+   [
+    "Trading approval",
+    "1 August 2026"
+   ]
+  ],
+  "q": "How long are the new shares locked in?",
+  "opts": [
+   "Six months from trading approval",
+   "One year from trading approval",
+   "18 months from trading approval",
+   "90 trading days from trading approval"
+  ],
+  "ans": 0,
+  "why": "Shares allotted to people other than promoters are locked in for six months from the date of trading approval.",
+  "no": [
+   null,
+   "That was the older period.",
+   "That is for promoters.",
+   "That is for shares held before the issue."
+  ],
+  "cite": "ICDR Regs 2018, Reg 167(2)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 167(2)",
+  "q1": "equity shares allotted pursuant to exercise of options attached to warrants issued on preferential basis to such persons shall be locked-in for a period of … six months … from the date of trading approval.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/PRF/184",
+  "title": "The old shares too",
+  "facts": [
+   [
+    "Client",
+    "Held 10,000 shares before the preferential issue"
+   ],
+   [
+    "Got",
+    "50,000 new shares in it"
+   ],
+   [
+    "Wants to sell",
+    "The 10,000 old shares next week"
+   ]
+  ],
+  "q": "Can the old shares be delivered?",
+  "opts": [
+   "Yes. Only the new shares are locked",
+   "Yes, if sold on the exchange",
+   "No. They are locked in too",
+   "No. They are locked in for 18 months"
+  ],
+  "ans": 2,
+  "why": "An allottee's earlier holding is locked in until 90 trading days after the trading approval.",
+  "no": [
+   "The old ones are caught as well.",
+   "The lock-in covers any sale.",
+   null,
+   "It ends 90 trading days after trading approval."
+  ],
+  "cite": "ICDR Regs 2018, Reg 167(6)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 167(6)",
+  "q1": "The entire pre-preferential allotment shareholding of the allottees, if any, shall be locked-in from the relevant date",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/PRF/185",
+  "title": "Sold last month, wants in now",
+  "facts": [
+   [
+    "Investor",
+    "A private company"
+   ],
+   [
+    "Sold",
+    "Some of the issuer's shares 20 trading days before the relevant date"
+   ],
+   [
+    "Now wants",
+    "Shares in the preferential issue"
+   ]
+  ],
+  "q": "Can it be an allottee?",
+  "opts": [
+   "Yes. It isn't a promoter",
+   "Yes, if it sold at a loss",
+   "No. It sold within 90 trading days",
+   "No. Past sellers are barred for good"
+  ],
+  "ans": 2,
+  "why": "Shares can't go to anyone who sold the issuer's shares in the 90 trading days before the relevant date. Mutual funds and some others are excepted.",
+  "no": [
+   "The bar covers anyone who sold.",
+   "The price doesn't matter.",
+   null,
+   "The bar covers 90 trading days."
+  ],
+  "cite": "ICDR Regs 2018, Reg 159(1)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, Regulation 159(1)",
+  "q1": "shall not be made to any person who has sold or transferred any equity shares of the issuer during the … 90 trading days … preceding the relevant date",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ASB/186",
+  "title": "Using a relative's account",
+  "facts": [
+   [
+    "Applicant",
+    "An individual investor"
+   ],
+   [
+    "Money blocked in",
+    "A cousin's bank account"
+   ],
+   [
+    "Demat account",
+    "The applicant's own"
+   ]
+  ],
+  "q": "What happens to the application?",
+  "opts": [
+   "It is likely to be rejected",
+   "It is accepted. The money is blocked",
+   "It is accepted if the cousin agrees",
+   "It moves to the cousin's name"
+  ],
+  "ans": 0,
+  "why": "An applicant must use only their own bank account or UPI ID. Third-party accounts can lead to rejection.",
+  "no": [
+   null,
+   "The account must be the applicant's own.",
+   "Consent doesn't help.",
+   "Applications aren't moved."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 10, para 8.2",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 10, para 8.2",
+  "q1": "Applications made using third party bank account or using third party linked bank account UPI ID are liable for rejection.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ASB/187",
+  "title": "The two PANs don't match",
+  "facts": [
+   [
+    "PAN on the demat account",
+    "Ends in 41K"
+   ],
+   [
+    "PAN on the bank account",
+    "Ends in 88M"
+   ],
+   [
+    "Amount",
+    "Blocked on time"
+   ]
+  ],
+  "q": "How does the registrar treat the application?",
+  "opts": [
+   "As valid. The money is blocked",
+   "As valid, but last in the queue",
+   "As an invalid application",
+   "As two applications"
+  ],
+  "ans": 2,
+  "why": "The registrar compares the PAN in the demat account with the PAN in the bank account. A mismatch makes it invalid.",
+  "no": [
+   "The PANs must match too.",
+   "It isn't in the queue at all.",
+   null,
+   "It is one invalid application."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 11, para 6",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 11, para 6",
+  "q1": "such applications shall continue to be considered as invalid applications for finalising the basis of allotment.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ASB/188",
+  "title": "No shares, money still stuck",
+  "facts": [
+   [
+    "Issue closed",
+    "Monday, 1 June"
+   ],
+   [
+    "Allotment to the client",
+    "Nil"
+   ],
+   [
+    "Bank",
+    "\"We unblock after a week\""
+   ]
+  ],
+  "q": "By when should the bank release the money?",
+  "opts": [
+   "By the close of Monday, 8 June",
+   "By the close of 3 June",
+   "When the shares list, on 4 June",
+   "On the day the issue closes"
+  ],
+  "ans": 1,
+  "why": "The bank must unblock the money for bids with no or part allotment by the close of the bank day on T+2.",
+  "no": [
+   "A week is too long.",
+   null,
+   "The release comes a day earlier.",
+   "Allotment isn't known yet."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 10, para 13.10.3",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 10, para 13.10.3",
+  "q1": "is completed by the closing hours of bank day on T+2.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/ASB/189",
+  "title": "The bank forgot the bid",
+  "facts": [
+   [
+    "Bank",
+    "Blocked a retail client's money but never sent the bid"
+   ],
+   [
+    "Issue price",
+    "₹300"
+   ],
+   [
+    "Listing price",
+    "₹280"
+   ],
+   [
+    "Client asks for",
+    "Compensation"
+   ]
+  ],
+  "q": "Is minimum compensation due under the formula?",
+  "opts": [
+   "Yes. The bank made the mistake",
+   "Yes, at 15% a year on the money",
+   "Yes, a fixed ₹100 a day",
+   "No. There was no listing gain"
+  ],
+  "ans": 3,
+  "why": "The formula pays for the gain missed. There is none when the listing price is below the issue price.",
+  "no": [
+   "The formula is about the listing gain missed.",
+   "That is for a bank that resolves the claim late.",
+   "That is for late unblocking.",
+   null
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 5, para 5",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 5, para 5",
+  "q1": "No compensation would be payable to the applicant in case the listing price is below the issue price.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "IPO/ASB/190",
+  "title": "One signature",
+  "facts": [
+   [
+    "Application",
+    "Made by three joint holders"
+   ],
+   [
+    "Signed by",
+    "The first holder only"
+   ],
+   [
+    "Clerk",
+    "\"All three must sign\""
+   ]
+  ],
+  "q": "Is the clerk right?",
+  "opts": [
+   "Yes. Every holder must sign",
+   "Yes, unless one is a minor",
+   "No. No signature is needed at all",
+   "No. The first holder is enough"
+  ],
+  "ans": 3,
+  "why": "Only the first bidder signs, and is taken to sign for the joint holders.",
+  "no": [
+   "Only the first bidder signs.",
+   "The rule is the same for joint holders.",
+   "The first bidder's is needed.",
+   null
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 9, para 6.1.6",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 9, para 6.1.6",
+  "q1": "signature of only the first bidder would be required.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/ASB/191",
+  "title": "UPI for a bigger bid",
+  "facts": [
+   [
+    "Bidder",
+    "An individual, bidding in the non-institutional category"
+   ],
+   [
+    "Bid",
+    "₹8 lakh"
+   ],
+   [
+    "Wants to use",
+    "UPI"
+   ]
+  ],
+  "q": "Can the money be blocked through UPI?",
+  "opts": [
+   "Yes. Individuals can always use UPI",
+   "No. UPI stops at ₹5 lakh",
+   "No. Only retail bidders can use UPI",
+   "No. UPI stops at ₹2 lakh"
+  ],
+  "ans": 1,
+  "why": "Individuals can use UPI for IPO bids of up to ₹5 lakh at present. Above that, a bank blocks the money directly.",
+  "no": [
+   "There is an amount limit.",
+   null,
+   "Other individuals can, up to the limit.",
+   "That was the older limit."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 10, para 3.1",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 10, para 3.1",
+  "q1": "the limit for … (Presently it … 5 lakhs)",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/RTS/192",
+  "title": "Can they be sold?",
+  "facts": [
+   [
+    "Client",
+    "Has 500 rights entitlements in demat"
+   ],
+   [
+    "Doesn't want",
+    "The new shares"
+   ],
+   [
+    "Issue",
+    "Open, day two"
+   ]
+  ],
+  "q": "What can the client do with them?",
+  "opts": [
+   "Nothing. They can only be used to apply",
+   "Return them to the company for cash",
+   "Sell them on the exchange or off market",
+   "Hold them until next year"
+  ],
+  "ans": 2,
+  "why": "Rights entitlements can be renounced by selling them on the exchange or by an off-market transfer.",
+  "no": [
+   "They can be given up for a price.",
+   "The company doesn't buy them back.",
+   null,
+   "They lapse after the issue closes."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 2, para 1.9.2",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 2, para 1.9.2",
+  "q1": "by trading on stock exchange platform or off-market transfer.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/RTS/193",
+  "title": "Trading in entitlements",
+  "facts": [
+   [
+    "Rights issue closes",
+    "Friday"
+   ],
+   [
+    "Client wants to sell its entitlements on the exchange",
+    "On Thursday"
+   ],
+   [
+    "Working days",
+    "Every weekday"
+   ]
+  ],
+  "q": "Is Thursday in time for an exchange sale?",
+  "opts": [
+   "No. Exchange trading has already ended",
+   "Yes. Trading runs until the issue closes",
+   "Yes. Trading runs until the day before",
+   "No. Entitlements never trade on an exchange"
+  ],
+  "ans": 0,
+  "why": "Exchange trading in rights entitlements starts when the issue opens and ends at least three working days before it closes.",
+  "no": [
+   null,
+   "It ends at least three working days earlier.",
+   "It ends at least three working days earlier.",
+   "They do, from the opening day."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 2, para 1.9.1",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 2, para 1.9.1",
+  "q1": "shall be closed at least three working days prior to the closure of the rights issue.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "IPO/RTS/194",
+  "title": "The client did nothing",
+  "facts": [
+   [
+    "Client",
+    "Neither applied nor sold its 800 entitlements"
+   ],
+   [
+    "Rights issue",
+    "Closed yesterday"
+   ],
+   [
+    "Client",
+    "\"Sell them today\""
+   ]
+  ],
+  "q": "What has happened to the entitlements?",
+  "opts": [
+   "They have lapsed",
+   "They turned into shares by themselves",
+   "They stay valid for 30 days",
+   "The registrar paid out their value"
+  ],
+  "ans": 0,
+  "why": "Entitlements that are neither used nor renounced lapse once the issue closes. This is why reminders matter in custody.",
+  "no": [
+   null,
+   "An application was needed.",
+   "They end with the issue.",
+   "No payment is made under this rule."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Annexure I A, para B(l)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Annexure I A, para B(l)",
+  "q1": "shall be lapsed after closure of the Rights Issue.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "IPO/RTS/195",
+  "title": "A frozen demat account",
+  "facts": [
+   [
+    "Shareholder's demat account",
+    "Frozen on the record date"
+   ],
+   [
+    "Entitlement",
+    "300"
+   ],
+   [
+    "Registrar",
+    "\"Then nothing is credited\""
+   ]
+  ],
+  "q": "Where do the entitlements go?",
+  "opts": [
+   "Nowhere. They are cancelled",
+   "To the shareholder's broker",
+   "To the company's suspense escrow account",
+   "To the investor protection fund"
+  ],
+  "ans": 2,
+  "why": "If the account is frozen or unknown, entitlements go to a suspense escrow demat account and the holder is told.",
+  "no": [
+   "They are kept, and the holder is told.",
+   "The broker has no claim to them.",
+   null,
+   "They go to a suspense account of the company."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Annexure I A, para B(j)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Annexure I A, para B(j)",
+  "q1": "then REs shall be credited in a suspense escrow demat account of the Company",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/RTS/196",
+  "title": "Half an entitlement",
+  "facts": [
+   [
+    "Ratio",
+    "1 new share for every 4 held"
+   ],
+   [
+    "Client holds",
+    "1,003 shares"
+   ],
+   [
+    "Exact entitlement",
+    "250.75"
+   ]
+  ],
+  "q": "How many entitlements are credited?",
+  "opts": [
+   "251",
+   "250",
+   "250.75",
+   "250, and cash for the rest"
+  ],
+  "ans": 1,
+  "why": "Fractions of an entitlement are ignored by rounding down.",
+  "no": [
+   "The part is dropped, not rounded up.",
+   null,
+   "Parts aren't credited.",
+   "This rule only drops the fraction."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Annexure I A, para B(g)",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Annexure I A, para B(g)",
+  "q1": "the fractional part shall be ignored by rounding down the entitlement.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/RTS/197",
+  "title": "How long is the window?",
+  "facts": [
+   [
+    "Company",
+    "Plans a rights issue"
+   ],
+   [
+    "Wants it open for",
+    "Four days"
+   ],
+   [
+    "Reason",
+    "\"Our shareholders are quick\""
+   ]
+  ],
+  "q": "Is a four-day window allowed?",
+  "opts": [
+   "Yes. Three days is the minimum",
+   "Yes, if all holders agree",
+   "No. The minimum is 15 days",
+   "No. The minimum is seven days"
+  ],
+  "ans": 3,
+  "why": "A rights issue stays open for at least seven and at most thirty days.",
+  "no": [
+   "That is for an IPO.",
+   "The minimum still applies.",
+   "It is seven days.",
+   null
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 2, para 1.6",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 2, para 1.6",
+  "q1": "for a minimum period of seven days and for a maximum period of thirty days.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "IPO/BNS/198",
+  "title": "When can the bonus shares be sold?",
+  "facts": [
+   [
+    "Record date",
+    "Monday"
+   ],
+   [
+    "Tuesday and Wednesday",
+    "Working days"
+   ],
+   [
+    "Client asks",
+    "\"When can I sell the bonus shares?\""
+   ]
+  ],
+  "q": "From which day can they be traded?",
+  "opts": [
+   "Monday",
+   "Tuesday",
+   "The next Monday",
+   "Wednesday"
+  ],
+  "ans": 3,
+  "why": "Bonus shares are allotted on the working day after the record date (T+1) and can be traded on T+2.",
+  "no": [
+   "That is only the record date.",
+   "That is the deemed allotment date.",
+   "The process is faster now.",
+   null
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 14, para 2.6",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 14, para 2.6",
+  "q1": "shall be made available for trading on the next working date of allotment (T+2 day).",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "IPO/BNS/199",
+  "title": "Which ISIN for bonus shares?",
+  "facts": [
+   [
+    "Company",
+    "Issues bonus equity shares"
+   ],
+   [
+    "Operations desk expects",
+    "A temporary ISIN first"
+   ],
+   [
+    "Depository",
+    "Credits them straight away"
+   ]
+  ],
+  "q": "Into which ISIN do they go?",
+  "opts": [
+   "A temporary ISIN for a few days",
+   "Straight into the existing ISIN",
+   "A new permanent ISIN",
+   "The rights entitlement ISIN"
+  ],
+  "ans": 1,
+  "why": "Bonus equity shares no longer pass through a temporary ISIN. They are credited to the existing one.",
+  "no": [
+   "That step was dropped for bonus issues.",
+   null,
+   "They share the existing one.",
+   "That is only for rights issues."
+  ],
+  "cite": "ICDR Master Circular 9 Feb 2026, Chapter 14, para 2.7",
+  "ch": "IPO",
+  "status": "live",
+  "q1s": "SEBI ICDR Master Circular 9 Feb 2026, HO/49/14/14(2)2026-CFD-POD2/I/4518/2026, Chapter 14, para 2.7",
+  "q1": "credit of shares directly in permanent ISIN (existing ISIN) shall be permitted in case of bonus issue of equity shares.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
  }
 ]
