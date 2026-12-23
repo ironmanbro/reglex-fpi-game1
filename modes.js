@@ -9,7 +9,7 @@ const MODES=(()=>{
   function byRef(ref){if(ixOf!==CASES){ix=new Map(CASES.map(c=>[c.ref,c]));ixOf=CASES;}return ix.get(ref);}
   const calm=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
   const back=t=>`<div class="mtop"><button class="btn ghost small" type="button" data-m="home">← ${t||"Home"}</button></div>`;
-  const label=c=>newRules(c)?'<p class="mnew">Under the rules that start on 1 April 2027</p>':"";
+  const label=c=>newRules(c)?`<p class="mnew">Under the rules that start on ${newRules(c)}</p>`:"";
   const src=c=>(c.law&&c.law[0]&&c.law[0][0])||c.cite;
 
   /* a file missed here joins "Review my misses", exactly as in a normal round */
