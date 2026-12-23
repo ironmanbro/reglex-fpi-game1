@@ -19,6 +19,7 @@ SRC = {"fimd": ("RBI Master Direction on Foreign Investment in India, ", "RBI Fo
        "aifmc": ("SEBI Master Circular for AIFs, 3 Jun 2026 (updated 5 Nov 2026), ", "AIF Master Circular, "),
        "mfmc": ("SEBI Master Circular for Mutual Funds, 20 Mar 2026, ", "MF Master Circular, "),
        "pmsmc": ("SEBI Master Circular for Portfolio Managers, 16 Jul 2025, ", "PMS Master Circular, "),
+       "pms26": ("SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), ", "PMS Regs 2026, "),
        "icdr": ("SEBI (Issue of Capital and Disclosure Requirements) Regulations, 2018, ", "ICDR Regs 2018, ")}
 def parse(text, ch, prefix, start, slot="BDACCADBADBC"):
     old = {c["ref"]: c for c in json.load(open(os.path.join(here, "questions.json"), encoding="utf-8"))}
