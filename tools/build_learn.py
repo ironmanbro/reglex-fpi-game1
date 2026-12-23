@@ -48,7 +48,7 @@ def case(c):
 os.makedirs(os.path.join(root, "learn"), exist_ok=True)
 urls, cards = ["/", "/learn/"], ""
 for ch, slug, title, desc in AREAS:
-    total, chosen, path = sum(c["ch"] == ch for c in cases), pick(ch), f"/learn/{slug}.html"
+    total, chosen, path = sum(c["ch"] == ch for c in cases), pick(ch), f"/learn/{slug}"  # Cloudflare serves the page without .html and redirects the .html address
     urls.append(path); cards += f'<li><a href="{slug}.html">{e(title)}</a><br><span class="k">{e(desc)}</span></li>'
     body = f"""<h1>{e(title)}</h1><p>{e(desc)} Below are {len(chosen)} of the {total} cases in the game on this area. Decide first, then open the answer to see the rule quoted.</p>
 <a class="go" href="/?area={ch}">Play this area</a>{''.join(map(case, chosen))}<a class="go" href="/?area={ch}">Play this area</a><p><a href="/learn/">All areas</a></p>"""
