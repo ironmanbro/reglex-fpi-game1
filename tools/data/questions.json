@@ -43904,49 +43904,6 @@
  },
  {
   "d": 2,
-  "ref": "PMS/INV/137",
-  "title": "A rating? What rating?",
-  "facts": [
-   [
-    "Bond",
-    "Issued by the manager's sister company"
-   ],
-   [
-    "Rating",
-    "None"
-   ],
-   [
-    "Client",
-    "Has agreed in writing"
-   ]
-  ],
-  "q": "Can the client's money buy it?",
-  "opts": [
-   "Yes, as the client agreed",
-   "No, even with the client's consent",
-   "Yes, up to 10 per cent",
-   "Only for accredited clients"
-  ],
-  "ans": 1,
-  "why": "Client money can't be put in unrated securities of the manager's related parties or associates.",
-  "no": [
-   "Consent opens related party deals, but not unrated ones.",
-   null,
-   "No amount is allowed.",
-   "The rule makes no such exception."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(1)(i)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(i)",
-  "q1": "shall not be allowed to invest clients’ funds in unrated securities of its related parties or associates.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 0
- },
- {
-  "d": 2,
   "ref": "PMS/INV/138",
   "title": "Watching the limits",
   "facts": [
@@ -43966,17 +43923,17 @@
   "q": "Is that good enough?",
   "opts": [
    "Yes. Monthly checks are enough",
+   "No. It needs an alert system",
    "Yes, for under 500 clients",
-   "No. The custodian must do it",
-   "No. It needs an alert system"
+   "No. The custodian must do it"
   ],
-  "ans": 3,
+  "ans": 1,
   "why": "The manager must have an alert-based system to watch the limits on investments.",
   "no": [
    "The rule asks for an alert-based system.",
+   null,
    "The number doesn't matter.",
-   "The duty is the manager's.",
-   null
+   "The duty is the manager's."
   ],
   "cite": "PMS Regs 2026, Reg 17(1)(j)",
   "ch": "PMS",
@@ -44010,16 +43967,16 @@
   "opts": [
    "Yes. Derivatives are barred",
    "No, and private contracts are fine too",
-   "No. Exchange traded ones are allowed",
-   "Yes, unless the client is accredited"
+   "Yes, unless the client is accredited",
+   "No. Exchange traded ones are allowed"
   ],
-  "ans": 2,
+  "ans": 3,
   "why": "A manager may invest or advise in exchange traded derivatives, within SEBI's limits.",
   "no": [
    "Exchange traded derivatives are permitted, with limits.",
    "The rule names exchange traded instruments.",
-   null,
-   "The rule isn't limited to them."
+   "The rule isn't limited to them.",
+   null
   ],
   "cite": "PMS Regs 2026, Reg 17(1)(e)",
   "ch": "PMS",
@@ -44051,17 +44008,17 @@
   ],
   "q": "Is this transfer allowed?",
   "opts": [
-   "Yes. It settles their own trade",
    "No. All off-market moves are banned",
    "Yes, but only with SEBI's approval",
+   "Yes. It settles their own trade",
    "No, unless the client signs for it"
   ],
-  "ans": 0,
+  "ans": 2,
   "why": "Off-market transfers are allowed for settling the client's own trades, for margin, and in a few other cases.",
   "no": [
-   null,
    "There are listed exceptions, and this is one.",
    "No approval is needed for it.",
+   null,
    "Fresh consent isn't needed to settle a trade."
   ],
   "cite": "PMS Regs 2026, Reg 17(3)(d)(i)",
@@ -44118,49 +44075,6 @@
   "key": 0
  },
  {
-  "d": 1,
-  "ref": "PMS/TRD/142",
-  "title": "Borrowing shares to sell",
-  "facts": [
-   [
-    "Client",
-    "Wants a short position in shares"
-   ],
-   [
-    "Idea",
-    "The manager borrows shares for the client"
-   ],
-   [
-    "Lender",
-    "Ready"
-   ]
-  ],
-  "q": "Can the manager borrow them?",
-  "opts": [
-   "Yes. Only cash borrowing is barred",
-   "Yes, with written consent",
-   "No. It can't borrow for a client",
-   "Yes, for one day"
-  ],
-  "ans": 2,
-  "why": "A manager can't borrow money or securities on a client's behalf.",
-  "no": [
-   "Borrowing securities is barred too.",
-   "Consent is for lending, not borrowing.",
-   null,
-   "No period is allowed."
-  ],
-  "cite": "PMS Regs 2026, Reg 16(12)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(12)",
-  "q1": "shall not borrow funds or securities on behalf of the client.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
   "d": 2,
   "ref": "PMS/CUS/143",
   "title": "Advice only",
@@ -44180,18 +44094,18 @@
   ],
   "q": "Must it appoint a custodian?",
   "opts": [
+   "No. Advice-only firms are exempt",
    "Yes. Every manager needs one",
    "Yes, after ₹100 crore of advice",
-   "No, if it has under fifty clients",
-   "No. Advice-only firms are exempt"
+   "No, if it has under fifty clients"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "A manager that provides only advisory services doesn't need a custodian.",
   "no": [
+   null,
    "Firms that only advise are left out.",
    "There is no size line.",
-   "The service decides it, not the number.",
-   null
+   "The service decides it, not the number."
   ],
   "cite": "PMS Regs 2026, Reg 19",
   "ch": "PMS",
@@ -44224,16 +44138,16 @@
   "q": "Has it broken the PMS custodian rule?",
   "opts": [
    "Yes. Every manager needs one",
-   "No. That rule doesn't apply to it",
    "Yes, once it has ten clients",
+   "No. That rule doesn't apply to it",
    "No, as unlisted shares are exempt"
   ],
-  "ans": 1,
+  "ans": 2,
   "why": "Several rules, including the one on appointing a custodian, don't apply to co-investment portfolio managers.",
   "no": [
    "Regulation 19 is switched off for this kind.",
-   null,
    "The number doesn't matter.",
+   null,
    "The type of manager decides it, not the shares."
   ],
   "cite": "PMS Regs 2026, Reg 13",
@@ -44266,17 +44180,17 @@
   "q": "Is this allowed?",
   "opts": [
    "Yes. The deals are separate",
-   "No. The terms can't be better",
    "Yes, if the AIF's investors know",
-   "Yes, up to 10 per cent cheaper"
+   "Yes, up to 10 per cent cheaper",
+   "No. The terms can't be better"
   ],
-  "ans": 1,
+  "ans": 3,
   "why": "A co-investor's terms can't be more favourable than the AIF's.",
   "no": [
    "The rule links their terms.",
-   null,
    "Telling them doesn't change it.",
-   "No better price is allowed."
+   "No better price is allowed.",
+   null
   ],
   "cite": "PMS Regs 2026, Reg 12(3)(a)",
   "ch": "PMS",
@@ -44309,17 +44223,17 @@
   "q": "Is the checker right?",
   "opts": [
    "Yes. They must always be split",
+   "No. This kind of firm may combine them",
    "Yes, unless SEBI agrees",
-   "No. Every firm may combine them",
-   "No. This kind of firm may combine them"
+   "No. Every firm may combine them"
   ],
-  "ans": 3,
+  "ans": 1,
   "why": "A co-investment portfolio manager may give the compliance role to its principal officer.",
   "no": [
    "That is the rule for other managers.",
+   null,
    "No approval is needed.",
-   "Only this kind of firm may.",
-   null
+   "Only this kind of firm may."
   ],
   "cite": "PMS Regs 2026, Reg 12(6)",
   "ch": "PMS",
@@ -44351,16 +44265,16 @@
   ],
   "q": "Can it take this client?",
   "opts": [
-   "No. AIF investors only",
    "Yes. The cheque is large enough",
+   "No. AIF investors only",
    "Yes, if they are accredited",
    "Yes, once a custodian is hired"
   ],
-  "ans": 0,
+  "ans": 1,
   "why": "A co-investment portfolio manager serves only investors of the Category I or II AIFs it manages.",
   "no": [
-   null,
    "The client must be an investor in its AIF.",
+   null,
    "Accreditation doesn't replace that link.",
    "That doesn't change who it can serve."
   ],
@@ -44396,16 +44310,16 @@
   "opts": [
    "No. The lock-in still holds",
    "Yes, but only the cash",
-   "Yes, whatever the contract says",
-   "No. A court must allow it first"
+   "No. A court must allow it first",
+   "Yes, whatever the contract says"
   ],
-  "ans": 2,
+  "ans": 3,
   "why": "If the manager is bankrupt or in liquidation, the client can withdraw early despite the contract.",
   "no": [
    "Bankruptcy overrides it.",
    "Funds and securities can both be withdrawn.",
-   null,
-   "The regulations give the right."
+   "The regulations give the right.",
+   null
   ],
   "cite": "PMS Regs 2026, Reg 17(4)(a)(iii)",
   "ch": "PMS",
@@ -44437,18 +44351,18 @@
   ],
   "q": "What must the manager give?",
   "opts": [
+   "A detailed statement of accounts",
    "Nothing more",
    "The last quarterly report again",
-   "A copy of its own balance sheet",
-   "A detailed statement of accounts"
+   "A copy of its own balance sheet"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "When the contract ends, the manager gives a detailed statement and settles the account.",
   "no": [
+   null,
    "A final statement is due.",
    "A detailed statement is needed at the end.",
-   "The client needs their own account.",
-   null
+   "The client needs their own account."
   ],
   "cite": "PMS Regs 2026, Reg 24(3)",
   "ch": "PMS",
@@ -44481,16 +44395,16 @@
   "q": "Can it simply be renewed?",
   "opts": [
    "Yes. The first ₹50 lakh counts",
-   "No. A renewal counts as new money",
    "Yes, for one more year",
+   "No. A renewal counts as new money",
    "No. The client must join a mutual fund"
   ],
-  "ans": 1,
+  "ans": 2,
   "why": "Renewing on maturity counts as a fresh investment, so the ₹50 lakh minimum applies again.",
   "no": [
    "On renewal the minimum is tested afresh.",
-   null,
    "No grace is given.",
+   null,
    "They can top up to ₹50 lakh."
   ],
   "cite": "PMS Regs 2026, Reg 16(6)",
@@ -44523,18 +44437,18 @@
   ],
   "q": "Should the report show it?",
   "opts": [
-   "Yes, in every case",
    "No. It is a private matter",
    "Only if it tops ₹1 lakh",
-   "Only if the client complains"
+   "Only if the client complains",
+   "Yes, in every case"
   ],
-  "ans": 0,
+  "ans": 3,
   "why": "The client's report must include the commission paid to distributors for that client.",
   "no": [
-   null,
    "The report must show it.",
    "The rule sets no amount.",
-   "It must be there anyway."
+   "It must be there anyway.",
+   null
   ],
   "cite": "PMS Regs 2026, Reg 24(1)(g)",
   "ch": "PMS",
@@ -44567,16 +44481,16 @@
   "q": "Is the report complete?",
   "opts": [
    "Yes, if the bond is small",
-   "Yes, until the year end",
    "No. The default must be reported",
+   "Yes, until the year end",
    "No, but only the custodian can tell"
   ],
-  "ans": 2,
+  "ans": 1,
   "why": "The report must show missed coupons, other payment defaults and downgrades to default rating.",
   "no": [
    "Size doesn't matter.",
-   "It belongs in this report.",
    null,
+   "It belongs in this report.",
    "The manager's report must say so."
   ],
   "cite": "PMS Regs 2026, Reg 24(1)(f)",
@@ -44609,17 +44523,17 @@
   ],
   "q": "Can the manager make the client wait?",
   "opts": [
+   "No. The client has a right to it",
    "Yes, until the next report",
    "Yes, if the contract says so",
-   "No. The client has a right to it",
    "Yes, unless they pay a fee"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "Clients have the right to get details of their portfolio from the manager.",
   "no": [
+   null,
    "Reports are also due when the client asks.",
    "The right is in the regulations.",
-   null,
    "The right doesn't depend on paying."
   ],
   "cite": "PMS Regs 2026, Reg 24(4)",
@@ -44652,17 +44566,17 @@
   ],
   "q": "Can the manager refuse?",
   "opts": [
-   "No. It must cooperate with the audit",
    "Yes. One audit is enough",
    "Yes, unless SEBI orders it",
+   "No. It must cooperate with the audit",
    "No, but the manager picks the auditor"
   ],
-  "ans": 0,
+  "ans": 2,
   "why": "A client can have a chartered accountant audit the books on their own transactions, and the manager must cooperate.",
   "no": [
-   null,
    "The client may appoint their own.",
    "No order is needed.",
+   null,
    "The client picks."
   ],
   "cite": "PMS Regs 2026, Reg 23(6)",
@@ -44696,16 +44610,16 @@
   "q": "Is the manager late?",
   "opts": [
    "No. It has six months",
-   "Yes. It had two months",
    "No. It has a full year",
+   "Yes. It had two months",
    "Yes. It had two weeks"
   ],
-  "ans": 1,
+  "ans": 2,
   "why": "Failings in the auditor's report must be fixed within two months of the report.",
   "no": [
    "Six months is for filing the audit certificate.",
-   null,
    "The limit is two months.",
+   null,
    "The limit is two months."
   ],
   "cite": "PMS Regs 2026, Reg 25",
@@ -44738,18 +44652,18 @@
   ],
   "q": "Is anything missing?",
   "opts": [
+   "Yes. They need a yearly audit",
    "No. The firm's audit covers it",
    "Yes. They need an audit every quarter",
-   "No, unless a client asks",
-   "Yes. They need a yearly audit"
+   "No, unless a client asks"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "An independent chartered accountant audits the portfolio accounts every year, and the client gets a copy of the certificate.",
   "no": [
+   null,
    "Portfolio accounts are audited separately.",
    "It is done once a year.",
-   "It is done every year regardless.",
-   null
+   "It is done every year regardless."
   ],
   "cite": "PMS Regs 2026, Reg 23(5)",
   "ch": "PMS",
@@ -44868,16 +44782,16 @@
   "q": "What is wrong here?",
   "opts": [
    "Managers can't own any shares",
-   "Nothing, as it used its own money",
    "It traded against the client's interest",
+   "Nothing, as it used its own money",
    "It should have sold after a day"
   ],
-  "ans": 2,
+  "ans": 1,
   "why": "A manager can't trade for itself against the interest of its clients.",
   "no": [
    "They can, but not against clients.",
-   "The harm to the client is the problem.",
    null,
+   "The harm to the client is the problem.",
    "Waiting a day doesn't cure it."
   ],
   "cite": "PMS Regs 2026, Second Schedule, para 4",
@@ -44910,18 +44824,18 @@
   ],
   "q": "What should the manager have asked for?",
   "opts": [
-   "Their company links, in writing",
    "The client's political views",
    "The names of any friends who also trade",
-   "Nothing more than KYC"
+   "Nothing more than KYC",
+   "Their company links, in writing"
   ],
-  "ans": 0,
+  "ans": 3,
   "why": "At signing, the manager gets in writing the client's interests in companies that could give them inside information.",
   "no": [
-   null,
    "The rule doesn't ask for them.",
    "The rule asks for the client's own interests.",
-   "The code asks for this too."
+   "The code asks for this too.",
+   null
   ],
   "cite": "PMS Regs 2026, Second Schedule, para 7",
   "ch": "PMS",
@@ -44953,17 +44867,17 @@
   ],
   "q": "Is this allowed?",
   "opts": [
-   "No. It is private",
    "Yes. It is true",
    "Yes, without the amounts",
+   "No. It is private",
    "Yes, for public figures"
   ],
-  "ans": 0,
+  "ans": 2,
   "why": "A manager can't tell other clients or the press confidential information about a client.",
   "no": [
-   null,
    "True or not, it is private.",
    "What the client owns is private too.",
+   null,
    "The rule covers every client."
   ],
   "cite": "PMS Regs 2026, Second Schedule, para 8",
@@ -44996,17 +44910,17 @@
   ],
   "q": "Whose job was it to follow up?",
   "opts": [
+   "The manager's",
    "The client's",
    "The stock exchange's",
-   "The manager's",
    "Nobody's"
   ],
-  "ans": 2,
+  "ans": 0,
   "why": "The manager must take steps to claim and receive dividends, interest and other rights for the client.",
   "no": [
+   null,
    "The code gives this job to the manager.",
    "The exchange doesn't collect dividends.",
-   null,
    "The code covers it."
   ],
   "cite": "PMS Regs 2026, Second Schedule, para 9",
@@ -45039,18 +44953,18 @@
   ],
   "q": "Does the change apply on Monday?",
   "opts": [
+   "No. The client must agree first",
    "Yes. Email is enough notice",
    "Yes, after fifteen days",
-   "No. Terms can never change",
-   "No. The client must agree first"
+   "No. Terms can never change"
   ],
-  "ans": 3,
+  "ans": 0,
   "why": "The manager can't change the agreement without the client's prior consent.",
   "no": [
+   null,
    "Notice isn't consent.",
    "Silence doesn't become consent.",
-   "They can, if the client agrees first.",
-   null
+   "They can, if the client agrees first."
   ],
   "cite": "PMS Regs 2026, Third Schedule, para 11",
   "ch": "PMS",
@@ -45083,16 +44997,16 @@
   "q": "How far does the client's liability go?",
   "opts": [
    "Up to double the investment",
-   "Up to the ₹1 crore invested",
    "To any amount that is lost",
+   "Up to the ₹1 crore invested",
    "Nothing at all is at risk"
   ],
-  "ans": 1,
+  "ans": 2,
   "why": "The agreement must limit the client's liability to the amount invested.",
   "no": [
    "It stops at the amount invested.",
-   null,
    "The agreement must cap it.",
+   null,
    "The invested money is at risk."
   ],
   "cite": "PMS Regs 2026, Third Schedule, para 16",
@@ -45126,17 +45040,17 @@
   "q": "Is the checker right?",
   "opts": [
    "Yes. The list applies to all clients",
-   "No. The list isn't binding here",
    "No. No agreement is needed at all",
-   "Yes, unless SEBI approves the draft"
+   "Yes, unless SEBI approves the draft",
+   "No. The list isn't binding here"
   ],
-  "ans": 1,
+  "ans": 3,
   "why": "SEBI's list of agreement contents doesn't apply to agreements with large value accredited investors.",
   "no": [
    "This kind of client is left out.",
-   null,
    "A written agreement is still needed.",
-   "No approval is asked for."
+   "No approval is asked for.",
+   null
   ],
   "cite": "PMS Regs 2026, Reg 15(1)(b)",
   "ch": "PMS",
@@ -45169,17 +45083,17 @@
   "q": "Is the checker right?",
   "opts": [
    "Yes. All client money must",
+   "No. That fund is excepted",
    "Yes, at least half of it",
-   "No. Such funds have no rules at all",
-   "No. That fund is excepted"
+   "No. Such funds have no rules at all"
   ],
-  "ans": 3,
+  "ans": 1,
   "why": "An eligible fund manager keeps funds in scheduled banks, unless the fund doesn't intend to invest in Indian securities.",
   "no": [
    "It doesn't apply if the fund won't buy Indian securities.",
+   null,
    "The rule has no half measure.",
-   "Other duties still apply.",
-   null
+   "Other duties still apply."
   ],
   "cite": "PMS Regs 2026, Reg 11(1)(k)",
   "ch": "PMS",
@@ -45211,16 +45125,16 @@
   ],
   "q": "Which rules must these purchases follow?",
   "opts": [
-   "The FPI Regulations",
    "The Mutual Funds Regulations",
+   "The FPI Regulations",
    "The AIF Regulations",
    "None beyond the PMS contract"
   ],
-  "ans": 0,
+  "ans": 1,
   "why": "When such a fund buys Indian securities, the manager must follow the SEBI (FPI) Regulations, 2019.",
   "no": [
-   null,
    "The fund isn't an Indian mutual fund.",
+   null,
    "The fund isn't an Indian AIF.",
    "The FPI rules must be followed."
   ],
@@ -45256,65 +45170,22 @@
   "opts": [
    "Yes. ₹5 crore is the only figure",
    "No. PRIM has no minimum",
-   "No. ₹2 crore is enough for PRIM",
-   "Yes, after the first year"
+   "Yes, after the first year",
+   "No. ₹2 crore is enough for PRIM"
   ],
-  "ans": 2,
+  "ans": 3,
   "why": "A firm that offers only PRIM needs a net worth of at least ₹2 crore at all times.",
   "no": [
    "That is for full portfolio management.",
    "It has one: ₹2 crore.",
-   null,
-   "The figure doesn't rise with time."
+   "The figure doesn't rise with time.",
+   null
   ],
   "cite": "PMS Regs 2026, Reg 31(1)(iii)(a)",
   "ch": "PMS",
   "status": "live",
   "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 31(1)(iii)(a)",
   "q1": "The applicant shall maintain minimum net worth … requirement of at least two crore rupees at all times",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 2,
-  "ref": "PMS/PRM/169",
-  "title": "Regular or direct?",
-  "facts": [
-   [
-    "Portfolio",
-    "PRIM"
-   ],
-   [
-    "Plan chosen",
-    "Regular plans, which pay a commission"
-   ],
-   [
-    "Manager",
-    "\"Same funds, after all\""
-   ]
-  ],
-  "q": "Is the choice allowed?",
-  "opts": [
-   "Yes. The funds are the same",
-   "Yes, if the commission is disclosed",
-   "No. PRIM can't hold mutual funds",
-   "No. Only direct plans can be used"
-  ],
-  "ans": 3,
-  "why": "PRIM money goes only into direct plans of mutual funds in India, including index funds and ETFs.",
-  "no": [
-   "The plan matters.",
-   "Disclosure doesn't open regular plans.",
-   "That is all it holds.",
-   null
-  ],
-  "cite": "PMS Regs 2026, Reg 32",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 32",
-  "q1": "shall invest funds of the client only in direct plans of mutual funds in India",
   "q2s": "",
   "q2": "",
   "as_of": "Dec 2026",
@@ -45340,16 +45211,16 @@
   ],
   "q": "Can SEBI do this?",
   "opts": [
-   "No. Notice is always needed",
    "Yes, as it recorded its reasons",
+   "No. Notice is always needed",
    "Yes, and no reasons are needed",
    "No, unless a court agrees"
   ],
-  "ans": 1,
+  "ans": 0,
   "why": "SEBI normally gives reasonable notice. It can skip this for reasons recorded in writing.",
   "no": [
-   "SEBI can skip it in investors' interest.",
    null,
+   "SEBI can skip it in investors' interest.",
    "Reasons must be recorded in writing.",
    "No court order is needed."
   ],
@@ -45362,5 +45233,4821 @@
   "q2": "",
   "as_of": "Dec 2026",
   "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/DEF/101",
+  "title": "Two hats, one company",
+  "facts": [
+   [
+    "Foreign investor",
+    "Holds some shares as FDI"
+   ],
+   [
+    "Also holds",
+    "Some shares as portfolio investment"
+   ],
+   [
+    "Company",
+    "The same Indian company"
+   ]
+  ],
+  "q": "Can it hold both kinds?",
+  "opts": [
+   "Yes, if there are two accounts",
+   "No. It must be one or the other",
+   "Yes, if both stay under 10 per cent",
+   "Yes, with the custodian's consent"
+  ],
+  "ans": 1,
+  "why": "In any one Indian company, a foreign investor holds either FDI or portfolio investment, not both.",
+  "no": [
+   "The number of accounts doesn't matter.",
+   null,
+   "One company, one kind of holding.",
+   "A custodian can't allow it."
+  ],
+  "cite": "RBI Foreign Investment MD, para 2.11.3",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 2.11.3",
+  "q1": "may hold foreign investment either as Foreign Direct Investment or as Foreign Portfolio Investment in any particular Indian company.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/DEF/102",
+  "title": "The name on the register",
+  "facts": [
+   [
+    "Registered shareholder",
+    "A resident Indian"
+   ],
+   [
+    "Declared beneficial owner",
+    "A company in Dubai"
+   ],
+   [
+    "Desk",
+    "\"It's domestic. The holder is Indian\""
+   ]
+  ],
+  "q": "How is this holding counted?",
+  "opts": [
+   "As domestic, by the name on record",
+   "Half domestic and half foreign",
+   "Not counted at all",
+   "As foreign investment"
+  ],
+  "ans": 3,
+  "why": "If a person outside India is declared as the beneficial owner, the holding counts as foreign, even in a resident's name.",
+  "no": [
+   "The declared beneficial interest decides it.",
+   "The whole interest is counted as foreign.",
+   "It counts as foreign investment.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 2.11.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 2.11.2",
+  "q1": "even though the investment may be made by a resident Indian citizen, the same shall be counted as foreign investment.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/DEF/103",
+  "title": "Counting shares that don't exist yet",
+  "facts": [
+   [
+    "Term",
+    "\"Fully diluted basis\""
+   ],
+   [
+    "Company",
+    "Has shares, and debentures that will convert"
+   ],
+   [
+    "Trainee",
+    "Counts only today's shares"
+   ]
+  ],
+  "q": "What should be counted?",
+  "opts": [
+   "Today's shares and all possible conversions",
+   "Only shares already issued today",
+   "Only shares held by foreigners now",
+   "Only shares that trade on an exchange"
+  ],
+  "ans": 0,
+  "why": "Fully diluted means the total shares there would be if everything that can convert did convert.",
+  "no": [
+   null,
+   "Shares that could still come are counted too.",
+   "The total covers everyone's shares.",
+   "Listing has nothing to do with it."
+  ],
+  "cite": "RBI Foreign Investment MD, para 2.8.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 2.8.2",
+  "q1": "the total number of shares that would be outstanding if all possible sources of conversion are exercised.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/DEF/104",
+  "title": "Adding up to the limit",
+  "facts": [
+   [
+    "Company",
+    "Limited to 49 per cent foreign holding"
+   ],
+   [
+    "Direct foreign holding",
+    "40 per cent"
+   ],
+   [
+    "Indirect foreign holding",
+    "12 per cent"
+   ]
+  ],
+  "q": "Is it within its limit?",
+  "opts": [
+   "Yes. Direct holding is only 40 per cent",
+   "Yes. Only the larger figure counts",
+   "No. The two are added together",
+   "No. Any indirect holding is banned"
+  ],
+  "ans": 2,
+  "why": "A sectoral cap covers direct and indirect foreign investment together. Here that is 52 per cent.",
+  "no": [
+   "Indirect foreign holding counts too.",
+   "They are added.",
+   null,
+   "It is allowed, but it counts."
+  ],
+  "cite": "RBI Foreign Investment MD, para 2.27",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 2.27",
+  "q1": "This shall be the composite limit for the investee Indian entity.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/DEF/105",
+  "title": "An Indian abroad",
+  "facts": [
+   [
+    "Person",
+    "Citizen of India"
+   ],
+   [
+    "Lives in",
+    "Kenya"
+   ],
+   [
+    "Question",
+    "What does FEMA call this person?"
+   ]
+  ],
+  "q": "Which term fits?",
+  "opts": [
+   "Overseas Citizen of India",
+   "Foreign portfolio investor",
+   "Non-Resident Indian",
+   "Resident Indian citizen"
+  ],
+  "ans": 2,
+  "why": "An NRI is a person living outside India who is a citizen of India.",
+  "no": [
+   "An OCI holds an OCI card and isn't an Indian citizen.",
+   "That needs a registration.",
+   null,
+   "This person lives outside India."
+  ],
+  "cite": "RBI Foreign Investment MD, para 2.23",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 2.23",
+  "q1": "is an individual resident outside India who is citizen of India.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/DEF/106",
+  "title": "Old fund, new rules",
+  "facts": [
+   [
+    "Fund",
+    "Set up as a trust, registered under the 1996 venture capital fund rules"
+   ],
+   [
+    "Desk",
+    "Calls it an \"Investment Vehicle\""
+   ],
+   [
+    "Rulebook",
+    "RBI's foreign investment direction"
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "No. It is left out of that term",
+   "Yes. Every SEBI fund is one",
+   "Yes, because it is a trust",
+   "No. Only mutual funds are"
+  ],
+  "ans": 0,
+  "why": "Investment vehicles are REITs, InvITs and AIFs. A fund under the 1996 venture capital rules isn't one.",
+  "no": [
+   null,
+   "REITs, InvITs and AIFs are. This kind isn't.",
+   "The form doesn't bring it in.",
+   "Mutual funds aren't on the list either."
+  ],
+  "cite": "RBI Foreign Investment MD, para 2.19.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 2.19.1",
+  "q1": "will not be considered as an Investment Vehicle for the purpose of the NDI Rules and this Master Direction.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "FDI/PRO/107",
+  "title": "A flutter on the river",
+  "facts": [
+   [
+    "Indian company",
+    "Runs a casino"
+   ],
+   [
+    "Foreign buyer",
+    "Wants 10 per cent"
+   ],
+   [
+    "Route suggested",
+    "Government approval"
+   ]
+  ],
+  "q": "Can the foreign buyer invest?",
+  "opts": [
+   "Yes, with Government approval",
+   "Yes, up to 24 per cent as FDI",
+   "Yes, if the casino is licensed",
+   "No. The sector is closed"
+  ],
+  "ans": 3,
+  "why": "Gambling and betting, including casinos, is closed to foreign direct investment.",
+  "no": [
+   "Approval can't open a prohibited sector.",
+   "No FDI is allowed there.",
+   "A licence doesn't change it.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 3.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 3.1",
+  "q1": "Gambling and betting including casinos.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "FDI/PRO/108",
+  "title": "Savings circle",
+  "facts": [
+   [
+    "Indian company",
+    "Runs a chit fund"
+   ],
+   [
+    "Investor",
+    "A foreign company"
+   ],
+   [
+    "Stake",
+    "5 per cent"
+   ]
+  ],
+  "q": "Is this FDI allowed?",
+  "opts": [
+   "Yes, as the stake is small",
+   "No. Chit funds are closed to FDI",
+   "Yes, up to 49 per cent",
+   "Yes, under the automatic route"
+  ],
+  "ans": 1,
+  "why": "Chit funds are on the prohibited list, with lotteries, Nidhi companies and a few others.",
+  "no": [
+   "No size is small enough.",
+   null,
+   "There is no limit to use. The sector is closed.",
+   "No route is open."
+  ],
+  "cite": "RBI Foreign Investment MD, para 3.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 3.1",
+  "q1": "Chit funds Nidhi company",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/PRO/109",
+  "title": "Building flats, not trading land",
+  "facts": [
+   [
+    "Indian company",
+    "Builds housing townships"
+   ],
+   [
+    "Foreign investor",
+    "Wants to invest"
+   ],
+   [
+    "Trainee",
+    "\"Real estate is prohibited\""
+   ]
+  ],
+  "q": "Is the trainee right?",
+  "opts": [
+   "No. Building townships isn't barred",
+   "Yes. All property work is barred",
+   "Yes, unless the flats are rented",
+   "No. All real estate work is open"
+  ],
+  "ans": 0,
+  "why": "The bar on \"real estate business\" doesn't cover townships, homes, offices, roads or bridges.",
+  "no": [
+   null,
+   "Only dealing in land for profit and farm houses are barred.",
+   "Construction itself is allowed.",
+   "Trading in land for profit is closed."
+  ],
+  "cite": "RBI Foreign Investment MD, para 3.1, Explanation",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 3.1, Explanation",
+  "q1": "shall not include development of townships, construction of residential or commercial premises, roads or bridges",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/PRO/110",
+  "title": "Help with the paperwork of property",
+  "facts": [
+   [
+    "Indian company",
+    "A real estate broker"
+   ],
+   [
+    "It earns",
+    "Fees for finding buyers"
+   ],
+   [
+    "Foreign parent",
+    "Wants 100 per cent"
+   ]
+  ],
+  "q": "Is that allowed?",
+  "opts": [
+   "No. Real estate is prohibited",
+   "Yes, but only up to 49 per cent",
+   "Yes, without prior approval",
+   "Yes, with Government approval"
+  ],
+  "ans": 2,
+  "why": "Real estate broking isn't \"real estate business\". It is open to 100 per cent foreign investment on the automatic route.",
+  "no": [
+   "Broking services are left out of that term.",
+   "100 per cent is allowed.",
+   null,
+   "It is under the automatic route."
+  ],
+  "cite": "RBI Foreign Investment MD, para 2.26, Explanation",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 2.26, Explanation",
+  "q1": "100% foreign investment is allowed in real estate broking services under automatic route.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/PRO/111",
+  "title": "Rolling tobacco",
+  "facts": [
+   [
+    "Indian company",
+    "Makes cigarettes"
+   ],
+   [
+    "Foreign group",
+    "Offers to buy half"
+   ],
+   [
+    "Reason",
+    "Better machines"
+   ]
+  ],
+  "q": "Can it take the money as FDI?",
+  "opts": [
+   "Yes, up to half",
+   "No. Cigarette making is closed",
+   "Yes, if all output is exported",
+   "Yes, if RBI is told in advance"
+  ],
+  "ans": 1,
+  "why": "Making cigars, cigarettes and tobacco substitutes is closed to foreign investment.",
+  "no": [
+   "No share is allowed.",
+   null,
+   "Exporting doesn't open the sector.",
+   "Telling RBI doesn't open it."
+  ],
+  "cite": "RBI Foreign Investment MD, para 3.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 3.1",
+  "q1": "Manufacturing of Cigars, cheroots, cigarillos and cigarettes, of tobacco or of tobacco substitutes.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/PRO/112",
+  "title": "Only the brand name",
+  "facts": [
+   [
+    "Indian company",
+    "Runs a lottery"
+   ],
+   [
+    "Foreign company",
+    "Won't invest, but will license its brand"
+   ],
+   [
+    "Fee",
+    "A yearly royalty"
+   ]
+  ],
+  "q": "Is the brand licence allowed?",
+  "opts": [
+   "Yes. No shares are bought",
+   "Yes, for up to five years",
+   "Yes, if the fee is small",
+   "No. That is barred too"
+  ],
+  "ans": 3,
+  "why": "For lotteries, gambling and betting, foreign brand, franchise and management deals are barred too, not only investment.",
+  "no": [
+   "Technology and brand tie-ups are barred as well.",
+   "No period is allowed.",
+   "The size of the fee doesn't matter.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 3.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 3.1",
+  "q1": "is also prohibited for lottery business and gambling and betting activities",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FDI/PRO/113",
+  "title": "The bank everyone owns",
+  "facts": [
+   [
+    "Investor",
+    "A multilateral development bank"
+   ],
+   [
+    "India",
+    "Is a member"
+   ],
+   [
+    "One other member",
+    "Shares a land border with India"
+   ]
+  ],
+  "q": "Does the land border rule catch it?",
+  "opts": [
+   "Yes, because of that one member",
+   "Yes, unless India chairs it",
+   "No. The rule covers only people",
+   "No. It isn't tied to one country"
+  ],
+  "ans": 3,
+  "why": "A multilateral bank or fund with India as a member isn't treated as an entity of any one country.",
+  "no": [
+   "Such a bank isn't treated as belonging to any country.",
+   "India only needs to be a member.",
+   "It covers entities too.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 3.2.1, proviso",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 3.2.1, proviso",
+  "q1": "shall not be treated as an entity of a particular country",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/PRO/115",
+  "title": "A plant for defence parts",
+  "facts": [
+   [
+    "Investor",
+    "A company incorporated in Pakistan"
+   ],
+   [
+    "Indian target",
+    "Makes defence equipment"
+   ],
+   [
+    "It offers",
+    "To seek Government approval"
+   ]
+  ],
+  "q": "Can approval make this possible?",
+  "opts": [
+   "Yes. Approval covers any sector",
+   "No. That sector stays closed to it",
+   "Yes, up to 26 per cent",
+   "Yes, if a bank guarantees it"
+  ],
+  "ans": 1,
+  "why": "A Pakistani investor needs Government approval for any sector, and can't invest in defence, space or atomic energy at all.",
+  "no": [
+   "Defence, space and atomic energy are left out.",
+   null,
+   "No stake is allowed.",
+   "A guarantee changes nothing."
+  ],
+  "cite": "RBI Foreign Investment MD, para 3.3",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 3.3",
+  "q1": "invest in sectors/ activities other than defence, space, atomic energy",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "FDI/INS/116",
+  "title": "A warrant to buy later",
+  "facts": [
+   [
+    "Indian company",
+    "Issues share warrants to a foreign investor"
+   ],
+   [
+    "Paid now",
+    "10 per cent of the price"
+   ],
+   [
+    "Rest",
+    "Next year"
+   ]
+  ],
+  "q": "Is enough being paid up front?",
+  "opts": [
+   "Yes. Any amount will do",
+   "No. All of it is due now",
+   "No. At least 25 per cent is due",
+   "No. At least half is due now"
+  ],
+  "ans": 2,
+  "why": "For share warrants, 25 per cent is paid up front and the rest within eighteen months.",
+  "no": [
+   "There is a minimum.",
+   "The rest can follow within eighteen months.",
+   null,
+   "The minimum is a quarter."
+  ],
+  "cite": "RBI Foreign Investment MD, para 4.4.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 4.4.2",
+  "q1": "At least twenty five percent of the consideration has to be received upfront and the balance amount within eighteen months of issuance of share warrants.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/INS/117",
+  "title": "The slow balance",
+  "facts": [
+   [
+    "Share warrants issued",
+    "1 January 2025"
+   ],
+   [
+    "Paid at issue",
+    "25 per cent"
+   ],
+   [
+    "Balance paid",
+    "1 December 2026"
+   ]
+  ],
+  "q": "Was the balance on time?",
+  "opts": [
+   "No. It had eighteen months",
+   "Yes. It had twenty-four months",
+   "No. It had twelve months",
+   "Yes. There is no time limit"
+  ],
+  "ans": 0,
+  "why": "The balance on share warrants must come within eighteen months of issue.",
+  "no": [
+   null,
+   "The limit is eighteen.",
+   "Twelve is for partly paid shares.",
+   "There is one."
+  ],
+  "cite": "RBI Foreign Investment MD, para 4.4.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 4.4.2",
+  "q1": "the balance amount within eighteen months of issuance of share warrants.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "FDI/INS/118",
+  "title": "Convertible, if we feel like it",
+  "facts": [
+   [
+    "Instrument",
+    "Preference shares"
+   ],
+   [
+    "Terms",
+    "The investor may choose to convert"
+   ],
+   [
+    "Company",
+    "Reports them as FDI"
+   ]
+  ],
+  "q": "Is the company right?",
+  "opts": [
+   "Yes. Preference shares are equity",
+   "No. They are treated as debt",
+   "Yes, once the investor converts",
+   "No. They can't be issued at all"
+  ],
+  "ans": 1,
+  "why": "Preference shares count as equity instruments only if they must convert, in full. Others are debt.",
+  "no": [
+   "Only those that must convert fully are.",
+   null,
+   "The terms at issue decide how they are treated.",
+   "They can, under the borrowing rules."
+  ],
+  "cite": "RBI Foreign Investment MD, para 4.7.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 4.7.2",
+  "q1": "which are not fully, compulsorily and mandatorily convertible preference shares are debt instruments",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/INS/120",
+  "title": "Out after six months",
+  "facts": [
+   [
+    "Shares issued",
+    "January, with an option to exit"
+   ],
+   [
+    "Option used",
+    "July, the same year"
+   ],
+   [
+    "Sector rule",
+    "None"
+   ]
+  ],
+  "q": "What is the problem?",
+  "opts": [
+   "Options need three years",
+   "Nothing. Six months is enough",
+   "Only residents can have options",
+   "The one-year lock-in isn't over"
+  ],
+  "ans": 3,
+  "why": "Shares with an exit option carry a lock-in of at least one year, or longer if the sector says so.",
+  "no": [
+   "One year is the general minimum.",
+   "The minimum is one year.",
+   "Foreign investors can have them.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 4.8",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 4.8",
+  "q1": "subject to a minimum lock-in period of one year or as prescribed for the specific sector, whichever is higher",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/INS/121",
+  "title": "We'll decide the ratio later",
+  "facts": [
+   [
+    "Instrument",
+    "Debentures that must convert into shares"
+   ],
+   [
+    "Conversion price",
+    "\"To be agreed on conversion\""
+   ],
+   [
+    "Investor",
+    "Foreign"
+   ]
+  ],
+  "q": "What must be fixed at the start?",
+  "opts": [
+   "The price or its formula",
+   "Nothing. It can be agreed later",
+   "Only the date of conversion",
+   "The market price on conversion day"
+  ],
+  "ans": 0,
+  "why": "For convertible instruments the price, or a formula for it, must be fixed when they are issued.",
+  "no": [
+   null,
+   "It must be set at issue.",
+   "The price or formula is needed.",
+   "Nobody can know that at the start."
+  ],
+  "cite": "RBI Foreign Investment MD, para 8.1.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 8.1.2",
+  "q1": "the price/ conversion formula of the instrument is required to be determined upfront at the time of issue of the instrument.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/INS/122",
+  "title": "Converting on the cheap",
+  "facts": [
+   [
+    "Fair value when issued",
+    "₹200 a share"
+   ],
+   [
+    "Fair value today",
+    "₹120"
+   ],
+   [
+    "Company plans",
+    "To convert at ₹120"
+   ]
+  ],
+  "q": "Can it convert at ₹120?",
+  "opts": [
+   "Yes. Today's value is what counts",
+   "Yes, if the investor agrees",
+   "No. ₹200 is the lowest price",
+   "No. ₹160 is the lowest price"
+  ],
+  "ans": 2,
+  "why": "The conversion price can't be below the fair value worked out when the instrument was issued.",
+  "no": [
+   "The value at issue sets the floor.",
+   "Agreement can't go below the floor.",
+   null,
+   "The two values aren't averaged."
+  ],
+  "cite": "RBI Foreign Investment MD, para 8.1.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 8.1.2",
+  "q1": "should not in any case be lower than the fair value worked out, at the time of issuance of such instruments",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "FDI/RTE/123",
+  "title": "Not on any list",
+  "facts": [
+   [
+    "Indian company",
+    "Makes toys"
+   ],
+   [
+    "Its sector",
+    "Not named in Schedule I and not prohibited"
+   ],
+   [
+    "Foreign parent",
+    "Wants 100 per cent"
+   ]
+  ],
+  "q": "What is allowed?",
+  "opts": [
+   "Up to 49 per cent, with no prior approval",
+   "100 per cent, with Government approval",
+   "100 per cent, with no prior approval",
+   "Nothing, until the sector is listed"
+  ],
+  "ans": 2,
+  "why": "A sector that is neither listed nor prohibited is open to 100 per cent on the automatic route, except financial services.",
+  "no": [
+   "The full 100 per cent is open.",
+   "No approval is needed for such sectors.",
+   null,
+   "Being unlisted here means it is open."
+  ],
+  "cite": "RBI Foreign Investment MD, para 5.2.3",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 5.2.3",
+  "q1": "in sectors/ activities not listed in Schedule I of the NDI Rules and not prohibited",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/RTE/125",
+  "title": "Where do we apply?",
+  "facts": [
+   [
+    "Investment",
+    "Needs Government approval"
+   ],
+   [
+    "Company",
+    "Drafting a letter to RBI"
+   ],
+   [
+    "Question",
+    "Where does the application go?"
+   ]
+  ],
+  "q": "Which is the right place?",
+  "opts": [
+   "The foreign investment portal",
+   "RBI's regional office",
+   "SEBI's intermediary portal",
+   "The company's own bank branch"
+  ],
+  "ans": 0,
+  "why": "Applications for Government approval go through the Foreign Investment Facilitation Portal of DPIIT.",
+  "no": [
+   null,
+   "RBI doesn't take these applications.",
+   "That is for SEBI registrations.",
+   "The bank handles reporting, not this."
+  ],
+  "cite": "RBI Foreign Investment MD, para 5.1.3",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 5.1.3",
+  "q1": "may make applications for Government approval on the Foreign Investment Facilitation Portal (FIFP)",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/RTE/126",
+  "title": "A company that only holds shares",
+  "facts": [
+   [
+    "Indian company",
+    "Only invests in other Indian companies"
+   ],
+   [
+    "NBFC registration",
+    "None"
+   ],
+   [
+    "Foreign investor",
+    "Wants 60 per cent"
+   ]
+  ],
+  "q": "What does the investment need?",
+  "opts": [
+   "Nothing. It is automatic",
+   "RBI registration of the investor",
+   "A listing on an exchange first",
+   "Prior Government approval"
+  ],
+  "ans": 3,
+  "why": "Foreign investment in an investing company that isn't a registered NBFC needs Government approval.",
+  "no": [
+   "That is for investing companies registered as NBFCs.",
+   "The approval is from the Government.",
+   "Listing isn't asked for.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 5.2.6.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 5.2.6.1",
+  "q1": "both engaged in the activity of investing in the capital of other Indian entities, will require prior Government approval.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/RTE/127",
+  "title": "A company with nothing in it yet",
+  "facts": [
+   [
+    "Indian company",
+    "No business and no investments yet"
+   ],
+   [
+    "Plans",
+    "To enter an automatic route sector without conditions"
+   ],
+   [
+    "Foreign money",
+    "Ready"
+   ]
+  ],
+  "q": "Does it need Government approval?",
+  "opts": [
+   "Yes. Shell companies always do",
+   "No. It can take the money now",
+   "Yes, until it has made a profit",
+   "No, whatever it plans to do"
+  ],
+  "ans": 1,
+  "why": "A company with no operations can take foreign money automatically if its planned activity is on the automatic route.",
+  "no": [
+   "Not if the planned activity is on the automatic route.",
+   null,
+   "Profit isn't a test.",
+   "Approval route activities do need it."
+  ],
+  "cite": "RBI Foreign Investment MD, para 5.2.7",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 5.2.7",
+  "q1": "an Indian company which does not have any operations and also has not made any downstream investment, may receive investment",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/RTE/128",
+  "title": "Our auditors only",
+  "facts": [
+   [
+    "Foreign investor",
+    "Insists on its own global audit firm"
+   ],
+   [
+    "Indian company",
+    "Agrees"
+   ],
+   [
+    "Auditor appointed",
+    "That firm alone"
+   ]
+  ],
+  "q": "What is missing?",
+  "opts": [
+   "A second auditor from another network",
+   "Nothing. The investor may choose",
+   "RBI's approval of the firm",
+   "A government auditor"
+  ],
+  "ans": 0,
+  "why": "If a foreign investor picks an auditor with an international network, the audit must be joint, with one auditor outside that network.",
+  "no": [
+   null,
+   "It may, but then the audit must be joint.",
+   "RBI doesn't approve auditors here.",
+   "Any auditor outside the network will do."
+  ],
+  "cite": "RBI Foreign Investment MD, para 5.2.9",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 5.2.9",
+  "q1": "should be carried out as joint audit wherein one of the auditors is not part of the same network.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "FDI/RTE/129",
+  "title": "Counting the capital twice",
+  "facts": [
+   [
+    "Sector rule",
+    "A minimum capital from foreign investors"
+   ],
+   [
+    "Buyer",
+    "Paid ₹50 crore to an existing shareholder"
+   ],
+   [
+    "Company",
+    "Received nothing"
+   ]
+  ],
+  "q": "Does the ₹50 crore count towards the minimum?",
+  "opts": [
+   "Yes. It is foreign money",
+   "Yes, half of it",
+   "No. The company didn't get it",
+   "Yes, if the buyer is a parent"
+  ],
+  "ans": 2,
+  "why": "Minimum capital counts only what the company receives on issuing shares, including the premium.",
+  "no": [
+   "It must reach the company.",
+   "None of it counts.",
+   null,
+   "Who the buyer is doesn't matter."
+  ],
+  "cite": "RBI Foreign Investment MD, para 5.2.5",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 5.2.5",
+  "q1": "it should be received by the company upon issue of such instruments to a person resident outside India.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/RIG/130",
+  "title": "Rights at a discount to locals",
+  "facts": [
+   [
+    "Unlisted Indian company",
+    "Making a rights issue"
+   ],
+   [
+    "Price to residents",
+    "₹150"
+   ],
+   [
+    "Price to foreign holders",
+    "₹120"
+   ]
+  ],
+  "q": "Is this pricing allowed?",
+  "opts": [
+   "Yes. The company sets the price",
+   "No. Foreigners can't pay less",
+   "Yes, if the board approves",
+   "No. Rights issues exclude foreigners"
+  ],
+  "ans": 1,
+  "why": "In an unlisted company, foreign holders can't be offered rights at a lower price than residents.",
+  "no": [
+   "Not below what residents pay.",
+   null,
+   "The board can't allow it.",
+   "They can take part."
+  ],
+  "cite": "RBI Foreign Investment MD, para 6.12.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 6.12.1",
+  "q1": "should not be at a price less than the price offered to persons resident in India",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/RIG/131",
+  "title": "Rights in a listed company",
+  "facts": [
+   [
+    "Listed Indian company",
+    "Making a rights issue"
+   ],
+   [
+    "Foreign holder",
+    "Asks who sets the price"
+   ],
+   [
+    "Desk",
+    "Unsure"
+   ]
+  ],
+  "q": "Who sets the price for the foreign holder?",
+  "opts": [
+   "RBI",
+   "A merchant banker's valuation",
+   "The highest price of the last year",
+   "The company"
+  ],
+  "ans": 3,
+  "why": "For a listed company, rights go to foreign holders at the price the company decides.",
+  "no": [
+   "RBI doesn't set rights prices.",
+   "That isn't required for listed rights issues.",
+   "There is no such rule.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 6.12.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 6.12.1",
+  "q1": "shall be at a price determined by the company",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/RIG/132",
+  "title": "Bonus on a holding that can't go home",
+  "facts": [
+   [
+    "Original shares",
+    "Held on a non-repatriation basis"
+   ],
+   [
+    "Bonus shares",
+    "Received this month"
+   ],
+   [
+    "Investor",
+    "Wants to send the sale money abroad"
+   ]
+  ],
+  "q": "Can the bonus shares be treated differently?",
+  "opts": [
+   "Yes. Bonus shares are free",
+   "Yes, after one year",
+   "Yes, if tax has been paid",
+   "No. They follow the original shares"
+  ],
+  "ans": 3,
+  "why": "Rights and bonus shares carry the same conditions as the original holding, including on sending money abroad.",
+  "no": [
+   "Free or not, the same limits apply.",
+   "Time doesn't change it.",
+   "Tax doesn't change it either.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 6.12.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 6.12.1",
+  "q1": "will be subject to the same conditions including restrictions in regard to repatriability as applicable to the original holding",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/RIG/133",
+  "title": "The rights arrived after the move",
+  "facts": [
+   [
+    "Person",
+    "Lived in India when the rights were issued"
+   ],
+   [
+    "Now",
+    "Lives in Canada"
+   ],
+   [
+    "Uses the right",
+    "Today"
+   ]
+  ],
+  "q": "On what basis are the new shares held?",
+  "opts": [
+   "Repatriation",
+   "Non-repatriation",
+   "As a foreign portfolio investor",
+   "They can't use the right now"
+  ],
+  "ans": 1,
+  "why": "Someone who got the right as a resident, and uses it after moving abroad, holds the shares on a non-repatriation basis.",
+  "no": [
+   "The right came while they were resident.",
+   null,
+   "That needs a registration.",
+   "They can use it."
+  ],
+  "cite": "RBI Foreign Investment MD, para 6.12.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 6.12.2",
+  "q1": "can hold the equity instruments so acquired on exercising the right on a non-repatriation basis.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/ESO/134",
+  "title": "Options for a colleague abroad",
+  "facts": [
+   [
+    "Indian company",
+    "Gives stock options to staff of its overseas subsidiary"
+   ],
+   [
+    "Sector",
+    "Automatic route"
+   ],
+   [
+    "Scheme",
+    "Follows the law"
+   ]
+  ],
+  "q": "Is this allowed?",
+  "opts": [
+   "No. Only resident staff can have options",
+   "Yes, and sector caps don't matter",
+   "Yes, within the sector's cap",
+   "Yes, but only to directors"
+  ],
+  "ans": 2,
+  "why": "An Indian company can give options to overseas staff of its group, as long as the sector's cap is respected.",
+  "no": [
+   "Staff of an overseas subsidiary can too.",
+   "The cap still applies.",
+   null,
+   "Employees can have them as well."
+  ],
+  "cite": "RBI Foreign Investment MD, para 6.13.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 6.13.1",
+  "q1": "are in compliance with the sectoral cap applicable to the said company",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/ESO/135",
+  "title": "One employee needs more",
+  "facts": [
+   [
+    "Company's sector",
+    "Automatic route"
+   ],
+   [
+    "Employee",
+    "A citizen of Bangladesh, living abroad"
+   ],
+   [
+    "Offer",
+    "Stock options"
+   ]
+  ],
+  "q": "What is needed first?",
+  "opts": [
+   "Government approval",
+   "Nothing. The sector is automatic",
+   "RBI registration",
+   "A one-year wait"
+  ],
+  "ans": 0,
+  "why": "Options for citizens of Bangladesh or Pakistan need prior Government approval.",
+  "no": [
+   null,
+   "This employee's citizenship brings in approval.",
+   "The approval is from the Government.",
+   "There is no waiting rule."
+  ],
+  "cite": "RBI Foreign Investment MD, para 6.13.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 6.13.1",
+  "q1": "to a citizen of Bangladesh or Pakistan shall require prior government approval.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/ESO/136",
+  "title": "Reporting the options",
+  "facts": [
+   [
+    "Options issued to overseas staff",
+    "1 March"
+   ],
+   [
+    "Reported to RBI",
+    "20 May"
+   ],
+   [
+    "Form",
+    "ESOP"
+   ]
+  ],
+  "q": "Was the report on time?",
+  "opts": [
+   "Yes. It had ninety days",
+   "No. It was due in thirty days",
+   "Yes. It is due once a year",
+   "No. It was due in seven days"
+  ],
+  "ans": 1,
+  "why": "Form ESOP is filed within thirty days of issuing the options.",
+  "no": [
+   "The limit is thirty days.",
+   null,
+   "It is due after each issue.",
+   "The limit is thirty days."
+  ],
+  "cite": "RBI FEMA 395, Reg 4(4)",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "FEMA 395/2019-RB, Payment and Reporting Regulations (amended to 13 June 2026), Regulation 4(4)",
+  "q1": "shall file Form-ESOP, within 30 days from the date of issue of employees' stock option.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/CON/138",
+  "title": "How long can a note run?",
+  "facts": [
+   [
+    "Convertible note issued",
+    "2026"
+   ],
+   [
+    "Investor",
+    "Hasn't chosen shares or repayment"
+   ],
+   [
+    "Start-up",
+    "\"You have forever\""
+   ]
+  ],
+  "q": "What is the longest it can run?",
+  "opts": [
+   "Five years",
+   "Eighteen months",
+   "No limit at all",
+   "Ten years"
+  ],
+  "ans": 3,
+  "why": "A convertible note must turn into shares or be repaid within ten years of issue.",
+  "no": [
+   "The limit is now ten.",
+   "That is for share warrants.",
+   "It must convert or be repaid within ten years.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 6.14.8",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 6.14.8",
+  "q1": "may either be converted to equity shares or repaid within 10 years from the date of the issue at the option of the holder.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/CON/139",
+  "title": "The note is issued. Now what?",
+  "facts": [
+   [
+    "Start-up",
+    "Issued a convertible note to a foreign investor"
+   ],
+   [
+    "Date",
+    "5 June"
+   ],
+   [
+    "Form",
+    "CN"
+   ]
+  ],
+  "q": "By when must it report to RBI?",
+  "opts": [
+   "Within thirty days",
+   "Within sixty days",
+   "By 15 July each year",
+   "Only when it converts"
+  ],
+  "ans": 0,
+  "why": "Form CN is filed within thirty days of issuing the note.",
+  "no": [
+   null,
+   "Sixty days is for FC-TRS.",
+   "That is the FLA return.",
+   "The issue itself is reported."
+  ],
+  "cite": "RBI FEMA 395, Reg 4(12)",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "FEMA 395/2019-RB, Payment and Reporting Regulations (amended to 13 June 2026), Regulation 4(12)",
+  "q1": "shall file Form CN within 30 days of such issue.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/TRF/140",
+  "title": "A quarter later",
+  "facts": [
+   [
+    "Resident sells shares to a foreign buyer",
+    "₹10 crore"
+   ],
+   [
+    "Paid now",
+    "₹8 crore"
+   ],
+   [
+    "Rest",
+    "₹2 crore in twelve months"
+   ]
+  ],
+  "q": "Is the delayed payment allowed?",
+  "opts": [
+   "No. All must be paid at once",
+   "No. Only 10 per cent can wait",
+   "Yes. It is within the limits",
+   "Yes, and any amount can wait"
+  ],
+  "ans": 2,
+  "why": "Up to 25 per cent of the price can be paid later, within eighteen months of the agreement.",
+  "no": [
+   "Up to 25 per cent can wait.",
+   "The limit is 25 per cent.",
+   null,
+   "Not more than 25 per cent."
+  ],
+  "cite": "RBI Foreign Investment MD, para 7.9.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 7.9.1",
+  "q1": "an amount not exceeding twenty five per cent of the total consideration, can be paid by the buyer on a deferred basis within a period not exceeding eighteen months",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/TRF/142",
+  "title": "A present for a nephew",
+  "facts": [
+   [
+    "Giver",
+    "Resident in India"
+   ],
+   [
+    "Receiver",
+    "Nephew living in London"
+   ],
+   [
+    "Gift",
+    "Shares of an Indian company"
+   ]
+  ],
+  "q": "What must the giver get first?",
+  "opts": [
+   "Nothing. Family gifts are free",
+   "SEBI's approval",
+   "RBI's approval",
+   "The Government's approval"
+  ],
+  "ans": 2,
+  "why": "A resident can gift shares to a person outside India only with RBI's prior approval, and other conditions apply.",
+  "no": [
+   "Gifts to someone abroad need approval.",
+   "The approval is RBI's.",
+   null,
+   "The rule names RBI."
+  ],
+  "cite": "RBI Foreign Investment MD, para 7.7.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 7.7.1",
+  "q1": "by way of gift with the prior approval of the RBI",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/TRF/143",
+  "title": "How generous can you be?",
+  "facts": [
+   [
+    "Gift",
+    "Shares worth USD 70,000"
+   ],
+   [
+    "From",
+    "Resident parent to a daughter abroad"
+   ],
+   [
+    "Other gifts abroad this year",
+    "None"
+   ]
+  ],
+  "q": "Is the amount within the limit?",
+  "opts": [
+   "No. USD 50,000 is the most",
+   "Yes. Close relatives have no limit",
+   "Yes. The limit is USD 250,000",
+   "No. The most is USD 10,000"
+  ],
+  "ans": 0,
+  "why": "Securities gifted to people abroad can't exceed USD 50,000 in value in a financial year.",
+  "no": [
+   null,
+   "Being relatives is a condition, not an exception.",
+   "The limit for this is USD 50,000.",
+   "The limit is USD 50,000."
+  ],
+  "cite": "RBI Foreign Investment MD, para 7.7.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 7.7.1",
+  "q1": "does not exceed the rupee equivalent of USD 50,000",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/TRF/144",
+  "title": "A gift going the other way",
+  "facts": [
+   [
+    "Giver",
+    "A foreign investor"
+   ],
+   [
+    "Receiver",
+    "A person living in India"
+   ],
+   [
+    "Gift",
+    "Shares of an Indian company"
+   ]
+  ],
+  "q": "Is RBI's approval needed?",
+  "opts": [
+   "Yes. All gifts need approval",
+   "Yes, above USD 50,000",
+   "Gifts of shares aren't allowed",
+   "No. This gift is allowed"
+  ],
+  "ans": 3,
+  "why": "A foreign investor can sell or gift shares to a person resident in India.",
+  "no": [
+   "This direction doesn't.",
+   "That limit is for gifts to people abroad.",
+   "They are.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 7.6.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 7.6.1",
+  "q1": "is permitted to transfer the same to a person resident in India by way of sale/ gift",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/TRF/145",
+  "title": "Foreigner to foreigner",
+  "facts": [
+   [
+    "Seller",
+    "A US company"
+   ],
+   [
+    "Buyer",
+    "A Japanese company"
+   ],
+   [
+    "Shares",
+    "Indian company, automatic route sector"
+   ]
+  ],
+  "q": "Can they do this without prior approval?",
+  "opts": [
+   "No. RBI must approve it",
+   "Yes",
+   "No. A resident must be in the middle",
+   "No. The Government must approve it"
+  ],
+  "ans": 1,
+  "why": "Shares can pass by sale or gift between two foreign investors. Approval is needed only where the sector needs it.",
+  "no": [
+   "No RBI approval is asked for.",
+   null,
+   "They can deal directly.",
+   "Only where the sector needs approval."
+  ],
+  "cite": "RBI Foreign Investment MD, para 7.1.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 7.1.1",
+  "q1": "may transfer by way of sale or gift the equity instruments of an Indian company or units held by him to any person resident outside India.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/PLE/146",
+  "title": "Shares as security for the company's loan",
+  "facts": [
+   [
+    "Foreign shareholder",
+    "Pledges its Indian shares"
+   ],
+   [
+    "To",
+    "A bank in India"
+   ],
+   [
+    "Loan is for",
+    "The same Indian company"
+   ]
+  ],
+  "q": "Is RBI's approval needed?",
+  "opts": [
+   "No, if the conditions are met",
+   "Yes. Every pledge needs it",
+   "Yes, for loans above ₹10 crore",
+   "No, and no conditions apply"
+  ],
+  "ans": 0,
+  "why": "Shares can be pledged to an Indian bank for a loan to that Indian company. Conditions include a certificate on how the loan is used.",
+  "no": [
+   null,
+   "This kind is allowed on conditions.",
+   "The rule sets no such amount.",
+   "The auditor must certify how the loan is used, for example."
+  ],
+  "cite": "RBI Foreign Investment MD, para 7.11.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 7.11.2",
+  "q1": "In favour of a bank in India to secure the credit facilities being extended to such Indian company for bona-fide purposes",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/PLE/147",
+  "title": "Borrow abroad, invest here",
+  "facts": [
+   [
+    "Foreign shareholder",
+    "Pledges Indian shares to an overseas bank"
+   ],
+   [
+    "Loan",
+    "For its own use"
+   ],
+   [
+    "Plan",
+    "Invest the money in India"
+   ]
+  ],
+  "q": "What is wrong?",
+  "opts": [
+   "Overseas banks can't take a pledge",
+   "Pledges need SEBI's approval",
+   "The money can't come back to India",
+   "Nothing is wrong with the plan"
+  ],
+  "ans": 2,
+  "why": "A loan from an overseas bank against Indian shares can be used only for real business abroad, not invested in India.",
+  "no": [
+   "They can, on conditions.",
+   "The condition here is about where the money goes.",
+   null,
+   "The use of the loan breaks a condition."
+  ],
+  "cite": "RBI Foreign Investment MD, para 7.11.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 7.11.2",
+  "q1": "loan is utilized for genuine business purposes overseas and not for any investments either directly or indirectly in India",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "FDI/PLE/148",
+  "title": "Any other pledge",
+  "facts": [
+   [
+    "Foreign shareholder",
+    "Wants to pledge Indian shares"
+   ],
+   [
+    "Lender",
+    "A private finance firm abroad, not a bank"
+   ],
+   [
+    "Rule",
+    "Fits none of the listed cases"
+   ]
+  ],
+  "q": "What is needed?",
+  "opts": [
+   "Only the company's consent",
+   "RBI's prior approval",
+   "A report within sixty days",
+   "Nothing. Pledges are free"
+  ],
+  "ans": 1,
+  "why": "A pledge that isn't one of the listed kinds needs RBI's prior approval.",
+  "no": [
+   "Consent isn't enough.",
+   null,
+   "Approval comes first.",
+   "Only the listed kinds are."
+  ],
+  "cite": "RBI Foreign Investment MD, para 7.11.3",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 7.11.3",
+  "q1": "Any other transfer by way of pledge would require the prior approval of the RBI",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/PRC/149",
+  "title": "Signing the first page",
+  "facts": [
+   [
+    "New Indian company",
+    "Being formed"
+   ],
+   [
+    "Foreign founder",
+    "Signs the memorandum of association"
+   ],
+   [
+    "Shares",
+    "Face value ₹10"
+   ]
+  ],
+  "q": "At what price are those shares issued?",
+  "opts": [
+   "A price set by a valuer",
+   "A price set by SEBI",
+   "Any price above ₹10",
+   "₹10, the face value"
+  ],
+  "ans": 3,
+  "why": "Shares taken by signing the memorandum are issued at face value.",
+  "no": [
+   "No valuation is used for founders' shares.",
+   "SEBI doesn't price these.",
+   "They are issued at face value.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 8.5",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 8.5",
+  "q1": "such investments shall be made at face value subject to entry route and sectoral caps.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FDI/PRC/151",
+  "title": "Shares for shares",
+  "facts": [
+   [
+    "Deal",
+    "Swap of shares between an Indian and a foreign company"
+   ],
+   [
+    "Value",
+    "₹40 lakh"
+   ],
+   [
+    "Valued by",
+    "A chartered accountant"
+   ]
+  ],
+  "q": "Is that valuer right for a swap?",
+  "opts": [
+   "Yes, as the value is small",
+   "Yes. Any accountant can do it",
+   "No. RBI must do the valuation",
+   "No. It needs a merchant banker"
+  ],
+  "ans": 3,
+  "why": "Every swap, whatever its size, is valued by a SEBI-registered merchant banker or a regulated investment banker abroad.",
+  "no": [
+   "The amount doesn't matter for swaps.",
+   "Swaps need a merchant or investment banker.",
+   "RBI doesn't value shares.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 8.4",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 8.4",
+  "q1": "irrespective of the amount, valuation will have to be made by a Merchant Banker registered with SEBI or an Investment Banker outside India",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FDI/PRC/152",
+  "title": "Money that stays here",
+  "facts": [
+   [
+    "Buyer",
+    "An NRI, on a non-repatriation basis"
+   ],
+   [
+    "Price",
+    "Below fair value"
+   ],
+   [
+    "Seller",
+    "A resident"
+   ]
+  ],
+  "q": "Do RBI's pricing rules stop this sale?",
+  "opts": [
+   "Yes. The price is too low",
+   "No. They don't apply to it",
+   "Yes, unless RBI approves",
+   "No, if it is above half of fair value"
+  ],
+  "ans": 1,
+  "why": "Pricing rules don't apply when a person outside India invests on a non-repatriation basis.",
+  "no": [
+   "The floor isn't used for non-repatriation purchases.",
+   null,
+   "No approval is needed for the price.",
+   "No such line exists."
+  ],
+  "cite": "RBI Foreign Investment MD, para 8.10.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 8.10.1",
+  "q1": "The pricing guidelines will not apply for investment in equity instruments by a person resident outside India on non-repatriation basis.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/LLP/153",
+  "title": "Partners from abroad",
+  "facts": [
+   [
+    "LLP",
+    "Works in a sector open to 100 per cent, no conditions"
+   ],
+   [
+    "Foreign company",
+    "Wants to put in capital"
+   ],
+   [
+    "Route",
+    "Automatic"
+   ]
+  ],
+  "q": "Can the LLP take the money?",
+  "opts": [
+   "No. LLPs can't take foreign money",
+   "Yes, but only up to 49 per cent",
+   "Yes",
+   "Yes, if it first becomes a company"
+  ],
+  "ans": 2,
+  "why": "Foreign money can go into an LLP where 100 per cent is allowed automatically with no performance conditions.",
+  "no": [
+   "They can, in such sectors.",
+   "No such limit applies here.",
+   null,
+   "It can stay an LLP."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 5, para 1.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 5, para 1.2",
+  "q1": "is permitted to contribute to the capital of an LLP operating in sectors/ activities where foreign investment up to 100 percent is permitted under automatic route",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/LLP/155",
+  "title": "The LLP's form",
+  "facts": [
+   [
+    "LLP received capital from abroad",
+    "10 May"
+   ],
+   [
+    "Reported",
+    "25 June"
+   ],
+   [
+    "Form",
+    "LLP (I)"
+   ]
+  ],
+  "q": "Was it on time?",
+  "opts": [
+   "No. It had thirty days",
+   "Yes. It had sixty days",
+   "Yes. It had until 15 July",
+   "No. It had ten days"
+  ],
+  "ans": 0,
+  "why": "Form LLP (I) is due within thirty days of receiving the money.",
+  "no": [
+   null,
+   "Sixty days is for Form LLP (II).",
+   "That is the yearly FLA return.",
+   "The limit is thirty days."
+  ],
+  "cite": "RBI FEMA 395, Reg 4(6)",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "FEMA 395/2019-RB, Payment and Reporting Regulations (amended to 13 June 2026), Regulation 4(6)",
+  "q1": "shall file Form LLP (I), within 30 days from the date of receipt of the amount of consideration.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/LLP/156",
+  "title": "A partner sells out",
+  "facts": [
+   [
+    "Deal",
+    "A foreign partner sells its LLP share to a resident"
+   ],
+   [
+    "Money received",
+    "1 August"
+   ],
+   [
+    "Form",
+    "LLP (II)"
+   ]
+  ],
+  "q": "By when is the form due?",
+  "opts": [
+   "Within thirty days",
+   "Within sixty days",
+   "Within seven days",
+   "By 15 July next year"
+  ],
+  "ans": 1,
+  "why": "Transfers of an LLP share between a resident and a non-resident go in Form LLP (II), within sixty days of the money coming in.",
+  "no": [
+   "Thirty days is for Form LLP (I).",
+   null,
+   "The limit is sixty.",
+   "That is the FLA return."
+  ],
+  "cite": "RBI FEMA 395, Reg 4(7)",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "FEMA 395/2019-RB, Payment and Reporting Regulations (amended to 13 June 2026), Regulation 4(7)",
+  "q1": "shall be filed in Form LLP(II) within 60 days from the date of receipt of funds.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FDI/NRI/157",
+  "title": "Which account gets the money?",
+  "facts": [
+   [
+    "Investor",
+    "NRI, on a non-repatriation basis"
+   ],
+   [
+    "Paid from",
+    "NRE account"
+   ],
+   [
+    "Now",
+    "Selling the shares"
+   ]
+  ],
+  "q": "Where must the sale money go?",
+  "opts": [
+   "Back to the NRE account",
+   "Any account abroad",
+   "A resident savings account",
+   "The NRO account"
+  ],
+  "ans": 3,
+  "why": "Sale money from non-repatriation investments goes only to the NRO account, whatever account paid for them.",
+  "no": [
+   "How it was paid doesn't matter.",
+   "This money can't be sent out as the investment's proceeds.",
+   "The rule names the NRO account.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 4, para 3.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 4, para 3.1",
+  "q1": "should be credited only to the NRO account of the investor, irrespective of the type of account from which the consideration was paid.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/NRI/159",
+  "title": "A farm from afar",
+  "facts": [
+   [
+    "Investor",
+    "NRI, non-repatriation basis"
+   ],
+   [
+    "Target",
+    "A company that runs a plantation"
+   ],
+   [
+    "Friend",
+    "\"It counts as domestic, so go ahead\""
+   ]
+  ],
+  "q": "Can the NRI buy the shares?",
+  "opts": [
+   "No. That business is off limits",
+   "Yes. It counts as domestic",
+   "Yes, up to 10 per cent",
+   "Yes, with the company's consent"
+  ],
+  "ans": 0,
+  "why": "Even without repatriation, NRIs can't invest in companies in farming or plantations, real estate business or Nidhi companies.",
+  "no": [
+   null,
+   "Some businesses are still closed to it.",
+   "No share is allowed.",
+   "Consent doesn't help."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 4, para 1.3",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 4, para 1.3",
+  "q1": "cannot invest in equity instruments or units of a Nidhi company or a company engaged in agricultural/ plantation activities",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/NRI/160",
+  "title": "Buying on the exchange from abroad",
+  "facts": [
+   [
+    "Investor",
+    "An individual living in Germany"
+   ],
+   [
+    "Basis",
+    "Repatriation"
+   ],
+   [
+    "Wants",
+    "12 per cent of a listed company, on the exchange"
+   ]
+  ],
+  "q": "Is this within the individual limit?",
+  "opts": [
+   "Yes. The limit is 24 per cent",
+   "Yes. The limit is 49 per cent",
+   "No. It must stay below 10 per cent",
+   "No. It must stay below 5 per cent"
+  ],
+  "ans": 2,
+  "why": "One individual abroad must hold less than 10 per cent. All such people together can hold up to 24 per cent.",
+  "no": [
+   "24 per cent is for all such people together.",
+   "The individual limit is below 10 per cent.",
+   null,
+   "The line is 10 per cent."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 3, para 1.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 3, para 1.1",
+  "q1": "The total holding by any individual person resident outside India shall be less than ten percent of the total paid-up equity capital",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/ISS/161",
+  "title": "Shares for a machine",
+  "facts": [
+   [
+    "Foreign supplier",
+    "Sent a new machine worth ₹5 crore"
+   ],
+   [
+    "Payment",
+    "Shares instead of cash"
+   ],
+   [
+    "Valuation",
+    "None made"
+   ]
+  ],
+  "q": "What is missing?",
+  "opts": [
+   "Nothing. The invoice is enough",
+   "A cash payment first",
+   "An independent valuation",
+   "RBI's own inspection"
+  ],
+  "ans": 2,
+  "why": "Shares can be issued against imported machines if a third party has valued them independently.",
+  "no": [
+   "A third party must value the machine.",
+   "Shares can be issued against machines.",
+   null,
+   "RBI doesn't inspect them."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 1, para 1.4.4",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 1, para 1.4.4",
+  "q1": "There is an independent valuation of the capital goods/ machineries/ equipment by a third party entity",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/ISS/162",
+  "title": "A used machine",
+  "facts": [
+   [
+    "Supplier abroad",
+    "Offers a second-hand machine"
+   ],
+   [
+    "Wants",
+    "Shares in return"
+   ],
+   [
+    "Value",
+    "Agreed by both"
+   ]
+  ],
+  "q": "Can shares be issued for it?",
+  "opts": [
+   "No. Used machines are left out",
+   "Yes, if it works well",
+   "Yes, at half the value",
+   "Yes, if both sides agree"
+  ],
+  "ans": 0,
+  "why": "Shares can be issued against imported capital goods, but not second-hand ones.",
+  "no": [
+   null,
+   "Second-hand machines are excluded.",
+   "No value is allowed.",
+   "Agreement doesn't change the rule."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 1, para 1.4.4",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 1, para 1.4.4",
+  "q1": "Import of capital goods/ machinery/ equipment (excluding second-hand machinery)",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FDI/ISS/165",
+  "title": "Costs before the company existed",
+  "facts": [
+   [
+    "Foreign parent",
+    "Spent USD 800,000 setting up its Indian subsidiary"
+   ],
+   [
+    "Subsidiary",
+    "Wants to issue shares for all of it"
+   ],
+   [
+    "5 per cent of authorised capital",
+    "USD 700,000"
+   ]
+  ],
+  "q": "How much can be covered by shares under this rule?",
+  "opts": [
+   "USD 800,000",
+   "USD 700,000",
+   "Nothing at all",
+   "USD 500,000"
+  ],
+  "ans": 3,
+  "why": "Shares for set-up costs are capped at 5 per cent of authorised capital or USD 500,000, whichever is less.",
+  "no": [
+   "There is a cap.",
+   "The lower of the two limits applies.",
+   "Set-up costs can be covered, within the cap.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 1, para 1.3.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 1, para 1.3.1",
+  "q1": "up to a limit of five per cent of its authorised capital (as defined in the Companies Act, 2013) or USD 500,000 whichever is less",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/DWN/167",
+  "title": "Exactly half",
+  "facts": [
+   [
+    "Foreign holding",
+    "Exactly 50 per cent"
+   ],
+   [
+    "Resident holding",
+    "50 per cent"
+   ],
+   [
+    "Question",
+    "Do foreigners \"own\" the company?"
+   ]
+  ],
+  "q": "Is it owned by foreigners?",
+  "opts": [
+   "Yes. Half is enough",
+   "No. It takes more than half",
+   "Yes, at any holding above 26 per cent",
+   "No. It takes 75 per cent"
+  ],
+  "ans": 1,
+  "why": "Ownership means holding more than 50 per cent. Control is a separate test.",
+  "no": [
+   "It must be more than 50 per cent.",
+   null,
+   "The line is more than 50 per cent.",
+   "More than 50 per cent is enough."
+  ],
+  "cite": "RBI Foreign Investment MD, para 9.1.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 9.1.1",
+  "q1": "is the beneficial holding of more than 50 percent of the equity instruments of such company.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/DWN/168",
+  "title": "Control without the shares",
+  "facts": [
+   [
+    "Foreign holding",
+    "40 per cent"
+   ],
+   [
+    "Agreement",
+    "Lets the foreign investor name most of the directors"
+   ],
+   [
+    "Company",
+    "\"We're Indian controlled\""
+   ]
+  ],
+  "q": "Is the company right?",
+  "opts": [
+   "No. The foreign investor controls it",
+   "Yes. 40 per cent is a minority",
+   "Yes, until it reaches 50 per cent",
+   "No. Any foreign holding is control"
+  ],
+  "ans": 0,
+  "why": "Control includes the right to appoint most of the directors, even through an agreement.",
+  "no": [
+   null,
+   "Control can come from an agreement.",
+   "That is the ownership test.",
+   "It is the right to pick most directors that matters."
+  ],
+  "cite": "RBI Foreign Investment MD, para 9.1.7",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 9.1.7",
+  "q1": "is the right to appoint majority of the directors or to control the management or policy decisions",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/DWN/169",
+  "title": "It was Indian when it bought",
+  "facts": [
+   [
+    "Company A",
+    "Bought 30 per cent of Company B while Indian owned"
+   ],
+   [
+    "This year",
+    "Company A became foreign owned"
+   ],
+   [
+    "Company A",
+    "\"We bought it as residents\""
+   ]
+  ],
+  "q": "What must Company A do now?",
+  "opts": [
+   "Nothing. The old status counts",
+   "Sell the holding at once",
+   "Report it within thirty days",
+   "Report it within one year"
+  ],
+  "ans": 2,
+  "why": "From the day the buyer becomes foreign owned, its earlier holdings count as downstream investment, reported in Form DI.",
+  "no": [
+   "It counts as downstream investment from the change.",
+   "Selling isn't asked for.",
+   null,
+   "The limit is thirty days."
+  ],
+  "cite": "RBI Foreign Investment MD, para 9.1.15, Explanation 1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 9.1.15, Explanation 1",
+  "q1": "shall require to be reported by the investor entity within 30 days from the date of such reclassification in form DI",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/DWN/170",
+  "title": "Two notices, one investment",
+  "facts": [
+   [
+    "Downstream investment",
+    "Made on 1 June"
+   ],
+   [
+    "Form DI to RBI",
+    "Filed"
+   ],
+   [
+    "DPIIT",
+    "Not told"
+   ]
+  ],
+  "q": "Is anything missing?",
+  "opts": [
+   "No. Form DI covers everyone",
+   "Yes. DPIIT must be told too",
+   "Yes. SEBI must be told as well",
+   "No, if the amount is small"
+  ],
+  "ans": 1,
+  "why": "The company making the investment files Form DI with RBI and also tells DPIIT, both within thirty days.",
+  "no": [
+   "DPIIT gets its own notice.",
+   null,
+   "The rule names DPIIT.",
+   "The size doesn't matter."
+  ],
+  "cite": "RBI FEMA 395, Reg 4(11)",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "FEMA 395/2019-RB, Payment and Reporting Regulations (amended to 13 June 2026), Regulation 4(11)",
+  "q1": "shall notify the Secretariat for Industrial Assistance, DPIIT within 30 days of such investment",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/DWN/171",
+  "title": "The yearly certificate",
+  "facts": [
+   [
+    "Foreign-owned Indian company",
+    "Has two subsidiaries below it"
+   ],
+   [
+    "Question",
+    "Who confirms the rules were followed"
+   ],
+   [
+    "How often",
+    "Not sure"
+   ]
+  ],
+  "q": "What must the company get?",
+  "opts": [
+   "A one-time letter from RBI",
+   "A certificate from each subsidiary's bank",
+   "Nothing, if no money moved this year",
+   "A yearly certificate from its auditor"
+  ],
+  "ans": 3,
+  "why": "The first-level company gets a certificate from its statutory auditor each year.",
+  "no": [
+   "RBI doesn't issue one.",
+   "The company's own statutory auditor gives it.",
+   "It is needed every year.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 9.7.1",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 9.7.1",
+  "q1": "shall obtain a certificate to this effect from its statutory auditor on an annual basis.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/DWN/172",
+  "title": "Using its own profits",
+  "facts": [
+   [
+    "Foreign-owned Indian company",
+    "Wants to buy into another company"
+   ],
+   [
+    "Money",
+    "Profits after tax, kept in reserves"
+   ],
+   [
+    "Desk",
+    "\"It must come from abroad\""
+   ]
+  ],
+  "q": "Can it use its own profits?",
+  "opts": [
+   "No. Only new money from abroad",
+   "Yes, and local loans too",
+   "No. Profits must go to shareholders",
+   "Yes"
+  ],
+  "ans": 3,
+  "why": "Such investment can be paid for with money from abroad or the company's own after-tax profits, but not local borrowing.",
+  "no": [
+   "Profits after tax are allowed as well.",
+   "Money borrowed in India isn't allowed.",
+   "They can be reinvested.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, para 9.3.7",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 9.3.7",
+  "q1": "internal accruals will mean profits transferred to reserve account after payment of taxes.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "FDI/REM/173",
+  "title": "Taking the money home",
+  "facts": [
+   [
+    "Foreign investor",
+    "Sold its shares"
+   ],
+   [
+    "Held on",
+    "A repatriation basis"
+   ],
+   [
+    "Price",
+    "Followed the pricing rules"
+   ]
+  ],
+  "q": "Can the bank send the money abroad?",
+  "opts": [
+   "No. RBI must approve it",
+   "Yes, after tax",
+   "Yes, before tax",
+   "No. It must stay for a year"
+  ],
+  "ans": 1,
+  "why": "A bank can send sale money abroad, net of tax, if the holding was repatriable and the pricing rules were followed.",
+  "no": [
+   "Not when the pricing rules were followed.",
+   null,
+   "Tax is taken off first.",
+   "There is no such wait."
+  ],
+  "cite": "RBI Foreign Investment MD, para 10.2.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 10.2.2",
+  "q1": "the security was held by the seller on repatriation basis",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "FDI/REM/174",
+  "title": "A question for RBI",
+  "facts": [
+   [
+    "Company",
+    "Unsure how a rule applies"
+   ],
+   [
+    "Plan",
+    "Write to RBI directly"
+   ],
+   [
+    "Bank",
+    "Its authorised dealer"
+   ]
+  ],
+  "q": "Whom should it ask first?",
+  "opts": [
+   "RBI's head office",
+   "SEBI",
+   "Its authorised dealer bank",
+   "The stock exchange"
+  ],
+  "ans": 2,
+  "why": "Questions on foreign investment go to the authorised dealer bank first. The bank writes to RBI if needed.",
+  "no": [
+   "The bank passes on what it can't answer.",
+   "These are foreign exchange rules.",
+   null,
+   "It doesn't answer these."
+  ],
+  "cite": "RBI Foreign Investment MD, para 11",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), para 11",
+  "q1": "may be made to the Authorized Dealer (AD) bank concerned.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/REP/175",
+  "title": "Late again",
+  "facts": [
+   [
+    "Form FC-GPR",
+    "Filed four months late"
+   ],
+   [
+    "Company",
+    "\"We've filed it, so it's done\""
+   ],
+   [
+    "Bank",
+    "Says something is still due"
+   ]
+  ],
+  "q": "What is still due?",
+  "opts": [
+   "A late submission fee",
+   "Nothing at all",
+   "A fresh issue of the shares",
+   "A new valuation of the company"
+  ],
+  "ans": 0,
+  "why": "Late reports carry a late submission fee, decided by RBI.",
+  "no": [
+   null,
+   "Late filing has a cost.",
+   "The shares stay valid.",
+   "The delay is what is charged."
+  ],
+  "cite": "RBI FEMA 395, Reg 5",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "FEMA 395/2019-RB, Payment and Reporting Regulations (amended to 13 June 2026), Regulation 5",
+  "q1": "shall be liable for payment of late submission fee",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FDI/REP/176",
+  "title": "Units sold to a foreign investor",
+  "facts": [
+   [
+    "Fund",
+    "An AIF, a trust"
+   ],
+   [
+    "Units issued to a foreign investor",
+    "3 March"
+   ],
+   [
+    "Form",
+    "InVI"
+   ]
+  ],
+  "q": "By when must it report?",
+  "opts": [
+   "Within sixty days",
+   "Within thirty days",
+   "Within one week",
+   "By 15 July each year"
+  ],
+  "ans": 1,
+  "why": "An investment vehicle files Form InVI within thirty days of issuing units to a person outside India.",
+  "no": [
+   "The limit is thirty.",
+   null,
+   "The limit is thirty days.",
+   "That is the FLA return."
+  ],
+  "cite": "RBI FEMA 395, Reg 4(10)",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "FEMA 395/2019-RB, Payment and Reporting Regulations (amended to 13 June 2026), Regulation 4(10)",
+  "q1": "shall file Form InVI within 30 days from the date of issue of units.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/REP/177",
+  "title": "One sale, three payments",
+  "facts": [
+   [
+    "Shares sold",
+    "With part of the price delayed"
+   ],
+   [
+    "Payments",
+    "Three, over a year"
+   ],
+   [
+    "Company",
+    "Plans one FC-TRS at the end"
+   ]
+  ],
+  "q": "When must it be reported?",
+  "opts": [
+   "Once, at the end",
+   "Once, at the start",
+   "Never, as it is a private sale",
+   "After each payment"
+  ],
+  "ans": 3,
+  "why": "Where payment is delayed, Form FC-TRS is filed on receipt of every tranche.",
+  "no": [
+   "Each tranche is reported.",
+   "Each tranche is reported.",
+   "Such transfers are reported.",
+   null
+  ],
+  "cite": "RBI FEMA 395, Reg 4(3)(c)",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "FEMA 395/2019-RB, Payment and Reporting Regulations (amended to 13 June 2026), Regulation 4(3)(c)",
+  "q1": "shall be reported in Form FC-TRS on receipt of every tranche of payment.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/REP/178",
+  "title": "No form this time",
+  "facts": [
+   [
+    "Seller",
+    "NRI holding on a non-repatriation basis"
+   ],
+   [
+    "Buyer",
+    "A resident"
+   ],
+   [
+    "Desk",
+    "Preparing FC-TRS"
+   ]
+  ],
+  "q": "Is the form needed?",
+  "opts": [
+   "No",
+   "Yes. Every NRI sale needs it",
+   "Yes, above ₹1 crore",
+   "Yes, but filed by the NRI"
+  ],
+  "ans": 0,
+  "why": "A sale between a non-repatriation holder abroad and a resident isn't reported in FC-TRS.",
+  "no": [
+   null,
+   "This kind of sale is left out.",
+   "The rule sets no amount.",
+   "Nobody files it here."
+  ],
+  "cite": "RBI FEMA 395, Reg 4(3)",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "FEMA 395/2019-RB, Payment and Reporting Regulations (amended to 13 June 2026), Regulation 4(3)",
+  "q1": "is not required to be reported in Form FC-TRS.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FDI/IDR/179",
+  "title": "A foreign company raises rupees",
+  "facts": [
+   [
+    "Foreign company",
+    "Issues Indian Depository Receipts"
+   ],
+   [
+    "Raised",
+    "₹500 crore"
+   ],
+   [
+    "Plan",
+    "Keep the money in India for three years"
+   ]
+  ],
+  "q": "Is the plan allowed?",
+  "opts": [
+   "Yes. It can stay for five years",
+   "Yes, in a rupee deposit",
+   "No. It must leave India at once",
+   "No. Half must leave at once"
+  ],
+  "ans": 2,
+  "why": "Money raised through Indian Depository Receipts must be sent out of India immediately.",
+  "no": [
+   "The money goes out immediately.",
+   "It can't be parked here.",
+   null,
+   "All of it must."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 9, para 1.5",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 9, para 1.5",
+  "q1": "shall be immediately repatriated outside India by the companies issuing such IDRs.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "FDI/IDR/180",
+  "title": "Swap the receipt for the share",
+  "facts": [
+   [
+    "Investor",
+    "Holds Indian Depository Receipts"
+   ],
+   [
+    "Issued",
+    "Eight months ago"
+   ],
+   [
+    "Wants",
+    "The foreign company's shares instead"
+   ]
+  ],
+  "q": "Can the investor convert now?",
+  "opts": [
+   "Yes, at any time",
+   "No. Three years must pass",
+   "No. One year must pass",
+   "No. They can never be converted"
+  ],
+  "ans": 2,
+  "why": "Indian Depository Receipts can't be turned into shares until one year after issue.",
+  "no": [
+   "There is a one-year wait.",
+   "The wait is one year.",
+   null,
+   "They can, after a year."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 9, para 3.2",
+  "ch": "FDI",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 9, para 3.2",
+  "q1": "shall not be redeemable into underlying equity shares before the expiry of one year from the date of issue.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/DEF/101",
+  "title": "Which funds count?",
+  "facts": [
+   [
+    "Term",
+    "\"Venture Capital Fund\" in the FVCI rules"
+   ],
+   [
+    "Fund offered",
+    "A Category II AIF"
+   ],
+   [
+    "Desk",
+    "Ticks \"venture capital fund\""
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "Yes. Every AIF is a venture fund",
+   "Yes, if it buys unlisted shares",
+   "No. That sits under Category I",
+   "No. No AIF can be one"
+  ],
+  "ans": 2,
+  "why": "In these rules a venture capital fund is one under the 1996 rules, or the venture capital sub-category of Category I AIFs.",
+  "no": [
+   "Only the venture capital sub-category is.",
+   "The registration category decides it.",
+   null,
+   "A Category I venture capital fund is one."
+  ],
+  "cite": "FVCI Regs 2000, Reg 2(1)(l)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 2(1)(l)",
+  "q1": "in the sub-category of “Venture Capital Fund’ under Category I Alternative Investment Fund.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FVC/DEF/102",
+  "title": "Convertible, maybe",
+  "facts": [
+   [
+    "Instrument",
+    "Debentures"
+   ],
+   [
+    "Terms",
+    "Holder may choose to convert into shares"
+   ],
+   [
+    "Desk",
+    "\"Not equity linked. Conversion isn't certain\""
+   ]
+  ],
+  "q": "Under the FVCI rules, is it equity linked?",
+  "opts": [
+   "Yes. Optional conversion counts",
+   "No. It must convert for certain",
+   "No. Debentures never count",
+   "Yes, but only after it converts"
+  ],
+  "ans": 0,
+  "why": "The FVCI rules treat instruments that must or may convert into shares as equity linked.",
+  "no": [
+   null,
+   "That is RBI's test for FDI. These rules accept both.",
+   "Convertible ones do.",
+   "It counts from the start."
+  ],
+  "cite": "FVCI Regs 2000, Reg 2(1)(f)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 2(1)(f)",
+  "q1": "optionally] convertible into equity",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FVC/DEF/103",
+  "title": "A lender that finances roads",
+  "facts": [
+   [
+    "Target",
+    "A finance company registered with RBI"
+   ],
+   [
+    "Kind",
+    "Infrastructure finance company"
+   ],
+   [
+    "Desk",
+    "\"NBFCs are excluded\""
+   ]
+  ],
+  "q": "Is it excluded as a venture capital undertaking?",
+  "opts": [
+   "Yes. All NBFCs are excluded",
+   "Yes, unless it is listed",
+   "No. All NBFCs are let through",
+   "No. This kind is let through"
+  ],
+  "ans": 3,
+  "why": "NBFCs are excluded, but infrastructure finance companies, asset finance companies and some core investment companies aren't.",
+  "no": [
+   "A few kinds are exceptions.",
+   "A listed company wouldn't qualify at all.",
+   "Most are excluded.",
+   null
+  ],
+  "cite": "FVCI Regs 2000, Reg 2(1)(m)(ii)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 2(1)(m)(ii)",
+  "q1": "Asset Finance Companies (AFCs), and Infrastructure … Finance Companies (IFCs) registered with Reserve Bank of",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FVC/DEF/104",
+  "title": "Listed after we bought",
+  "facts": [
+   [
+    "FVCI bought shares",
+    "2024, company unlisted"
+   ],
+   [
+    "Company listed",
+    "2026"
+   ],
+   [
+    "Desk",
+    "\"It was never a venture capital undertaking\""
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "Yes. It is listed today",
+   "No. The purchase date is the test",
+   "Yes, unless the FVCI sells now",
+   "No. Listing never matters"
+  ],
+  "ans": 1,
+  "why": "A venture capital undertaking must be unlisted when the investment is made. Listing later doesn't undo that.",
+  "no": [
+   "What matters is the time of investment.",
+   null,
+   "No sale is needed.",
+   "It matters on the day of investment."
+  ],
+  "cite": "FVCI Regs 2000, Reg 2(1)(m)(i)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 2(1)(m)(i)",
+  "q1": "Which is not listed on a recognised stock exchange in India at the time of making investment",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FVC/DEF/105",
+  "title": "The money that counts",
+  "facts": [
+   [
+    "Fund committed for India",
+    "USD 50 million"
+   ],
+   [
+    "Running costs",
+    "USD 2 million"
+   ],
+   [
+    "Question",
+    "What are the \"investible funds\"?"
+   ]
+  ],
+  "q": "How much is it?",
+  "opts": [
+   "USD 50 million",
+   "USD 48 million",
+   "USD 52 million",
+   "USD 2 million"
+  ],
+  "ans": 1,
+  "why": "Investible funds are what is committed for India, less the cost of running the fund.",
+  "no": [
+   "Running costs are taken off.",
+   null,
+   "Costs are taken off, not added.",
+   "That is the cost, not the fund."
+  ],
+  "cite": "FVCI Regs 2000, Reg 2(1)(i)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 2(1)(i)",
+  "q1": "means the fund committed for investments in India net of expenditure for administration and management of the fund",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FVC/ELG/107",
+  "title": "Which regulator back home?",
+  "facts": [
+   [
+    "Applicant's country",
+    "Its securities regulator has signed no agreement with SEBI or IOSCO"
+   ],
+   [
+    "Applicant",
+    "A private fund"
+   ],
+   [
+    "Papers",
+    "Complete"
+   ]
+  ],
+  "q": "Can it be registered?",
+  "opts": [
+   "Yes. Its papers are complete",
+   "Yes, if a global custodian vouches",
+   "Yes, with a higher fee",
+   "No. The country link is missing"
+  ],
+  "ans": 3,
+  "why": "The applicant's home securities regulator must have signed IOSCO's multilateral agreement or one with SEBI.",
+  "no": [
+   "The home country test isn't met.",
+   "That doesn't replace the test.",
+   "No fee replaces the test.",
+   null
+  ],
+  "cite": "FVCI Regs 2000, Reg 4(b)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 4(b)",
+  "q1": "is a signatory to the International Organization of Securities Commission’s Multilateral Memorandum of Understanding",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FVC/ELG/108",
+  "title": "A government investor",
+  "facts": [
+   [
+    "Applicant",
+    "Owned by a foreign government"
+   ],
+   [
+    "Its regulator",
+    "No IOSCO agreement"
+   ],
+   [
+    "Country",
+    "Approved by the Government of India"
+   ]
+  ],
+  "q": "Can it still qualify?",
+  "opts": [
+   "Yes. Its country is approved",
+   "No. The IOSCO test has no exceptions",
+   "No. Governments can't be FVCIs",
+   "Yes, and approval of the country isn't needed"
+  ],
+  "ans": 0,
+  "why": "Government-related investors qualify if they are from a country the Government of India has approved.",
+  "no": [
+   null,
+   "Government investors have one.",
+   "They can.",
+   "It is the approval that opens the door."
+  ],
+  "cite": "FVCI Regs 2000, Reg 4(b), proviso",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 4(b), proviso",
+  "q1": "if such applicant is a resident in the country as may be approved by the Government of India",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FVC/ELG/109",
+  "title": "A bank applies",
+  "facts": [
+   [
+    "Applicant",
+    "A foreign bank"
+   ],
+   [
+    "Home central bank",
+    "Not a BIS member"
+   ],
+   [
+    "Home banking regulator",
+    "Regulates the bank"
+   ]
+  ],
+  "q": "Does the BIS test stop it?",
+  "opts": [
+   "Yes. BIS membership is a must",
+   "Yes, unless SEBI waives it",
+   "No. Being regulated is enough",
+   "No. Banks face no tests at all"
+  ],
+  "ans": 2,
+  "why": "A bank's home central bank should be a BIS member. The test falls away if the bank is regulated by its home banking regulator.",
+  "no": [
+   "Not for a bank regulated at home.",
+   "The rule itself gives the exception.",
+   null,
+   "The other tests still apply."
+  ],
+  "cite": "FVCI Regs 2000, Reg 4(c), proviso",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 4(c), proviso",
+  "q1": "shall not apply in case the applicant is regulated by the banking sector regulator in its home jurisdiction",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "FVC/ELG/110",
+  "title": "A name on the list",
+  "facts": [
+   [
+    "Applicant",
+    "A foreign fund"
+   ],
+   [
+    "Beneficial owner",
+    "On the UN Security Council's sanctions list"
+   ],
+   [
+    "Stake",
+    "30 per cent"
+   ]
+  ],
+  "q": "Can the fund be registered?",
+  "opts": [
+   "No",
+   "Yes, if the owner stays passive",
+   "Yes, if the stake drops to 25 per cent",
+   "Yes, with extra reporting"
+  ],
+  "ans": 0,
+  "why": "Neither the applicant nor its beneficial owners can be on the UN sanctions list.",
+  "no": [
+   null,
+   "Being passive doesn't help.",
+   "A sanctioned beneficial owner is the problem.",
+   "Reporting doesn't cure it."
+  ],
+  "cite": "FVCI Regs 2000, Reg 4(d)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 4(d)",
+  "q1": "shall not be the person(s) mentioned in the Sanctions List notified from time to time by the United Nations Security Council",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FVC/ELG/111",
+  "title": "From Gujarat, with a foreign label",
+  "facts": [
+   [
+    "Applicant",
+    "Set up in India's International Financial Services Centre"
+   ],
+   [
+    "Investors",
+    "From many countries"
+   ],
+   [
+    "Desk",
+    "\"Only entities outside India can apply\""
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "Yes. The IFSC is in India",
+   "Yes, unless it moves abroad",
+   "No. IFSC entities can apply too",
+   "No. Any Indian company can apply"
+  ],
+  "ans": 2,
+  "why": "The applicant can be set up outside India or in an International Financial Services Centre.",
+  "no": [
+   "The rule names the IFSC as well.",
+   "No move is needed.",
+   null,
+   "Only IFSC entities among them."
+  ],
+  "cite": "FVCI Regs 2000, Reg 4(a)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 4(a)",
+  "q1": "is an entity incorporated or established outside India or in International Financial Services Centre",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FVC/REG/112",
+  "title": "Missing pages",
+  "facts": [
+   [
+    "Application",
+    "Two forms unsigned"
+   ],
+   [
+    "DDP",
+    "Wants to reject it today"
+   ],
+   [
+    "Applicant",
+    "Hasn't been told"
+   ]
+  ],
+  "q": "What should the DDP do first?",
+  "opts": [
+   "Reject it and keep the fee",
+   "Send it to SEBI to decide",
+   "Approve it and ask later",
+   "Give a chance to fix it"
+  ],
+  "ans": 3,
+  "why": "Before rejecting, the DDP must hear the applicant and give time to fix the gaps.",
+  "no": [
+   "The applicant must get a chance first.",
+   "The DDP deals with it.",
+   "An incomplete form can't be approved.",
+   null
+  ],
+  "cite": "FVCI Regs 2000, Reg 6(1), proviso",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 6(1), proviso",
+  "q1": "shall be given a reasonable opportunity of being heard and to remove the deficiency",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FVC/REG/113",
+  "title": "Refused for an unpaid fee",
+  "facts": [
+   [
+    "Application",
+    "Rejected"
+   ],
+   [
+    "Reason",
+    "The fee was never paid"
+   ],
+   [
+    "Applicant",
+    "Asks SEBI to reconsider"
+   ]
+  ],
+  "q": "Will SEBI reconsider?",
+  "opts": [
+   "Yes. Any refusal can go to SEBI",
+   "No. The reason is technical",
+   "Yes, if asked within thirty days",
+   "No. SEBI never reconsiders"
+  ],
+  "ans": 1,
+  "why": "SEBI won't reconsider a refusal over missing papers or an unpaid fee.",
+  "no": [
+   "Technical refusals are left out.",
+   null,
+   "The time limit isn't the issue here.",
+   "It does, for other reasons."
+  ],
+  "cite": "FVCI Regs 2000, Reg 6(3), proviso",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 6(3), proviso",
+  "q1": "shall not be considered by the Board where the rejection was on account of technical reasons",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/REG/114",
+  "title": "A verbal no",
+  "facts": [
+   [
+    "DDP",
+    "Rejects an application"
+   ],
+   [
+    "Tells the applicant",
+    "On the phone"
+   ],
+   [
+    "Reasons",
+    "\"It wasn't suitable\""
+   ]
+  ],
+  "q": "What is wrong?",
+  "opts": [
+   "Only SEBI can say no",
+   "Nothing. A call is quick and clear",
+   "The applicant must be told in person",
+   "It must be in writing, with reasons"
+  ],
+  "ans": 3,
+  "why": "A rejection must be sent in writing and say why.",
+  "no": [
+   "The DDP can reject.",
+   "The rule asks for writing.",
+   "Writing is what is needed.",
+   null
+  ],
+  "cite": "FVCI Regs 2000, Reg 6(2)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 6(2)",
+  "q1": "to the applicant in writing indicating the grounds for rejection of the application.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/REG/115",
+  "title": "Stuck on a question",
+  "facts": [
+   [
+    "DDP",
+    "Unsure how a rule applies to an applicant"
+   ],
+   [
+    "Client",
+    "Pressing for an answer"
+   ],
+   [
+    "Desk",
+    "\"Let's guess and move on\""
+   ]
+  ],
+  "q": "What can the DDP do?",
+  "opts": [
+   "Decide and note it down",
+   "Ask SEBI for instructions",
+   "Ask another DDP to decide",
+   "Let the applicant choose"
+  ],
+  "ans": 1,
+  "why": "If the DDP has a question on what a rule means, it can approach SEBI.",
+  "no": [
+   "A guess isn't a safe answer.",
+   null,
+   "Another DDP can't settle it.",
+   "The applicant can't choose the meaning."
+  ],
+  "cite": "FVCI Regs 2000, Reg 7(4)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 7(4)",
+  "q1": "it may approach the Board for appropriate instructions.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/FEE/117",
+  "title": "The slow payer",
+  "facts": [
+   [
+    "Renewal fee",
+    "20 days late"
+   ],
+   [
+    "FVCI",
+    "Holds Indian shares"
+   ],
+   [
+    "Wants",
+    "To sell some today"
+   ]
+  ],
+  "q": "Can it sell?",
+  "opts": [
+   "Yes. Only new purchases are blocked",
+   "Yes, up to half",
+   "No. The fee must be paid first",
+   "Yes, if the custodian agrees"
+  ],
+  "ans": 2,
+  "why": "Until the renewal fee is paid, the FVCI can't buy or sell. An FVCI registered before the 2024 change is stopped only from buying.",
+  "no": [
+   "Sales are blocked too.",
+   "No sale is allowed.",
+   null,
+   "The custodian must stop it."
+  ],
+  "cite": "FVCI Regs 2000, Reg 9(4), proviso",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 9(4), proviso",
+  "q1": "until the renewal fee is paid, the foreign venture capital investor shall not make any new investment or sell its existing investments",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FVC/FEE/118",
+  "title": "An older registration",
+  "facts": [
+   [
+    "FVCI",
+    "Registered in 2015"
+   ],
+   [
+    "Renewal fee",
+    "Unpaid, due last week"
+   ],
+   [
+    "Wants",
+    "To sell old shares"
+   ]
+  ],
+  "q": "Does the late fee stop the sale?",
+  "opts": [
+   "No. Only new purchases are stopped",
+   "Yes. Nothing can be bought or sold",
+   "Yes, until SEBI approves it",
+   "No, and it can buy as well"
+  ],
+  "ans": 0,
+  "why": "For FVCIs registered before the 2024 change, an unpaid renewal fee stops new investment only.",
+  "no": [
+   null,
+   "That is for those registered after the 2024 change.",
+   "No approval is asked for.",
+   "It can't buy."
+  ],
+  "cite": "FVCI Regs 2000, Reg 9(4), second proviso",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 9(4), second proviso",
+  "q1": "who have been granted a certificate of registration before the notification of the … Regulations, 2024 shall not make any new investment",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/FEE/119",
+  "title": "The cost of delay",
+  "facts": [
+   [
+    "Renewal fee",
+    "₹9,000"
+   ],
+   [
+    "Paid",
+    "60 days late"
+   ],
+   [
+    "Late fee",
+    "₹500 a day"
+   ]
+  ],
+  "q": "What late fee is due?",
+  "opts": [
+   "₹30,000",
+   "₹9,000",
+   "₹15,000",
+   "₹500"
+  ],
+  "ans": 2,
+  "why": "The late fee is ₹500 a day, up to a maximum of ₹15,000.",
+  "no": [
+   "The late fee is capped.",
+   "That is the renewal fee.",
+   null,
+   "That is for one day."
+  ],
+  "cite": "FVCI Regs 2000, Second Schedule, para 5",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Second Schedule, para 5",
+  "q1": "Rs. 15,000 in eligible foreign exchange equivalent",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FVC/FEE/120",
+  "title": "Gone quiet",
+  "facts": [
+   [
+    "FVCI",
+    "Hasn't paid the renewal fee"
+   ],
+   [
+    "Investments in India",
+    "None"
+   ],
+   [
+    "DDP",
+    "Has had no reply"
+   ]
+  ],
+  "q": "How is this treated?",
+  "opts": [
+   "As a request to surrender",
+   "As a reason for a police report",
+   "As a renewal without a fee",
+   "As a five-year pause"
+  ],
+  "ans": 0,
+  "why": "An FVCI with no investments that doesn't pay is treated as having asked to surrender. The DDP then processes it with SEBI's approval.",
+  "no": [
+   null,
+   "No such step is asked for.",
+   "A fee is needed to renew.",
+   "There is no pause."
+  ],
+  "cite": "FVCI Regs 2000, Reg 9(3)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 9(3)",
+  "q1": "shall be deemed to have applied for surrender of its registration",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/FEE/121",
+  "title": "Passing on the fees",
+  "facts": [
+   [
+    "DDP",
+    "Granted a certificate on Monday, 5 October"
+   ],
+   [
+    "Registration fee",
+    "Collected"
+   ],
+   [
+    "Plan",
+    "Send it to SEBI at month end"
+   ]
+  ],
+  "q": "Is the plan right?",
+  "opts": [
+   "Yes. Month end is normal",
+   "No. It has twenty-four hours",
+   "Yes. It has three months",
+   "No. It has five working days"
+  ],
+  "ans": 3,
+  "why": "The DDP sends the fee to SEBI within five working days of granting the certificate.",
+  "no": [
+   "The limit is five working days.",
+   "The limit is five working days.",
+   "The limit is five working days.",
+   null
+  ],
+  "cite": "FVCI Regs 2000, Second Schedule, para 6(a)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Second Schedule, para 6(a)",
+  "q1": "within five working days from the date of grant of certificate of registration",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FVC/FEE/122",
+  "title": "A development bank applies",
+  "facts": [
+   [
+    "Applicant",
+    "The World Bank"
+   ],
+   [
+    "Tax status",
+    "Exempted by the Central Government"
+   ],
+   [
+    "Desk",
+    "Raises a fee bill"
+   ]
+  ],
+  "q": "Should it pay the registration fee?",
+  "opts": [
+   "Yes. Every FVCI pays",
+   "No. It is exempt",
+   "Yes, but at half rate",
+   "No, but it pays renewal fees"
+  ],
+  "ans": 1,
+  "why": "International aid agencies with tax immunity from the Central Government pay no registration or renewal fee.",
+  "no": [
+   "Such agencies are exempt.",
+   null,
+   "There is no half rate.",
+   "It is exempt from both."
+  ],
+  "cite": "FVCI Regs 2000, Second Schedule, para 4",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Second Schedule, para 4",
+  "q1": "shall be exempted from the payment of registration or renewal fees.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FVC/FEE/123",
+  "title": "Ten years at a time",
+  "facts": [
+   [
+    "FVCI",
+    "Registered as a trusted foreign investor (SWAGAT-FI)"
+   ],
+   [
+    "Desk",
+    "Asks for renewal after five years"
+   ],
+   [
+    "Client",
+    "Objects"
+   ]
+  ],
+  "q": "Who is right?",
+  "opts": [
+   "The desk. All pay every five years",
+   "The client. It pays every ten years",
+   "The client. It never pays",
+   "The desk. It pays every year"
+  ],
+  "ans": 1,
+  "why": "Trusted foreign investors pay renewal fees for blocks of ten years, starting from the eleventh year.",
+  "no": [
+   "This class has a longer cycle.",
+   null,
+   "It pays, but less often.",
+   "Nobody pays yearly."
+  ],
+  "cite": "FVCI Regs 2000, Reg 9(2), proviso",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 9(2), proviso",
+  "q1": "the renewal fees shall be paid for every block of ten years, from the beginning of the eleventh year",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/INV/127",
+  "title": "Tell SEBI the plan",
+  "facts": [
+   [
+    "FVCI",
+    "Newly registered"
+   ],
+   [
+    "Investment strategy",
+    "Kept private"
+   ],
+   [
+    "Reason",
+    "\"It's commercially sensitive\""
+   ]
+  ],
+  "q": "Can it keep the strategy from SEBI?",
+  "opts": [
+   "Yes. It is the investor's business",
+   "Yes, until it has invested",
+   "No. It must be published",
+   "No. SEBI must be told"
+  ],
+  "ans": 3,
+  "why": "An FVCI must disclose its investment strategy to SEBI.",
+  "no": [
+   "The rule asks for disclosure.",
+   "No such delay is given.",
+   "It goes to SEBI, not the public.",
+   null
+  ],
+  "cite": "FVCI Regs 2000, Reg 11(a)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 11(a)",
+  "q1": "it shall disclose to the Board its investment strategy.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/INV/128",
+  "title": "How long will the fund live?",
+  "facts": [
+   [
+    "FVCI",
+    "A fund with a planned end"
+   ],
+   [
+    "SEBI's form",
+    "Asks for its life"
+   ],
+   [
+    "Desk",
+    "Leaves it blank"
+   ]
+  ],
+  "q": "Is that acceptable?",
+  "opts": [
+   "No. The fund's life must be given",
+   "Yes. Funds can last for ever",
+   "Yes, if it is over ten years",
+   "No. Every fund must end in five years"
+  ],
+  "ans": 0,
+  "why": "An FVCI must disclose how long the fund's life cycle is.",
+  "no": [
+   null,
+   "This one has a planned life, and it must be disclosed.",
+   "The length doesn't matter.",
+   "No length is fixed."
+  ],
+  "cite": "FVCI Regs 2000, Reg 11(d)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 11(d)",
+  "q1": "it shall disclose the duration of life cycle of the fund",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/CUS/132",
+  "title": "Reports to SEBI",
+  "facts": [
+   [
+    "Custodian",
+    "Serves an FVCI"
+   ],
+   [
+    "SEBI",
+    "Expects regular reports"
+   ],
+   [
+    "Custodian",
+    "\"The FVCI should send them\""
+   ]
+  ],
+  "q": "Who sends the periodic reports?",
+  "opts": [
+   "Only the FVCI",
+   "The designated bank",
+   "The custodian",
+   "Nobody. They aren't needed"
+  ],
+  "ans": 2,
+  "why": "The custodian monitors the FVCI's investments and sends SEBI periodic reports.",
+  "no": [
+   "The rule gives this duty to the custodian.",
+   "The bank has no such duty here.",
+   null,
+   "They are."
+  ],
+  "cite": "FVCI Regs 2000, Reg 14(2)(b)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 14(2)(b)",
+  "q1": "furnishing of periodic reports to the Board",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/DDP/133",
+  "title": "Account first, checks later",
+  "facts": [
+   [
+    "Applicant",
+    "Wants a demat account today"
+   ],
+   [
+    "Money laundering checks",
+    "Not finished"
+   ],
+   [
+    "DDP",
+    "Under pressure"
+   ]
+  ],
+  "q": "Can the DDP open the account?",
+  "opts": [
+   "No. The checks come first",
+   "Yes, and finish them in a week",
+   "Yes, if a global custodian asks",
+   "Yes, but block trading"
+  ],
+  "ans": 0,
+  "why": "The DDP opens the demat account only after the anti-money-laundering requirements are met.",
+  "no": [
+   null,
+   "They must be done before.",
+   "The order of steps doesn't change.",
+   "The account itself has to wait."
+  ],
+  "cite": "FVCI Regs 2000, Reg 15B(1)(a)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 15B(1)(a)",
+  "q1": "open a dematerialised account for the applicant only after ensuring compliance with all the requirements under Prevention of Money Laundering Act, 2002",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FVC/DDP/134",
+  "title": "New owners behind the fund",
+  "facts": [
+   [
+    "FVCI",
+    "Tells its DDP that its control has changed"
+   ],
+   [
+    "DDP",
+    "Files the letter"
+   ],
+   [
+    "Next step",
+    "None planned"
+   ]
+  ],
+  "q": "What must the DDP do?",
+  "opts": [
+   "Nothing more",
+   "Cancel the certificate",
+   "Check its eligibility again",
+   "Ask for a new registration fee"
+  ],
+  "ans": 2,
+  "why": "When structure, ownership or control changes, the DDP must re-assess whether the FVCI is still eligible.",
+  "no": [
+   "A change in control needs a fresh look.",
+   "Only SEBI can cancel.",
+   null,
+   "The rule asks for a re-check."
+  ],
+  "cite": "FVCI Regs 2000, Reg 15B(1)(d)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 15B(1)(d)",
+  "q1": "re-assess the eligibility of such foreign venture capital investor.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/DDP/135",
+  "title": "One team, two jobs",
+  "facts": [
+   [
+    "DDP",
+    "Registers FVCIs"
+   ],
+   [
+    "Same team",
+    "Also sells them broking services"
+   ],
+   [
+    "Bonus",
+    "Paid on both"
+   ]
+  ],
+  "q": "What is the concern?",
+  "opts": [
+   "Nothing. It saves time",
+   "The team needs an RBI licence",
+   "FVCIs can't use brokers",
+   "A conflict of interest"
+  ],
+  "ans": 3,
+  "why": "The DDP must keep its registration work apart from its other business so that there is no conflict.",
+  "no": [
+   "The activities must be kept apart.",
+   "That isn't the issue.",
+   "They can.",
+   null
+  ],
+  "cite": "FVCI Regs 2000, Reg 15B(3)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 15B(3)",
+  "q1": "shall maintain segregation of activities such that there is no conflict of interest",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "FVC/OBL/137",
+  "title": "A tax number",
+  "facts": [
+   [
+    "FVCI",
+    "Registered, ready to invest"
+   ],
+   [
+    "PAN",
+    "None"
+   ],
+   [
+    "Client",
+    "\"We pay tax at home\""
+   ]
+  ],
+  "q": "Does it need a PAN?",
+  "opts": [
+   "No. It pays tax at home",
+   "Yes. Every FVCI must get one",
+   "Only if it makes a profit",
+   "Only if it stays over five years"
+  ],
+  "ans": 1,
+  "why": "An FVCI must get a Permanent Account Number from the Income Tax Department.",
+  "no": [
+   "The rule asks for a PAN regardless.",
+   null,
+   "The rule doesn't wait for a profit.",
+   "There is no such line."
+  ],
+  "cite": "FVCI Regs 2000, Reg 15A(g)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 15A(g)",
+  "q1": "obtain a Permanent Account Number from the Income Tax Department",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FVC/OBL/138",
+  "title": "Know your own investors",
+  "facts": [
+   [
+    "FVCI",
+    "A fund with 40 investors"
+   ],
+   [
+    "KYC on them",
+    "None"
+   ],
+   [
+    "It says",
+    "\"The Indian custodian does KYC\""
+   ]
+  ],
+  "q": "Is that right?",
+  "opts": [
+   "Yes. The custodian does it all",
+   "Yes, for under 50 investors",
+   "No. SEBI does it",
+   "No. The FVCI must do its own"
+  ],
+  "ans": 3,
+  "why": "The FVCI must do KYC on its own investors under its home country's rules.",
+  "no": [
+   "The FVCI checks its own investors.",
+   "The number doesn't matter.",
+   "SEBI doesn't do KYC on them.",
+   null
+  ],
+  "cite": "FVCI Regs 2000, Reg 15A(i)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 15A(i)",
+  "q1": "undertake necessary KYC on its shareholders/investors in accordance with the rules applicable to it",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/OBL/139",
+  "title": "We found a mistake",
+  "facts": [
+   [
+    "FVCI",
+    "Finds that its application had a wrong ownership figure"
+   ],
+   [
+    "Certificate",
+    "Already granted"
+   ],
+   [
+    "Idea",
+    "Say nothing"
+   ]
+  ],
+  "q": "What must it do?",
+  "opts": [
+   "Nothing. The certificate is issued",
+   "Tell SEBI and the DDP in writing",
+   "Correct it at the next renewal",
+   "Tell only its custodian"
+  ],
+  "ans": 1,
+  "why": "If earlier information turns out false or misleading in a material way, the FVCI must tell SEBI and its DDP in writing.",
+  "no": [
+   "Wrong information must still be reported.",
+   null,
+   "It shouldn't wait for that.",
+   "SEBI and the DDP must know."
+  ],
+  "cite": "FVCI Regs 2000, Reg 15A(c)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 15A(c)",
+  "q1": "if any information or particulars previously submitted to the Board or designated depository participant are found to be false or misleading",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/REC/140",
+  "title": "Where are the books?",
+  "facts": [
+   [
+    "FVCI",
+    "Moves its records to a new office"
+   ],
+   [
+    "SEBI",
+    "Not told"
+   ],
+   [
+    "Desk",
+    "\"The books themselves are fine\""
+   ]
+  ],
+  "q": "Is anything missing?",
+  "opts": [
+   "No. Only the content matters",
+   "Yes. Books can't be moved",
+   "Yes. SEBI must know the place",
+   "No, if it is the same country"
+  ],
+  "ans": 2,
+  "why": "An FVCI must tell SEBI in writing where its books and records are kept.",
+  "no": [
+   "The place must be told too.",
+   "They can, but SEBI must be told.",
+   null,
+   "The rule asks for the place in any case."
+  ],
+  "cite": "FVCI Regs 2000, Reg 12(2)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 12(2)",
+  "q1": "shall intimate to the Board, in writing, the place where the books, records and documents",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/INS/141",
+  "title": "Why SEBI can walk in",
+  "facts": [
+   [
+    "Investor complaint",
+    "About an FVCI"
+   ],
+   [
+    "SEBI",
+    "Wants to inspect its records"
+   ],
+   [
+    "FVCI",
+    "\"You need a court order\""
+   ]
+  ],
+  "q": "Is the FVCI right?",
+  "opts": [
+   "No. SEBI can inspect",
+   "Yes. It is a foreign entity",
+   "Yes, unless the DDP agrees",
+   "No, but only once a year"
+  ],
+  "ans": 0,
+  "why": "SEBI can inspect an FVCI on its own, or after a complaint or information.",
+  "no": [
+   null,
+   "SEBI's power covers registered FVCIs.",
+   "The DDP's view isn't needed.",
+   "No such limit is set."
+  ],
+  "cite": "FVCI Regs 2000, Reg 16",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 16",
+  "q1": "suo-moto or upon receipt of information or complaint, cause an inspection or investigation to be made",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/INS/142",
+  "title": "Silence during an enquiry",
+  "facts": [
+   [
+    "SEBI",
+    "Inspecting an FVCI"
+   ],
+   [
+    "FVCI",
+    "Refuses to hand over documents"
+   ],
+   [
+    "Certificate",
+    "Active"
+   ]
+  ],
+  "q": "What can follow?",
+  "opts": [
+   "Nothing, until the enquiry ends",
+   "The DDP is fined instead",
+   "Its certificate can be suspended",
+   "Its investors lose their money"
+  ],
+  "ans": 2,
+  "why": "Not cooperating with a SEBI enquiry or inspection is a ground for suspending the certificate.",
+  "no": [
+   "Not cooperating is itself a ground.",
+   "The FVCI is answerable.",
+   null,
+   "The rule acts on the certificate."
+  ],
+  "cite": "FVCI Regs 2000, Reg 21(e)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 21(e)",
+  "q1": "does not co-operate in any enquiry or inspection conducted by the Board",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FVC/INS/143",
+  "title": "What can SEBI order?",
+  "facts": [
+   [
+    "Inspection report",
+    "Finds serious failings"
+   ],
+   [
+    "SEBI",
+    "Hears the FVCI first"
+   ],
+   [
+    "Question",
+    "Can it make the FVCI sell?"
+   ]
+  ],
+  "q": "Can SEBI order that?",
+  "opts": [
+   "Yes. It can tell it to sell",
+   "No. It can only issue a warning",
+   "No. Only a court can do that",
+   "Yes, and without hearing the FVCI"
+  ],
+  "ans": 0,
+  "why": "After hearing the FVCI, SEBI can order it to sell, stop investing for a time, or stay out of the market.",
+  "no": [
+   null,
+   "Its powers go further.",
+   "SEBI can direct it.",
+   "It must get a chance to be heard."
+  ],
+  "cite": "FVCI Regs 2000, Reg 19(a)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 19(a)",
+  "q1": "requiring the person concerned to dispose of the securities or disinvest",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/INS/144",
+  "title": "Whom to appeal to",
+  "facts": [
+   [
+    "SEBI",
+    "Passed an order against an FVCI"
+   ],
+   [
+    "FVCI",
+    "Thinks it is wrong"
+   ],
+   [
+    "Wants",
+    "To challenge it"
+   ]
+  ],
+  "q": "Where can it appeal?",
+  "opts": [
+   "Reserve Bank of India's head office",
+   "Its designated depository participant",
+   "The stock exchange's arbitration panel",
+   "The Securities Appellate Tribunal"
+  ],
+  "ans": 3,
+  "why": "Orders under these regulations can be appealed to the Securities Appellate Tribunal.",
+  "no": [
+   "RBI doesn't hear these appeals.",
+   "The DDP can't overturn SEBI.",
+   "That is for trading disputes.",
+   null
+  ],
+  "cite": "FVCI Regs 2000, Reg 29",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 29",
+  "q1": "may prefer an appeal to the Securities Appellate Tribunal",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/INS/145",
+  "title": "Fraud found",
+  "facts": [
+   [
+    "FVCI",
+    "Found guilty of fraud"
+   ],
+   [
+    "Certificate",
+    "Active"
+   ],
+   [
+    "Question",
+    "The strongest step SEBI can take"
+   ]
+  ],
+  "q": "What can SEBI do to the certificate?",
+  "opts": [
+   "Only suspend it for a month",
+   "Cancel it",
+   "Only charge a late fee",
+   "Nothing, as the investor is foreign"
+  ],
+  "ans": 1,
+  "why": "Fraud, or a conviction for an offence involving moral turpitude, is a ground for cancelling the certificate.",
+  "no": [
+   "Fraud is a ground to cancel.",
+   null,
+   "Late fees are for unpaid renewals.",
+   "It holds an Indian certificate."
+  ],
+  "cite": "FVCI Regs 2000, Reg 22(a)",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "SEBI (Foreign Venture Capital Investor) Regulations, 2000, Regulation 22(a)",
+  "q1": "is guilty of fraud or has been convicted of an offence involving moral turpitude",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "FVC/SEC/146",
+  "title": "On the list?",
+  "facts": [
+   [
+    "Company",
+    "Unlisted, makes milk products"
+   ],
+   [
+    "Buyer",
+    "Registered FVCI"
+   ],
+   [
+    "Question",
+    "Is the sector allowed?"
+   ]
+  ],
+  "q": "Can the FVCI buy its shares?",
+  "opts": [
+   "No. Only technology is allowed",
+   "No. Food companies are barred",
+   "Yes. Every sector is allowed",
+   "Yes. Dairy is on RBI's list"
+  ],
+  "ans": 3,
+  "why": "RBI's list for FVCIs includes biotechnology, software, dairy, poultry, bio-fuels and infrastructure.",
+  "no": [
+   "The list is wider than that.",
+   "Dairy is named.",
+   "The list is limited, apart from start-ups.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 6, para 1.2",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 6, para 1.2",
+  "q1": "Dairy industry Poultry industry Production of bio-fuels",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "FVC/SEC/147",
+  "title": "A big hall with rooms",
+  "facts": [
+   [
+    "Company",
+    "Runs a hotel with a convention centre"
+   ],
+   [
+    "Seats",
+    "2,000"
+   ],
+   [
+    "Listed",
+    "No"
+   ]
+  ],
+  "q": "Does it fit RBI's sector list?",
+  "opts": [
+   "Yes. All hotels fit",
+   "No. It needs over 3,000 seats",
+   "Yes. Any convention centre fits",
+   "No. Hotels are never on the list"
+  ],
+  "ans": 1,
+  "why": "The list covers hotel-cum-convention centres with more than three thousand seats.",
+  "no": [
+   "Only hotels with large convention centres do.",
+   null,
+   "The size matters.",
+   "Large ones with convention centres are."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 6, para 1.2",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 6, para 1.2",
+  "q1": "Hotel-cum-convention centres with seating capacity of more than three thousand.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "FVC/SEC/149",
+  "title": "A start-up in a capped sector",
+  "facts": [
+   [
+    "Start-up",
+    "In a sector with a 49 per cent foreign limit"
+   ],
+   [
+    "Buyer",
+    "FVCI, buying shares"
+   ],
+   [
+    "Desk",
+    "\"Start-ups are free of caps\""
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "Yes. FVCIs have no caps",
+   "Yes, if it is under five years old",
+   "No. The cap still applies",
+   "No. FVCIs can't buy its shares"
+  ],
+  "ans": 2,
+  "why": "When an FVCI buys shares of a start-up, sector caps, entry routes and conditions apply.",
+  "no": [
+   "For shares, caps and entry routes apply.",
+   "Age doesn't lift the cap.",
+   null,
+   "They can, within the cap."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 6, para 1.3",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 6, para 1.3",
+  "q1": "if the investment is in equity instruments, then the sectoral caps, entry routes and attendant conditions shall apply.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "FVC/PRC/151",
+  "title": "Second-hand shares",
+  "facts": [
+   [
+    "FVCI",
+    "Wants shares of an unlisted biotech company"
+   ],
+   [
+    "Seller",
+    "A founder, not the company"
+   ],
+   [
+    "Desk",
+    "\"FVCIs buy only from the company\""
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "No. It can buy from any holder",
+   "Yes. Only new shares are allowed",
+   "Yes, unless the founder is abroad",
+   "No, but only from other FVCIs"
+  ],
+  "ans": 0,
+  "why": "An FVCI can buy from the company itself or from anyone who holds the securities.",
+  "no": [
+   null,
+   "Existing holders can sell to it.",
+   "Where the founder lives doesn't matter.",
+   "Any holder can sell."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 6, para 1.6",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 6, para 1.6",
+  "q1": "either from the issuer of these securities/ instruments or from any person holding these securities/ instruments.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/PAY/152",
+  "title": "One account, one use",
+  "facts": [
+   [
+    "FVCI",
+    "Has a foreign currency account for its investments"
+   ],
+   [
+    "Wants",
+    "To pay its Mumbai office rent from it"
+   ],
+   [
+    "Balance",
+    "Large"
+   ]
+  ],
+  "q": "Can it use that account?",
+  "opts": [
+   "Yes. It is the FVCI's money",
+   "Yes, for small sums",
+   "No. It is only for these deals",
+   "No. FVCIs can't have accounts"
+  ],
+  "ans": 2,
+  "why": "The FVCI's foreign currency account can be used only for its FVCI transactions.",
+  "no": [
+   "The account has a limited use.",
+   "The amount doesn't matter.",
+   null,
+   "They can have this one."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 6, para 2.2",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 6, para 2.2",
+  "q1": "shall be used only and exclusively for transactions under this annex.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/PAY/153",
+  "title": "Where can the sale money go?",
+  "facts": [
+   [
+    "FVCI",
+    "Sold its shares"
+   ],
+   [
+    "Tax",
+    "Paid"
+   ],
+   [
+    "Wants",
+    "To keep the money in its special rupee account"
+   ]
+  ],
+  "q": "Is that allowed?",
+  "opts": [
+   "No. It must leave India at once",
+   "No. It goes to an NRO account",
+   "Yes, but for thirty days only",
+   "Yes. That or send it abroad"
+  ],
+  "ans": 3,
+  "why": "After tax, sale money can go abroad or into the FVCI's foreign currency or special non-resident rupee account.",
+  "no": [
+   "It may stay in the FVCI's accounts.",
+   "That is for NRIs who can't repatriate.",
+   "No such time is set.",
+   null
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 6, para 3.1",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 6, para 3.1",
+  "q1": "may be remitted outside India or may be credited to the foreign currency account or SNRR account of the FVCI.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FVC/UNT/154",
+  "title": "Through a local fund",
+  "facts": [
+   [
+    "FVCI",
+    "Wants units of a Category I AIF"
+   ],
+   [
+    "Desk",
+    "\"FVCIs can only buy shares\""
+   ],
+   [
+    "Fund",
+    "Registered"
+   ]
+  ],
+  "q": "Is the desk right?",
+  "opts": [
+   "Yes. Units aren't allowed",
+   "No. It can buy those units",
+   "Yes, unless the fund is listed",
+   "No. It can buy units of any fund"
+  ],
+  "ans": 1,
+  "why": "An FVCI can buy units of a venture capital fund or a Category I AIF, or of their schemes.",
+  "no": [
+   "Units of venture funds and Category I AIFs are.",
+   null,
+   "Listing isn't needed.",
+   "RBI's list names venture funds and Category I AIFs."
+  ],
+  "cite": "RBI Foreign Investment MD, Annex 6, para 1.4",
+  "ch": "FVC",
+  "status": "live",
+  "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 6, para 1.4",
+  "q1": "can acquire units of a Venture Capital Fund (VCF) or of a Category I Alternative Investment Fund (Cat-I AIF)",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
  }
 ]

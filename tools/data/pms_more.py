@@ -327,15 +327,6 @@ Q What is the problem?
 - Only the pitch is wrong :: The pooling itself is the problem.
 W A discretionary manager must run each client's money individually, in a way that isn't like a mutual fund.
 S Regulation 16(1) :: in a manner which does not partake character of a Mutual Fund
-@PMS/INV/137 | 2 | 0 | A rating? What rating?
-F Bond = Issued by the manager's sister company ; Rating = None ; Client = Has agreed in writing
-Q Can the client's money buy it?
-+ No, even with the client's consent
-- Yes, as the client agreed :: Consent opens related party deals, but not unrated ones.
-- Yes, up to 10 per cent :: No amount is allowed.
-- Only for accredited clients :: The rule makes no such exception.
-W Client money can't be put in unrated securities of the manager's related parties or associates.
-S Regulation 17(1)(i) :: shall not be allowed to invest clients’ funds in unrated securities of its related parties or associates.
 @PMS/INV/138 | 2 | 1 | Watching the limits
 F Manager = Checks investment limits by hand each month ; System alerts = None ; Clients = 400
 Q Is that good enough?
@@ -372,15 +363,6 @@ Q Can the shares be moved?
 - No. Specific consent is needed :: That is for transfers outside the listed cases.
 W Client shares can be moved off-market as margin or collateral for that client's own positions.
 S Regulation 17(3)(d)(ii) :: for providing margin/ collateral for clients’ own positions
-@PMS/TRD/142 | 1 | 1 | Borrowing shares to sell
-F Client = Wants a short position in shares ; Idea = The manager borrows shares for the client ; Lender = Ready
-Q Can the manager borrow them?
-+ No. It can't borrow for a client
-- Yes. Only cash borrowing is barred :: Borrowing securities is barred too.
-- Yes, with written consent :: Consent is for lending, not borrowing.
-- Yes, for one day :: No period is allowed.
-W A manager can't borrow money or securities on a client's behalf.
-S Regulation 16(12) :: shall not borrow funds or securities on behalf of the client.
 @PMS/CUS/143 | 2 | 0 | Advice only
 F Firm = Only gives advice; clients trade for themselves ; Holds = No client assets ; Question = "Do we need a custodian?"
 Q Must it appoint a custodian?
@@ -615,15 +597,6 @@ Q Is the checker right?
 - Yes, after the first year :: The figure doesn't rise with time.
 W A firm that offers only PRIM needs a net worth of at least ₹2 crore at all times.
 S Regulation 31(1)(iii)(a) :: The applicant shall maintain minimum net worth … requirement of at least two crore rupees at all times
-@PMS/PRM/169 | 2 | 1 | Regular or direct?
-F Portfolio = PRIM ; Plan chosen = Regular plans, which pay a commission ; Manager = "Same funds, after all"
-Q Is the choice allowed?
-+ No. Only direct plans can be used
-- Yes. The funds are the same :: The plan matters.
-- Yes, if the commission is disclosed :: Disclosure doesn't open regular plans.
-- No. PRIM can't hold mutual funds :: That is all it holds.
-W PRIM money goes only into direct plans of mutual funds in India, including index funds and ETFs.
-S Regulation 32 :: shall invest funds of the client only in direct plans of mutual funds in India
 @PMS/INS/170 | 2 | 1 | No warning this time
 F SEBI = Inspects a manager with no notice ; Reason = Written down: to protect investors ; Manager = "You must warn us"
 Q Can SEBI do this?
