@@ -199,7 +199,7 @@ c("FVC","FVC/OBL/014",2,"No longer eligible",[("FVCI","Finds it no longer meets 
   "When must it tell SEBI and the DDP?","Within seven working days",
   [("In the next yearly letter","That could be months too late."),("Within thirty days","The limit is seven working days."),("Only if the DDP asks","The FVCI must speak up by itself.")],
   "An FVCI that stops meeting the eligibility rules tells SEBI and its DDP in writing within seven working days.",FV,"Regulation 8(3)","shall inform the Board and designated depository participant in writing as soon as possible but not later than seven working days.",1)
-c("FVC","FVC/FEE/015",2,"The fee that wasn't paid",[("FVCI","Registered in 2025, holds Indian shares"),("Renewal fee","Overdue"),("Order","Sell some shares to raise the fee")],
+c("FVC","FVC/FEE/015",2,"The fee that wasn't paid",[("FVCI","Registered many years ago, holds Indian shares"),("Renewal fee","Overdue"),("Order","Sell some shares to raise the fee")],
   "What should the custodian do?","Block the sale until the fee is paid",
   [("Allow the sale, as the money will pay the fee","Sales are blocked as well as purchases."),("Allow sales, block purchases","For this FVCI both are blocked."),("Sell the whole portfolio at once","Nothing requires a full sale.")],
   "Until the renewal fee is paid, the custodian makes sure the FVCI makes no new investment and sells nothing.",FV,"Regulation 14(2)(d)","ensuring that a foreign venture capital investor does not make any new investment or sell its existing investment until renewal fee is paid in terms of sub-regulation (4) of Regulation 9;",2)
@@ -222,7 +222,7 @@ c("FVC","FVC/OBL/019",2,"Clearing the cupboards",[("FVCI","Wants to destroy reco
 c("FVC","FVC/LIM/020",3,"All in one fund",[("FVCI","Wants to put all its committed money into one Indian fund"),("Fund","A SEBI-registered venture capital fund"),("Risk team","\"Surely there is a limit\"")],
   "Can it put everything in one fund?","Yes. The regulation allows it",
   [("No. The limit is 25 per cent in one fund","That limit was for one company, and it was removed in 2004."),("No. The limit is 33.33 per cent","That share is for other kinds of investment."),("Yes, but only with SEBI's approval","No approval is asked for.")],
-  "An FVCI may invest all its committed funds in one venture capital fund or alternative investment fund.",FV,"Regulation 11(b)","it can invest its total funds committed in one venture capital fund",1)
+  "SEBI's rules let an FVCI invest all its committed funds in one venture capital fund or alternative investment fund. RBI's rules name venture capital funds and Category I AIFs.",FV,"Regulation 11(b)","it can invest its total funds committed in one venture capital fund",1)
 c("FVC","FVC/OBL/021",3,"Trouble at home",[("FVCI","Fined by its home regulator"),("Link to India","None"),("Compliance head","\"No need to tell anyone here\"")],
   "Is the compliance head right?","No. It has seven working days to report",
   [("Yes, as it has no link to India","Any penalty by an overseas regulator against it is covered."),("Yes, unless the fine is over US$1 million","There is no minimum amount."),("No, but the yearly report is soon enough","The limit is seven working days.")],
@@ -231,10 +231,10 @@ c("FVC","FVC/ACC/022",3,"A second account at the same depository",[("FVCI","Has 
   "Can you open it?","No. One FVCI account per depository",
   [("Yes, if the first DDP agrees","Its consent doesn't change the limit."),("Yes, if the accounts hold different shares","Splitting the holdings makes no difference."),("No. One FVCI account in all of India","The check is per depository, so one at each is possible.")],
   "Before opening an account, the DDP checks that the applicant has no other FVCI account at that depository.",FV,"Regulation 15B(1)(b)","carry out necessary due diligence to ensure that no other depository account per depository is held by any of the concerned applicant as a foreign venture capital investor;",1)
-c("FVC","FVC/SEC/023",2,"A startup that sells shoes",[("FVCI","Wants shares in an Indian startup"),("Business","Online shoe shop"),("Desk note","\"Shoes aren't on the FVCI sector list\"")],
+c("FVC","FVC/SEC/023",2,"A startup that teaches music",[("FVCI","Wants shares in an Indian startup"),("Business","App with music lessons for children"),("Desk note","\"Music lessons aren't on the FVCI sector list\"")],
   "Can the FVCI invest?","Yes. For a startup the sector list doesn't matter",
   [("No. Only listed sectors are open","That holds for companies that aren't startups."),("No. FVCIs can buy only biotech","Biotechnology is one of several sectors."),("Yes, and foreign investment caps don't apply","For equity, the sector caps and entry routes still apply.")],
-  "RBI's sector list limits FVCI investment in other companies. A startup can be in any sector, though the caps and entry routes still apply to equity.",MD,"Annex 6 para 1.3","An FVCI can invest in equity or equity linked instrument or debt instrument issued by an Indian startup company irrespective of the sector in which the startup company is engaged.",2)
+  "RBI's sector list limits FVCI investment in other companies. A startup can be in any sector, though the caps, entry routes and other conditions still apply to equity. An online shop selling its own stock, for example, stays closed to foreign investment.",MD,"Annex 6 para 1.3","An FVCI can invest in equity or equity linked instrument or debt instrument issued by an Indian startup company irrespective of the sector in which the startup company is engaged.",2)
 
 # ======== WHICH ROUTE? ========
 c("RTE","RTE/FPI/001",1,"The pension fund",[("Investor","Overseas pension fund, registered with a DDP"),("Wants","1 per cent of a listed company"),("How","Buying on the stock exchange")],
@@ -292,4 +292,4 @@ c("RTE","RTE/FVC/013",2,"Haggling over the price",[("Investor","Registered FVCI"
 c("RTE","RTE/FVC/014",3,"The clothing chain",[("Investor","Registered FVCI"),("Target","Unlisted clothing retailer, not a startup"),("Wants","To buy newly issued shares")],
   "Does the FVCI route cover it?","No. Its sector isn't on the list",
   [("Yes. Any unlisted company qualifies","RBI limits the route to named sectors, or startups."),("Yes, if it stays under 10 per cent","The size doesn't cure the sector."),("No. FVCIs can't buy newly issued shares","They can buy from the company or from a holder.")],
-  "Outside startups, the FVCI route covers a set list, such as biotechnology and infrastructure. Clothing retail isn't on it, so the investor would look at FDI.",MD,"Annex 6 para 1.2","An FVCI is permitted to invest in securities (not listed on a recognised stock exchange at the time of issue), of an Indian company engaged in the following sectors:",1)
+  "Outside startups, the FVCI route covers a set list, such as biotechnology and infrastructure. Clothing retail isn't on it, so the investor would look at FDI, which has its own conditions for retail.",MD,"Annex 6 para 1.2","An FVCI is permitted to invest in securities (not listed on a recognised stock exchange at the time of issue), of an Indian company engaged in the following sectors:",1)

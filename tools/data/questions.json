@@ -28474,6 +28474,1523 @@
  },
  {
   "d": 1,
+  "ref": "PMS/MIN/001",
+  "title": "Ten lakh short",
+  "facts": [
+   [
+    "New client",
+    "Wants a managed portfolio of shares"
+   ],
+   [
+    "Brings",
+    "₹40 lakh in cash"
+   ],
+   [
+    "Status",
+    "Not an accredited investor"
+   ]
+  ],
+  "q": "Can the manager take this client?",
+  "opts": [
+   "Yes. There is no minimum amount",
+   "Yes, if the rest comes within a year",
+   "No. The minimum for this client is ₹50 lakh",
+   "No. The minimum is ₹1 crore"
+  ],
+  "ans": 2,
+  "why": "A portfolio manager can't accept less than ₹50 lakh from a client, unless the client is an accredited investor.",
+  "no": [
+   "The regulations set one for each client.",
+   "The full amount is needed at the start.",
+   null,
+   "That is the usual minimum for an AIF."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(3)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(3)",
+  "q1": "The portfolio manager shall not accept funds or securities or a combination thereof worth less than fifty lakh rupees per client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/SEG/002",
+  "title": "One big account",
+  "facts": [
+   [
+    "Manager",
+    "Runs portfolios for 200 clients"
+   ],
+   [
+    "Idea",
+    "Hold everyone's shares in one shared account"
+   ],
+   [
+    "Reason",
+    "Less paperwork"
+   ]
+  ],
+  "q": "Is the idea allowed?",
+  "opts": [
+   "No. Each client's holdings stay separate",
+   "Yes, if a spreadsheet shows who owns what",
+   "Yes, if every client signs a consent form",
+   "No, unless the clients hold the same shares"
+  ],
+  "ans": 0,
+  "why": "This is a main difference from a mutual fund. Each PMS client's securities sit in a separate account.",
+  "no": [
+   null,
+   "The accounts themselves must be separate, not only the records.",
+   "Consent doesn't remove this duty.",
+   "Holding the same shares makes no difference."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(8)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(8)",
+  "q1": "The portfolio manager shall segregate each client’s holding in securities in separate accounts.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/NAM/003",
+  "title": "Whose name is on the shares?",
+  "facts": [
+   [
+    "Trade",
+    "1,000 shares bought for a client"
+   ],
+   [
+    "Manager's form",
+    "Asks to hold them in the manager's own name"
+   ],
+   [
+    "Client contract",
+    "Allows it"
+   ]
+  ],
+  "q": "Should the custodian accept the form?",
+  "opts": [
+   "Yes, because the client contract allows it",
+   "No. The manager can't hold them in its own name",
+   "Yes, if the shares move to the client within a month",
+   "No. They belong in the custodian's own name"
+  ],
+  "ans": 1,
+  "why": "A portfolio manager must not hold client securities in its own name, whatever the contract says.",
+  "no": [
+   "The rule applies even if the contract says otherwise.",
+   null,
+   "There is no grace period.",
+   "The custodian keeps them safe for the client. It doesn't own them."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(2)(a)(v)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(2)(a)(v)",
+  "q1": "hold the securities belonging to the portfolio account, in its own name on behalf of its clients either by virtue of contract with clients or otherwise.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "PMS/CUS/004",
+  "title": "Do we need you?",
+  "facts": [
+   [
+    "Manager",
+    "Manages client portfolios every day"
+   ],
+   [
+    "Clients",
+    "Only twelve"
+   ],
+   [
+    "Question",
+    "\"Are we too small to need a custodian?\""
+   ]
+  ],
+  "q": "Must it appoint a custodian?",
+  "opts": [
+   "No. Twelve clients is under the limit",
+   "No, if its bank keeps the records",
+   "Only if a client asks for one",
+   "Yes. It manages client securities"
+  ],
+  "ans": 3,
+  "why": "Every portfolio manager appoints a custodian for the securities it manages, unless it gives only advice.",
+  "no": [
+   "There is no client-count test.",
+   "A bank account doesn't replace a custodian.",
+   "The duty is on the manager, asked or not.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 19",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 19",
+  "q1": "Every portfolio manager, other than a portfolio manager who provides only advisory services, shall appoint a custodian in respect of securities managed or administered by it.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "PMS/RET/005",
+  "title": "A safe twelve per cent",
+  "facts": [
+   [
+    "Sales note",
+    "\"We assure you 12 per cent a year\""
+   ],
+   [
+    "Product",
+    "Managed share portfolio"
+   ],
+   [
+    "Fee",
+    "Agreed with the client"
+   ]
+  ],
+  "q": "Is the note acceptable?",
+  "opts": [
+   "Yes, if past returns were higher",
+   "Yes, if the promise is only spoken",
+   "No. Only 8 per cent can be promised",
+   "No. No return can be assured at all"
+  ],
+  "ans": 3,
+  "why": "The manager can charge an agreed fee, but can't guarantee or assure any return, directly or indirectly.",
+  "no": [
+   "Past returns don't make a promise allowed.",
+   "Direct and indirect promises are both ruled out.",
+   "No level of return can be promised.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 15(3)(a)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(3)(a)",
+  "q1": "without guaranteeing or assuring, either directly or indirectly, any return",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "PMS/AGR/006",
+  "title": "Money first, papers later",
+  "facts": [
+   [
+    "Client",
+    "Has sent ₹80 lakh"
+   ],
+   [
+    "Investment agreement",
+    "Not signed yet"
+   ],
+   [
+    "Manager",
+    "Wants to start buying today"
+   ]
+  ],
+  "q": "Can it start?",
+  "opts": [
+   "Yes. The money shows the client agrees",
+   "No. The written agreement comes first",
+   "Yes, if the client confirms on the phone",
+   "Yes, if papers are signed within 30 days"
+  ],
+  "ans": 1,
+  "why": "The manager signs a written investment agreement with the client before taking on the portfolio.",
+  "no": [
+   "Sending money isn't a written agreement.",
+   null,
+   "The agreement must be in writing.",
+   "It must be signed before the work begins."
+  ],
+  "cite": "PMS Regs 2026, Reg 15(1)(a)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(1)(a)",
+  "q1": "Prior to taking up an assignment of management of funds and portfolio on behalf of a client, the portfolio manager shall enter into a written investment agreement with such client",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/BOR/007",
+  "title": "A little extra buying power",
+  "facts": [
+   [
+    "Client portfolio",
+    "₹60 lakh"
+   ],
+   [
+    "Manager's plan",
+    "Borrow ₹20 lakh for the client and buy more shares"
+   ],
+   [
+    "Client",
+    "Happy with the idea"
+   ]
+  ],
+  "q": "Can the manager borrow?",
+  "opts": [
+   "No. It can't borrow for a client",
+   "Yes. The client is happy with it",
+   "Yes, up to half the portfolio",
+   "Yes, if it borrows shares and not cash"
+  ],
+  "ans": 0,
+  "why": "A portfolio manager can't borrow funds or securities on a client's behalf.",
+  "no": [
+   null,
+   "The ban has no exception for consent.",
+   "No borrowing limit exists, because borrowing isn't allowed.",
+   "Borrowing funds and borrowing securities are both ruled out."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(12)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(12)",
+  "q1": "The portfolio manager shall not borrow funds or securities on behalf of the client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/MIN/008",
+  "title": "The accredited client",
+  "facts": [
+   [
+    "Client",
+    "Accredited investor"
+   ],
+   [
+    "Brings",
+    "₹20 lakh"
+   ],
+   [
+    "Papers",
+    "Terms agreed, and disclosed in the Disclosure Document"
+   ]
+  ],
+  "q": "Can the manager accept ₹20 lakh?",
+  "opts": [
+   "No. Every client needs ₹50 lakh",
+   "No. Accredited investors need ₹10 crore",
+   "Yes. The minimum doesn't apply here",
+   "Yes, but only for buying mutual funds"
+  ],
+  "ans": 2,
+  "why": "The ₹50 lakh minimum doesn't apply to an accredited investor, if the terms are agreed and properly disclosed.",
+  "no": [
+   "Accredited investors are carved out.",
+   "That amount makes one a \"large value\" accredited investor.",
+   null,
+   "This exception isn't tied to mutual funds."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(4)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(4)",
+  "q1": "shall not apply to an accredited investor, subject to appropriate disclosures in the Disclosure Documents and the terms agreed between the client and the portfolio manager.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "PMS/MIN/009",
+  "title": "Part shares, part cash",
+  "facts": [
+   [
+    "Client",
+    "Not accredited"
+   ],
+   [
+    "Shares handed over",
+    "Worth ₹30 lakh"
+   ],
+   [
+    "Cash",
+    "₹25 lakh"
+   ],
+   [
+    "Junior's note",
+    "\"Neither reaches ₹50 lakh\""
+   ]
+  ],
+  "q": "Does the client meet the minimum?",
+  "opts": [
+   "Yes. The shares and cash are added up",
+   "No. The cash alone must be ₹50 lakh",
+   "No. The shares alone must be ₹50 lakh",
+   "Yes, but only the cash can be managed"
+  ],
+  "ans": 0,
+  "why": "The ₹50 lakh can be money, securities or both. Here it adds up to ₹55 lakh.",
+  "no": [
+   null,
+   "The rule doesn't ask for cash alone.",
+   "Either one, or a mix, can make up the amount.",
+   "Securities can be handed over for management too."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(3)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(3)",
+  "q1": "The portfolio manager shall not accept funds or securities or a combination thereof worth less than fifty lakh rupees per client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 3
+ },
+ {
+  "d": 2,
+  "ref": "PMS/FEE/010",
+  "title": "Pay before we begin",
+  "facts": [
+   [
+    "New client",
+    "₹1 crore portfolio"
+   ],
+   [
+    "Fee letter",
+    "2 per cent joining fee, due before any work"
+   ],
+   [
+    "Yearly fee",
+    "Agreed separately"
+   ]
+  ],
+  "q": "Is the joining fee allowed?",
+  "opts": [
+   "Yes, if it is under 2.5 per cent",
+   "Yes, if the Disclosure Document shows it",
+   "No. Only return-based fees are allowed",
+   "No. A fee can't be charged up front"
+  ],
+  "ans": 3,
+  "why": "A portfolio manager can charge a fixed fee, a return-based fee or both, but no up-front fee.",
+  "no": [
+   "No size of up-front fee is allowed.",
+   "Disclosing it doesn't make it allowed.",
+   "Fixed fees, return-based fees or a mix are all allowed.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 15(3)(b)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(3)(b)",
+  "q1": "The portfolio manager shall not charge, directly or indirectly, any up–front fees from the clients.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/LND/011",
+  "title": "Lending the client's shares",
+  "facts": [
+   [
+    "Manager",
+    "Wants to lend a client's shares through the lending scheme"
+   ],
+   [
+    "Client",
+    "Said yes on a call"
+   ],
+   [
+    "In writing",
+    "Nothing"
+   ]
+  ],
+  "q": "Can the lending go ahead?",
+  "opts": [
+   "Yes. A call is enough",
+   "Yes. A discretionary manager can decide",
+   "Not yet. Written authority is needed",
+   "No. Client shares can never be lent"
+  ],
+  "ans": 2,
+  "why": "Securities lending is allowed only if the client has authorised it in writing.",
+  "no": [
+   "The regulation asks for it in writing.",
+   "Discretion over investments doesn't cover lending.",
+   null,
+   "They can, with the client's written authority."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(3)(g)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(g)",
+  "q1": "The portfolio manager may, subject to authorization by the client in writing, participate in securities lending.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "PMS/OFF/012",
+  "title": "From one client to another",
+  "facts": [
+   [
+    "Instruction",
+    "Move 5,000 listed shares from Client A to Client B, off market"
+   ],
+   [
+    "Reason",
+    "\"To balance the portfolios\""
+   ],
+   [
+    "Client consent",
+    "General consent in the contract"
+   ]
+  ],
+  "q": "Should the custodian process it?",
+  "opts": [
+   "Yes. Both are clients of one manager",
+   "No. General consent isn't enough",
+   "Yes. The contract covers it",
+   "No. Off-market transfers are never allowed"
+  ],
+  "ans": 1,
+  "why": "Off-market transfers are allowed only for listed reasons. One is the client's specific consent for that transaction. A general clause doesn't meet it.",
+  "no": [
+   "Sharing a manager isn't one of the permitted reasons.",
+   null,
+   "Consent must be specific to each transaction.",
+   "A few are, such as settling the client's own trades."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(3)(d)(iv)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(d)(iv)",
+  "q1": "with specific consent of the client for each transaction;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "PMS/AGG/013",
+  "title": "One order, many clients",
+  "facts": [
+   [
+    "Order",
+    "One purchase for 40 clients"
+   ],
+   [
+    "Filled",
+    "In three lots at ₹98, ₹100 and ₹103"
+   ],
+   [
+    "Plan",
+    "Give the ₹98 lot to the biggest client"
+   ]
+  ],
+  "q": "How must the shares be shared out?",
+  "opts": [
+   "Cheapest shares to the biggest client",
+   "Pro rata, at the day's weighted average price",
+   "By drawing lots among the 40 clients",
+   "As the manager decides, if it is written down"
+  ],
+  "ans": 1,
+  "why": "When orders are combined, each client gets a proportionate share at the weighted average price of the day.",
+  "no": [
+   "Every client in the order gets the same average price.",
+   null,
+   "The method is set. It isn't left to chance.",
+   "A written note doesn't change the method."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(3)(b)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(b)",
+  "q1": "inter se allocation shall be done on a pro rata basis and at weighted average price of the day's transactions.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "PMS/OPN/014",
+  "title": "Shares without an owner",
+  "facts": [
+   [
+    "Bought today",
+    "50,000 shares for several clients"
+   ],
+   [
+    "Allocated by close",
+    "46,000"
+   ],
+   [
+    "Manager",
+    "\"We will place the other 4,000 tomorrow\""
+   ]
+  ],
+  "q": "Is that acceptable?",
+  "opts": [
+   "Yes. It has until settlement day",
+   "Yes, if under 10 per cent is left over",
+   "No. All of it must be allocated today",
+   "Yes, if the manager holds them for itself"
+  ],
+  "ans": 2,
+  "why": "A manager can't carry an open position in allocating the day's purchases or sales.",
+  "no": [
+   "The allocation can't be left open after the day.",
+   "No leftover share is allowed.",
+   null,
+   "Client purchases can't be parked with the manager."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(3)(c)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(c)",
+  "q1": "The portfolio manager shall not keep any open position in respect of allocation of sales or purchases effected in a day.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "PMS/MFU/015",
+  "title": "The plan with a commission",
+  "facts": [
+   [
+    "Manager",
+    "Buying mutual fund units for a client"
+   ],
+   [
+    "Picks",
+    "The regular plan, which pays a distributor"
+   ],
+   [
+    "Reason",
+    "\"It is the same scheme\""
+   ]
+  ],
+  "q": "Is this allowed?",
+  "opts": [
+   "Yes. It is the same scheme and portfolio",
+   "Yes, if the commission goes to the client",
+   "No. A manager can't buy mutual funds",
+   "No. The manager must use the direct plan"
+  ],
+  "ans": 3,
+  "why": "A portfolio manager buys mutual funds only through direct plans, and charges no distribution fee.",
+  "no": [
+   "The regular plan carries distribution costs.",
+   "The rule is about the plan, not who gets the money.",
+   "It can, through direct plans.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 17(1)(g)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(g)",
+  "q1": "The portfolio manager may invest in mutual funds only through direct plans and shall not charge any kind of distribution related fees to the client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/IPO/016",
+  "title": "A bid for the new issue",
+  "facts": [
+   [
+    "Date",
+    "May 2027"
+   ],
+   [
+    "Manager",
+    "Wants to bid for clients in a share IPO"
+   ],
+   [
+    "Desk note",
+    "\"PMS money can't go into IPOs\""
+   ]
+  ],
+  "q": "Is the note right?",
+  "opts": [
+   "No. The new rules allow share IPOs",
+   "Yes. Only listed shares can be bought",
+   "Yes, unless SEBI approves each bid",
+   "No, but only for accredited clients"
+  ],
+  "ans": 0,
+  "why": "From 1 April 2027 the list of permitted investments names initial public offers of shares.",
+  "no": [
+   null,
+   "The 2026 regulations name share IPOs as well.",
+   "No approval for each bid is asked for.",
+   "The rule isn't limited to them."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(1)(b)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(b)",
+  "q1": "initial public offer for equity securities, primary market issuance for debt securities,",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "PMS/OTH/017",
+  "title": "Outsourcing the thinking",
+  "facts": [
+   [
+    "Manager",
+    "Has no small-company expertise"
+   ],
+   [
+    "Plan",
+    "Put client money with another portfolio manager"
+   ],
+   [
+    "Other manager",
+    "Also registered with SEBI"
+   ]
+  ],
+  "q": "Is the plan allowed?",
+  "opts": [
+   "Yes. The other manager is registered too",
+   "Yes, up to a quarter of each client's money",
+   "No. It can't use another manager's portfolio",
+   "Yes, if the client pays only one set of fees"
+  ],
+  "ans": 2,
+  "why": "A portfolio manager can't place client money in a portfolio run by another portfolio manager.",
+  "no": [
+   "Registration of the second manager doesn't help.",
+   "No share is allowed.",
+   null,
+   "The ban isn't about double fees."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(2)(a)(ii)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(2)(a)(ii)",
+  "q1": "invest the clients’ funds in the portfolio managed or administered by another portfolio manager;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "PMS/REL/018",
+  "title": "A bond from the family",
+  "facts": [
+   [
+    "Manager",
+    "Wants a bond for its clients"
+   ],
+   [
+    "Issuer",
+    "The manager's own associate company"
+   ],
+   [
+    "Credit rating",
+    "None"
+   ],
+   [
+    "Client consent",
+    "Given"
+   ]
+  ],
+  "q": "Can it buy the bond?",
+  "opts": [
+   "No. Unrated paper of an associate is barred",
+   "Yes. The client's consent settles it",
+   "Yes, if the bond pays more than the market does",
+   "No. Securities of associates are always barred"
+  ],
+  "ans": 0,
+  "why": "Clients' money can't go into unrated securities of the manager's related parties or associates, even with consent.",
+  "no": [
+   null,
+   "Consent is needed for associates, but it doesn't cure a missing rating.",
+   "The return makes no difference.",
+   "Associates' securities can be bought, with consent and other conditions."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(1)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(i)",
+  "q1": "The portfolio manager shall not be allowed to invest clients’ funds in unrated securities of its related parties or associates.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REL/019",
+  "title": "Shares in a sister company",
+  "facts": [
+   [
+    "Manager",
+    "Wants listed shares for clients"
+   ],
+   [
+    "Issuer",
+    "The manager's associate"
+   ],
+   [
+    "Client consent",
+    "Will be asked after the purchase"
+   ]
+  ],
+  "q": "What is wrong?",
+  "opts": [
+   "Nothing. Listed shares need no consent",
+   "The client's consent must come before the purchase",
+   "Nothing, if clients are told in the next report",
+   "Shares of an associate can never be bought"
+  ],
+  "ans": 1,
+  "why": "To invest in its related parties or associates, a manager first gets the client's consent.",
+  "no": [
+   "Associates' securities need it, listed or not.",
+   null,
+   "Telling them later isn't prior consent.",
+   "They can, with prior consent."
+  ],
+  "cite": "PMS Regs 2026, Reg 15(1)(c)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(1)(c)",
+  "q1": "The portfolio manager may make investments in the securities of its related parties or its associates only after obtaining the prior consent of the client",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "PMS/FPI/020",
+  "title": "A foreign fund asks",
+  "facts": [
+   [
+    "Client",
+    "A registered FPI"
+   ],
+   [
+    "Wants",
+    "An Indian portfolio manager to run its money"
+   ],
+   [
+    "Desk note",
+    "\"PMS is for residents only\""
+   ]
+  ],
+  "q": "Is the note right?",
+  "opts": [
+   "Yes. FPIs must decide every trade themselves",
+   "Yes, unless RBI gives its approval",
+   "No, but only Category I FPIs may do so",
+   "No. FPIs may use a portfolio manager"
+  ],
+  "ans": 3,
+  "why": "Foreign portfolio investors may use a portfolio manager's services. FPI rules on what they can buy still apply.",
+  "no": [
+   "The regulations let them use a manager.",
+   "This regulation asks for no RBI approval.",
+   "The regulation doesn't separate the categories.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 18",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 18",
+  "q1": "Foreign portfolio investors may avail the services of a portfolio manager.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "PMS/EFM/021",
+  "title": "A second custodian?",
+  "facts": [
+   [
+    "Portfolio manager",
+    "Acts as eligible fund manager for an offshore fund"
+   ],
+   [
+    "Fund",
+    "Registered FPI that already has a custodian"
+   ],
+   [
+    "Checklist",
+    "\"Manager must appoint a custodian\""
+   ]
+  ],
+  "q": "Is another custodian needed?",
+  "opts": [
+   "Yes. The manager must always appoint one",
+   "Yes, one for shares and another for bonds",
+   "No. Offshore funds never need a custodian",
+   "No. The fund's own custodian is enough"
+  ],
+  "ans": 3,
+  "why": "An eligible fund manager appoints a custodian for Indian investments, unless the fund has already done so under its own rules.",
+  "no": [
+   "The duty falls away if the fund has already appointed one.",
+   "Nothing asks for two.",
+   "The fund needs one for Indian investments, and it already has one.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 11(1)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 11(1)(i)",
+  "q1": "shall not apply in case an eligible investment fund has already appointed a custodian under the applicable act or regulations;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "PMS/COI/022",
+  "title": "Side by side with the fund",
+  "facts": [
+   [
+    "Manager",
+    "Co-investment portfolio manager for an AIF's investors"
+   ],
+   [
+    "AIF holds",
+    "Unlisted shares of Company X"
+   ],
+   [
+    "Plan",
+    "Put 20 per cent of client money into listed shares"
+   ]
+  ],
+  "q": "Is the plan allowed?",
+  "opts": [
+   "Yes. Up to a quarter may be in listed shares",
+   "No. All of it goes into the AIF's unlisted companies",
+   "Yes, if the AIF's investors all agree to the plan",
+   "No. Co-investment managers can't manage money"
+  ],
+  "ans": 1,
+  "why": "A co-investment portfolio manager puts all its assets into unlisted securities of the companies its AIFs invest in.",
+  "no": [
+   "No part may go into listed shares.",
+   null,
+   "Agreement doesn't change the 100 per cent rule.",
+   "They can, alongside the AIF."
+  ],
+  "cite": "PMS Regs 2026, Reg 12(5)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 12(5)",
+  "q1": "The co–investment portfolio manager shall invest hundred percent of the assets under management in unlisted securities of investee companies",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "PMS/COI/023",
+  "title": "Leaving before the fund",
+  "facts": [
+   [
+    "Client",
+    "Co-invested in Company X beside an AIF"
+   ],
+   [
+    "AIF",
+    "Still holds its full stake"
+   ],
+   [
+    "Request",
+    "Client wants its money out now"
+   ]
+  ],
+  "q": "Can the client exit now?",
+  "opts": [
+   "No. It can't leave before the AIF does",
+   "Yes. A PMS client may always leave early",
+   "Yes, if it accepts a lower price than the AIF",
+   "Yes, once it has held the shares for one year"
+  ],
+  "ans": 0,
+  "why": "A co-investor can withdraw early only to the extent the AIF has also exited that company.",
+  "no": [
+   null,
+   "For co-investment, exits follow the AIF.",
+   "Price isn't the test.",
+   "The regulation follows the AIF's exit, not a one-year clock."
+  ],
+  "cite": "PMS Regs 2026, Reg 12(3)(c)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 12(3)(c)",
+  "q1": "shall be allowed to the extent that the Alternative Investment Fund has also made an exit from respective investment in such investee companies.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/PRM/024",
+  "title": "The mutual-fund-only route",
+  "facts": [
+   [
+    "Client",
+    "Brings ₹30 lakh"
+   ],
+   [
+    "Service",
+    "PRIM, the new route that buys only mutual funds"
+   ],
+   [
+    "Desk note",
+    "\"Minimum is ₹50 lakh\""
+   ]
+  ],
+  "q": "Is ₹30 lakh enough?",
+  "opts": [
+   "No. PRIM also needs ₹50 lakh",
+   "No. PRIM needs ₹1 crore",
+   "Yes. PRIM starts at ₹25 lakh",
+   "Yes. PRIM has no minimum"
+  ],
+  "ans": 2,
+  "why": "PRIM is a new route for portfolios made only of mutual fund units. Its minimum is ₹25 lakh a client.",
+  "no": [
+   "The ₹50 lakh rule is switched off for PRIM.",
+   "That is the usual AIF minimum.",
+   null,
+   "It has one, and ₹30 lakh is above it."
+  ],
+  "cite": "PMS Regs 2026, Reg 33(1)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 33(1)",
+  "q1": "The portfolio manager shall not accept funds or securities or a combination thereof worth less than twenty–five lakh rupees from a client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/PRM/025",
+  "title": "Just one share",
+  "facts": [
+   [
+    "Client",
+    "In a PRIM portfolio"
+   ],
+   [
+    "Manager",
+    "Sees a good listed share"
+   ],
+   [
+    "Plan",
+    "Add it to the portfolio"
+   ]
+  ],
+  "q": "Can it add the share?",
+  "opts": [
+   "No. PRIM holds only mutual fund units",
+   "Yes, if it stays under 5 per cent",
+   "Yes, if a mutual fund also holds the share",
+   "No. PRIM can hold only index funds"
+  ],
+  "ans": 0,
+  "why": "PRIM money goes only into direct plans of Indian mutual funds, including index funds, exchange traded funds and specialised investment funds.",
+  "no": [
+   null,
+   "No direct shares are allowed, whatever the size.",
+   "The client can hold it only through a fund's direct plan.",
+   "Index funds are one option. Other direct plans are allowed."
+  ],
+  "cite": "PMS Regs 2026, Reg 32",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 32",
+  "q1": "The portfolio managers shall invest funds of the client only in direct plans of mutual funds in India including index funds, exchange traded funds and specialized investment funds.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REP/026",
+  "title": "See you next year",
+  "facts": [
+   [
+    "Contract",
+    "One report to the client each year"
+   ],
+   [
+    "Client",
+    "Signed it"
+   ],
+   [
+    "Portfolio",
+    "₹70 lakh"
+   ]
+  ],
+  "q": "Is a yearly report enough?",
+  "opts": [
+   "Yes. The client agreed to it",
+   "Yes, for portfolios under ₹1 crore",
+   "No. Reports must go out every day",
+   "No. The longest gap is three months"
+  ],
+  "ans": 3,
+  "why": "The contract sets how often reports go out, but the gap can't be more than three months. The client can also ask for one.",
+  "no": [
+   "The contract can't go past three months.",
+   "No size exception exists.",
+   "The outer limit is three months.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 24(1)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 24(1)",
+  "q1": "as agreed in the contract, but not exceeding a period of three months and as and when required by the client",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "PMS/WTH/027",
+  "title": "Locked in, says the contract",
+  "facts": [
+   [
+    "Contract",
+    "No withdrawal for three years"
+   ],
+   [
+    "Year one",
+    "SEBI suspends the manager's certificate"
+   ],
+   [
+    "Client",
+    "Asks for its money and shares back"
+   ]
+  ],
+  "q": "Can the client take them out?",
+  "opts": [
+   "No. The client agreed to three years",
+   "No. The client must wait for the suspension to end",
+   "Yes. A suspension overrides the contract",
+   "Yes, but the shares must be sold first"
+  ],
+  "ans": 2,
+  "why": "If the certificate is suspended or cancelled, the client can withdraw funds and securities early, whatever the contract says.",
+  "no": [
+   "The right applies whatever the agreement says.",
+   "The suspension itself gives the right to leave.",
+   null,
+   "The client can withdraw funds and securities."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(4)(a)(ii)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(4)(a)(ii)",
+  "q1": "suspension or cancellation of the certificate of registration of the portfolio manager by the Board;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/GRV/028",
+  "title": "The complaint in the tray",
+  "facts": [
+   [
+    "Complaint received",
+    "1 June"
+   ],
+   [
+    "Today",
+    "25 June"
+   ],
+   [
+    "Reply",
+    "None yet"
+   ]
+  ],
+  "q": "Is the manager late?",
+  "opts": [
+   "No. It has 30 calendar days",
+   "Yes. It had 21 calendar days",
+   "No. It has 21 working days",
+   "No. There is no fixed limit"
+  ],
+  "ans": 1,
+  "why": "A portfolio manager settles a client's complaint promptly, and within 21 calendar days at the latest.",
+  "no": [
+   "The limit is shorter.",
+   null,
+   "They are calendar days, not working days.",
+   "The regulations set one."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(14)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(14)",
+  "q1": "The Portfolio Manager shall redress investor grievances promptly but not later than twenty–one calendar days from the date of receipt of the grievance",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DOC/029",
+  "title": "A big change, quietly made",
+  "facts": [
+   [
+    "Manager",
+    "Made a material change to its Disclosure Document"
+   ],
+   [
+    "Changed on",
+    "1 July"
+   ],
+   [
+    "Plan",
+    "Tell clients in the September report"
+   ]
+  ],
+  "q": "By when must clients be told?",
+  "opts": [
+   "In the next three-monthly report",
+   "Within 15 calendar days of the change",
+   "Within six months of the year-end",
+   "Only when a client asks about it"
+  ],
+  "ans": 1,
+  "why": "Clients are told of a material change to the Disclosure Document within 15 calendar days.",
+  "no": [
+   "That would be too late.",
+   null,
+   "That is for the yearly update.",
+   "The manager must tell them."
+  ],
+  "cite": "PMS Regs 2026, Reg 15(2)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(2)(i)",
+  "q1": "The portfolio manager shall disclose any material change in the Disclosure Document to the clients within fifteen calendar days of effecting the change.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "PMS/LVA/030",
+  "title": "All in unlisted shares",
+  "facts": [
+   [
+    "Client",
+    "Accredited investor"
+   ],
+   [
+    "Agreement",
+    "₹12 crore minimum"
+   ],
+   [
+    "Wants",
+    "Everything in unlisted securities"
+   ],
+   [
+    "Papers",
+    "Terms agreed and disclosed"
+   ]
+  ],
+  "q": "Can the manager do it?",
+  "opts": [
+   "No. A PMS can't buy any unlisted securities",
+   "No. Only an AIF may hold 100 per cent unlisted",
+   "Yes. For this client the limit is 100 per cent",
+   "Yes. Any PMS client can choose this if they sign"
+  ],
+  "ans": 2,
+  "why": "An accredited investor with an agreement of ₹10 crore or more may have the whole portfolio in unlisted securities.",
+  "no": [
+   "It can, within limits SEBI sets.",
+   "A large value accredited client may do this in a PMS.",
+   null,
+   "Only a large value accredited investor can."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(1)(f)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(f)",
+  "q1": "investment up to hundred percent of the assets under management of the large value accredited investors in unlisted securities,",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "PMS/COM/031",
+  "title": "Two hats",
+  "facts": [
+   [
+    "Firm",
+    "An ordinary portfolio manager"
+   ],
+   [
+    "Principal officer",
+    "Makes the investment decisions"
+   ],
+   [
+    "Proposal",
+    "The same person also becomes compliance officer"
+   ]
+  ],
+  "q": "Can one person do both?",
+  "opts": [
+   "Yes, if the person holds the right certificates",
+   "Yes, if the firm has under ten clients",
+   "No, unless clients agree in writing",
+   "No. The roles must be separate"
+  ],
+  "ans": 3,
+  "why": "The compliance officer watches the business, so it can't be the principal officer. Co-investment portfolio managers have an exception.",
+  "no": [
+   "Qualifications don't remove the conflict.",
+   "Size isn't an exception here.",
+   "Client agreement doesn't change it.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 27(3)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 27(3)",
+  "q1": "shall not be assigned to the principal officer appointed in terms of regulation 4(b)(i) of these regulations",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "PMS/NWT/032",
+  "title": "Worth enough, but all tied up",
+  "facts": [
+   [
+    "Applicant's net worth",
+    "₹5 crore"
+   ],
+   [
+    "Held as",
+    "Office building and furniture"
+   ],
+   [
+    "Cash and similar",
+    "₹10 lakh"
+   ]
+  ],
+  "q": "Does it meet the net worth rule?",
+  "opts": [
+   "No. It needs ₹50 lakh in liquid assets",
+   "Yes. ₹5 crore is all that is asked for",
+   "No. The full ₹5 crore must be held in cash",
+   "No. The minimum net worth is now ₹10 crore"
+  ],
+  "ans": 0,
+  "why": "At least 10 per cent of the ₹5 crore minimum must be in liquid assets with no charge on them. That is ₹50 lakh.",
+  "no": [
+   null,
+   "Part of it must also be liquid and free of any charge.",
+   "Only a tenth of the minimum must be liquid.",
+   "The minimum is ₹5 crore."
+  ],
+  "cite": "PMS Regs 2026, Reg 4(a)(iv)(c)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 4(a)(iv)(c)",
+  "q1": "The applicant shall ensure to deploy at least ten percent of minimum net worth requirement in liquid assets",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REC/033",
+  "title": "Spring cleaning",
+  "facts": [
+   [
+    "Manager",
+    "Wants to delete old client records"
+   ],
+   [
+    "Age",
+    "Three years"
+   ],
+   [
+    "Clients",
+    "Left long ago"
+   ]
+  ],
+  "q": "Can the records go?",
+  "opts": [
+   "Yes. The clients have left",
+   "Yes. Three years is enough",
+   "No. They are kept for five years",
+   "No. They are kept for eight years"
+  ],
+  "ans": 2,
+  "why": "A portfolio manager keeps its books and records for at least five years.",
+  "no": [
+   "Leaving doesn't shorten the period.",
+   "The minimum is five.",
+   null,
+   "Eight years is the rule for an FVCI."
+  ],
+  "cite": "PMS Regs 2026, Reg 22",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 22",
+  "q1": "for a minimum period of five years.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DAT/034",
+  "title": "Which rulebook today?",
+  "facts": [
+   [
+    "Today",
+    "15 March 2027"
+   ],
+   [
+    "Question",
+    "A client's PMS complaint"
+   ],
+   [
+    "Desk",
+    "Opens the 2026 regulations"
+   ]
+  ],
+  "q": "Which regulations are in force?",
+  "opts": [
+   "The 2020 regulations",
+   "The 2026 regulations",
+   "Both sets together",
+   "Whichever the client picks"
+  ],
+  "ans": 0,
+  "why": "The 2026 regulations take effect on 1 April 2027. The 2020 regulations apply until then and are repealed on that day.",
+  "no": [
+   null,
+   "They were made in 2026 but start on 1 April 2027.",
+   "The old set applies until the new one begins.",
+   "The date decides, not the client."
+  ],
+  "cite": "PMS Regs 2026, Reg 1(2)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 1(2)",
+  "q1": "These regulations shall come into effect from April 1, 2027.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "PMS/SPC/035",
+  "title": "Never meant to be delivered",
+  "facts": [
+   [
+    "Trade",
+    "Shares bought in the morning"
+   ],
+   [
+    "Plan",
+    "Settle only the price difference by evening"
+   ],
+   [
+    "Type",
+    "Cash market, not a derivative"
+   ]
+  ],
+  "q": "Can the manager do this for a client?",
+  "opts": [
+   "Yes, if the client gains from it",
+   "No. The trade must end in delivery",
+   "Yes, if the shares are very liquid",
+   "No. Derivatives are the only trades banned"
+  ],
+  "ans": 1,
+  "why": "Trades for clients settle by actual delivery. Settling only the difference counts as speculative, except in derivatives.",
+  "no": [
+   "A gain doesn't change the kind of trade.",
+   null,
+   "Liquidity isn't part of the test.",
+   "Derivatives are the exception, not the ban."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(2)(a)(iv)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(2)(a)(iv)",
+  "q1": "ultimately settled otherwise than by actual delivery or transfer of security except the transactions in derivatives;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
   "ref": "FDI/DEF/001",
   "title": "Only three per cent",
   "facts": [
@@ -30379,7 +31896,7 @@
   "facts": [
    [
     "FVCI",
-    "Registered in 2025, holds Indian shares"
+    "Registered many years ago, holds Indian shares"
    ],
    [
     "Renewal fee",
@@ -30605,7 +32122,7 @@
    "Yes. The regulation allows it"
   ],
   "ans": 3,
-  "why": "An FVCI may invest all its committed funds in one venture capital fund or alternative investment fund.",
+  "why": "SEBI's rules let an FVCI invest all its committed funds in one venture capital fund or alternative investment fund. RBI's rules name venture capital funds and Category I AIFs.",
   "no": [
    "That limit was for one company, and it was removed in 2004.",
    "That share is for other kinds of investment.",
@@ -30707,7 +32224,7 @@
  {
   "d": 2,
   "ref": "FVC/SEC/023",
-  "title": "A startup that sells shoes",
+  "title": "A startup that teaches music",
   "facts": [
    [
     "FVCI",
@@ -30715,11 +32232,11 @@
    ],
    [
     "Business",
-    "Online shoe shop"
+    "App with music lessons for children"
    ],
    [
     "Desk note",
-    "\"Shoes aren't on the FVCI sector list\""
+    "\"Music lessons aren't on the FVCI sector list\""
    ]
   ],
   "q": "Can the FVCI invest?",
@@ -30730,7 +32247,7 @@
    "Yes, and foreign investment caps don't apply"
   ],
   "ans": 0,
-  "why": "RBI's sector list limits FVCI investment in other companies. A startup can be in any sector, though the caps and entry routes still apply to equity.",
+  "why": "RBI's sector list limits FVCI investment in other companies. A startup can be in any sector, though the caps, entry routes and other conditions still apply to equity. An online shop selling its own stock, for example, stays closed to foreign investment.",
   "no": [
    null,
    "That holds for companies that aren't startups.",
@@ -31336,7 +32853,7 @@
    "No. FVCIs can't buy newly issued shares"
   ],
   "ans": 0,
-  "why": "Outside startups, the FVCI route covers a set list, such as biotechnology and infrastructure. Clothing retail isn't on it, so the investor would look at FDI.",
+  "why": "Outside startups, the FVCI route covers a set list, such as biotechnology and infrastructure. Clothing retail isn't on it, so the investor would look at FDI, which has its own conditions for retail.",
   "no": [
    null,
    "RBI limits the route to named sectors, or startups.",
@@ -31348,1523 +32865,6 @@
   "status": "live",
   "q1s": "RBI Master Direction on Foreign Investment in India (updated to 15 June 2026), Annex 6 para 1.2",
   "q1": "An FVCI is permitted to invest in securities (not listed on a recognised stock exchange at the time of issue), of an Indian company engaged in the following sectors:",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 1,
-  "ref": "PMS/MIN/001",
-  "title": "Ten lakh short",
-  "facts": [
-   [
-    "New client",
-    "Wants a managed portfolio of shares"
-   ],
-   [
-    "Brings",
-    "₹40 lakh in cash"
-   ],
-   [
-    "Status",
-    "Not an accredited investor"
-   ]
-  ],
-  "q": "Can the manager take this client?",
-  "opts": [
-   "Yes. There is no minimum amount",
-   "Yes, if the rest comes within a year",
-   "No. The minimum for this client is ₹50 lakh",
-   "No. The minimum is ₹1 crore"
-  ],
-  "ans": 2,
-  "why": "A portfolio manager can't accept less than ₹50 lakh from a client, unless the client is an accredited investor.",
-  "no": [
-   "The regulations set one for each client.",
-   "The full amount is needed at the start.",
-   null,
-   "That is the usual minimum for an AIF."
-  ],
-  "cite": "PMS Regs 2026, Reg 16(3)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(3)",
-  "q1": "The portfolio manager shall not accept funds or securities or a combination thereof worth less than fifty lakh rupees per client.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 1,
-  "ref": "PMS/SEG/002",
-  "title": "One big account",
-  "facts": [
-   [
-    "Manager",
-    "Runs portfolios for 200 clients"
-   ],
-   [
-    "Idea",
-    "Hold everyone's shares in one shared account"
-   ],
-   [
-    "Reason",
-    "Less paperwork"
-   ]
-  ],
-  "q": "Is the idea allowed?",
-  "opts": [
-   "No. Each client's holdings stay separate",
-   "Yes, if a spreadsheet shows who owns what",
-   "Yes, if every client signs a consent form",
-   "No, unless the clients hold the same shares"
-  ],
-  "ans": 0,
-  "why": "This is a main difference from a mutual fund. Each PMS client's securities sit in a separate account.",
-  "no": [
-   null,
-   "The accounts themselves must be separate, not only the records.",
-   "Consent doesn't remove this duty.",
-   "Holding the same shares makes no difference."
-  ],
-  "cite": "PMS Regs 2026, Reg 16(8)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(8)",
-  "q1": "The portfolio manager shall segregate each client’s holding in securities in separate accounts.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 1,
-  "ref": "PMS/NAM/003",
-  "title": "Whose name is on the shares?",
-  "facts": [
-   [
-    "Trade",
-    "1,000 shares bought for a client"
-   ],
-   [
-    "Manager's form",
-    "Asks to hold them in the manager's own name"
-   ],
-   [
-    "Client contract",
-    "Allows it"
-   ]
-  ],
-  "q": "Should the custodian accept the form?",
-  "opts": [
-   "Yes, because the client contract allows it",
-   "No. The manager can't hold them in its own name",
-   "Yes, if the shares move to the client within a month",
-   "No. They belong in the custodian's own name"
-  ],
-  "ans": 1,
-  "why": "A portfolio manager must not hold client securities in its own name, whatever the contract says.",
-  "no": [
-   "The rule applies even if the contract says otherwise.",
-   null,
-   "There is no grace period.",
-   "The custodian keeps them safe for the client. It doesn't own them."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(2)(a)(v)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(2)(a)(v)",
-  "q1": "hold the securities belonging to the portfolio account, in its own name on behalf of its clients either by virtue of contract with clients or otherwise.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 1,
-  "ref": "PMS/CUS/004",
-  "title": "Do we need you?",
-  "facts": [
-   [
-    "Manager",
-    "Manages client portfolios every day"
-   ],
-   [
-    "Clients",
-    "Only twelve"
-   ],
-   [
-    "Question",
-    "\"Are we too small to need a custodian?\""
-   ]
-  ],
-  "q": "Must it appoint a custodian?",
-  "opts": [
-   "No. Twelve clients is under the limit",
-   "No, if its bank keeps the records",
-   "Only if a client asks for one",
-   "Yes. It manages client securities"
-  ],
-  "ans": 3,
-  "why": "Every portfolio manager appoints a custodian for the securities it manages, unless it gives only advice.",
-  "no": [
-   "There is no client-count test.",
-   "A bank account doesn't replace a custodian.",
-   "The duty is on the manager, asked or not.",
-   null
-  ],
-  "cite": "PMS Regs 2026, Reg 19",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 19",
-  "q1": "Every portfolio manager, other than a portfolio manager who provides only advisory services, shall appoint a custodian in respect of securities managed or administered by it.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 0
- },
- {
-  "d": 1,
-  "ref": "PMS/RET/005",
-  "title": "A safe twelve per cent",
-  "facts": [
-   [
-    "Sales note",
-    "\"We assure you 12 per cent a year\""
-   ],
-   [
-    "Product",
-    "Managed share portfolio"
-   ],
-   [
-    "Fee",
-    "Agreed with the client"
-   ]
-  ],
-  "q": "Is the note acceptable?",
-  "opts": [
-   "Yes, if past returns were higher",
-   "Yes, if the promise is only spoken",
-   "No. Only 8 per cent can be promised",
-   "No. No return can be assured at all"
-  ],
-  "ans": 3,
-  "why": "The manager can charge an agreed fee, but can't guarantee or assure any return, directly or indirectly.",
-  "no": [
-   "Past returns don't make a promise allowed.",
-   "Direct and indirect promises are both ruled out.",
-   "No level of return can be promised.",
-   null
-  ],
-  "cite": "PMS Regs 2026, Reg 15(3)(a)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(3)(a)",
-  "q1": "without guaranteeing or assuring, either directly or indirectly, any return",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 0
- },
- {
-  "d": 1,
-  "ref": "PMS/AGR/006",
-  "title": "Money first, papers later",
-  "facts": [
-   [
-    "Client",
-    "Has sent ₹80 lakh"
-   ],
-   [
-    "Investment agreement",
-    "Not signed yet"
-   ],
-   [
-    "Manager",
-    "Wants to start buying today"
-   ]
-  ],
-  "q": "Can it start?",
-  "opts": [
-   "Yes. The money shows the client agrees",
-   "No. The written agreement comes first",
-   "Yes, if the client confirms on the phone",
-   "Yes, if papers are signed within 30 days"
-  ],
-  "ans": 1,
-  "why": "The manager signs a written investment agreement with the client before taking on the portfolio.",
-  "no": [
-   "Sending money isn't a written agreement.",
-   null,
-   "The agreement must be in writing.",
-   "It must be signed before the work begins."
-  ],
-  "cite": "PMS Regs 2026, Reg 15(1)(a)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(1)(a)",
-  "q1": "Prior to taking up an assignment of management of funds and portfolio on behalf of a client, the portfolio manager shall enter into a written investment agreement with such client",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 1,
-  "ref": "PMS/BOR/007",
-  "title": "A little extra buying power",
-  "facts": [
-   [
-    "Client portfolio",
-    "₹60 lakh"
-   ],
-   [
-    "Manager's plan",
-    "Borrow ₹20 lakh for the client and buy more shares"
-   ],
-   [
-    "Client",
-    "Happy with the idea"
-   ]
-  ],
-  "q": "Can the manager borrow?",
-  "opts": [
-   "No. It can't borrow for a client",
-   "Yes. The client is happy with it",
-   "Yes, up to half the portfolio",
-   "Yes, if it borrows shares and not cash"
-  ],
-  "ans": 0,
-  "why": "A portfolio manager can't borrow funds or securities on a client's behalf.",
-  "no": [
-   null,
-   "The ban has no exception for consent.",
-   "No borrowing limit exists, because borrowing isn't allowed.",
-   "Borrowing funds and borrowing securities are both ruled out."
-  ],
-  "cite": "PMS Regs 2026, Reg 16(12)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(12)",
-  "q1": "The portfolio manager shall not borrow funds or securities on behalf of the client.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 2,
-  "ref": "PMS/MIN/008",
-  "title": "The accredited client",
-  "facts": [
-   [
-    "Client",
-    "Accredited investor"
-   ],
-   [
-    "Brings",
-    "₹20 lakh"
-   ],
-   [
-    "Papers",
-    "Terms agreed, and disclosed in the Disclosure Document"
-   ]
-  ],
-  "q": "Can the manager accept ₹20 lakh?",
-  "opts": [
-   "No. Every client needs ₹50 lakh",
-   "No. Accredited investors need ₹10 crore",
-   "Yes. The minimum doesn't apply here",
-   "Yes, but only for buying mutual funds"
-  ],
-  "ans": 2,
-  "why": "The ₹50 lakh minimum doesn't apply to an accredited investor, if the terms are agreed and properly disclosed.",
-  "no": [
-   "Accredited investors are carved out.",
-   "That amount makes one a \"large value\" accredited investor.",
-   null,
-   "This exception isn't tied to mutual funds."
-  ],
-  "cite": "PMS Regs 2026, Reg 16(4)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(4)",
-  "q1": "shall not apply to an accredited investor, subject to appropriate disclosures in the Disclosure Documents and the terms agreed between the client and the portfolio manager.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 0
- },
- {
-  "d": 2,
-  "ref": "PMS/MIN/009",
-  "title": "Part shares, part cash",
-  "facts": [
-   [
-    "Client",
-    "Not accredited"
-   ],
-   [
-    "Shares handed over",
-    "Worth ₹30 lakh"
-   ],
-   [
-    "Cash",
-    "₹25 lakh"
-   ],
-   [
-    "Junior's note",
-    "\"Neither reaches ₹50 lakh\""
-   ]
-  ],
-  "q": "Does the client meet the minimum?",
-  "opts": [
-   "Yes. The shares and cash are added up",
-   "No. The cash alone must be ₹50 lakh",
-   "No. The shares alone must be ₹50 lakh",
-   "Yes, but only the cash can be managed"
-  ],
-  "ans": 0,
-  "why": "The ₹50 lakh can be money, securities or both. Here it adds up to ₹55 lakh.",
-  "no": [
-   null,
-   "The rule doesn't ask for cash alone.",
-   "Either one, or a mix, can make up the amount.",
-   "Securities can be handed over for management too."
-  ],
-  "cite": "PMS Regs 2026, Reg 16(3)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(3)",
-  "q1": "The portfolio manager shall not accept funds or securities or a combination thereof worth less than fifty lakh rupees per client.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 3
- },
- {
-  "d": 2,
-  "ref": "PMS/FEE/010",
-  "title": "Pay before we begin",
-  "facts": [
-   [
-    "New client",
-    "₹1 crore portfolio"
-   ],
-   [
-    "Fee letter",
-    "2 per cent joining fee, due before any work"
-   ],
-   [
-    "Yearly fee",
-    "Agreed separately"
-   ]
-  ],
-  "q": "Is the joining fee allowed?",
-  "opts": [
-   "Yes, if it is under 2.5 per cent",
-   "Yes, if the Disclosure Document shows it",
-   "No. Only return-based fees are allowed",
-   "No. A fee can't be charged up front"
-  ],
-  "ans": 3,
-  "why": "A portfolio manager can charge a fixed fee, a return-based fee or both, but no up-front fee.",
-  "no": [
-   "No size of up-front fee is allowed.",
-   "Disclosing it doesn't make it allowed.",
-   "Fixed fees, return-based fees or a mix are all allowed.",
-   null
-  ],
-  "cite": "PMS Regs 2026, Reg 15(3)(b)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(3)(b)",
-  "q1": "The portfolio manager shall not charge, directly or indirectly, any up–front fees from the clients.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 2,
-  "ref": "PMS/LND/011",
-  "title": "Lending the client's shares",
-  "facts": [
-   [
-    "Manager",
-    "Wants to lend a client's shares through the lending scheme"
-   ],
-   [
-    "Client",
-    "Said yes on a call"
-   ],
-   [
-    "In writing",
-    "Nothing"
-   ]
-  ],
-  "q": "Can the lending go ahead?",
-  "opts": [
-   "Yes. A call is enough",
-   "Yes. A discretionary manager can decide",
-   "Not yet. Written authority is needed",
-   "No. Client shares can never be lent"
-  ],
-  "ans": 2,
-  "why": "Securities lending is allowed only if the client has authorised it in writing.",
-  "no": [
-   "The regulation asks for it in writing.",
-   "Discretion over investments doesn't cover lending.",
-   null,
-   "They can, with the client's written authority."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(3)(g)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(g)",
-  "q1": "The portfolio manager may, subject to authorization by the client in writing, participate in securities lending.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 3,
-  "ref": "PMS/OFF/012",
-  "title": "From one client to another",
-  "facts": [
-   [
-    "Instruction",
-    "Move 5,000 listed shares from Client A to Client B, off market"
-   ],
-   [
-    "Reason",
-    "\"To balance the portfolios\""
-   ],
-   [
-    "Client consent",
-    "General consent in the contract"
-   ]
-  ],
-  "q": "Should the custodian process it?",
-  "opts": [
-   "Yes. Both are clients of one manager",
-   "No. General consent isn't enough",
-   "Yes. The contract covers it",
-   "No. Off-market transfers are never allowed"
-  ],
-  "ans": 1,
-  "why": "Off-market transfers are allowed only for listed reasons. One is the client's specific consent for that transaction. A general clause doesn't meet it.",
-  "no": [
-   "Sharing a manager isn't one of the permitted reasons.",
-   null,
-   "Consent must be specific to each transaction.",
-   "A few are, such as settling the client's own trades."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(3)(d)(iv)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(d)(iv)",
-  "q1": "with specific consent of the client for each transaction;",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 2,
-  "ref": "PMS/AGG/013",
-  "title": "One order, many clients",
-  "facts": [
-   [
-    "Order",
-    "One purchase for 40 clients"
-   ],
-   [
-    "Filled",
-    "In three lots at ₹98, ₹100 and ₹103"
-   ],
-   [
-    "Plan",
-    "Give the ₹98 lot to the biggest client"
-   ]
-  ],
-  "q": "How must the shares be shared out?",
-  "opts": [
-   "Cheapest shares to the biggest client",
-   "Pro rata, at the day's weighted average price",
-   "By drawing lots among the 40 clients",
-   "As the manager decides, if it is written down"
-  ],
-  "ans": 1,
-  "why": "When orders are combined, each client gets a proportionate share at the weighted average price of the day.",
-  "no": [
-   "Every client in the order gets the same average price.",
-   null,
-   "The method is set. It isn't left to chance.",
-   "A written note doesn't change the method."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(3)(b)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(b)",
-  "q1": "inter se allocation shall be done on a pro rata basis and at weighted average price of the day's transactions.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 3,
-  "ref": "PMS/OPN/014",
-  "title": "Shares without an owner",
-  "facts": [
-   [
-    "Bought today",
-    "50,000 shares for several clients"
-   ],
-   [
-    "Allocated by close",
-    "46,000"
-   ],
-   [
-    "Manager",
-    "\"We will place the other 4,000 tomorrow\""
-   ]
-  ],
-  "q": "Is that acceptable?",
-  "opts": [
-   "Yes. It has until settlement day",
-   "Yes, if under 10 per cent is left over",
-   "No. All of it must be allocated today",
-   "Yes, if the manager holds them for itself"
-  ],
-  "ans": 2,
-  "why": "A manager can't carry an open position in allocating the day's purchases or sales.",
-  "no": [
-   "The allocation can't be left open after the day.",
-   "No leftover share is allowed.",
-   null,
-   "Client purchases can't be parked with the manager."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(3)(c)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(c)",
-  "q1": "The portfolio manager shall not keep any open position in respect of allocation of sales or purchases effected in a day.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 2,
-  "ref": "PMS/MFU/015",
-  "title": "The plan with a commission",
-  "facts": [
-   [
-    "Manager",
-    "Buying mutual fund units for a client"
-   ],
-   [
-    "Picks",
-    "The regular plan, which pays a distributor"
-   ],
-   [
-    "Reason",
-    "\"It is the same scheme\""
-   ]
-  ],
-  "q": "Is this allowed?",
-  "opts": [
-   "Yes. It is the same scheme and portfolio",
-   "Yes, if the commission goes to the client",
-   "No. A manager can't buy mutual funds",
-   "No. The manager must use the direct plan"
-  ],
-  "ans": 3,
-  "why": "A portfolio manager buys mutual funds only through direct plans, and charges no distribution fee.",
-  "no": [
-   "The regular plan carries distribution costs.",
-   "The rule is about the plan, not who gets the money.",
-   "It can, through direct plans.",
-   null
-  ],
-  "cite": "PMS Regs 2026, Reg 17(1)(g)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(g)",
-  "q1": "The portfolio manager may invest in mutual funds only through direct plans and shall not charge any kind of distribution related fees to the client.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 2,
-  "ref": "PMS/IPO/016",
-  "title": "A bid for the new issue",
-  "facts": [
-   [
-    "Date",
-    "May 2027"
-   ],
-   [
-    "Manager",
-    "Wants to bid for clients in a share IPO"
-   ],
-   [
-    "Desk note",
-    "\"PMS money can't go into IPOs\""
-   ]
-  ],
-  "q": "Is the note right?",
-  "opts": [
-   "No. The new rules allow share IPOs",
-   "Yes. Only listed shares can be bought",
-   "Yes, unless SEBI approves each bid",
-   "No, but only for accredited clients"
-  ],
-  "ans": 0,
-  "why": "From 1 April 2027 the list of permitted investments names initial public offers of shares.",
-  "no": [
-   null,
-   "The 2026 regulations name share IPOs as well.",
-   "No approval for each bid is asked for.",
-   "The rule isn't limited to them."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(1)(b)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(b)",
-  "q1": "initial public offer for equity securities, primary market issuance for debt securities,",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 0
- },
- {
-  "d": 2,
-  "ref": "PMS/OTH/017",
-  "title": "Outsourcing the thinking",
-  "facts": [
-   [
-    "Manager",
-    "Has no small-company expertise"
-   ],
-   [
-    "Plan",
-    "Put client money with another portfolio manager"
-   ],
-   [
-    "Other manager",
-    "Also registered with SEBI"
-   ]
-  ],
-  "q": "Is the plan allowed?",
-  "opts": [
-   "Yes. The other manager is registered too",
-   "Yes, up to a quarter of each client's money",
-   "No. It can't use another manager's portfolio",
-   "Yes, if the client pays only one set of fees"
-  ],
-  "ans": 2,
-  "why": "A portfolio manager can't place client money in a portfolio run by another portfolio manager.",
-  "no": [
-   "Registration of the second manager doesn't help.",
-   "No share is allowed.",
-   null,
-   "The ban isn't about double fees."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(2)(a)(ii)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(2)(a)(ii)",
-  "q1": "invest the clients’ funds in the portfolio managed or administered by another portfolio manager;",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 3,
-  "ref": "PMS/REL/018",
-  "title": "A bond from the family",
-  "facts": [
-   [
-    "Manager",
-    "Wants a bond for its clients"
-   ],
-   [
-    "Issuer",
-    "The manager's own associate company"
-   ],
-   [
-    "Credit rating",
-    "None"
-   ],
-   [
-    "Client consent",
-    "Given"
-   ]
-  ],
-  "q": "Can it buy the bond?",
-  "opts": [
-   "No. Unrated paper of an associate is barred",
-   "Yes. The client's consent settles it",
-   "Yes, if the bond pays more than the market does",
-   "No. Securities of associates are always barred"
-  ],
-  "ans": 0,
-  "why": "Clients' money can't go into unrated securities of the manager's related parties or associates, even with consent.",
-  "no": [
-   null,
-   "Consent is needed for associates, but it doesn't cure a missing rating.",
-   "The return makes no difference.",
-   "Associates' securities can be bought, with consent and other conditions."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(1)(i)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(i)",
-  "q1": "The portfolio manager shall not be allowed to invest clients’ funds in unrated securities of its related parties or associates.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 2,
-  "ref": "PMS/REL/019",
-  "title": "Shares in a sister company",
-  "facts": [
-   [
-    "Manager",
-    "Wants listed shares for clients"
-   ],
-   [
-    "Issuer",
-    "The manager's associate"
-   ],
-   [
-    "Client consent",
-    "Will be asked after the purchase"
-   ]
-  ],
-  "q": "What is wrong?",
-  "opts": [
-   "Nothing. Listed shares need no consent",
-   "The client's consent must come before the purchase",
-   "Nothing, if clients are told in the next report",
-   "Shares of an associate can never be bought"
-  ],
-  "ans": 1,
-  "why": "To invest in its related parties or associates, a manager first gets the client's consent.",
-  "no": [
-   "Associates' securities need it, listed or not.",
-   null,
-   "Telling them later isn't prior consent.",
-   "They can, with prior consent."
-  ],
-  "cite": "PMS Regs 2026, Reg 15(1)(c)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(1)(c)",
-  "q1": "The portfolio manager may make investments in the securities of its related parties or its associates only after obtaining the prior consent of the client",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 2,
-  "ref": "PMS/FPI/020",
-  "title": "A foreign fund asks",
-  "facts": [
-   [
-    "Client",
-    "A registered FPI"
-   ],
-   [
-    "Wants",
-    "An Indian portfolio manager to run its money"
-   ],
-   [
-    "Desk note",
-    "\"PMS is for residents only\""
-   ]
-  ],
-  "q": "Is the note right?",
-  "opts": [
-   "Yes. FPIs must decide every trade themselves",
-   "Yes, unless RBI gives its approval",
-   "No, but only Category I FPIs may do so",
-   "No. FPIs may use a portfolio manager"
-  ],
-  "ans": 3,
-  "why": "Foreign portfolio investors may use a portfolio manager's services. FPI rules on what they can buy still apply.",
-  "no": [
-   "The regulations let them use a manager.",
-   "This regulation asks for no RBI approval.",
-   "The regulation doesn't separate the categories.",
-   null
-  ],
-  "cite": "PMS Regs 2026, Reg 18",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 18",
-  "q1": "Foreign portfolio investors may avail the services of a portfolio manager.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 0
- },
- {
-  "d": 3,
-  "ref": "PMS/EFM/021",
-  "title": "A second custodian?",
-  "facts": [
-   [
-    "Portfolio manager",
-    "Acts as eligible fund manager for an offshore fund"
-   ],
-   [
-    "Fund",
-    "Registered FPI that already has a custodian"
-   ],
-   [
-    "Checklist",
-    "\"Manager must appoint a custodian\""
-   ]
-  ],
-  "q": "Is another custodian needed?",
-  "opts": [
-   "Yes. The manager must always appoint one",
-   "Yes, one for shares and another for bonds",
-   "No. Offshore funds never need a custodian",
-   "No. The fund's own custodian is enough"
-  ],
-  "ans": 3,
-  "why": "An eligible fund manager appoints a custodian for Indian investments, unless the fund has already done so under its own rules.",
-  "no": [
-   "The duty falls away if the fund has already appointed one.",
-   "Nothing asks for two.",
-   "The fund needs one for Indian investments, and it already has one.",
-   null
-  ],
-  "cite": "PMS Regs 2026, Reg 11(1)(i)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 11(1)(i)",
-  "q1": "shall not apply in case an eligible investment fund has already appointed a custodian under the applicable act or regulations;",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 3,
-  "ref": "PMS/COI/022",
-  "title": "Side by side with the fund",
-  "facts": [
-   [
-    "Manager",
-    "Co-investment portfolio manager for an AIF's investors"
-   ],
-   [
-    "AIF holds",
-    "Unlisted shares of Company X"
-   ],
-   [
-    "Plan",
-    "Put 20 per cent of client money into listed shares"
-   ]
-  ],
-  "q": "Is the plan allowed?",
-  "opts": [
-   "Yes. Up to a quarter may be in listed shares",
-   "No. All of it goes into the AIF's unlisted companies",
-   "Yes, if the AIF's investors all agree to the plan",
-   "No. Co-investment managers can't manage money"
-  ],
-  "ans": 1,
-  "why": "A co-investment portfolio manager puts all its assets into unlisted securities of the companies its AIFs invest in.",
-  "no": [
-   "No part may go into listed shares.",
-   null,
-   "Agreement doesn't change the 100 per cent rule.",
-   "They can, alongside the AIF."
-  ],
-  "cite": "PMS Regs 2026, Reg 12(5)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 12(5)",
-  "q1": "The co–investment portfolio manager shall invest hundred percent of the assets under management in unlisted securities of investee companies",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 3,
-  "ref": "PMS/COI/023",
-  "title": "Leaving before the fund",
-  "facts": [
-   [
-    "Client",
-    "Co-invested in Company X beside an AIF"
-   ],
-   [
-    "AIF",
-    "Still holds its full stake"
-   ],
-   [
-    "Request",
-    "Client wants its money out now"
-   ]
-  ],
-  "q": "Can the client exit now?",
-  "opts": [
-   "No. It can't leave before the AIF does",
-   "Yes. A PMS client may always leave early",
-   "Yes, if it accepts a lower price than the AIF",
-   "Yes, once it has held the shares for one year"
-  ],
-  "ans": 0,
-  "why": "A co-investor can withdraw early only to the extent the AIF has also exited that company.",
-  "no": [
-   null,
-   "For co-investment, exits follow the AIF.",
-   "Price isn't the test.",
-   "The regulation follows the AIF's exit, not a one-year clock."
-  ],
-  "cite": "PMS Regs 2026, Reg 12(3)(c)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 12(3)(c)",
-  "q1": "shall be allowed to the extent that the Alternative Investment Fund has also made an exit from respective investment in such investee companies.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 2,
-  "ref": "PMS/PRM/024",
-  "title": "The mutual-fund-only route",
-  "facts": [
-   [
-    "Client",
-    "Brings ₹30 lakh"
-   ],
-   [
-    "Service",
-    "PRIM, the new route that buys only mutual funds"
-   ],
-   [
-    "Desk note",
-    "\"Minimum is ₹50 lakh\""
-   ]
-  ],
-  "q": "Is ₹30 lakh enough?",
-  "opts": [
-   "No. PRIM also needs ₹50 lakh",
-   "No. PRIM needs ₹1 crore",
-   "Yes. PRIM starts at ₹25 lakh",
-   "Yes. PRIM has no minimum"
-  ],
-  "ans": 2,
-  "why": "PRIM is a new route for portfolios made only of mutual fund units. Its minimum is ₹25 lakh a client.",
-  "no": [
-   "The ₹50 lakh rule is switched off for PRIM.",
-   "That is the usual AIF minimum.",
-   null,
-   "It has one, and ₹30 lakh is above it."
-  ],
-  "cite": "PMS Regs 2026, Reg 33(1)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 33(1)",
-  "q1": "The portfolio manager shall not accept funds or securities or a combination thereof worth less than twenty–five lakh rupees from a client.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 2,
-  "ref": "PMS/PRM/025",
-  "title": "Just one share",
-  "facts": [
-   [
-    "Client",
-    "In a PRIM portfolio"
-   ],
-   [
-    "Manager",
-    "Sees a good listed share"
-   ],
-   [
-    "Plan",
-    "Add it to the portfolio"
-   ]
-  ],
-  "q": "Can it add the share?",
-  "opts": [
-   "No. PRIM holds only mutual fund units",
-   "Yes, if it stays under 5 per cent",
-   "Yes, if a mutual fund also holds the share",
-   "No. PRIM can hold only index funds"
-  ],
-  "ans": 0,
-  "why": "PRIM money goes only into direct plans of Indian mutual funds, including index funds, exchange traded funds and specialised investment funds.",
-  "no": [
-   null,
-   "No direct shares are allowed, whatever the size.",
-   "The client can hold it only through a fund's direct plan.",
-   "Index funds are one option. Other direct plans are allowed."
-  ],
-  "cite": "PMS Regs 2026, Reg 32",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 32",
-  "q1": "The portfolio managers shall invest funds of the client only in direct plans of mutual funds in India including index funds, exchange traded funds and specialized investment funds.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 0
- },
- {
-  "d": 2,
-  "ref": "PMS/REP/026",
-  "title": "See you next year",
-  "facts": [
-   [
-    "Contract",
-    "One report to the client each year"
-   ],
-   [
-    "Client",
-    "Signed it"
-   ],
-   [
-    "Portfolio",
-    "₹70 lakh"
-   ]
-  ],
-  "q": "Is a yearly report enough?",
-  "opts": [
-   "Yes. The client agreed to it",
-   "Yes, for portfolios under ₹1 crore",
-   "No. Reports must go out every day",
-   "No. The longest gap is three months"
-  ],
-  "ans": 3,
-  "why": "The contract sets how often reports go out, but the gap can't be more than three months. The client can also ask for one.",
-  "no": [
-   "The contract can't go past three months.",
-   "No size exception exists.",
-   "The outer limit is three months.",
-   null
-  ],
-  "cite": "PMS Regs 2026, Reg 24(1)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 24(1)",
-  "q1": "as agreed in the contract, but not exceeding a period of three months and as and when required by the client",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 0
- },
- {
-  "d": 3,
-  "ref": "PMS/WTH/027",
-  "title": "Locked in, says the contract",
-  "facts": [
-   [
-    "Contract",
-    "No withdrawal for three years"
-   ],
-   [
-    "Year one",
-    "SEBI suspends the manager's certificate"
-   ],
-   [
-    "Client",
-    "Asks for its money and shares back"
-   ]
-  ],
-  "q": "Can the client take them out?",
-  "opts": [
-   "No. The client agreed to three years",
-   "No. The client must wait for the suspension to end",
-   "Yes. A suspension overrides the contract",
-   "Yes, but the shares must be sold first"
-  ],
-  "ans": 2,
-  "why": "If the certificate is suspended or cancelled, the client can withdraw funds and securities early, whatever the contract says.",
-  "no": [
-   "The right applies whatever the agreement says.",
-   "The suspension itself gives the right to leave.",
-   null,
-   "The client can withdraw funds and securities."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(4)(a)(ii)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(4)(a)(ii)",
-  "q1": "suspension or cancellation of the certificate of registration of the portfolio manager by the Board;",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 2,
-  "ref": "PMS/GRV/028",
-  "title": "The complaint in the tray",
-  "facts": [
-   [
-    "Complaint received",
-    "1 June"
-   ],
-   [
-    "Today",
-    "25 June"
-   ],
-   [
-    "Reply",
-    "None yet"
-   ]
-  ],
-  "q": "Is the manager late?",
-  "opts": [
-   "No. It has 30 calendar days",
-   "Yes. It had 21 calendar days",
-   "No. It has 21 working days",
-   "No. There is no fixed limit"
-  ],
-  "ans": 1,
-  "why": "A portfolio manager settles a client's complaint promptly, and within 21 calendar days at the latest.",
-  "no": [
-   "The limit is shorter.",
-   null,
-   "They are calendar days, not working days.",
-   "The regulations set one."
-  ],
-  "cite": "PMS Regs 2026, Reg 16(14)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(14)",
-  "q1": "The Portfolio Manager shall redress investor grievances promptly but not later than twenty–one calendar days from the date of receipt of the grievance",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 2,
-  "ref": "PMS/DOC/029",
-  "title": "A big change, quietly made",
-  "facts": [
-   [
-    "Manager",
-    "Made a material change to its Disclosure Document"
-   ],
-   [
-    "Changed on",
-    "1 July"
-   ],
-   [
-    "Plan",
-    "Tell clients in the September report"
-   ]
-  ],
-  "q": "By when must clients be told?",
-  "opts": [
-   "In the next three-monthly report",
-   "Within 15 calendar days of the change",
-   "Within six months of the year-end",
-   "Only when a client asks about it"
-  ],
-  "ans": 1,
-  "why": "Clients are told of a material change to the Disclosure Document within 15 calendar days.",
-  "no": [
-   "That would be too late.",
-   null,
-   "That is for the yearly update.",
-   "The manager must tell them."
-  ],
-  "cite": "PMS Regs 2026, Reg 15(2)(i)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(2)(i)",
-  "q1": "The portfolio manager shall disclose any material change in the Disclosure Document to the clients within fifteen calendar days of effecting the change.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 3,
-  "ref": "PMS/LVA/030",
-  "title": "All in unlisted shares",
-  "facts": [
-   [
-    "Client",
-    "Accredited investor"
-   ],
-   [
-    "Agreement",
-    "₹12 crore minimum"
-   ],
-   [
-    "Wants",
-    "Everything in unlisted securities"
-   ],
-   [
-    "Papers",
-    "Terms agreed and disclosed"
-   ]
-  ],
-  "q": "Can the manager do it?",
-  "opts": [
-   "No. A PMS can't buy any unlisted securities",
-   "No. Only an AIF may hold 100 per cent unlisted",
-   "Yes. For this client the limit is 100 per cent",
-   "Yes. Any PMS client can choose this if they sign"
-  ],
-  "ans": 2,
-  "why": "An accredited investor with an agreement of ₹10 crore or more may have the whole portfolio in unlisted securities.",
-  "no": [
-   "It can, within limits SEBI sets.",
-   "A large value accredited client may do this in a PMS.",
-   null,
-   "Only a large value accredited investor can."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(1)(f)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(f)",
-  "q1": "investment up to hundred percent of the assets under management of the large value accredited investors in unlisted securities,",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 3,
-  "ref": "PMS/COM/031",
-  "title": "Two hats",
-  "facts": [
-   [
-    "Firm",
-    "An ordinary portfolio manager"
-   ],
-   [
-    "Principal officer",
-    "Makes the investment decisions"
-   ],
-   [
-    "Proposal",
-    "The same person also becomes compliance officer"
-   ]
-  ],
-  "q": "Can one person do both?",
-  "opts": [
-   "Yes, if the person holds the right certificates",
-   "Yes, if the firm has under ten clients",
-   "No, unless clients agree in writing",
-   "No. The roles must be separate"
-  ],
-  "ans": 3,
-  "why": "The compliance officer watches the business, so it can't be the principal officer. Co-investment portfolio managers have an exception.",
-  "no": [
-   "Qualifications don't remove the conflict.",
-   "Size isn't an exception here.",
-   "Client agreement doesn't change it.",
-   null
-  ],
-  "cite": "PMS Regs 2026, Reg 27(3)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 27(3)",
-  "q1": "shall not be assigned to the principal officer appointed in terms of regulation 4(b)(i) of these regulations",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 3,
-  "ref": "PMS/NWT/032",
-  "title": "Worth enough, but all tied up",
-  "facts": [
-   [
-    "Applicant's net worth",
-    "₹5 crore"
-   ],
-   [
-    "Held as",
-    "Office building and furniture"
-   ],
-   [
-    "Cash and similar",
-    "₹10 lakh"
-   ]
-  ],
-  "q": "Does it meet the net worth rule?",
-  "opts": [
-   "No. It needs ₹50 lakh in liquid assets",
-   "Yes. ₹5 crore is all that is asked for",
-   "No. The full ₹5 crore must be held in cash",
-   "No. The minimum net worth is now ₹10 crore"
-  ],
-  "ans": 0,
-  "why": "At least 10 per cent of the ₹5 crore minimum must be in liquid assets with no charge on them. That is ₹50 lakh.",
-  "no": [
-   null,
-   "Part of it must also be liquid and free of any charge.",
-   "Only a tenth of the minimum must be liquid.",
-   "The minimum is ₹5 crore."
-  ],
-  "cite": "PMS Regs 2026, Reg 4(a)(iv)(c)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 4(a)(iv)(c)",
-  "q1": "The applicant shall ensure to deploy at least ten percent of minimum net worth requirement in liquid assets",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 2
- },
- {
-  "d": 2,
-  "ref": "PMS/REC/033",
-  "title": "Spring cleaning",
-  "facts": [
-   [
-    "Manager",
-    "Wants to delete old client records"
-   ],
-   [
-    "Age",
-    "Three years"
-   ],
-   [
-    "Clients",
-    "Left long ago"
-   ]
-  ],
-  "q": "Can the records go?",
-  "opts": [
-   "Yes. The clients have left",
-   "Yes. Three years is enough",
-   "No. They are kept for five years",
-   "No. They are kept for eight years"
-  ],
-  "ans": 2,
-  "why": "A portfolio manager keeps its books and records for at least five years.",
-  "no": [
-   "Leaving doesn't shorten the period.",
-   "The minimum is five.",
-   null,
-   "Eight years is the rule for an FVCI."
-  ],
-  "cite": "PMS Regs 2026, Reg 22",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 22",
-  "q1": "for a minimum period of five years.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 1
- },
- {
-  "d": 2,
-  "ref": "PMS/DAT/034",
-  "title": "Which rulebook today?",
-  "facts": [
-   [
-    "Today",
-    "15 March 2027"
-   ],
-   [
-    "Question",
-    "A client's PMS complaint"
-   ],
-   [
-    "Desk",
-    "Opens the 2026 regulations"
-   ]
-  ],
-  "q": "Which regulations are in force?",
-  "opts": [
-   "The 2020 regulations",
-   "The 2026 regulations",
-   "Both sets together",
-   "Whichever the client picks"
-  ],
-  "ans": 0,
-  "why": "The 2026 regulations take effect on 1 April 2027. The 2020 regulations apply until then and are repealed on that day.",
-  "no": [
-   null,
-   "They were made in 2026 but start on 1 April 2027.",
-   "The old set applies until the new one begins.",
-   "The date decides, not the client."
-  ],
-  "cite": "PMS Regs 2026, Reg 1(2)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 1(2)",
-  "q1": "These regulations shall come into effect from April 1, 2027.",
-  "q2s": "",
-  "q2": "",
-  "as_of": "Dec 2026",
-  "key": 0
- },
- {
-  "d": 2,
-  "ref": "PMS/SPC/035",
-  "title": "Never meant to be delivered",
-  "facts": [
-   [
-    "Trade",
-    "Shares bought in the morning"
-   ],
-   [
-    "Plan",
-    "Settle only the price difference by evening"
-   ],
-   [
-    "Type",
-    "Cash market, not a derivative"
-   ]
-  ],
-  "q": "Can the manager do this for a client?",
-  "opts": [
-   "Yes, if the client gains from it",
-   "No. The trade must end in delivery",
-   "Yes, if the shares are very liquid",
-   "No. Derivatives are the only trades banned"
-  ],
-  "ans": 1,
-  "why": "Trades for clients settle by actual delivery. Settling only the difference counts as speculative, except in derivatives.",
-  "no": [
-   "A gain doesn't change the kind of trade.",
-   null,
-   "Liquidity isn't part of the test.",
-   "Derivatives are the exception, not the ban."
-  ],
-  "cite": "PMS Regs 2026, Reg 17(2)(a)(iv)",
-  "ch": "PMS",
-  "status": "live",
-  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(2)(a)(iv)",
-  "q1": "ultimately settled otherwise than by actual delivery or transfer of security except the transactions in derivatives;",
   "q2s": "",
   "q2": "",
   "as_of": "Dec 2026",

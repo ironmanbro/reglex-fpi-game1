@@ -45,6 +45,7 @@ for(const [k,re] of [['ipo',/Initial public/],['fvci',/venture/i],['fdi',/direct
  await p.click('#prodPlay');await playing(p);const r=await p.evaluate(()=>{const n=k=>{const d=document.createElement('div');d.innerHTML=folderHTML(CASES.find(k),null,[],false);return !!d.querySelector('.newrule');};
   const real=Date.now,a=n(c=>c.ch==='PMS'),b=n(c=>c.ch==='MF');Date.now=()=>Date.parse('2027-03-31T18:29:00Z');const x=n(c=>c.ch==='PMS');Date.now=()=>Date.parse('2027-03-31T18:31:00Z');const y=n(c=>c.ch==='PMS');Date.now=real;return [a,b,x,y].join();});
  ok('label on PMS files only, gone at midnight India time on 1 April',r==='true,false,true,false',r);
+ ok('no label on the case whose answer is the 2020 rules',await p.evaluate(()=>{const d=document.createElement('div');d.innerHTML=folderHTML(CASES.find(c=>c.ref==='PMS/DAT/034'),null,[],false);return !d.querySelector('.newrule');}));
  const s=await finish(p);ok('PMS first round: five easy files',s.length===5&&s.every(x=>x.d===1&&(x.ch==='PMS'||x.ref==='DOM/PMS/871')),JSON.stringify(s));await p.context().close();}
 {const p=await open('/?product=%3Cb%3E');ok('an unknown product is ignored',await p.isVisible('#quick')&&!p.errs.length);await p.context().close();}
 /* pause and continue keeps the product */

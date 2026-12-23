@@ -574,7 +574,8 @@ body{min-height:100vh;min-height:100dvh}
   <div class="clogin"><h2 id="clogt">What changed in the cases</h2>
     <p class="note" style="margin:0">All cases currently carry the date <b>Dec 2026</b> as their "rules as of" date. If a rule changes, the affected cases are rewritten and listed here.</p>
     <ul class="clog">
-      <li><b>23 Dec 2026</b> Added 35 files on portfolio management services. They use SEBI's 2026 regulations, which start on 1 April 2027, and say so on every file until then.</li>
+      <li><b>23 Dec 2026</b> Corrected after a second read of the 181 newest files: a startup file no longer suggests that foreign investors may fund an online shop selling its own stock, one PMS file loses a misleading label, one FVCI file has a corrected registration date, and two explanations are clearer.</li>
+      <li><b>23 Dec 2026</b> Added 35 files on portfolio management services. They use SEBI's 2026 regulations, which start on 1 April 2027, and say so on the files until then.</li>
       <li><b>23 Dec 2026</b> Added 67 files on FDI and FVCI, and a mixed round called "Which route?". They use the foreign investment rules in force on this date. RBI's draft rules of July 2026 are not used.</li>
       <li><b>23 Dec 2026</b> Added 79 files on mutual funds, IPOs and AIFs, and a page for each product. Every quote was compared with SEBI's published text.</li>
       <li><b>23 Dec 2026</b> Rewrote the files hit by RBI's change of 4 December 2026, which removed the FPI limit on corporate bonds and closed the Voluntary Retention Route to new money: INV/DFL/444, INV/DBT/410, 411, 433 and 434, DDO/ACC/162, 624 and 625. Also clearer wording in SET/NET/708 and 709.</li>
@@ -717,7 +718,7 @@ const PRODUCTS=[
   has:c=>c.ch==="RTE"||/^(FDI\/DEF\/00|FDI\/INS\/004$|FVC\/SEC\/023$|MON\/INV\/120$|INV\/CA\/144$|INV\/MRG\/449$)/.test(c.ref)}];
 const prodOf=a=>typeof a==="string"&&a.startsWith("P:")?PRODUCTS.find(x=>x.k===a.slice(2)):null;
 const inArea=(c,a)=>{const x=prodOf(a);return x?x.has(c):c.ch===a;};
-const newRules=c=>c.ch==="PMS"&&Date.now()<Date.UTC(2027,2,31,18,30);   /* 1 April 2027, midnight in India */
+const newRules=c=>c.ch==="PMS"&&c.ref!=="PMS/DAT/034"&&Date.now()<Date.UTC(2027,2,31,18,30);   /* 1 April 2027, midnight in India. DAT/034 is set before that day, so its answer is the 2020 rules */
 const prodPlayed=()=>{try{return JSON.parse(lsGet("cdl-prod")||"{}")||{};}catch(e){return {};}};
 const prodLink=k=>location.origin+location.pathname+"?product="+k.toLowerCase();
 function prodCount(x){const sv=memGet().sv||{},a=CASES.filter(x.has);return {n:a.length,ok:a.filter(c=>sv[c.ref]).length};}
