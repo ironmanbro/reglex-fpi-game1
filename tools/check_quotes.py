@@ -11,7 +11,10 @@ here = os.path.dirname(os.path.abspath(__file__))
 cases = runpy.run_path(os.path.join(here, "data", sys.argv[1] + ".py"))["CASES"]
 FILE = {"SEBI (Custodian)": "cust", "SEBI circular 4 Mar 2026": "mar", "SEBI (Mutual Funds)": "mf", "SEBI (Alternative": "aif", "SEBI (Portfolio Managers) Regulations, 2026": "pms26", "SEBI (Portfolio": "pms20",
         "SEBI (Issue of Capital": "icdr", "SEBI ICDR Master": "icmc", "RBI circular 4 Dec 2026": "rbic", "RBI (Non-resident": "rbi",
-        "RBI Master Direction on Foreign": "fimd", "FEMA 395": "f395", "RBI circular 11 Nov 2024": "rec", "SEBI (Foreign Venture": "fvci"}
+        "RBI Master Direction on Foreign": "fimd", "FEMA 395": "f395", "RBI circular 11 Nov 2024": "rec", "SEBI (Foreign Venture": "fvci",
+        "SEBI (Foreign Portfolio": "fpireg", "SEBI FPI Master": "fpimc", "SEBI circular 29 May 2025": "deriv", "SEBI circular 1 Sep 2025": "intra",
+        "SEBI circular 5 Nov 2026 (cur": "curr", "SEBI circular 5 Nov 2026 (net": "mfnet", "SEBI circular 27 Nov 2026": "fpicmd", "SWAGAT-FI": "swsop",
+        "SEBI press release 15 May": "pan", "SEBI press release 8 Jan": "dsc"}
 for c in cases: c["file"] = next(v for k, v in FILE.items() if c["q1s"].startswith(k))
 def norm(t):
     t = re.sub(r"Page \d+ of \d+", " ", t)

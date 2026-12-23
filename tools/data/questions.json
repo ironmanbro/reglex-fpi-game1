@@ -54310,5 +54310,3746 @@
   "q2": "",
   "as_of": "Dec 2026",
   "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/701",
+  "title": "Stock futures limit for a pension fund",
+  "facts": [
+   [
+    "FPI",
+    "Category I pension fund"
+   ],
+   [
+    "Wants",
+    "Futures and options on one share"
+   ],
+   [
+    "Desk note",
+    "\"Our cap is 20% of the market wide limit\""
+   ]
+  ],
+  "q": "What is its cap in that share?",
+  "opts": [
+   "20% of the market wide limit",
+   "15% of the market wide limit",
+   "30% of the market wide limit",
+   "There is no cap for Category I"
+  ],
+  "ans": 2,
+  "why": "A Category I FPI can hold up to 30% of the market wide position limit (MWPL) in a single share. The figure rose from 20% on 1 October 2025.",
+  "no": [
+   "That was the old Category I figure.",
+   "15% is used for index futures, not single shares.",
+   null,
+   "Every category has a cap."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.8.1.3",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.8.1.3",
+  "q1": "Trading Member (Proprietary + Client) / FPI (Category I) / MF: 30% of MWPL",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/702",
+  "title": "Stock futures limit for a Category II fund",
+  "facts": [
+   [
+    "FPI",
+    "Regulated fund in Category II"
+   ],
+   [
+    "Not",
+    "An individual, family office or corporate"
+   ],
+   [
+    "Trade",
+    "Options on one share"
+   ]
+  ],
+  "q": "What is its cap in that share?",
+  "opts": [
+   "20% of the MWPL",
+   "30% of the MWPL",
+   "10% of the MWPL",
+   "5% of the MWPL"
+  ],
+  "ans": 0,
+  "why": "Category II funds get 20% of the market wide position limit in a single share. Family offices, individuals and corporates get less.",
+  "no": [
+   null,
+   "That is for Category I.",
+   "That is for individuals, family offices and corporates.",
+   "5% was the old figure for family offices and corporates."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.8.1.4",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.8.1.4",
+  "q1": "FPI (Category II - other than FPIs in sub-category individuals, family offices, corporates): 20% of MWPL",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/703",
+  "title": "Stock futures limit for a family office",
+  "facts": [
+   [
+    "FPI",
+    "Family office, Category II"
+   ],
+   [
+    "Trade",
+    "Futures on one share"
+   ],
+   [
+    "Its manager says",
+    "\"Category II gets 20%\""
+   ]
+  ],
+  "q": "What is its cap in that share?",
+  "opts": [
+   "20% of the MWPL",
+   "30% of the MWPL",
+   "Zero. It can't trade derivatives",
+   "10% of the MWPL"
+  ],
+  "ans": 3,
+  "why": "Inside Category II, individuals, family offices and corporates have a lower cap: 10% of the market wide position limit.",
+  "no": [
+   "That is for other Category II FPIs.",
+   "That is for Category I.",
+   "It can, within its own cap.",
+   null
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.8.1.5",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.8.1.5",
+  "q1": "FPI (Category II - FPIs in sub-category individuals, family offices, corporates): 10% of MWPL",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "INV/POS/704",
+  "title": "Working out the market wide limit",
+  "facts": [
+   [
+    "Free float",
+    "100 lakh shares"
+   ],
+   [
+    "15% of free float",
+    "15 lakh shares"
+   ],
+   [
+    "65 times average daily delivery",
+    "13 lakh shares"
+   ]
+  ],
+  "q": "What is the market wide limit for this share?",
+  "opts": [
+   "15 lakh shares",
+   "13 lakh shares",
+   "20 lakh shares",
+   "28 lakh shares"
+  ],
+  "ans": 1,
+  "why": "The limit is the lower of 15% of free float and 65 times average daily delivery. 13 lakh is lower, and it is above the 10% floor.",
+  "no": [
+   "It is the lower of the two, not the higher.",
+   null,
+   "20% of free float was the old rule.",
+   "The two figures are compared, not added."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.2.3",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.2.3",
+  "q1": "The MWPL shall be lower of 15% of free float and 65x Average Daily Delivery Value (ADDV) across CCs with a floor limit of 10% of free float.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "INV/POS/705",
+  "title": "A share that hardly trades",
+  "facts": [
+   [
+    "Free float",
+    "100 lakh shares"
+   ],
+   [
+    "15% of free float",
+    "15 lakh shares"
+   ],
+   [
+    "65 times average daily delivery",
+    "4 lakh shares"
+   ]
+  ],
+  "q": "What is the market wide limit for this share?",
+  "opts": [
+   "4 lakh shares, the lower figure",
+   "10 lakh shares, the floor",
+   "15 lakh shares, the higher figure",
+   "Nil. The share leaves derivatives"
+  ],
+  "ans": 1,
+  "why": "The lower figure is 4 lakh, but the limit can never be under 10% of free float. So it is 10 lakh.",
+  "no": [
+   "The limit can't fall below 10% of free float.",
+   null,
+   "The rule starts from the lower figure.",
+   "The formula gives a floor, not a ban."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.2.3",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.2.3",
+  "q1": "with a floor limit of 10% of free float.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "INV/POS/706",
+  "title": "How often the limit is reset",
+  "facts": [
+   [
+    "Share",
+    "Delivery volumes have doubled"
+   ],
+   [
+    "Last reset",
+    "Two months ago"
+   ],
+   [
+    "Trader expects",
+    "A new limit tomorrow"
+   ]
+  ],
+  "q": "When is the market wide limit worked out again?",
+  "opts": [
+   "Every trading day",
+   "Every month",
+   "Once a year",
+   "Every three months"
+  ],
+  "ans": 3,
+  "why": "The limit is recalculated every three months, using delivery data from the three months before.",
+  "no": [
+   "It uses a rolling average, reset quarterly.",
+   "The cycle is three months.",
+   "That would be too slow for this measure.",
+   null
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.2.4",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.2.4",
+  "q1": "This metric shall be recalculated every three months based on the rolling ADDV for the preceding three month period.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/707",
+  "title": "Trading during a ban period",
+  "facts": [
+   [
+    "Share",
+    "Went into a derivatives ban yesterday"
+   ],
+   [
+    "FPI's position",
+    "Long 10 on a delta basis"
+   ],
+   [
+    "Order today",
+    "Moves it to long 6"
+   ]
+  ],
+  "q": "Is today's trading allowed?",
+  "opts": [
+   "Yes. It cuts the position",
+   "No. All trading stops in a ban",
+   "Yes. Any trade is allowed for FPIs",
+   "Only with SEBI's written approval"
+  ],
+  "ans": 0,
+  "why": "In a ban period, trading must leave the day-end position smaller. Going from 10 to 6 does that.",
+  "no": [
+   null,
+   "Trades that reduce the position are fine.",
+   "Everyone must reduce, FPIs included.",
+   "No approval is needed to reduce."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.3.2",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.3.2",
+  "q1": "should result in reduction of FutEq OI on end of day basis.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "INV/POS/708",
+  "title": "Flipping sides in a ban",
+  "facts": [
+   [
+    "Share",
+    "In a derivatives ban"
+   ],
+   [
+    "Position last night",
+    "Long 10 on a delta basis"
+   ],
+   [
+    "Position tonight",
+    "Short 4"
+   ]
+  ],
+  "q": "The trader says \"4 is smaller than 10\". Is that right?",
+  "opts": [
+   "Yes. Only the size counts",
+   "Yes, if done through options only",
+   "No. It can go to zero, not past it",
+   "No. Positions are frozen in a ban"
+  ],
+  "ans": 2,
+  "why": "In a ban, a position can shrink to zero. Changing from long to short isn't treated as a reduction.",
+  "no": [
+   "A change of sign isn't accepted as a reduction.",
+   "The type of contract doesn't matter.",
+   null,
+   "Reducing towards zero is allowed."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.3.2",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.3.2",
+  "q1": "Change in sign of delta value would not be considered an acceptable instance of reduction of delta position.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "INV/POS/709",
+  "title": "The position that grew by itself",
+  "facts": [
+   [
+    "Share",
+    "In a derivatives ban"
+   ],
+   [
+    "FPI traded",
+    "Nothing today"
+   ],
+   [
+    "Its measured position",
+    "Higher, because the price rose"
+   ]
+  ],
+  "q": "Has it breached the ban rule?",
+  "opts": [
+   "Yes. The position went up",
+   "Yes, unless it sells by day end",
+   "Only if the rise is above 5%",
+   "No. A passive rise isn't a breach"
+  ],
+  "ans": 3,
+  "why": "When only the price moves, the higher figure isn't held against the investor.",
+  "no": [
+   "Only trading that adds is a problem.",
+   "It doesn't have to act on a passive rise.",
+   "No such figure is in the rule.",
+   null
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.3.2",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.3.2",
+  "q1": "passive increase in FutEq OI on account of movement in the scrip shall not be considered a breach.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/710",
+  "title": "Index futures cap for a Category I fund",
+  "facts": [
+   [
+    "FPI",
+    "Category I sovereign fund"
+   ],
+   [
+    "Total open interest in that index's futures",
+    "₹10,000 crore"
+   ],
+   [
+    "Wants",
+    "The largest index futures position"
+   ]
+  ],
+  "q": "What is its cap in index futures?",
+  "opts": [
+   "₹500 crore",
+   "₹1,500 crore",
+   "₹1,000 crore",
+   "₹7,500 crore"
+  ],
+  "ans": 1,
+  "why": "Category I gets the higher of 15% of open interest and ₹500 crore. 15% of ₹10,000 crore is ₹1,500 crore.",
+  "no": [
+   "It gets the higher figure, and 15% is higher here.",
+   null,
+   "10% is the Category II rate.",
+   "That is a trading member's figure."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.2.1",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.2.1",
+  "q1": "FPI Category I / Mutual Funds / Trading Member (Proprietary) / Clients - higher of 15% of futures OI for that index or ₹500 cr.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "INV/POS/711",
+  "title": "Index futures cap for a family office",
+  "facts": [
+   [
+    "FPI",
+    "Family office, Category II"
+   ],
+   [
+    "Total open interest in that index's futures",
+    "₹4,000 crore"
+   ],
+   [
+    "5% of that",
+    "₹200 crore"
+   ]
+  ],
+  "q": "What is its cap in index futures?",
+  "opts": [
+   "₹500 crore",
+   "₹200 crore",
+   "₹400 crore",
+   "₹100 crore"
+  ],
+  "ans": 0,
+  "why": "The cap is the higher of 5% of open interest and ₹500 crore. Here ₹500 crore is higher.",
+  "no": [
+   null,
+   "It gets the higher of the two figures.",
+   "10% is for other Category II FPIs.",
+   "That was the old minimum for family offices."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.2.3",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.2.3",
+  "q1": "FPI Category II (Individuals, family offices and corporates) higher of 5% of futures OI or ₹500 cr.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/712",
+  "title": "Index options at the day's end",
+  "facts": [
+   [
+    "FPI",
+    "Category I hedge fund"
+   ],
+   [
+    "Net index options position tonight",
+    "₹1,800 crore, delta-based"
+   ],
+   [
+    "Shares or cash held against it",
+    "None"
+   ]
+  ],
+  "q": "Is it within the limit?",
+  "opts": [
+   "Yes. The net limit is ₹5,000 crore",
+   "Yes. The net limit is ₹10,000 crore",
+   "No. The net limit is ₹1,500 crore",
+   "No. The net limit is ₹500 crore"
+  ],
+  "ans": 2,
+  "why": "At the day's end, a net index options position can't be above ₹1,500 crore on a delta basis, unless shares or cash cover the extra.",
+  "no": [
+   "That is the limit during the day.",
+   "That is the gross limit.",
+   null,
+   "That was only proposed in the consultation."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.1.1",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.1.1",
+  "q1": "Net end of day FutEq OI limit for options to be ₹1,500 cr. and gross FutEq OI to be ₹10,000 cr.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "INV/POS/713",
+  "title": "One fund, three managers, one limit",
+  "facts": [
+   [
+    "FPI",
+    "One entity with three registrations for three managers"
+   ],
+   [
+    "PAN",
+    "The same for all three"
+   ],
+   [
+    "Each manager",
+    "Plans ₹1,200 crore net long in the same index's options"
+   ]
+  ],
+  "q": "Does each registration get its own index options limit?",
+  "opts": [
+   "Yes. Each registration is separate",
+   "Yes, if they use different brokers",
+   "No. The limit is set per PAN",
+   "No. FPIs can't trade index options"
+  ],
+  "ans": 2,
+  "why": "Index options limits apply at PAN level. The three positions count together against one ₹1,500 crore net limit.",
+  "no": [
+   "They share one PAN, and the limit follows the PAN.",
+   "The broker makes no difference.",
+   null,
+   "They can, within the limit."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.1",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.1",
+  "q1": "following limits have been stipulated for index options at PAN level:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/714",
+  "title": "Extra short positions in an index",
+  "facts": [
+   [
+    "FPI",
+    "Already at its index limits"
+   ],
+   [
+    "Holds",
+    "₹900 crore of Indian shares"
+   ],
+   [
+    "Wants",
+    "Extra short index futures"
+   ]
+  ],
+  "q": "Can it go further short?",
+  "opts": [
+   "Yes, up to the shares it holds",
+   "No. The limits are absolute",
+   "Yes, with no upper limit",
+   "Yes, up to the cash it holds"
+  ],
+  "ans": 0,
+  "why": "Extra short index positions are allowed as long as they don't exceed the value of the shares held.",
+  "no": [
+   null,
+   "Extra exposure is allowed against holdings.",
+   "It is capped by the value of its shares.",
+   "Cash supports long positions, not short ones."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.3.1",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.3.1",
+  "q1": "shall not exceed (FutEq terms for Index options and gross notional terms for Index futures) the holding of stocks.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "INV/POS/715",
+  "title": "Extra long positions in an index",
+  "facts": [
+   [
+    "FPI",
+    "Already at its index limits"
+   ],
+   [
+    "Holds",
+    "Treasury bills and cash"
+   ],
+   [
+    "Wants",
+    "Extra long index futures"
+   ]
+  ],
+  "q": "What sets the size of the extra long position?",
+  "opts": [
+   "The Indian shares it holds",
+   "Its total global assets",
+   "Nothing. No extra is allowed",
+   "Its cash, G-Secs and T-bills"
+  ],
+  "ans": 3,
+  "why": "Extra long index positions can go up to the cash, government securities, treasury bills and similar instruments held.",
+  "no": [
+   "Shares support extra short positions.",
+   "Only specified holdings count.",
+   "Extra exposure is allowed against holdings.",
+   null
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.3.2",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.3.2",
+  "q1": "the holding of cash and cash equivalent, government securities, T-Bills and similar instruments.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "INV/POS/716",
+  "title": "The market shrank, not the position",
+  "facts": [
+   [
+    "FPI's index futures position",
+    "Unchanged all day"
+   ],
+   [
+    "Market open interest",
+    "Fell sharply"
+   ],
+   [
+    "Result",
+    "FPI is now above 15% of the market"
+   ]
+  ],
+  "q": "Is this a violation?",
+  "opts": [
+   "Yes. It must be cut within an hour",
+   "No. It is a passive breach",
+   "Yes. The limit is checked every second",
+   "No. FPIs have no index limit"
+  ],
+  "ans": 1,
+  "why": "If the market's open interest falls and the investor added nothing, going over the limit isn't a violation.",
+  "no": [
+   "No such rule applies to passive breaches.",
+   null,
+   "A drop in the market's own figure is allowed for.",
+   "They do have one."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.2.5.3",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.5.2.5.3",
+  "q1": "Such cases of passive breaches shall not be considered as violation.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/717",
+  "title": "How options are measured",
+  "facts": [
+   [
+    "Position",
+    "Long call options worth ₹100 crore of the index"
+   ],
+   [
+    "Delta",
+    "0.5"
+   ],
+   [
+    "Old habit",
+    "Count the full ₹100 crore"
+   ]
+  ],
+  "q": "How much counts as open interest?",
+  "opts": [
+   "₹100 crore",
+   "₹50 crore",
+   "₹200 crore",
+   "Nil, because options were bought"
+  ],
+  "ans": 1,
+  "why": "Open interest is now measured on a delta basis. A ₹100 crore call position with a delta of 0.5 counts as ₹50 crore.",
+  "no": [
+   "Options are now adjusted by delta.",
+   null,
+   "Delta reduces the figure here.",
+   "Bought options count too."
+  ],
+  "cite": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.1.1",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 29 May 2025 (equity derivatives limits), SEBI/HO/MRD/TPD-1/P/CIR/2025/79, para 5.1.1",
+  "q1": "computing the net Delta adjusted open positions across … futures and options for an underlying at a given point in time.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/718",
+  "title": "Index options during the day",
+  "facts": [
+   [
+    "Time",
+    "11:30 am"
+   ],
+   [
+    "FPI's net index options position",
+    "₹3,200 crore, delta-based"
+   ],
+   [
+    "Day-end plan",
+    "Down to ₹1,200 crore"
+   ]
+  ],
+  "q": "Is the midday position within limits?",
+  "opts": [
+   "No. ₹1,500 crore applies all day",
+   "Yes. The daytime net limit is higher",
+   "Yes. Only the day-end counts",
+   "No. ₹1,000 crore applies in the day"
+  ],
+  "ans": 1,
+  "why": "During the day the net limit is ₹5,000 crore. The ₹1,500 crore limit applies at the end of the day.",
+  "no": [
+   "₹1,500 crore is the day-end limit.",
+   null,
+   "There is a daytime limit too.",
+   "That was only a proposal."
+  ],
+  "cite": "SEBI circular 1 Sep 2025 (intraday index options limits), SEBI/HO/MRD/TPD/CIR/P/2025/122, para 4.1",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 1 Sep 2025 (intraday index options limits), SEBI/HO/MRD/TPD/CIR/P/2025/122, para 4.1",
+  "q1": "Intraday Net position limit (FutEq basis) for each entity shall be ₹5,000 cr.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/719",
+  "title": "When the exchange looks",
+  "facts": [
+   [
+    "Rule",
+    "Daytime limits on index options"
+   ],
+   [
+    "Trader hopes",
+    "Exchanges look only at noon"
+   ],
+   [
+    "Trading hours",
+    "Until 3:30 pm"
+   ]
+  ],
+  "q": "How are the daytime limits checked?",
+  "opts": [
+   "One snapshot at noon every day",
+   "Only a check of the closing position",
+   "Reports sent by each FPI's custodian",
+   "Four or more random snapshots a day"
+  ],
+  "ans": 3,
+  "why": "Exchanges take at least four random snapshots a day, and one must fall between 2:45 pm and 3:30 pm.",
+  "no": [
+   "There are at least four, and the times are random.",
+   "Daytime positions are looked at as well.",
+   "The exchanges do the checking.",
+   null
+  ],
+  "cite": "SEBI circular 1 Sep 2025 (intraday index options limits), SEBI/HO/MRD/TPD/CIR/P/2025/122, para 4.3",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 1 Sep 2025 (intraday index options limits), SEBI/HO/MRD/TPD/CIR/P/2025/122, para 4.3",
+  "q1": "through a minimum of four random snapshots during the trading day",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "INV/POS/720",
+  "title": "A breach on expiry day",
+  "facts": [
+   [
+    "Day",
+    "Index options expire today"
+   ],
+   [
+    "FPI's net position at 2:50 pm",
+    "₹6,000 crore, delta-based"
+   ],
+   [
+    "Shares or cash held against it",
+    "None"
+   ]
+  ],
+  "q": "What can follow, beyond questions from the exchange?",
+  "opts": [
+   "Nothing. Daytime breaches are ignored",
+   "Automatic loss of FPI registration",
+   "A penalty or extra deposit",
+   "A ban on trading for one full year"
+  ],
+  "ans": 2,
+  "why": "On other days a breach brings questions. On expiry day it also brings a penalty or an extra surveillance deposit.",
+  "no": [
+   "On expiry day they cost money.",
+   "The rule sets a penalty or deposit.",
+   null,
+   "No such ban is in the framework."
+  ],
+  "cite": "SEBI circular 1 Sep 2025 (intraday index options limits), SEBI/HO/MRD/TPD/CIR/P/2025/122, para 4.7",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 1 Sep 2025 (intraday index options limits), SEBI/HO/MRD/TPD/CIR/P/2025/122, para 4.7",
+  "q1": "On the day of expiry of options contracts, the breaches of aforesaid position limits shall additionally attract penalty/additional surveillance deposit",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "INV/POS/721",
+  "title": "Which contracts the daytime rule covers",
+  "facts": [
+   [
+    "FPI",
+    "Holds only index futures"
+   ],
+   [
+    "Colleague says",
+    "\"The ₹5,000 crore daytime limit applies to you\""
+   ],
+   [
+    "Options held",
+    "None"
+   ]
+  ],
+  "q": "Is the colleague right?",
+  "opts": [
+   "No. It covers index options only",
+   "Yes. It covers all derivatives",
+   "Yes. It covers index futures and options",
+   "No. It covers single shares only"
+  ],
+  "ans": 0,
+  "why": "The September 2025 daytime framework applies to index options and nothing else.",
+  "no": [
+   null,
+   "The framework is limited to index options.",
+   "Futures have their own limits.",
+   "It isn't about single shares."
+  ],
+  "cite": "SEBI circular 1 Sep 2025 (intraday index options limits), SEBI/HO/MRD/TPD/CIR/P/2025/122, para 4.10",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 1 Sep 2025 (intraday index options limits), SEBI/HO/MRD/TPD/CIR/P/2025/122, para 4.10",
+  "q1": "The aforesaid framework shall be restricted to index options only.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/CUR/722",
+  "title": "The currency limit that shrank",
+  "facts": [
+   [
+    "FPI",
+    "Holds no Indian securities"
+   ],
+   [
+    "Desk note",
+    "\"USD 100 million is allowed without exposure\""
+   ],
+   [
+    "Date",
+    "December 2026"
+   ]
+  ],
+  "q": "How much can it hold in rupee currency derivatives?",
+  "opts": [
+   "USD 100 million",
+   "USD 20 million",
+   "USD 5 million",
+   "Nothing without Indian assets"
+  ],
+  "ans": 2,
+  "why": "Since SEBI's November 2026 circular, only USD 5 million can be held without showing an underlying exposure. Older notes that say USD 100 million are out of date.",
+  "no": [
+   "That was the limit before November 2026.",
+   "No such limit applies here.",
+   null,
+   "A small position needs no underlying."
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (currency derivatives limits), HO/(561)2026-MRD-POD2/I/25177/2026, para 5.3.3.1",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (currency derivatives limits), HO/(561)2026-MRD-POD2/I/25177/2026, para 5.3.3.1",
+  "q1": "without having to establish the existence of underlying exposure, up to a … single limit of USD 5 million equivalent of notional value (outstanding at any point), across all currency pairs involving INR, put together, and combined across all recognised stock exchanges.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "INV/CUR/723",
+  "title": "Splitting it across exchanges",
+  "facts": [
+   [
+    "On exchange one",
+    "USD 3 million, dollar-rupee"
+   ],
+   [
+    "On exchange two",
+    "USD 3 million, euro-rupee"
+   ],
+   [
+    "Indian securities held",
+    "None"
+   ]
+  ],
+  "q": "Is each position fine on its own?",
+  "opts": [
+   "No. Together they exceed USD 5 million",
+   "Yes. Each exchange has its own limit",
+   "Yes. Each currency pair has its own limit",
+   "No. FPIs can only use one exchange"
+  ],
+  "ans": 0,
+  "why": "The USD 5 million limit covers all rupee pairs on all exchanges together. This FPI has USD 6 million.",
+  "no": [
+   null,
+   "All exchanges are added together.",
+   "All rupee pairs are added together.",
+   "They can use several."
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (currency derivatives limits), HO/(561)2026-MRD-POD2/I/25177/2026, para 5.3.3.1",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (currency derivatives limits), HO/(561)2026-MRD-POD2/I/25177/2026, para 5.3.3.1",
+  "q1": "across all currency pairs involving INR, put together, and combined across all recognised stock exchanges.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "INV/CUR/724",
+  "title": "A big short in the dollar-rupee pair",
+  "facts": [
+   [
+    "FPI",
+    "Holds USD 80 million of Indian shares"
+   ],
+   [
+    "Wants",
+    "A USD 12 million short position in rupee pairs"
+   ],
+   [
+    "Reason given",
+    "\"We have the underlying\""
+   ]
+  ],
+  "q": "Can it go USD 12 million short on the exchanges?",
+  "opts": [
+   "Yes. Its shares cover the position",
+   "Yes, after telling its custodian",
+   "Yes, up to USD 80 million",
+   "No. Short positions stop at USD 5 million"
+  ],
+  "ans": 3,
+  "why": "An FPI's short positions in rupee pairs can't exceed USD 5 million. Having Indian securities lets it go further long, not short.",
+  "no": [
+   "Underlying shares help only with long positions.",
+   "Telling the custodian doesn't lift the cap.",
+   "Holdings don't raise the short limit.",
+   null
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (currency derivatives limits), HO/(561)2026-MRD-POD2/I/25177/2026, para 5.3.3.2",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (currency derivatives limits), HO/(561)2026-MRD-POD2/I/25177/2026, para 5.3.3.2",
+  "q1": "FPIs shall ensure that their short positions at all stock exchanges across all contracts in FCY-INR pairs do not exceed USD 5 million.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/CUR/725",
+  "title": "Hedging a mutual fund holding",
+  "facts": [
+   [
+    "FPI",
+    "Holds units of Indian equity mutual funds"
+   ],
+   [
+    "Units worth",
+    "USD 30 million"
+   ],
+   [
+    "Wants",
+    "A USD 20 million long position in dollar-rupee"
+   ]
+  ],
+  "q": "Do mutual fund units count as underlying exposure?",
+  "opts": [
+   "No. Only shares held directly count",
+   "Yes. They count",
+   "No. Only government bonds count",
+   "Yes, but only debt fund units"
+  ],
+  "ans": 1,
+  "why": "To go long above USD 5 million, an FPI needs exposure in Indian debt or equity. Units of equity or debt mutual funds are included.",
+  "no": [
+   "Fund units are named in the rule.",
+   null,
+   "Debt, equity and fund units all count.",
+   "Equity fund units count too."
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (currency derivatives limits), HO/(561)2026-MRD-POD2/I/25177/2026, para 5.3.3.4",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (currency derivatives limits), HO/(561)2026-MRD-POD2/I/25177/2026, para 5.3.3.4",
+  "q1": "FPIs shall be required to have an underlying exposure in Indian debt or equity securities, including units of equity/debt mutual funds.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/CUR/726",
+  "title": "Who adds up the currency positions",
+  "facts": [
+   [
+    "FPI",
+    "Trades currency derivatives on two exchanges"
+   ],
+   [
+    "Each exchange's clearing house",
+    "Sees only its own trades"
+   ],
+   [
+    "Designated bank",
+    "Needs the total"
+   ]
+  ],
+  "q": "Who adds up the positions and tells the bank?",
+  "opts": [
+   "The FPI's custodian",
+   "The FPI's stock broker",
+   "SEBI, at the end of each month",
+   "The larger of the two exchanges"
+  ],
+  "ans": 0,
+  "why": "The custodian adds up the FPI's positions from all exchanges, sends them to the designated bank, and gives the value of the underlying holdings.",
+  "no": [
+   null,
+   "The rule gives this job to the custodian.",
+   "SEBI doesn't do this.",
+   "Each exchange sees only its own side."
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 13(vi)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 13(vi)",
+  "q1": "The custodian of the FPI shall aggregate the positions taken by the FPI on the currency derivatives segments of all the stock exchanges and forward such details to the designated bank of the FPI.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/CUR/727",
+  "title": "Who is responsible for a currency breach",
+  "facts": [
+   [
+    "FPI",
+    "Over its currency derivatives limit"
+   ],
+   [
+    "Its defence",
+    "\"The exchange should have stopped us\""
+   ],
+   [
+    "Law involved",
+    "FEMA"
+   ]
+  ],
+  "q": "Who carries the responsibility?",
+  "opts": [
+   "The exchange that took the trade",
+   "The custodian that sent the data",
+   "The clearing corporation",
+   "The FPI itself"
+  ],
+  "ans": 3,
+  "why": "The duty to stay within the limits rests with the FPI. RBI can act against it under FEMA.",
+  "no": [
+   "Exchanges monitor, but the duty is the FPI's.",
+   "The custodian reports. It isn't the one liable.",
+   "It supplies the figures only.",
+   null
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 13(vii)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 13(vii)",
+  "q1": "The onus of complying with the above provisions shall rest with the FPI",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/CUR/728",
+  "title": "Currency pairs without the rupee",
+  "facts": [
+   [
+    "FPI",
+    "Wants to trade euro-dollar futures on an Indian exchange"
+   ],
+   [
+    "Pair",
+    "Doesn't involve the rupee"
+   ],
+   [
+    "Broker",
+    "Unsure if FPIs can"
+   ]
+  ],
+  "q": "Can the FPI trade it?",
+  "opts": [
+   "No. Only rupee pairs are open to FPIs",
+   "Yes. Euro-dollar is allowed",
+   "No. Only in GIFT City",
+   "Yes. Any currency pair is allowed"
+  ],
+  "ans": 1,
+  "why": "FPIs can trade futures and options in three cross pairs: euro-dollar, pound-dollar and dollar-yen.",
+  "no": [
+   "Three cross-currency pairs are open too.",
+   null,
+   "It is allowed on domestic exchanges.",
+   "Only the named pairs are."
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 13(v)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 13(v)",
+  "q1": "FPIs are allowed to take positions in the exchange traded cross-currency futures and option contracts in the EUR-USD, GBP-USD and USD-JPY currency pairs",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "INV/CMD/729",
+  "title": "A family office in crude oil futures",
+  "facts": [
+   [
+    "FPI",
+    "Family office"
+   ],
+   [
+    "Client-level limit in that contract",
+    "1,000 lots"
+   ],
+   [
+    "Wants",
+    "600 lots"
+   ]
+  ],
+  "q": "How many lots can it hold?",
+  "opts": [
+   "600",
+   "1,000",
+   "200",
+   "500"
+  ],
+  "ans": 2,
+  "why": "Individuals, family offices and corporates get 20% of the client-level limit in a commodity contract. Other FPIs get the full client limit.",
+  "no": [
+   "That is over its share of the limit.",
+   "The full client limit is for other FPIs.",
+   null,
+   "The share is 20%, not half."
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 14(iii)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 14(iii)",
+  "q1": "FPIs belonging to categories viz. individuals, family offices and corporates will be allowed position limit of 20 per cent of the client level position limit in a particular commodity derivative contract.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "INV/DBT/730",
+  "title": "The bond trading platform quota",
+  "facts": [
+   [
+    "FPI",
+    "Trades corporate bonds in the secondary market"
+   ],
+   [
+    "Traded this quarter",
+    "₹500 crore"
+   ],
+   [
+    "Through the exchange quote platform",
+    "₹30 crore"
+   ]
+  ],
+  "q": "Has it used the Request for Quote platform enough?",
+  "opts": [
+   "Yes. Any use of it is enough",
+   "Yes. The minimum is 5%",
+   "No. It needed ₹50 crore",
+   "No. It needed all ₹500 crore"
+  ],
+  "ans": 2,
+  "why": "At least 10% of an FPI's secondary market corporate bond trades, by value, must use the platform each quarter. 10% of ₹500 crore is ₹50 crore.",
+  "no": [
+   "There is a 10% minimum.",
+   "The minimum is 10%.",
+   null,
+   "Only a part must go through it."
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 9(iv)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 9(iv)",
+  "q1": "FPIs shall undertake at least 10% of their total secondary market trades in Corporate Bonds by value by placing/seeking quotes on the ‘Request for Quote’ platform of stock exchange, on a quarterly basis.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "INV/LIM/731",
+  "title": "Sharing out the excess",
+  "facts": [
+   [
+    "Foreign buyers that day",
+    "1,000 shares in all"
+   ],
+   [
+    "Above the sector limit",
+    "400 shares"
+   ],
+   [
+    "This FPI bought",
+    "250 shares"
+   ]
+  ],
+  "q": "How many must this FPI sell?",
+  "opts": [
+   "100",
+   "250",
+   "400",
+   "None, if it bought early in the day"
+  ],
+  "ans": 0,
+  "why": "The excess is spread evenly over the day's net foreign buyers. 400 out of 1,000 is 40%, and 40% of 250 is 100.",
+  "no": [
+   null,
+   "Only the excess is shared out.",
+   "The excess is split across all buyers.",
+   "The time of purchase doesn't matter."
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 2(O)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 2(O)",
+  "q1": "the disinvestment of the breached quantity shall be uniformly spread across all foreign Investors/FPIs/NRIs which are net buyers of the shares of the scrip on the day of the breach.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "INV/LIM/732",
+  "title": "Undoing the trade",
+  "facts": [
+   [
+    "Company",
+    "Foreign limit crossed by today's trades"
+   ],
+   [
+    "FPI asks",
+    "\"Cancel our purchase instead\""
+   ],
+   [
+    "Trades",
+    "Done on the exchange"
+   ]
+  ],
+  "q": "Can the exchange cancel the trades?",
+  "opts": [
+   "Yes, at the FPI's request",
+   "No. The trades stand",
+   "Yes, on the same day only",
+   "Yes, if SEBI is told first"
+  ],
+  "ans": 1,
+  "why": "Trades that cross a foreign investment limit aren't cancelled. The buyers must sell the excess instead.",
+  "no": [
+   "A request makes no difference.",
+   null,
+   "Same-day cancellation isn't offered either.",
+   "There is no cancelling for a limit breach."
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 2(X)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 2(X)",
+  "q1": "There shall be no annulment of the trades which have been executed on the trading platform of the stock exchanges and which are in breach of the sectoral caps/aggregate FPI limits/aggregate NRI limits.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "INV/LIM/733",
+  "title": "Buying the morning after a breach",
+  "facts": [
+   [
+    "Foreign limit crossed",
+    "Monday"
+   ],
+   [
+    "Breach found and announced",
+    "Tuesday evening"
+   ],
+   [
+    "This FPI bought",
+    "300 shares on Tuesday morning"
+   ]
+  ],
+  "q": "How much of Tuesday's purchase must it sell?",
+  "opts": [
+   "None. The breach was on Monday",
+   "Only its share of Monday's excess",
+   "Half of it, 150 shares",
+   "All 300 shares"
+  ],
+  "ans": 3,
+  "why": "By Tuesday the limit was already full. Foreign investors who bought that day must sell everything they bought.",
+  "no": [
+   "Purchases made before the announcement are caught too.",
+   "Sharing applies to buyers on the breach day.",
+   "There is no half rule.",
+   null
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 2(T)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 2(T)",
+  "q1": "to disinvest their entire holding arising from purchases on T+1 day.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "INV/LIM/734",
+  "title": "Missing the sale window",
+  "facts": [
+   [
+    "Company",
+    "Total FPI limit crossed"
+   ],
+   [
+    "FPI told to sell",
+    "80 shares"
+   ],
+   [
+    "Five trading days later",
+    "Nothing sold"
+   ]
+  ],
+  "q": "What happens to the matter now?",
+  "opts": [
+   "The company buys the shares back",
+   "The depository sells them itself",
+   "The FPI gets five more days",
+   "It goes to SEBI"
+  ],
+  "ans": 3,
+  "why": "When FPIs don't sell the excess within five trading days, the matter is referred to SEBI.",
+  "no": [
+   "No such buyback is provided for.",
+   "The depository doesn't sell for the FPI.",
+   "There is no second window.",
+   null
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 2(Y)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 2(Y)",
+  "q1": "the identified FPIs have failed to disinvest within 5 trading days, then the matter shall be referred to SEBI.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "INV/LIM/735",
+  "title": "Where the headroom is shown",
+  "facts": [
+   [
+    "Company",
+    "Under a red flag"
+   ],
+   [
+    "FPI wants",
+    "To see how many shares foreigners can still buy"
+   ],
+   [
+    "Time",
+    "Before placing an order"
+   ]
+  ],
+  "q": "Where can it look?",
+  "opts": [
+   "The company's own annual report",
+   "Only by writing to SEBI in Mumbai",
+   "Depository and exchange websites",
+   "The FPI's own registration certificate"
+  ],
+  "ans": 2,
+  "why": "Once a company is under a red flag, depositories and exchanges show the room left on their websites, and update it at the end of each day.",
+  "no": [
+   "That is far too old for this.",
+   "The figure is public.",
+   null,
+   "It says nothing about headroom."
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 2(K)(g)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 2(K)(g)",
+  "q1": "the depositories and exchanges shall display the available investment headroom, in terms of available shares, for all companies for which the red flag has been activated, on their respective websites.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "EXT/WRO/736",
+  "title": "Reporting a write-off",
+  "facts": [
+   [
+    "FPI",
+    "Leaving India"
+   ],
+   [
+    "Shares",
+    "Can't be sold, so written off"
+   ],
+   [
+    "Custodian asks",
+    "How to report this"
+   ]
+  ],
+  "q": "How does the custodian report it?",
+  "opts": [
+   "As a sale for nil",
+   "As a gift to the company",
+   "As an off-market transfer",
+   "It needs no reporting"
+  ],
+  "ans": 0,
+  "why": "Written-off securities are reported to SEBI and RBI as a sale trade with nil sale proceeds.",
+  "no": [
+   null,
+   "It isn't a gift.",
+   "The shares don't move to anyone.",
+   "SEBI and RBI must both be told."
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 18(ii)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 18(ii)",
+  "q1": "Securities written off should be reported to SEBI and RBI as sale trade with NIL sale proceeds.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "EXT/WRO/737",
+  "title": "Bonus shares after a write-off",
+  "facts": [
+   [
+    "FPI's shares",
+    "Written off last year, still in a frozen account"
+   ],
+   [
+    "Company",
+    "Now issues bonus shares"
+   ],
+   [
+    "Custodian",
+    "Receives them"
+   ]
+  ],
+  "q": "What happens to the bonus shares?",
+  "opts": [
+   "They go to SEBI's investor fund",
+   "They stay in the demat account",
+   "They go to the former FPI",
+   "They are sent back to the company"
+  ],
+  "ans": 1,
+  "why": "Cash benefits go to SEBI's investor protection fund. Benefits that aren't cash, such as bonus shares, collect in the demat account.",
+  "no": [
+   "Only money goes there.",
+   null,
+   "It gave up all its rights.",
+   "Nothing in the process says so."
+  ],
+  "cite": "Master Circular (30 May 2024) Part C, para 18(vi)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part C, para 18(vi)",
+  "q1": "Non-monetary corporate benefits if received shall accumulate in the demat account.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "ONB/KRA/738",
+  "title": "The default setting at the KRA",
+  "facts": [
+   [
+    "FPI",
+    "Newly uploaded to the KYC Registration Agency (KRA)"
+   ],
+   [
+    "Consent setting",
+    "Never touched"
+   ],
+   [
+    "A broker",
+    "Wants to download the KYC file"
+   ]
+  ],
+  "q": "Can the broker download it straight away?",
+  "opts": [
+   "Yes. The default is no consent",
+   "No. Consent is on by default",
+   "Yes. Brokers never need consent",
+   "No. Brokers can't use the KRA"
+  ],
+  "ans": 1,
+  "why": "The consent setting starts at \"Yes\". The FPI's representative gets an email and must approve before anyone new can download.",
+  "no": [
+   "The default is \"Yes\", so consent is needed.",
+   null,
+   "All intermediaries go through the same step.",
+   "They can, once consent comes."
+  ],
+  "cite": "Master Circular (30 May 2024) Part B, para 6(b)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part B, para 6(b)",
+  "q1": "Download Consent Flag – Yes / No (Default value is set as “Yes”)",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "ONB/KRA/739",
+  "title": "An update that skips consent",
+  "facts": [
+   [
+    "Custodian",
+    "Updates the FPI's KYC file"
+   ],
+   [
+    "Consent setting",
+    "Yes"
+   ],
+   [
+    "A broker",
+    "Downloaded the file last year"
+   ]
+  ],
+  "q": "Does the broker need fresh consent to get the update?",
+  "opts": [
+   "Yes. Every download needs consent",
+   "Yes, after twelve months have passed",
+   "No. Updates go out automatically",
+   "No, but only if the FPI resets the setting"
+  ],
+  "ans": 2,
+  "why": "When a KYC file changes, the KRA sends the new version to everyone who has uploaded, downloaded or changed it before, whatever the consent setting.",
+  "no": [
+   "Past users get updates without it.",
+   "There is no such time limit.",
+   null,
+   "The setting makes no difference here."
+  ],
+  "cite": "Master Circular (30 May 2024) Part B, para 6(f)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part B, para 6(f)",
+  "q1": "even when the Download Consent Flag is set as “Yes” or otherwise.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "ONB/KRA/740",
+  "title": "After the account is closed",
+  "facts": [
+   [
+    "FPI",
+    "Closed its account with a broker"
+   ],
+   [
+    "The broker",
+    "Still gets its KYC updates"
+   ],
+   [
+    "FPI wants",
+    "That to stop"
+   ]
+  ],
+  "q": "What should be done?",
+  "opts": [
+   "Tell the KRA to delink the broker",
+   "Wait. It stops by itself in a year",
+   "Surrender the FPI registration",
+   "Ask SEBI to delete the KYC file"
+  ],
+  "ans": 0,
+  "why": "When an account is closed, the FPI or the intermediary tells the KRA to delink it, so the updates stop.",
+  "no": [
+   null,
+   "It goes on until the KRA is told.",
+   "That is far more than needed.",
+   "The file is still needed elsewhere."
+  ],
+  "cite": "Master Circular (30 May 2024) Part B, para 6(g)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part B, para 6(g)",
+  "q1": "the FPI or the intermediary shall inform KRA to delink the KYC of such FPI, so that unsolicited download request can be discontinued.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "ONB/KRA/741",
+  "title": "How many email addresses",
+  "facts": [
+   [
+    "FPI",
+    "Wants consent requests sent to its manager and lawyer too"
+   ],
+   [
+    "Main address",
+    "Already recorded"
+   ],
+   [
+    "KRA form",
+    "Has room for more"
+   ]
+  ],
+  "q": "How many addresses can be recorded in total?",
+  "opts": [
+   "One",
+   "Two",
+   "Any number",
+   "Three"
+  ],
+  "ans": 3,
+  "why": "Up to three email addresses can be recorded: one is compulsory and two are optional.",
+  "no": [
+   "One is the minimum, not the maximum.",
+   "One more is allowed.",
+   "There is a cap.",
+   null
+  ],
+  "cite": "Master Circular (30 May 2024) Part B, para 6(a)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part B, para 6(a)",
+  "q1": "Up to 3 email ids of the FPI can be recorded with 1 mandatory id and 2 optional email ids",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "ONB/KYC/742",
+  "title": "The same entity's FDI account",
+  "facts": [
+   [
+    "Entity",
+    "Registered as an FPI"
+   ],
+   [
+    "Also has",
+    "An FDI securities account in India"
+   ],
+   [
+    "Compliance team",
+    "Plans a separate, heavier KYC for FDI"
+   ]
+  ],
+  "q": "Which KYC standard applies to the FDI account?",
+  "opts": [
+   "A full Category II KYC every time",
+   "No KYC at all for FDI accounts",
+   "The KYC used for resident Indians",
+   "The FPI's own risk-based KYC"
+  ],
+  "ans": 3,
+  "why": "If the same entity is registered as an FPI, the FPI risk-based KYC also applies to its FDI, FVCI, depository receipt and convertible bond accounts.",
+  "no": [
+   "It follows the entity's FPI standard.",
+   "KYC still applies.",
+   "The entity isn't resident.",
+   null
+  ],
+  "cite": "Master Circular (30 May 2024) Part B, para 1, note x",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part B, para 1, note x",
+  "q1": "Existing risk based KYC requirement applicable to FPIs should also be made applicable to securities account of FDI, FVCI/DR and FCCB accounts/entities if the same entities are registered as FPIs.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "ONB/MIM/743",
+  "title": "A second manager, a second custodian",
+  "facts": [
+   [
+    "Entity",
+    "Registered as an FPI with custodian A"
+   ],
+   [
+    "New registration",
+    "For another manager, with custodian B"
+   ],
+   [
+    "Asked",
+    "Must it fill everything in again?"
+   ]
+  ],
+  "q": "What does custodian B need from the first registration?",
+  "opts": [
+   "A certified copy of the form",
+   "Nothing. It must start afresh",
+   "Custodian A's internal KYC notes",
+   "SEBI's permission to share data"
+  ],
+  "ans": 0,
+  "why": "Custodian B gets a certified true copy of the first application form, from the investor or from custodian A.",
+  "no": [
+   null,
+   "The earlier details can be reused.",
+   "The application form is what is passed on.",
+   "No permission is needed."
+  ],
+  "cite": "Master Circular (30 May 2024) Part A, para 3(ii)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part A, para 3(ii)",
+  "q1": "the investor or existing custodian/DDP shall provide certified true copy of the application form to new custodian/DDP.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "ONB/IFS/744",
+  "title": "Two markets, one custodian to tell",
+  "facts": [
+   [
+    "FPI",
+    "Trades in India's main market"
+   ],
+   [
+    "Plan",
+    "Also trade in GIFT City"
+   ],
+   [
+    "New approval needed",
+    "None"
+   ]
+  ],
+  "q": "Whom must it keep informed?",
+  "opts": [
+   "Nobody, as no approval is needed",
+   "Its custodian",
+   "The Reserve Bank, every month",
+   "Every company it holds"
+  ],
+  "ans": 1,
+  "why": "An FPI that also trades in GIFT City keeps its funds and securities separate, and tells its custodian, who checks this.",
+  "no": [
+   "The custodian must still know.",
+   null,
+   "No such report is asked for.",
+   "Companies aren't told."
+  ],
+  "cite": "Master Circular (30 May 2024) Part E, para iii",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part E, para iii",
+  "q1": "Such FPIs shall keep their respective custodians informed about their participation in IFSC.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "ONB/IFS/745",
+  "title": "Paying for commodity trades in GIFT City",
+  "facts": [
+   [
+    "FPI",
+    "Trades gold futures on a GIFT City exchange"
+   ],
+   [
+    "Offers",
+    "To settle in rupees"
+   ],
+   [
+    "Contract",
+    "Cash settled"
+   ]
+  ],
+  "q": "Can the trades be in rupees?",
+  "opts": [
+   "Yes. Rupees are always accepted",
+   "Yes, if the custodian agrees",
+   "No. Foreign currency only",
+   "No. Only in gold"
+  ],
+  "ans": 2,
+  "why": "Commodity derivatives for foreign investors in GIFT City must be in foreign currency.",
+  "no": [
+   "The rule asks for foreign currency.",
+   "The custodian can't waive it.",
+   null,
+   "These contracts are settled in cash."
+  ],
+  "cite": "Master Circular (30 May 2024) Part E, para iv(c)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI FPI Master Circular 30 May 2024, SEBI/HO/AFD/AFD-PoD-2/P/CIR/P/2024/70, Part E, para iv(c)",
+  "q1": "All the transactions shall be denominated in foreign currency only.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "ONB/PAN/746",
+  "title": "A country with no tax number",
+  "facts": [
+   [
+    "FPI",
+    "From a country that doesn't issue tax numbers"
+   ],
+   [
+    "PAN form",
+    "The tax number field is compulsory"
+   ],
+   [
+    "Date",
+    "October 2026"
+   ]
+  ],
+  "q": "What goes in the field?",
+  "opts": [
+   "A made-up number of its own",
+   "The custodian's own PAN",
+   "Nothing. The FPI can't get a PAN",
+   "Ten zeros"
+  ],
+  "ans": 3,
+  "why": "The tax department told SEBI that the field can be filled with \"0000000000\" when no such number exists in the country.",
+  "no": [
+   "The clarification gives a fixed entry.",
+   "That belongs to someone else.",
+   "The clarification solves this.",
+   null
+  ],
+  "cite": "SEBI press release 15 May 2026, PR No. 30/2026, point 4",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI press release 15 May 2026 (PAN for FPIs), PR No. 30/2026, point 4",
+  "q1": "In cases where TIN or its equivalent is not applicable for a jurisdiction, the TIN field may be filled with “0000000000” value.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "ONB/PAN/747",
+  "title": "Who is the representative?",
+  "facts": [
+   [
+    "FPI",
+    "Filling in the 2026 PAN form"
+   ],
+   [
+    "New field",
+    "Asks for an authorised representative"
+   ],
+   [
+    "FPI has",
+    "Nobody in India"
+   ]
+  ],
+  "q": "Whose name can it give?",
+  "opts": [
+   "A chartered accountant it must appoint",
+   "Whoever may sign its application form",
+   "The custodian's compliance officer",
+   "An Indian resident director of the FPI"
+  ],
+  "ans": 1,
+  "why": "The authorised signatory already named in the Common Application Form is enough, and no extra papers are needed for this.",
+  "no": [
+   "No new appointment is needed.",
+   null,
+   "The FPI's own signatory is enough.",
+   "No resident is needed."
+  ],
+  "cite": "SEBI press release 15 May 2026, PR No. 30/2026, point 1",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI press release 15 May 2026 (PAN for FPIs), PR No. 30/2026, point 1",
+  "q1": "the name of Authorised Signatory (AS) as captured in the CAF*, who has been authorized by the FPI to sign the CAF shall suffice.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "ONB/PAN/748",
+  "title": "Is the signatory liable for tax?",
+  "facts": [
+   [
+    "Person",
+    "Signs the FPI's application form"
+   ],
+   [
+    "PAN form",
+    "Names this person as representative"
+   ],
+   [
+    "Worry",
+    "\"Will I owe the fund's tax?\""
+   ]
+  ],
+  "q": "How far does the liability go?",
+  "opts": [
+   "Only the PAN application",
+   "All the FPI's Indian tax",
+   "Tax for the first year only",
+   "Any penalty SEBI may impose"
+  ],
+  "ans": 0,
+  "why": "Being named in that field makes the signatory responsible only for the PAN application.",
+  "no": [
+   null,
+   "The clarification rules this out.",
+   "No tax liability is attached at all.",
+   "It is limited to applying for PAN."
+  ],
+  "cite": "SEBI press release 15 May 2026, PR No. 30/2026, point 1",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI press release 15 May 2026 (PAN for FPIs), PR No. 30/2026, point 1",
+  "q1": "the liability of the AS named in the RA/AR field is solely limited to the purpose of applying for PAN.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "ONB/PAN/749",
+  "title": "No mobile number",
+  "facts": [
+   [
+    "FPI",
+    "A fund with only an office landline"
+   ],
+   [
+    "PAN form",
+    "Mobile number is compulsory"
+   ],
+   [
+    "Staff",
+    "Won't share private numbers"
+   ]
+  ],
+  "q": "What can the fund enter?",
+  "opts": [
+   "An employee's private number",
+   "The custodian's helpline number",
+   "Its landline number",
+   "Ten zeros"
+  ],
+  "ans": 2,
+  "why": "If the FPI has no mobile number, its landline number can go in that field.",
+  "no": [
+   "That isn't needed.",
+   "The FPI's own number is used.",
+   null,
+   "That is for the tax number field."
+  ],
+  "cite": "SEBI press release 15 May 2026, PR No. 30/2026, point 5",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI press release 15 May 2026 (PAN for FPIs), PR No. 30/2026, point 5",
+  "q1": "landline number can be provided (in place of mobile number) in the contact details.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "ONB/DSC/750",
+  "title": "Getting a digital signature",
+  "facts": [
+   [
+    "Applicant",
+    "Wants to sign the application form digitally"
+   ],
+   [
+    "Has",
+    "No Indian digital signature certificate"
+   ],
+   [
+    "Year",
+    "2026"
+   ]
+  ],
+  "q": "Where can it apply for one?",
+  "opts": [
+   "Only in person at an Indian embassy",
+   "On the application portal itself",
+   "Only after the registration is granted",
+   "Nowhere. Foreign funds can't get one"
+  ],
+  "ans": 1,
+  "why": "Since January 2026, the Common Application Form portal also takes the application for a digital signature certificate.",
+  "no": [
+   "No visit is needed.",
+   null,
+   "It is meant for the registration itself.",
+   "They can."
+  ],
+  "cite": "SEBI press release 8 Jan 2026, PR No. 03/2026, text of the release",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI press release 8 Jan 2026 (digital signatures), PR No. 03/2026, text of the release",
+  "q1": "applicants can now directly apply for DSC while submitting CAF in the Portal.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "ONB/ELG/751",
+  "title": "A sovereign fund from an unlisted country",
+  "facts": [
+   [
+    "Applicant",
+    "Sovereign wealth fund"
+   ],
+   [
+    "Its country's regulator",
+    "No IOSCO or SEBI agreement"
+   ],
+   [
+    "Government of India",
+    "Has approved the country"
+   ]
+  ],
+  "q": "Can it register?",
+  "opts": [
+   "Yes. The approval is enough",
+   "No. The regulator test has no exceptions",
+   "Yes, but only in Category II",
+   "No. It must use the FDI route"
+  ],
+  "ans": 0,
+  "why": "A government or government-related investor can register if India's government has approved its country, even without the usual regulator agreement.",
+  "no": [
+   null,
+   "Government investors have one.",
+   "Government investors are Category I.",
+   "The FPI route is open here."
+  ],
+  "cite": "FPI Regs 2019, Reg 4(d), proviso",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 4(d), proviso",
+  "q1": "an applicant being Government or Government related investor shall be considered as eligible for registration, if such applicant is a resident in the country as may be approved by the Government of India;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "ONB/ELG/752",
+  "title": "A central bank outside the BIS",
+  "facts": [
+   [
+    "Applicant",
+    "A country's central bank"
+   ],
+   [
+    "Not a member of",
+    "Bank for International Settlements (BIS)"
+   ],
+   [
+    "Country",
+    "Meets the other tests"
+   ]
+  ],
+  "q": "Does the BIS membership matter?",
+  "opts": [
+   "Yes. All banks need BIS membership",
+   "Yes. It moves to Category II",
+   "No. Central banks are excused",
+   "No. BIS isn't used in the rules"
+  ],
+  "ans": 2,
+  "why": "Other banks must come from a country whose central bank is a BIS member. A central bank applying for itself doesn't need to be one.",
+  "no": [
+   "That test is about other banks.",
+   "The category doesn't change for this.",
+   null,
+   "It is used, for commercial banks."
+  ],
+  "cite": "FPI Regs 2019, Reg 4(e), proviso",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 4(e), proviso",
+  "q1": "a central bank applicant need not be a member of Bank for International Settlements;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "ONB/ELG/753",
+  "title": "An Indian mutual fund as investor",
+  "facts": [
+   [
+    "Applicant",
+    "Fund in GIFT City"
+   ],
+   [
+    "One investor",
+    "Mutual fund registered with SEBI"
+   ],
+   [
+    "Officer says",
+    "\"Residents can't invest in an FPI\""
+   ]
+  ],
+  "q": "Can the mutual fund be an investor in the applicant?",
+  "opts": [
+   "No. No resident can invest in it",
+   "Yes, with no conditions at all",
+   "No, unless it is 100% owner",
+   "Yes, on SEBI's conditions"
+  ],
+  "ans": 3,
+  "why": "Since December 2025, a mutual fund registered with SEBI can also be a constituent of an FPI, on conditions SEBI sets.",
+  "no": [
+   "The rules make room for mutual funds.",
+   "SEBI can set conditions.",
+   "No such rule exists.",
+   null
+  ],
+  "cite": "FPI Regs 2019, Reg 4(c), proviso",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 4(c), proviso",
+  "q1": "may also be constituent of the applicant, subject to such conditions as may be specified by the Board from time to time:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "ONB/ELG/754",
+  "title": "Manager's money in a GIFT City retail scheme",
+  "facts": [
+   [
+    "Applicant",
+    "Retail scheme in GIFT City"
+   ],
+   [
+    "Indian fund management entity",
+    "Wants to put in 8%"
+   ],
+   [
+    "Measured against",
+    "The scheme's assets under management"
+   ]
+  ],
+  "q": "Is 8% allowed?",
+  "opts": [
+   "No. The cap is 5%",
+   "Yes. The cap is 10%",
+   "No. Only funds for the rich qualify",
+   "Yes. There is no cap"
+  ],
+  "ans": 1,
+  "why": "A resident fund management entity can hold up to 10% of the assets of a GIFT City retail scheme that registers as an FPI.",
+  "no": [
+   "5% was the old cap for one type of fund.",
+   null,
+   "Retail schemes were added in December 2025.",
+   "There is one."
+  ],
+  "cite": "FPI Regs 2019, Reg 4(c), proviso",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 4(c), proviso",
+  "q1": "10% of the Assets under Management in case the applicant is a Retail scheme;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "ONB/ELG/755",
+  "title": "A regulated status by definition",
+  "facts": [
+   [
+    "Applicant",
+    "Fund set up in GIFT City"
+   ],
+   [
+    "Question on the checklist",
+    "\"Is it appropriately regulated?\""
+   ],
+   [
+    "DDP",
+    "Unsure how to answer"
+   ]
+  ],
+  "q": "What is the answer?",
+  "opts": [
+   "No. GIFT City is outside SEBI",
+   "Yes. It is deemed to be",
+   "Only after RBI confirms it",
+   "Only if a foreign regulator agrees"
+  ],
+  "ans": 1,
+  "why": "The Regulations treat an applicant set up in an International Financial Services Centre as appropriately regulated.",
+  "no": [
+   "The Regulations treat it as regulated.",
+   null,
+   "No confirmation is needed.",
+   "Its location in GIFT City is enough."
+  ],
+  "cite": "FPI Regs 2019, Reg 5(b), Explanation",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 5(b), Explanation",
+  "q1": "An applicant incorporated or established in an International Financial Services Centre shall be deemed to be appropriately regulated.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "ONB/CAT/756",
+  "title": "The manager's promise",
+  "facts": [
+   [
+    "Fund",
+    "Unregulated, from a FATF member country"
+   ],
+   [
+    "Its manager",
+    "Regulated and a Category I FPI"
+   ],
+   [
+    "Manager says",
+    "\"We won't answer for the fund's acts\""
+   ]
+  ],
+  "q": "Can the fund be Category I on this basis?",
+  "opts": [
+   "Yes. The manager's registration is enough by itself",
+   "Yes, if the fund promises to behave well",
+   "No. Unregulated funds are always in Category II",
+   "No. The manager must take responsibility"
+  ],
+  "ans": 3,
+  "why": "An unregulated fund gets Category I through its manager only if the manager takes responsibility for everything the fund does.",
+  "no": [
+   "An undertaking is needed as well.",
+   "The promise must come from the manager.",
+   "They can be Category I with the right manager.",
+   null
+  ],
+  "cite": "FPI Regs 2019, Reg 5(a)(iv), proviso",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 5(a)(iv), proviso",
+  "q1": "the investment manager undertakes the responsibility of all the acts of commission or omission of such unregulated fund;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "ONB/CAT/757",
+  "title": "A charity applies",
+  "facts": [
+   [
+    "Applicant",
+    "Foreign charitable foundation"
+   ],
+   [
+    "Regulated",
+    "No"
+   ],
+   [
+    "Asks for",
+    "Category I"
+   ]
+  ],
+  "q": "Which category fits?",
+  "opts": [
+   "Category I",
+   "Neither. Charities can't register",
+   "Category II",
+   "Category III"
+  ],
+  "ans": 2,
+  "why": "Charitable organisations, endowments and foundations are listed under Category II.",
+  "no": [
+   "Charities and foundations aren't on that list.",
+   "They can.",
+   null,
+   "FPIs have only two categories."
+  ],
+  "cite": "FPI Regs 2019, Reg 5(b)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 5(b)",
+  "q1": "endowments and foundations;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "ONB/GRV/758",
+  "title": "Stuck with the DDP",
+  "facts": [
+   [
+    "Applicant",
+    "Unhappy with how the DDP reads a rule"
+   ],
+   [
+    "Application",
+    "Still open, not rejected"
+   ],
+   [
+    "DDP",
+    "Also unsure"
+   ]
+  ],
+  "q": "Where can either of them go for an answer?",
+  "opts": [
+   "To SEBI",
+   "To the Reserve Bank",
+   "To the depository",
+   "To another DDP"
+  ],
+  "ans": 0,
+  "why": "An applicant with a grievance, or a DDP with a question on what a rule means, can approach SEBI for instructions.",
+  "no": [
+   null,
+   "FPI registration is SEBI's subject.",
+   "It can't interpret the Regulations.",
+   "Another DDP has no such authority."
+  ],
+  "cite": "FPI Regs 2019, Reg 7(4)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 7(4)",
+  "q1": "it may approach the Board for appropriate instructions.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "ONB/REJ/759",
+  "title": "Rejected on the merits",
+  "facts": [
+   [
+    "Reason for rejection",
+    "DDP says the applicant isn't fit and proper"
+   ],
+   [
+    "Papers",
+    "Complete"
+   ],
+   [
+    "Letter received",
+    "1 December"
+   ]
+  ],
+  "q": "What can the applicant do?",
+  "opts": [
+   "Nothing. The DDP's decision is always final",
+   "Ask SEBI to look again within 90 days",
+   "Appeal to the depository within 30 days",
+   "Ask SEBI to look again within 30 days"
+  ],
+  "ans": 3,
+  "why": "A rejected applicant has 30 days from the letter to ask SEBI for reconsideration. This isn't open when the reason was technical, such as missing papers or fees.",
+  "no": [
+   "SEBI can reconsider it.",
+   "The limit is 30 days.",
+   "The request goes to SEBI.",
+   null
+  ],
+  "cite": "FPI Regs 2019, Reg 8(3)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 8(3)",
+  "q1": "within a period of thirty days from the date of receipt of communication under sub-regulation (2), apply to the Board for reconsideration of the decision",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "ONB/CRT/760",
+  "title": "A new line on the certificate",
+  "facts": [
+   [
+    "Certificate",
+    "Issued in December 2026"
+   ],
+   [
+    "Compared with one from 2025",
+    "It has an extra detail"
+   ],
+   [
+    "Applicant",
+    "A company"
+   ]
+  ],
+  "q": "What was added in July 2026?",
+  "opts": [
+   "An expiry date for the certificate",
+   "Its bank account number",
+   "Its date of incorporation",
+   "The names of all its investors"
+  ],
+  "ans": 2,
+  "why": "Since 7 July 2026, the certificate shows the FPI's date of birth, incorporation or formation.",
+  "no": [
+   "The certificate has no expiry date.",
+   "That isn't on the certificate.",
+   null,
+   "Investors aren't listed there."
+  ],
+  "cite": "FPI Regs 2019, First Schedule, para IV",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, First Schedule, para IV",
+  "q1": "The date of Birth/Incorporation/Agreement/Partnership or Trust Deed/Formation of Body of Individuals",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "EXT/WRO/761",
+  "title": "Still holding shares after the last date",
+  "facts": [
+   [
+    "FPI",
+    "Registration no longer valid"
+   ],
+   [
+    "Time given to sell",
+    "360 days, now over"
+   ],
+   [
+    "Still holds",
+    "Shares in two companies"
+   ]
+  ],
+  "q": "What happens to those shares?",
+  "opts": [
+   "They are treated as written off",
+   "They become FDI automatically",
+   "The FPI gets another 360 days",
+   "The custodian must buy them"
+  ],
+  "ans": 0,
+  "why": "An FPI that lets its registration lapse and still doesn't sell in the time allowed is deemed to have written off the securities.",
+  "no": [
+   null,
+   "That applies to breaches of the 10% limit.",
+   "There is no second period.",
+   "The custodian has no such duty."
+  ],
+  "cite": "FPI Regs 2019, Reg 7(8)",
+  "ch": "II",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 7(8)",
+  "q1": "shall be deemed to have written off the securities in such manner as may be specified by the Board from time to time.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/SEC/762",
+  "title": "Units of a Category II AIF",
+  "facts": [
+   [
+    "FPI",
+    "Wants units of an Indian private credit fund"
+   ],
+   [
+    "Fund",
+    "Category II Alternative Investment Fund (AIF)"
+   ],
+   [
+    "Claimed route",
+    "The FPI list of permitted securities"
+   ]
+  ],
+  "q": "Is a Category II AIF on that list?",
+  "opts": [
+   "Yes. All AIF units are on it",
+   "Yes, up to 25% of the fund",
+   "No. Only Category III AIFs are",
+   "No. No AIF units are on it"
+  ],
+  "ans": 2,
+  "why": "The FPI list covers units of REITs, InvITs and Category III AIFs. A Category II fund would need another foreign investment route.",
+  "no": [
+   "The list names Category III only.",
+   "The 25% cap is for Category III funds.",
+   null,
+   "Category III units are."
+  ],
+  "cite": "FPI Regs 2019, Reg 20(1)(e)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 20(1)(e)",
+  "q1": "units of real estate investment trusts, infrastructure investment trusts and units of Category III Alternative Investment Funds registered with the Board;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/SEC/763",
+  "title": "Indian Depository Receipts",
+  "facts": [
+   [
+    "Security",
+    "Receipts listed in India, backed by a foreign company's shares"
+   ],
+   [
+    "FPI asks",
+    "Can we buy these?"
+   ],
+   [
+    "Broker",
+    "Has never been asked"
+   ]
+  ],
+  "q": "Can the FPI buy them?",
+  "opts": [
+   "No. The company is foreign",
+   "Yes. They are on the list",
+   "No. Only residents can buy them",
+   "Yes, but only in GIFT City"
+  ],
+  "ans": 1,
+  "why": "Indian Depository Receipts are on the list of securities an FPI can buy.",
+  "no": [
+   "These receipts are named in the list.",
+   null,
+   "FPIs can too.",
+   "No such limit applies."
+  ],
+  "cite": "FPI Regs 2019, Reg 20(1)(f)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 20(1)(f)",
+  "q1": "Indian Depository Receipts;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "INV/SLB/764",
+  "title": "Lending out shares",
+  "facts": [
+   [
+    "FPI",
+    "Long-term holder of Indian shares"
+   ],
+   [
+    "Offer",
+    "Earn a fee by lending them"
+   ],
+   [
+    "Platform",
+    "SEBI's lending and borrowing framework"
+   ]
+  ],
+  "q": "Can an FPI lend its shares this way?",
+  "opts": [
+   "No. FPIs can only borrow",
+   "No. That would be short selling",
+   "Yes, by a private deal too",
+   "Yes, within SEBI's framework"
+  ],
+  "ans": 3,
+  "why": "An FPI can lend or borrow securities, as long as it follows SEBI's framework.",
+  "no": [
+   "Lending and borrowing are both open.",
+   "Lending isn't a short sale by the lender.",
+   "It must be under SEBI's framework.",
+   null
+  ],
+  "cite": "FPI Regs 2019, Reg 20(10)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 20(10)",
+  "q1": "A foreign portfolio investor may lend or borrow securities in accordance with the framework specified by the Board in this regard.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/BRK/765",
+  "title": "Answering a takeover offer",
+  "facts": [
+   [
+    "Buyer",
+    "Has sent a takeover offer letter to all shareholders"
+   ],
+   [
+    "FPI",
+    "Wants to accept"
+   ],
+   [
+    "Broker",
+    "Not involved"
+   ]
+  ],
+  "q": "Can the FPI accept without a stock broker?",
+  "opts": [
+   "Yes. Takeover offers are exempt",
+   "No. All sales need a broker",
+   "Yes, but only for small holdings",
+   "No. FPIs can't accept offers"
+  ],
+  "ans": 0,
+  "why": "Selling in response to a takeover offer letter is one of the exceptions to the rule that FPIs deal only through brokers.",
+  "no": [
+   null,
+   "This one is on the exempt list.",
+   "Size doesn't matter.",
+   "They can."
+  ],
+  "cite": "FPI Regs 2019, Reg 20(4)(d)(ii)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 20(4)(d)(ii)",
+  "q1": "sale of securities in response to a letter of offer sent by an acquirer in accordance with the Securities and Exchange Board of India (Substantial Acquisition of Shares and Takeovers) Regulations, 2011;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/BRK/766",
+  "title": "The government sells its stake",
+  "facts": [
+   [
+    "Seller",
+    "Central Government, reducing its stake"
+   ],
+   [
+    "FPI",
+    "Wants to bid"
+   ],
+   [
+    "Adviser says",
+    "\"You must go through a broker\""
+   ]
+  ],
+  "q": "Does the broker rule apply?",
+  "opts": [
+   "Yes. The broker rule has no gaps",
+   "Yes, unless the FPI is a sovereign fund",
+   "No. FPIs can't take part at all",
+   "No. These bids are exempt"
+  ],
+  "ans": 3,
+  "why": "A bid in a government share sale is exempt from the broker rule. It covers sales by the Central Government and State Governments.",
+  "no": [
+   "It has a list of exceptions.",
+   "The exception is for every FPI.",
+   "They can.",
+   null
+  ],
+  "cite": "FPI Regs 2019, Reg 20(4)(d)(vi)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 20(4)(d)(vi)",
+  "q1": "any bid for, or acquisition of, securities in response to an offer for disinvestment of shares made by the Central Government or any State Government;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "INV/BRK/767",
+  "title": "The electronic bond book",
+  "facts": [
+   [
+    "Issue",
+    "Corporate bonds sold on an exchange's electronic book platform"
+   ],
+   [
+    "FPI",
+    "Wants to bid"
+   ],
+   [
+    "Broker",
+    "None appointed"
+   ]
+  ],
+  "q": "Can the FPI use the platform without a broker?",
+  "opts": [
+   "No. Exchange platforms need a broker",
+   "Yes, but only for government bonds",
+   "Yes. It is an exempt channel",
+   "No. FPIs can only buy listed bonds"
+  ],
+  "ans": 2,
+  "why": "Deals on the exchanges' electronic book provider platform are exempt from the broker rule.",
+  "no": [
+   "This platform is on the exempt list.",
+   "It is used for private placements of debt.",
+   null,
+   "To-be-listed bonds are open to them as well."
+  ],
+  "cite": "FPI Regs 2019, Reg 20(4)(d)(ix)",
+  "ch": "IV",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 20(4)(d)(ix)",
+  "q1": "transactions on the electronic book provider platform of recognised stock exchanges;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DDO/REC/768",
+  "title": "How long a DDP keeps its files",
+  "facts": [
+   [
+    "Client",
+    "Left six years ago"
+   ],
+   [
+    "Assistant says",
+    "\"FPIs keep records for five years, so do we\""
+   ],
+   [
+    "Files",
+    "Registration records"
+   ]
+  ],
+  "q": "Can the DDP destroy them?",
+  "opts": [
+   "Yes. Five years have passed",
+   "No. A DDP keeps them at all times",
+   "Yes, after telling the former client",
+   "No. The limit is exactly eight years"
+  ],
+  "ans": 1,
+  "why": "The FPI's own records have a five-year period. The DDP's registration records must be kept at all times.",
+  "no": [
+   "That period is for the FPI's own records.",
+   null,
+   "Telling the client isn't enough.",
+   "No such limit is given for a DDP."
+  ],
+  "cite": "FPI Regs 2019, Reg 32(3)",
+  "ch": "VI",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 32(3)",
+  "q1": "every designated depository participant shall preserve the books of accounts, physical or electronic records and documents specified in this regulation at all times.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DDO/SBX/769",
+  "title": "Testing a new idea",
+  "facts": [
+   [
+    "Firm",
+    "Wants to test a new onboarding product with real clients"
+   ],
+   [
+    "Problem",
+    "It doesn't fit the FPI Regulations"
+   ],
+   [
+    "Asks SEBI for",
+    "A two-year exemption"
+   ]
+  ],
+  "q": "How long can the exemption be?",
+  "opts": [
+   "Two years, as asked",
+   "Six months at most",
+   "As long as the test runs",
+   "Twelve months at most"
+  ],
+  "ans": 3,
+  "why": "SEBI can exempt a firm from the Regulations for a sandbox test, but not for more than twelve months.",
+  "no": [
+   "It can't go beyond twelve months.",
+   "The limit is twelve months.",
+   "There is a fixed limit.",
+   null
+  ],
+  "cite": "FPI Regs 2019, Reg 43A(1)",
+  "ch": "VI",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 43A(1)",
+  "q1": "for a period as may be specified but not exceeding twelve months, for furthering innovation",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "OBL/RLX/770",
+  "title": "Is cost a good reason?",
+  "facts": [
+   [
+    "FPI",
+    "Missed a rule"
+   ],
+   [
+    "Reason given",
+    "\"Following it was expensive\""
+   ],
+   [
+    "Asks SEBI",
+    "To relax the rule"
+   ]
+  ],
+  "q": "Is that a ground for relaxation?",
+  "opts": [
+   "No. Cost isn't one of the grounds",
+   "Yes. SEBI looks at business hardship",
+   "Yes, once the fee has been paid",
+   "No. SEBI can never relax its rules"
+  ],
+  "ans": 0,
+  "why": "SEBI can relax a rule if the failure was beyond the FPI's control, or if the requirement is only procedural or technical.",
+  "no": [
+   null,
+   "The Regulations give only two grounds.",
+   "The fee doesn't replace the grounds.",
+   "It can, on two grounds."
+  ],
+  "cite": "FPI Regs 2019, Reg 43B(1)",
+  "ch": "V",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Regulation 43B(1)",
+  "q1": "the non-compliance is caused due to factors beyond the control of the entity; or",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FEE/REG/771",
+  "title": "When the first fee is paid",
+  "facts": [
+   [
+    "Applicant",
+    "New Category II fund"
+   ],
+   [
+    "Applying in",
+    "February 2027"
+   ],
+   [
+    "Form",
+    "Ready to submit, fee not yet paid"
+   ]
+  ],
+  "q": "Must the fee come with the form?",
+  "opts": [
+   "Yes. No form is taken without it",
+   "No. It is due after the certificate",
+   "No. It is due before the certificate",
+   "No. It is due after the first trade"
+  ],
+  "ans": 2,
+  "why": "From 3 January 2027 the fee is due before the certificate is granted. Until then it was due when the form was submitted.",
+  "no": [
+   "That was the rule until January 2027.",
+   "It must be paid before the grant.",
+   null,
+   "Trading comes much later."
+  ],
+  "cite": "FPI Regs 2019, Second Schedule, Part A(1)",
+  "ch": "FEE",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Second Schedule, Part A(1)",
+  "q1": "prior to the grant of certificate of registration] to the designated depository participant.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "FEE/LAT/772",
+  "title": "Ten days late in Category I",
+  "facts": [
+   [
+    "FPI",
+    "Category I"
+   ],
+   [
+    "Fee paid",
+    "10 days after expiry"
+   ],
+   [
+    "Date",
+    "March 2027"
+   ]
+  ],
+  "q": "What is the late fee?",
+  "opts": [
+   "₹45,000",
+   "₹5,000",
+   "₹4,500",
+   "₹2,30,000"
+  ],
+  "ans": 0,
+  "why": "From 3 January 2027 a Category I FPI pays ₹4,500 for each day it is late. Ten days make ₹45,000.",
+  "no": [
+   null,
+   "₹500 a day is the Category II rate.",
+   "That is for a single day.",
+   "That is the registration fee."
+  ],
+  "cite": "FPI Regs 2019, Second Schedule, Part A(4), proviso",
+  "ch": "FEE",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Second Schedule, Part A(4), proviso",
+  "q1": "Rs. 4,500 in eligible foreign exchange equivalent] per day for Category I",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "FEE/REM/773",
+  "title": "Passing on the first fee",
+  "facts": [
+   [
+    "Fee received",
+    "Monday 1 February 2027"
+   ],
+   [
+    "Certificate granted",
+    "Monday 15 February 2027"
+   ],
+   [
+    "DDP asks",
+    "When does our five-day clock start?"
+   ]
+  ],
+  "q": "From which date does it count?",
+  "opts": [
+   "1 February, the receipt date",
+   "15 February, the grant date",
+   "28 February, the month end",
+   "The date of the FPI's first trade"
+  ],
+  "ans": 1,
+  "why": "For a new registration, the DDP sends the fee to SEBI within five working days of granting the certificate. For later blocks, the clock starts when the fee is received.",
+  "no": [
+   "That is for later fees and late fees.",
+   null,
+   "The monthly cycle ends in January 2027.",
+   "Trading doesn't matter here."
+  ],
+  "cite": "FPI Regs 2019, Second Schedule, Part A(5)(a)",
+  "ch": "FEE",
+  "status": "live",
+  "q1s": "SEBI (Foreign Portfolio Investors) Regulations, 2019, Second Schedule, Part A(5)(a)",
+  "q1": "in the case of initial registration, within five working days from the date of grant of certificate of registration to the foreign portfolio investor",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "SWG/PEN/774",
+  "title": "A Japanese corporate pension fund",
+  "facts": [
+   [
+    "Applicant",
+    "Japanese employees' pension fund"
+   ],
+   [
+    "Wants",
+    "SWAGAT-FI status as a pension fund"
+   ],
+   [
+    "DDP needs",
+    "Proof of its status"
+   ]
+  ],
+  "q": "Whose approval can the DDP rely on?",
+  "opts": [
+   "Only the Bank of Japan's approval",
+   "The Tokyo Stock Exchange's listing team",
+   "Only a letter from India's own embassy",
+   "Japan's health and labour ministry"
+  ],
+  "ans": 3,
+  "why": "These funds are approved by the Ministry of Health, Labour and Welfare, and the DDP can rely on that approval.",
+  "no": [
+   "The procedure points to the ministry.",
+   "A listing doesn't show pension status.",
+   "No embassy letter is asked for.",
+   null
+  ],
+  "cite": "SWAGAT-FI SOP, May 2026, Annexure C, Japan",
+  "ch": "SW",
+  "status": "live",
+  "q1s": "SWAGAT-FI Standard Operating Procedure, May 2026, Annexure C, Japan",
+  "q1": "DDPs can rely on the approval from Ministry of Health, Welfare and Labour to ascertain their status as a pension.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "SWG/PEN/775",
+  "title": "A UK pension fund behind a login",
+  "facts": [
+   [
+    "Applicant",
+    "UK pension fund"
+   ],
+   [
+    "Regulator's website",
+    "Shows the entry only after a client login"
+   ],
+   [
+    "DDP",
+    "Can't check it alone"
+   ]
+  ],
+  "q": "What can the fund give instead?",
+  "opts": [
+   "Its login name and password",
+   "A certified copy of the web page",
+   "A verbal confirmation by phone",
+   "Nothing. It can't qualify"
+  ],
+  "ans": 1,
+  "why": "The fund can give a certified copy of the website extract, showing the website address.",
+  "no": [
+   "Passwords should never be shared.",
+   null,
+   "The DDP needs a document.",
+   "The procedure covers this case."
+  ],
+  "cite": "SWAGAT-FI SOP, May 2026, Annexure C, United Kingdom",
+  "ch": "SW",
+  "status": "live",
+  "q1s": "SWAGAT-FI Standard Operating Procedure, May 2026, Annexure C, United Kingdom",
+  "q1": "client can furnish a certified copy of the website extract, containing the URL of the website, if the Custodian/DDP is not able to independently verify",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "SWG/FEE/776",
+  "title": "Renewing both licences",
+  "facts": [
+   [
+    "SWAGAT-FI",
+    "Holds an FPI and an FVCI registration"
+   ],
+   [
+    "Ten-year block",
+    "Ending"
+   ],
+   [
+    "FPI part of the renewal fee",
+    "USD 2,500"
+   ]
+  ],
+  "q": "What does the operating procedure give as the total?",
+  "opts": [
+   "USD 5,000",
+   "USD 2,500",
+   "USD 2,600",
+   "USD 100"
+  ],
+  "ans": 2,
+  "why": "The table in the procedure shows USD 2,500 for the FPI and USD 100 for the FVCI, so USD 2,600 plus taxes. The FPI part changes to rupees from 3 January 2027.",
+  "no": [
+   "That is for two fresh registrations.",
+   "The FVCI part is missing.",
+   null,
+   "That is the FVCI part alone."
+  ],
+  "cite": "SWAGAT-FI SOP, May 2026, Section 3, B(5)",
+  "ch": "SW",
+  "status": "live",
+  "q1s": "SWAGAT-FI Standard Operating Procedure, May 2026, Section 3, B(5)",
+  "q1": "Renewal 2500 100 2600",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "CMD/ETC/777",
+  "title": "More than one broker",
+  "facts": [
+   [
+    "FPI",
+    "Wants to trade delivery-based metal futures"
+   ],
+   [
+    "Brokers",
+    "Three trading members"
+   ],
+   [
+    "Agreement signed with",
+    "One of them"
+   ]
+  ],
+  "q": "Can it use all three from 1 June 2027?",
+  "opts": [
+   "Yes. Only one takes over positions",
+   "No. It must pick one broker for all trades",
+   "Yes, if all three sign the takeover agreement",
+   "No. FPIs can only trade directly on it"
+  ],
+  "ans": 0,
+  "why": "An FPI can trade through several members. One designated member takes over any position left open before the delivery period.",
+  "no": [
+   null,
+   "Trading through several members is allowed.",
+   "Only the designated member signs.",
+   "They trade through members."
+  ],
+  "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 4.2.3(i)(c)",
+  "ch": "VI",
+  "status": "live",
+  "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 4.2.3(i)(c)",
+  "q1": "the FPI may trade in non-cash settled commodity derivatives through multiple trading members; however, there shall be only one designated TM/TCM",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "CMD/ETC/778",
+  "title": "The extra margin on day one",
+  "facts": [
+   [
+    "Broker",
+    "Takes over an FPI's open position tonight"
+   ],
+   [
+    "Its margin need",
+    "Jumps at once"
+   ],
+   [
+    "Shortfall",
+    "On the first day only"
+   ]
+  ],
+  "q": "Must it pay a margin penalty for that day?",
+  "opts": [
+   "Yes. Margin penalties are never waived",
+   "Yes, at double the normal rate",
+   "Not necessarily. It may be waived",
+   "No. The FPI must pay it instead"
+  ],
+  "ans": 2,
+  "why": "When margins rise only because of a position taken over from an FPI, clearing corporations may leave out the penalty for the first day.",
+  "no": [
+   "The first day is treated differently.",
+   "No double rate exists here.",
+   null,
+   "The position is no longer the FPI's."
+  ],
+  "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.4",
+  "ch": "VI",
+  "status": "live",
+  "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 2.4",
+  "q1": "may not be levied by clearing corporations for the first day.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "CMD/ETC/779",
+  "title": "The normal way out",
+  "facts": [
+   [
+    "FPI",
+    "Holds delivery-based futures"
+   ],
+   [
+    "Delivery period",
+    "Starts on Friday"
+   ],
+   [
+    "Trader says",
+    "\"We just let the broker take it over\""
+   ]
+  ],
+  "q": "What is the main way out meant to be?",
+  "opts": [
+   "Letting the broker take it over",
+   "Taking delivery of the goods",
+   "Asking SEBI for more time",
+   "Closing or rolling over in time"
+  ],
+  "ans": 3,
+  "why": "The FPI should close or roll over its position itself, up to the close of the day before the delivery period. The takeover is only a safeguard.",
+  "no": [
+   "That is only the safety net.",
+   "FPIs don't take part in delivery.",
+   "There is no such extension.",
+   null
+  ],
+  "cite": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 4.2.3(ii)(a)",
+  "ch": "VI",
+  "status": "live",
+  "q1s": "SEBI circular 27 Nov 2026 (non-cash settled commodity derivatives; effective 1 Jun 2027), HO/47/16/13(17)2026-MRD-POD1/I/26650/2026, para 4.2.3(ii)(a)",
+  "q1": "This voluntary square-off or rollover is, and shall remain, the primary mode of exit for FPIs from such expiring contracts.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "MF/NET/780",
+  "title": "One scheme buys and sells",
+  "facts": [
+   [
+    "Scheme buys",
+    "Share A, ₹10 crore"
+   ],
+   [
+    "Scheme sells",
+    "Share C, ₹20 crore"
+   ],
+   [
+    "Date",
+    "May 2027, same settlement cycle"
+   ]
+  ],
+  "q": "Can the scheme settle only the net money?",
+  "opts": [
+   "No. Funds always settle trade by trade",
+   "Yes. Both are one-way trades",
+   "Yes, and the shares are netted as well",
+   "No. Only FPIs can settle net"
+  ],
+  "ans": 1,
+  "why": "From 1 April 2027 a scheme can settle the net money for one-way trades. Buying only A and selling only C counts as one-way trading in each.",
+  "no": [
+   "Net settlement of money starts on 1 April 2027.",
+   null,
+   "Shares still settle one by one.",
+   "Mutual funds have their own framework."
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 3",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 3",
+  "q1": "it has been decided to permit net settlement of funds, at the level of an individual mutual fund scheme, for outright transactions undertaken in the cash segment of stock exchanges",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "MF/NET/781",
+  "title": "Two schemes of one fund house",
+  "facts": [
+   [
+    "Scheme one",
+    "Sells ₹50 crore of shares"
+   ],
+   [
+    "Scheme two",
+    "Buys ₹40 crore of shares"
+   ],
+   [
+    "Fund house wants",
+    "One net payment"
+   ]
+  ],
+  "q": "Can the two be netted?",
+  "opts": [
+   "Yes. They have the same trustee",
+   "Yes, if the custodian is the same",
+   "No. Schemes can't trade on one day",
+   "No. Netting stays inside a scheme"
+  ],
+  "ans": 3,
+  "why": "Money can be netted only within one scheme and one settlement cycle, never between schemes.",
+  "no": [
+   "The trustee makes no difference.",
+   "The custodian makes no difference.",
+   "They can.",
+   null
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 7.2",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 7.2",
+  "q1": "No netting shall be permitted across different schemes of the same mutual fund.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "MF/NET/782",
+  "title": "Working out the scheme's payment",
+  "facts": [
+   [
+    "Buys only",
+    "Share A, ₹1,000"
+   ],
+   [
+    "Buys and sells",
+    "Share B, buy ₹1,000 and sell ₹2,000"
+   ],
+   [
+    "Sells only",
+    "Share C, ₹2,000"
+   ]
+  ],
+  "q": "How much must the scheme pay in under net settlement?",
+  "opts": [
+   "₹1,000",
+   "₹2,000",
+   "Nil",
+   "₹3,000"
+  ],
+  "ans": 0,
+  "why": "A and C are netted, so A needs no payment. B was bought and sold, so its ₹1,000 purchase is paid in full.",
+  "no": [
+   null,
+   "That is the figure without netting.",
+   "Share B's purchase must still be paid for.",
+   "That is the money it receives."
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, Annexure, para 3.3",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, Annexure, para 3.3",
+  "q1": "Security B has both buy and sell transactions and shall be excluded from netting.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "MF/NET/783",
+  "title": "Using what is left over",
+  "facts": [
+   [
+    "One-way sales",
+    "₹30 crore"
+   ],
+   [
+    "One-way purchases",
+    "₹18 crore"
+   ],
+   [
+    "Another share",
+    "Bought ₹10 crore and also sold that day"
+   ]
+  ],
+  "q": "Can the ₹12 crore left over pay for the ₹10 crore purchase?",
+  "opts": [
+   "Yes. It is the same scheme's money",
+   "Yes, up to half of it",
+   "No. That purchase is paid separately",
+   "No. The ₹12 crore goes to the trustee"
+  ],
+  "ans": 2,
+  "why": "Extra sale money can't be used for shares that were both bought and sold. Those purchases are funded on their own.",
+  "no": [
+   "The rule keeps these purchases apart.",
+   "No part of it can be used.",
+   null,
+   "It is paid out to the scheme."
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 8.2",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 8.2",
+  "q1": "such excess outright sale proceeds shall not be adjusted against non-outright purchase obligations.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "MF/NET/784",
+  "title": "Tax on netted trades",
+  "facts": [
+   [
+    "Scheme",
+    "Nets its money from April 2027"
+   ],
+   [
+    "Accountant asks",
+    "\"Is tax now on the net amount?\""
+   ],
+   [
+    "Tax",
+    "Securities Transaction Tax"
+   ]
+  ],
+  "q": "How is the tax charged?",
+  "opts": [
+   "On the net amount only",
+   "Not at all on netted trades",
+   "On delivery, as before",
+   "At the intraday trading rate"
+  ],
+  "ans": 2,
+  "why": "Securities Transaction Tax and stamp duty are still charged on a delivery basis.",
+  "no": [
+   "Netting changes the money flow, not the tax.",
+   "The tax still applies.",
+   null,
+   "The trades are still delivery trades."
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 9.2",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 9.2",
+  "q1": "Securities Transaction Tax and stamp duty shall continue to be charged on delivery basis, as applicable.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "MF/NET/785",
+  "title": "Who keeps the trail",
+  "facts": [
+   [
+    "Scheme",
+    "Uses net settlement"
+   ],
+   [
+    "Auditor asks for",
+    "Gross amounts, net amounts and the trades left out"
+   ],
+   [
+    "Fund house",
+    "Points to someone else"
+   ]
+  ],
+  "q": "Who must keep that audit trail?",
+  "opts": [
+   "The custodian",
+   "The stock exchange",
+   "The registrar",
+   "SEBI"
+  ],
+  "ans": 0,
+  "why": "The custodian keeps a clear trail of gross obligations, netted obligations and the trades that were excluded.",
+  "no": [
+   null,
+   "The circular gives this to the custodian.",
+   "The registrar handles unit holders.",
+   "SEBI doesn't keep a scheme's records."
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 10.2",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 10.2",
+  "q1": "The custodian shall maintain a clear audit trail of gross obligations, netted fund obligations and excluded non-outright transactions.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "MF/NET/786",
+  "title": "Futures in the mix",
+  "facts": [
+   [
+    "Scheme",
+    "Sold shares in the cash market"
+   ],
+   [
+    "Also owes",
+    "Money on index futures"
+   ],
+   [
+    "Wants",
+    "To net the two"
+   ]
+  ],
+  "q": "Can the futures payment be netted?",
+  "opts": [
+   "Yes. Both belong to one scheme",
+   "No. Derivatives are left out",
+   "Yes, if they settle on the same day",
+   "Only for index futures"
+  ],
+  "ans": 1,
+  "why": "The framework covers only one-way cash market trades. Derivatives, securities lending and short sales are outside it.",
+  "no": [
+   "The type of trade matters too.",
+   null,
+   "The day makes no difference.",
+   "No derivatives are included."
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 6",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 6",
+  "q1": "shall not apply to transactions such as derivative transactions, securities lending and borrowing transactions, short sale-related transactions",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "MF/NET/787",
+  "title": "Who writes the detailed standards",
+  "facts": [
+   [
+    "Circular",
+    "Net settlement for mutual funds"
+   ],
+   [
+    "Still needed",
+    "File formats, cut-off times and exception steps"
+   ],
+   [
+    "Start date",
+    "1 April 2027"
+   ]
+  ],
+  "q": "Who draws up these standards?",
+  "opts": [
+   "Each fund house on its own, without others",
+   "The custodians' forum acting on its own",
+   "The Reserve Bank, with the tax department",
+   "AMFI, with others in the market"
+  ],
+  "ans": 3,
+  "why": "The mutual fund industry body, AMFI, writes them in consultation with clearing corporations, exchanges and custodians.",
+  "no": [
+   "There is one common standard.",
+   "That forum did this for FPIs.",
+   "This is a SEBI framework.",
+   null
+  ],
+  "cite": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 11.1",
+  "ch": "MF",
+  "status": "live",
+  "q1s": "SEBI circular 5 Nov 2026 (net settlement for mutual funds, from 1 Apr 2027), HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, para 11.1",
+  "q1": "Implementation standards for this framework shall be formulated by AMFI in consultation with recognised Clearing Corporations, recognised Stock Exchanges, custodians and other relevant stakeholders.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
  }
 ]
