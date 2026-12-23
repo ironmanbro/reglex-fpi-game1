@@ -532,7 +532,7 @@ Q Is the period allowed?
 - Yes. The company sets the period :: Only from 7 to 30 days.
 W A rights issue stays open for at least 7 and at most 30 days.
 %=IPO/RTS/196
-@3|2|N|Three for every eight
+@3|1|N|Three for every eight
 F Client holds = 1,250 shares ; Ratio = 3 rights shares for every 8 held
 Q How many can the client apply for by right?
 + 468
