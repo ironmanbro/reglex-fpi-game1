@@ -41,14 +41,14 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 - **Roles** (optional): Custody/DDP, Global custodian/FPI, Fund/broker/adviser, Just learning. In Classic and Blitz the role's topics are drawn twice as often (`ROLE_TOPICS` in `index.html`). A first-time player's first two files are Rookie.
 - **Coming back**: the daily set turns over at midnight India time. The first result of each day is kept on the device (`cdl-days`, 14 days) and shown on the start card. "Remind me on weekdays" downloads a calendar file; nothing is sent anywhere.
 - **One area**: "Practise one area", or a link such as `?area=CUS` (codes are the keys of `CH`).
-- **Products**: seven cards on the home page (FPI, FDI, FVCI, MF, AIF, PMS, IPO), each with its own page and link, such as `?product=mf`. `PRODUCTS` in `index.html` decides which files belong to each; a file can sit in more than one. The first round on a product is five of its easiest files. `cdl-prod` counts finished rounds per product on the device. "Which route?" (`?product=route`) is a mixed round under the seven cards. PMS cases (chapter `PMS`) use the 2026 regulations; `newRules()` labels them "from 1 April 2027" and drops the label on that day.
+- **Products**: seven cards on the home page (FPI, FDI, FVCI, MF, AIF, PMS, IPO), each with its own page and link, such as `?product=mf`. `PRODUCTS` in `index.html` decides which files belong to each; a file can sit in more than one. The first round on a product is five of its easiest files. `cdl-prod` counts finished rounds per product on the device. "Which route?" (`?product=route`) is a mixed round under the seven cards. PMS cases (chapter `PMS`) use the 2026 regulations; `newRules()` labels them "1 April 2027" and drops the label on that day; it does the same for `MF/NET` (1 April 2027) and the commodity files (1 June 2027).
 - **Glossary**: `GLOSSARY` in `index.html`; every entry has its source. Add a term only with one.
 - **Database**: run `supabase/first5.sql` once, before deploying. It allows 5-file rounds and stores an anonymous device id and role.
 - **Visits**: put a Cloudflare Web Analytics token in `config.js` (`cfAnalyticsToken`). Empty means no beacon.
 
 ## Adding cases and rebuilding
 
-1. Put the cases in `tools/data/<name>.py` (see `domestic.py`, or `release3.py`, which places the right answers evenly for you), then `python3 -I tools/add_cases.py <name>`.
+1. Put the cases in `tools/data/<name>.py` (easiest: the plain-text cards in `fpi_more.py`; the format is explained in `cards.py`), then `python3 -I tools/add_cases.py <name>`.
 2. Check quotes against the source text: `python3 -I tools/check_quotes.py <name> <folder of .txt files>`.
 3. Rebuild: `cd tools && python3 build_question_bank.py`, then from the root `python3 -I tools/sync_fallback.py` and `python3 -I tools/build_learn.py`.
 
@@ -85,6 +85,10 @@ The start screen shows how many live questions loaded and names any skipped rows
 - [SEBI (Foreign Portfolio Investors) Regulations, 2019, amended to 7 July 2026](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785911821382.pdf)
 - [FPI Master Circular, 30 May 2024](https://www.sebi.gov.in/sebi_data/attachdocs/may-2024/1717066343989.pdf). **Read it together with the circulars that changed it**: 5 June 2024 (CIR/2024/76 material changes, CIR/2024/77 selling after expiry), 27 June 2024 (CIR/2024/89 IFSC funds), [17 December 2024 (ODIs)](https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734433925581.pdf), 9 April 2025 (CIR/2025/52, ₹50,000 crore), [10 September 2025 (GS-FPIs)](https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1757511993247.pdf), 7 September 2026 (investor groups) and 30 October 2026 (KYC review). On 20 November 2026 SEBI proposed dropping the additional disclosure rules; recheck `INV/DSC`, `INV/EXM`, `INV/RLN` and `INV/ODS` if that becomes final.
 - [Commodity derivatives circular, 27 November 2026](https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795778944519.PDF)
+- Derivatives limits: 29 May 2025 (CIR/2025/79) and [1 September 2025](https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1756745625835.pdf) (CIR/2025/122). They replace the equity limits in Part C para 11 of the Master Circular
+- [Currency derivatives, 5 November 2026](https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1793872119320.pdf). It replaces the USD 100 million limit in Part C para 13(iv) of the Master Circular with USD 5 million
+- SEBI circular HO/24/13/(1)2026-IMD-POD-2/I/25242/2026, 5 November 2026 (net settlement for mutual funds, from 1 April 2027)
+- SEBI press releases [PR 3/2026](https://www.sebi.gov.in/sebi_data/attachdocs/jan-2026/1767880097158.pdf) (digital signatures) and [PR 30/2026](https://www.sebi.gov.in/sebi_data/attachdocs/may-2026/1778851040133.pdf) (PAN for FPIs)
 - [SEBI (Custodian) Regulations 1996, amended to 8 July 2026](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1786106014004.pdf)
 - [SEBI Guidelines for Custodians, circular HO/19/(1)2025-AFD-FPICELL/I/5928/2026 of 4 March 2026](https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1772622419912.pdf)
 - [SEBI (Mutual Funds) Regulations 2026](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792659909505.pdf), Regulation 13
