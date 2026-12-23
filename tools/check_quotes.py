@@ -1,14 +1,16 @@
 """Check that every quote in a case file is verbatim in the published text.
-Usage: python3 -I tools/check_quotes.py domestic DIR   (or release1)
+Usage: python3 -I tools/check_quotes.py domestic DIR   (or release1, release2)
 DIR holds text versions made with `pdftotext -layout`: cust.txt (Custodian Regs, amended to 8 Jul 2026), mar.txt (circular of 4 Mar 2026),
 mf.txt (MF Regs 2026, to 10 Oct 2026), aif.txt (AIF Regs, to 15 Oct 2026), pms20.txt (PMS Regs 2020, to 3 Sep 2025), icdr.txt (ICDR Regs 2018, to 21 Mar 2026), icmc.txt (ICDR Master Circular, 9 Feb 2026),
-rbic.txt and rbi.txt (RBI circular No. 31 and the Directions of 4 Dec 2026, copied from rbi.org.in). Only the files a case file cites are needed.
+rbic.txt and rbi.txt (RBI circular No. 31 and the Directions of 4 Dec 2026, copied from rbi.org.in), fimd.txt (RBI Master Direction on Foreign Investment, to 15 Jun 2026),
+f395.txt (FEMA 395, to 13 Jun 2026), rec.txt (RBI Circular No. 19 of 11 Nov 2024), fvci.txt (FVCI Regs, to 10 Jul 2026). Only the files a case file cites are needed.
 Amendment-footnote numbers, square brackets, omission marks (***), hyphens (line breaks split words) and spacing are ignored on both sides; nothing else is."""
 import os, re, runpy, sys
 here = os.path.dirname(os.path.abspath(__file__))
 cases = runpy.run_path(os.path.join(here, "data", sys.argv[1] + ".py"))["CASES"]
 FILE = {"SEBI (Custodian)": "cust", "SEBI circular 4 Mar 2026": "mar", "SEBI (Mutual Funds)": "mf", "SEBI (Alternative": "aif", "SEBI (Portfolio": "pms20",
-        "SEBI (Issue of Capital": "icdr", "SEBI ICDR Master": "icmc", "RBI circular 4 Dec 2026": "rbic", "RBI (Non-resident": "rbi"}
+        "SEBI (Issue of Capital": "icdr", "SEBI ICDR Master": "icmc", "RBI circular 4 Dec 2026": "rbic", "RBI (Non-resident": "rbi",
+        "RBI Master Direction on Foreign": "fimd", "FEMA 395": "f395", "RBI circular 11 Nov 2024": "rec", "SEBI (Foreign Venture": "fvci"}
 for c in cases: c["file"] = next(v for k, v in FILE.items() if c["q1s"].startswith(k))
 def norm(t):
     t = re.sub(r"Page \d+ of \d+", " ", t)

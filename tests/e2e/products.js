@@ -12,13 +12,14 @@ const finish=async p=>{const n=await p.evaluate(()=>S.len);const seen=[];
 
 /* the bank */
 {const p=await open();const n=await p.evaluate(()=>Object.fromEntries(PRODUCTS.map(x=>[x.k,CASES.filter(c=>inArea(c,'P:'+x.k)).length])));
- ok('files per product',n.MF>=25&&n.IPO>=30&&n.AIF>=20&&n.FPI>=450&&n.FDI>=5&&n.FVCI>=5,JSON.stringify(n));
+ ok('files per product',n.MF>=25&&n.IPO>=30&&n.AIF>=20&&n.FPI>=450&&n.FDI>=40&&n.FVCI>=28&&n.ROUTE>=20,JSON.stringify(n));
  ok('every file belongs to a product or is general custody',await p.evaluate(()=>CASES.every(c=>c.ch==='CUS'||PRODUCTS.some(x=>inArea(c,'P:'+x.k)))));
  ok('withdrawn debt rules are gone',await p.evaluate(()=>!CASES.some(c=>/^INV\/D(FL|BT)/.test(c.ref)&&/prevalent corporate debt limit|reckoned as investments in corporate debt|domestic investor or/.test(JSON.stringify(c)))));
 /* home */
  ok('main button is unchanged',/today's 5 files/.test(await p.textContent('#quick')));
  const g=await p.$$eval('.prodgrp',e=>e.map(x=>[x.querySelector('.lab').textContent,[...x.querySelectorAll('[data-prod]')].map(y=>y.dataset.prod).join()]));
  ok('two groups, seven cards',JSON.stringify(g)===JSON.stringify([['Foreign money','FPI,FDI,FVCI'],['Indian money','MF,AIF,PMS,IPO']]),JSON.stringify(g));
+ const w=await p.$('[data-prod=ROUTE]');ok('which-route card sits after the products',w&&/Which route/.test(await w.textContent())&&await p.evaluate(()=>!document.querySelector('.prodgrp [data-prod=ROUTE]')));
 /* page */
  await p.click('[data-prod=MF]');await p.waitForSelector('#prodPlay');
  ok('product page: what it is, who does what, progress, play',await p.evaluate(()=>document.querySelectorAll('.flow li').length>=4&&/0 of \d+ cleared/.test(document.querySelector('.product').textContent)&&/5 easy files/.test(document.querySelector('.product').textContent)));
@@ -36,6 +37,9 @@ const finish=async p=>{const n=await p.evaluate(()=>S.len);const seen=[];
 /* links */
 for(const [k,re] of [['ipo',/Initial public/],['fvci',/venture/i],['fdi',/direct investment/i]]){const p=await open('/?product='+k);ok('link opens '+k,re.test(await p.textContent('#prodT')));await p.click('#prodPlay');await playing(p);
  const s=await finish(p);ok(k+' first round has five files of its own',s.length===5&&new Set(s.map(x=>x.ref)).size===5&&await p.evaluate(()=>S.hist.every(h=>inArea(CASES[h.k],S.chOnly))));await p.context().close();}
+{const p=await open('/?product=route');ok('link opens the which-route round',/Which route/.test(await p.textContent('#prodT'))&&await p.evaluate(()=>['FPI','FDI','FVCI'].every(k=>document.querySelector('.flow').textContent.includes(k))));await p.click('#prodPlay');await playing(p);
+ const s=await finish(p);ok('which-route first round: five easy files',s.length===5&&s.every(x=>x.d===1&&(x.ch==='RTE'||/^(FDI|MON)/.test(x.ref))),JSON.stringify(s));ok('end button reads well',(await p.textContent('#prodAgain'))==='Another route round',await p.textContent('#prodAgain'));await p.context().close();}
+{const p=await open('/?product=fdi');ok('FDI page says new rules are only a draft',/draft/.test(await p.textContent('.prodnews')));await p.context().close();}
 {const p=await open('/?product=pms');ok('PMS says it is coming and has no play button',/1 April 2027/.test(await p.textContent('.product'))&&!await p.$('#prodPlay')&&await p.isVisible('#prodBack'));await p.context().close();}
 {const p=await open('/?product=%3Cb%3E');ok('an unknown product is ignored',await p.isVisible('#quick')&&!p.errs.length);await p.context().close();}
 /* pause and continue keeps the product */

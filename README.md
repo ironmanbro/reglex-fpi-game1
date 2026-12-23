@@ -6,7 +6,7 @@
 
 ## What it does
 
-- **Case files** built from public SEBI and RBI material, covering Chapters II–VI and the Second Schedule of the SEBI (FPI) Regulations 2019, plus SWAGAT-FI, GS-FPI, 44 domestic custody cases, and mutual fund, AIF and IPO cases.
+- **Case files** built from public SEBI and RBI material, covering Chapters II–VI and the Second Schedule of the SEBI (FPI) Regulations 2019, plus SWAGAT-FI, GS-FPI, 44 domestic custody cases, and mutual fund, AIF, IPO, FDI and FVCI cases.
 - **Adaptive difficulty:** a right answer brings a harder case (Easy → Medium → Hard); a wrong answer an easier one. Rounds of 10, 15, 20 or 25.
 - **After every answer:** why the right option is right, why each other option is wrong, and **the exact wording of the regulation** behind it.
 - **Look back during a round:** revisit earlier answers read-only; answers are locked.
@@ -41,16 +41,18 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 - **Roles** (optional): Custody/DDP, Global custodian/FPI, Fund/broker/adviser, Just learning. In Classic and Blitz the role's topics are drawn twice as often (`ROLE_TOPICS` in `index.html`). A first-time player's first two files are Rookie.
 - **Coming back**: the daily set turns over at midnight India time. The first result of each day is kept on the device (`cdl-days`, 14 days) and shown on the start card. "Remind me on weekdays" downloads a calendar file; nothing is sent anywhere.
 - **One area**: "Practise one area", or a link such as `?area=CUS` (codes are the keys of `CH`).
-- **Products**: seven cards on the home page (FPI, FDI, FVCI, MF, AIF, PMS, IPO), each with its own page and link, such as `?product=mf`. `PRODUCTS` in `index.html` decides which files belong to each; a file can sit in more than one. The first round on a product is five of its easiest files. `cdl-prod` counts finished rounds per product on the device. PMS is marked "Coming next" until its files are written on the 2026 regulations.
+- **Products**: seven cards on the home page (FPI, FDI, FVCI, MF, AIF, PMS, IPO), each with its own page and link, such as `?product=mf`. `PRODUCTS` in `index.html` decides which files belong to each; a file can sit in more than one. The first round on a product is five of its easiest files. `cdl-prod` counts finished rounds per product on the device. "Which route?" (`?product=route`) is a mixed round under the seven cards. PMS is marked "Coming next" until its files are written on the 2026 regulations.
 - **Glossary**: `GLOSSARY` in `index.html`; every entry has its source. Add a term only with one.
 - **Database**: run `supabase/first5.sql` once, before deploying. It allows 5-file rounds and stores an anonymous device id and role.
 - **Visits**: put a Cloudflare Web Analytics token in `config.js` (`cfAnalyticsToken`). Empty means no beacon.
 
 ## Adding cases and rebuilding
 
-1. Put the cases in `tools/data/<name>.py` (see `domestic.py`, or `release1.py`, which places the right answers evenly for you), then `python3 -I tools/add_cases.py <name>`.
+1. Put the cases in `tools/data/<name>.py` (see `domestic.py`, or `release2.py`, which places the right answers evenly for you), then `python3 -I tools/add_cases.py <name>`.
 2. Check quotes against the source text: `python3 -I tools/check_quotes.py <name> <folder of .txt files>`.
 3. Rebuild: `cd tools && python3 build_question_bank.py`, then from the root `python3 -I tools/sync_fallback.py` and `python3 -I tools/build_learn.py`.
+
+**Watch:** RBI released draft Foreign Exchange Management (Foreign Investment) Rules on 21 July 2026 to replace the 2019 rules. Once they are final, recheck chapters FDI and RTE and the RBI-sourced FVC cases.
 
 `learn/`, `sitemap.xml` and `robots.txt` are generated for search engines; do not edit them by hand. `supabase/stats.sql` (run once, read-only) adds player, return and role counts to `admin.html`.
 
