@@ -10,7 +10,7 @@
 <title>Reglex: the custody regulation game</title>
 <meta name="description" content="A free game on India's custody and FPI regulations. Read the case, make the call, and see the exact SEBI rule that decides it. Five new files every day, no sign-up.">
 <meta property="og:title" content="Reglex: the custody regulation game">
-<meta property="og:description" content="Every file hides a breach. Make the call, and see the exact regulation behind it.">
+<meta property="og:description" content="Some files hide a breach. Make the call, and see the exact regulation behind it.">
 <link rel="canonical" href="https://reglex.ironmanbro.workers.dev/">
 <meta property="og:type" content="website">
 <meta property="og:image" content="https://reglex.ironmanbro.workers.dev/og.png">
@@ -482,8 +482,8 @@ body{min-height:100vh;min-height:100dvh}
   body[data-screen=play] .hud{gap:4px 8px;font-size:11px}body[data-screen=play] .hud .linkbtn{font-size:11px;padding-inline:4px;white-space:nowrap}
   body[data-screen=play] .folder{margin-top:22px;padding:8px 12px 10px}body[data-screen=play] .folder:has(.stamp){padding-bottom:56px}
   body[data-screen=play] .folder h2{font-size:18px;margin:2px 0 4px}
-  body[data-screen=play] .evidence{grid-template-columns:78px minmax(0,1fr)}
-  body[data-screen=play] .evidence dt{font-size:9.5px;letter-spacing:.06em;padding:4px 8px 3px 0;overflow-wrap:anywhere}
+  body[data-screen=play] .evidence{grid-template-columns:fit-content(38%) minmax(0,1fr)}
+  body[data-screen=play] .evidence dt{font-size:9.5px;letter-spacing:.06em;padding:4px 10px 3px 0;min-width:70px;overflow-wrap:break-word}
   body[data-screen=play] .evidence dd{font-size:13px;line-height:1.35;padding:3px 0}
   body[data-screen=play] .flaghint{font-size:11px;line-height:1.35}
   body[data-screen=play] .q{font-size:16.5px;margin-top:2px;line-height:1.25}
@@ -523,6 +523,14 @@ body{min-height:100vh;min-height:100dvh}
 }
 #termtip{position:fixed;left:12px;right:12px;bottom:76px;z-index:60;max-width:520px;margin:0 auto;background:var(--manila);color:var(--ink);padding:12px 14px;border-radius:4px;box-shadow:0 8px 30px rgba(0,0,0,.5);font-size:14.5px;line-height:1.45}
 @media (max-width:640px){#termtip{bottom:auto;top:calc(8px + env(safe-area-inset-top,0px))}}
+/* home tabs, and one row under each answer */
+.heroline{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px}.heroline .linkbtn{margin:0;min-height:44px}
+.hometabs{gap:0;border-bottom:1px solid var(--rule);flex-wrap:nowrap}.hometabs .tab{flex:1;max-width:180px;min-height:48px;font-family:var(--f-display);font-weight:600;font-size:16px;letter-spacing:.08em;text-transform:uppercase;background:none;border:0;border-bottom:3px solid transparent;border-radius:0;color:var(--smoke)}
+.hometabs .tab[aria-selected="true"]{background:none;color:var(--bone);border-bottom-color:var(--amber)}
+[role=tabpanel]{display:flex;flex-direction:column;gap:14px;min-width:0}#pane-learn #areas>summary{color:var(--amber)}#pane-learn #areas .tog{color:var(--bone);border-color:var(--rule);min-height:44px}#pane-learn a{color:var(--amber)}#pane-progress .career{margin:0}
+.filerow{display:flex;flex-wrap:wrap;align-items:center;gap:0 20px;border-top:1px dashed var(--rule);padding-top:6px}.filerow .cite{flex:1 1 100%}.filerow .reportp{margin:0}.filerow .linkbtn{min-height:44px;margin:0}
+@media (max-width:960px){body[data-screen=intro] aside.board{display:none}}
+@media (max-width:640px){.prodc>span,.ptag{display:none}.prodrow{grid-template-columns:repeat(auto-fit,minmax(64px,1fr))!important}.prodw>span{display:block}.prodc{padding:8px!important;min-height:58px!important}}
 </style>
 </head>
 <body>
@@ -1208,24 +1216,26 @@ async function prodStart(k){
   if(BANK.source!=="questions.csv"){if(S.screen==="product"){renderProduct();$("nameErr").textContent="Could not load the files. Check your connection and try again.";}return;}
   S.prevMode=S.mode;S.mode="classic";S.quick=true;begin("P:"+k);
 }
+const HOME_TABS=[["play","Play"],["learn","Learn"],["progress","Progress"]];
+function homeTab(k,focus){S.name=$("name").value;S.tab=k;HOME_TABS.forEach(([x])=>{const on=x===k,t=$("tab-"+x);t.setAttribute("aria-selected",on);t.tabIndex=on?0:-1;$("pane-"+x).hidden=!on;if(on&&focus)t.focus();});}
 function renderIntro(){
   if(S.mode==="review"&&!reviewPool().length)S.mode="classic";
   if(S.mode==="saved")S.mode=lsGet("cdl-mode")||"classic";
-  const lens=LENGTHS.filter(n=>n<=CASES.length);
+  const tab=S.tab||"play",lens=LENGTHS.filter(n=>n<=CASES.length);
   $("game").innerHTML=`<section class="hero">
-    <h2>Every file hides a breach. <span>Find it before compliance does.</span></h2>
-    <p class="lede">Real situations from custody desks: FPI registration, investor groups, KYC, investment limits, and how custodians, mutual funds, AIFs, PMS and IPOs work in India. Get one right and the next file is harder. Miss one and it eases off.</p>
-    <p class="note" style="margin:6px 0 0"><button class="linkbtn" data-guide type="button">New here? How to play (1 minute)</button></p>
-    <div class="row" style="margin:0">${sndBtn()}</div>
+    <h2>Some files hide a breach. <span>Can you tell which?</span></h2>
+    <p class="lede">Real situations from custody desks in India. Make the call, then see the exact rule behind it.</p>
+    <div class="heroline"><button class="linkbtn" data-guide type="button">New here? How to play (1 minute)</button>${sndBtn()}</div>
     ${continueHTML()}
+    <div class="tabs hometabs" role="tablist" aria-label="Home">${HOME_TABS.map(([k,t])=>`<button class="tab" type="button" role="tab" id="tab-${k}" aria-controls="pane-${k}" aria-selected="${tab===k}" tabindex="${tab===k?0:-1}" data-tabk="${k}">${t}</button>`).join("")}</div>
+    <div role="tabpanel" id="pane-play" aria-labelledby="tab-play" ${tab==="play"?"":"hidden"}>
     <article class="folder startfile" data-tab="Open a new case">
       <div class="row" style="margin:0"><button class="btn quick" id="quick" type="button" ${S.loading?"disabled":""}>${quickLabel()}</button></div>
       <p class="note qnote" style="margin:6px 0 0">${quickNote()}${weekHTML()}</p>
       <p class="err" id="nameErr"></p>
-      <section class="prods" aria-label="Pick a product">${["Foreign money","Indian money"].map(g=>`<div class="prodgrp"><span class="lab">${g}</span><div class="prodrow">${PRODUCTS.filter(x=>x.g===g).map(x=>{const n=prodCount(x);return `<button class="prodc" type="button" data-prod="${x.k}"><b>${x.k}</b><span>${x.name}</span><small>${n.ok?n.ok+"/"+n.n+" cleared":x.tag||n.n+" files"}</small></button>`;}).join("")}</div></div>`).join("")}${(x=>{const n=prodCount(x);return `<button class="prodc prodw" type="button" data-prod="ROUTE"><b>${x.name}</b><span>FPI, FDI or FVCI? Read the deal and pick the door.</span><small>${n.ok?n.ok+"/"+n.n+" cleared":n.n+" files, all routes mixed"}</small></button>`;})(PRODUCTS.find(x=>x.k==="ROUTE"))}</section>
+      <section class="prods" aria-label="Pick a product">${["Foreign money","Indian money"].map(g=>`<div class="prodgrp"><span class="lab">${g}</span><div class="prodrow">${PRODUCTS.filter(x=>x.g===g).map(x=>{const n=prodCount(x);return `<button class="prodc" type="button" data-prod="${x.k}" aria-label="${x.k}, ${x.name}, ${n.ok?n.ok+" of "+n.n+" cleared":n.n+" files"}"><b>${x.k}</b><span>${x.name}</span><small>${n.ok?n.ok+"/"+n.n+" cleared":n.n+" files"}</small>${x.tag?`<small class="ptag">${x.tag}</small>`:""}</button>`;}).join("")}</div></div>`).join("")}${(x=>{const n=prodCount(x);return `<button class="prodc prodw" type="button" data-prod="ROUTE"><b>${x.name}</b><span>FPI, FDI or FVCI? Read the deal and pick the door.</span><small>${n.ok?n.ok+"/"+n.n+" cleared":n.n+" files, all routes mixed"}</small></button>`;})(PRODUCTS.find(x=>x.k==="ROUTE"))}</section>
       <div><span class="lab" id="roleLabel">I work in (optional)</span><div class="lens roles" id="roles" role="group" aria-labelledby="roleLabel">${ROLES.map(r=>`<button class="tog" type="button" data-role="${r}" aria-pressed="${roleGet()===r}">${ROLE_LABEL[r]}</button>`).join("")}</div></div>
       <div class="row" style="margin-top:14px"><button class="btn ghost" id="hostRoom">Host a room</button><button class="btn ghost" id="joinRoom">Join a room</button></div>
-      <details class="more" id="areas"><summary>Practise one area</summary><div class="areas">${Object.keys(CH).sort((a,b)=>(b==="CUS")-(a==="CUS")).map(k=>`<button class="tog" type="button" data-area="${k}">${esc(CH[k])} <small>${CASES.filter(c=>c.ch===k).length} files</small></button>`).join("")}</div></details>
       <details class="more" id="ways" ${S.waysOpen||S.chIn?"open":""}><summary>More ways to play</summary>
       <div class="startgrid">
         <div><label for="name">Detective name</label><input type="text" id="name" maxlength="24" autocomplete="nickname" placeholder="e.g. Kishan S."></div>
@@ -1250,18 +1260,21 @@ function renderIntro(){
       <p class="note">No public scores. Your name (if you give one), answers, a random device ID and your role are saved privately to improve the game.${CFG_FILE.cfAnalyticsToken?" Cloudflare counts visits without cookies.":""}</p>
     </article>
     ${dueHTML()}
-    ${bookmarksHTML()}
-    <details class="more" ${(careerGet()>0||progressHTML())?"open":""}><summary>Your progress, badges and how it works</summary>
+    </div>
+    <div role="tabpanel" id="pane-learn" aria-labelledby="tab-learn" ${tab==="learn"?"":"hidden"}>
+      <details class="more" id="areas"><summary>Practise one area</summary><div class="areas">${Object.keys(CH).sort((a,b)=>(b==="CUS")-(a==="CUS")).map(k=>`<button class="tog" type="button" data-area="${k}">${esc(CH[k])} <small>${CASES.filter(c=>c.ch===k).length} files</small></button>`).join("")}</div></details>
+      <p class="note"><a href="learn/">Read worked cases by topic</a>, each with its rule quoted.</p>
+    </div>
+    <div role="tabpanel" id="pane-progress" aria-labelledby="tab-progress" ${tab==="progress"?"":"hidden"}>
     <p class="career">Career rank: <b>${esc(titleOf(careerGet()).name)}</b> · ${careerGet()} reputation${titleOf(careerGet()).next?" · "+titleOf(careerGet()).toNext+" to "+esc(titleOf(careerGet()).next):" · top rank"}${streakHTML()}</p>
-    ${progressHTML()}${badgesPanel()}
-    <ul class="proof">
-      <li><b>Adaptive</b>Rookie to Inspector as you go</li>
-      <li><b>Cited</b>Every answer quotes the regulation</li>
-      <li><b>Private</b>No league table. Your score is yours</li>
-    </ul>
-    </details>
+    ${progressHTML()||`<p class="note">Your accuracy by chapter shows here after your first round.</p>`}
+    ${bookmarksHTML()}
+    ${badgesPanel()}
+    </div>
   </section>`;
   $("name").value=typedName();
+  document.querySelectorAll("[data-tabk]").forEach((b,i,all)=>{b.onclick=()=>homeTab(b.dataset.tabk);
+    b.onkeydown=e=>{const n=all.length,to=e.key==="ArrowRight"?(i+1)%n:e.key==="ArrowLeft"?(i+n-1)%n:e.key==="Home"?0:e.key==="End"?n-1:-1;if(to>=0){e.preventDefault();homeTab(all[to].dataset.tabk,true);}};});
   $("ways").ontoggle=e=>{S.waysOpen=e.target.open;};
   $("quick").onclick=()=>quickStart();
   if($("dailyAgain"))$("dailyAgain").onclick=()=>quickStart(true);
@@ -1361,9 +1374,9 @@ function notesHTML(c,perm,picked,mineLabel){
       ${mine?`<div class="picked"><p class="sec">Where ${esc(mineLabel)} went wrong</p><ul class="leads">${lead(picked)}</ul></div>`:""}
       <div class="law"><p class="sec">What the regulation says</p>${lawHTML(c)}</div>
       <details class="others"><summary>Why the other options fail</summary><ul class="leads">${perm.filter(k=>k!==c.ans&&k!==picked).map(lead).join("")}</ul></details>
-      <span class="cite">Filed under: ${esc(c.cite)}</span>
+      <div class="filerow"><span class="cite">Filed under: ${esc(c.cite)}</span>
       ${picked===-2?"":starHTML(c)}
-      <p class="reportp"><button class="linkbtn" type="button" data-rep="${esc(c.ref)}">Report a problem with this file</button></p>`;
+      <p class="reportp"><button class="linkbtn" type="button" data-rep="${esc(c.ref)}">Report a problem with this file</button></p></div>`;
 }
 /* answered files other than the live one can be revisited, read-only */
 function reviewableCount(){return S.picked!==null?S.hist.length-1:S.hist.length;}

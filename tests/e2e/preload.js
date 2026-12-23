@@ -13,6 +13,10 @@ pw.chromium.launch = async (...a) => {
       const seen = new WeakSet();
       new MutationObserver(() => { for (const id of ['ways', 'endmore']) { const d = document.getElementById(id); if (d && !seen.has(d)) { seen.add(d); d.open = true; } } }).observe(document, { childList: true, subtree: true });
     });
+    /* the home page has Play, Learn and Progress tabs. Older scripts expect everything on one page, so show all three for them. first5, grow, a11y and modes test the real tabs. */
+    if (!/(first5|grow|a11y|modes|phone\w*)\.js$/.test(process.argv[1] || '')) await c.addInitScript(() => {
+      new MutationObserver(() => document.querySelectorAll('#game [role=tabpanel][hidden]').forEach(x => { x.hidden = false; })).observe(document, { childList: true, subtree: true });
+    });
     return c;
   };
   b.newContext = async (...x) => prep(await nc(...x));
