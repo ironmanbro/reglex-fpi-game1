@@ -532,6 +532,7 @@ body{min-height:100vh;min-height:100dvh}
 @media (max-width:960px){body[data-screen=intro] aside.board{display:none}}
 @media (max-width:640px){.prodc>span,.ptag{display:none}.prodrow{grid-template-columns:repeat(auto-fit,minmax(64px,1fr))!important}.prodw>span{display:block}.prodc{padding:8px!important;min-height:58px!important}}
 </style>
+<link rel="stylesheet" href="modes.css?v=1">
 </head>
 <body>
 <div class="wrap">
@@ -582,6 +583,7 @@ body{min-height:100vh;min-height:100dvh}
   <div class="clogin"><h2 id="clogt">What changed in the cases</h2>
     <p class="note" style="margin:0">All cases currently carry the date <b>Dec 2026</b> as their "rules as of" date. If a rule changes, the affected cases are rewritten and listed here.</p>
     <ul class="clog">
+      <li><b>23 Dec 2026</b> New ways to learn: Stamp It, Redacted, A Day on the Desk, learning paths, a list of rule changes, a numbers wall and a case map. They use the existing files. No case changed.</li>
       <li><b>23 Dec 2026</b> Corrected after a second read of the 181 newest files: a startup file no longer suggests that foreign investors may fund an online shop selling its own stock, one PMS file loses a misleading label, one FVCI file has a corrected registration date, and two explanations are clearer.</li>
       <li><b>23 Dec 2026</b> Added 35 files on portfolio management services. They use SEBI's 2026 regulations, which start on 1 April 2027, and say so on the files until then.</li>
       <li><b>23 Dec 2026</b> Added 67 files on FDI and FVCI, and a mixed round called "Which route?". They use the foreign investment rules in force on this date. RBI's draft rules of July 2026 are not used.</li>
@@ -613,6 +615,8 @@ body{min-height:100vh;min-height:100dvh}
   <div id="dres"></div>
   <button class="btn ghost small" id="dclose">Close</button>
 </aside>
+<script src="modes-data.js?v=1"></script>
+<script src="modes.js?v=1"></script>
 <script>
 const LENGTHS=[10,15,20,25];
 const PTS={1:100,2:200,3:300};
@@ -725,7 +729,8 @@ const PRODUCTS=[
   flow:[["FPI","Registered investor, under 10 per cent of a listed company"],["FDI","Any stake in an unlisted company, or 10 per cent and more of a listed one"],["FVCI","Venture investor with its own licence, mostly unlisted young companies"],["Individuals abroad","NRIs, OCIs and, since June 2026, anyone else living abroad"]],
   has:c=>c.ch==="RTE"||/^(FDI\/DEF\/00|FDI\/INS\/004$|FVC\/SEC\/023$|MON\/INV\/120$|INV\/CA\/144$|INV\/MRG\/449$)/.test(c.ref)}];
 const prodOf=a=>typeof a==="string"&&a.startsWith("P:")?PRODUCTS.find(x=>x.k===a.slice(2)):null;
-const inArea=(c,a)=>{const x=prodOf(a);return x?x.has(c):c.ch===a;};
+const isList=a=>typeof a==="string"&&a.startsWith("L:");   /* a fixed list of files: a learning-path day or a rule change */
+const inArea=(c,a)=>{if(isList(a))return MODES.refsOf(a).includes(c.ref);const x=prodOf(a);return x?x.has(c):c.ch===a;};
 const newRules=c=>c.ch==="PMS"&&c.ref!=="PMS/DAT/034"&&Date.now()<Date.UTC(2027,2,31,18,30);   /* 1 April 2027, midnight in India. DAT/034 is set before that day, so its answer is the 2020 rules */
 const prodPlayed=()=>{try{return JSON.parse(lsGet("cdl-prod")||"{}")||{};}catch(e){return {};}};
 const prodLink=k=>location.origin+location.pathname+"?product="+k.toLowerCase();
@@ -852,6 +857,7 @@ function start(){
 {const m=location.search.match(/[?&]ch=([a-z0-9]{4,10})(&|$)/i);if(m&&!/[?&]room=/.test(location.search)){const q=new URLSearchParams(location.search),cl=(v,mx)=>Math.max(0,Math.min(mx,parseInt(v,10)||0));
   S.chIn={seed:m[1].toLowerCase(),by:(q.get("by")||"").replace(/[^\p{L}\p{N} .'_-]/gu,"").trim().slice(0,24)||"A friend",s:cl(q.get("s"),9999),c:cl(q.get("c"),10)};S.mode="challenge";}}   /* friend challenge link */
   render();
+{const m=location.search.match(/[?&]mode=([a-z]{3,8})(&|$)/),k=m&&Object.prototype.hasOwnProperty.call(MODES.LINKS,m[1])&&MODES.LINKS[m[1]];if(k&&!/[?&](room|ch)=/.test(location.search))MODES.open(k);}   /* link to one of the extra modes, e.g. ?mode=stamp */
 }
 /* ---- question picker ----
    Weighted random draw over unused cases. Weight = difficulty fit x topic spacing x chapter spread
@@ -937,7 +943,8 @@ function begin(ch){
   S.name=v||anonName();if(S.name!==anonName())lsSet("cdl-name",S.name);else try{localStorage.removeItem("cdl-name");}catch(e){}lsSet("cdl-len",String(S.len));
   if(!S.quick)lsSet("cdl-mode",S.mode==="saved"?"classic":S.mode);
   S.quick=false;
-  if(S.chOnly){const cnt=CASES.filter(c=>inArea(c,S.chOnly)).length,ok=lens.filter(n=>n<=cnt);S.len=ok.length?Math.min(S.len,Math.max(...ok)):cnt;}
+  if(isList(S.chOnly))S.len=CASES.filter(c=>inArea(c,S.chOnly)).length;
+  else if(S.chOnly){const cnt=CASES.filter(c=>inArea(c,S.chOnly)).length,ok=lens.filter(n=>n<=cnt);S.len=ok.length?Math.min(S.len,Math.max(...ok)):cnt;}
   S.easy=!!prodOf(S.chOnly)&&!prodPlayed()[prodOf(S.chOnly).k];if(S.easy)S.len=Math.min(5,CASES.filter(c=>inArea(c,S.chOnly)).length);
   Object.assign(S,{ll:{f:1,t:1},screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId(),flags:{},promo:null,strikeN:0,strikesOn:lsGet("cdl-strikes")==="1",ended:false,suspended:false,oath:false});
   if(S.mode==="daily"){S.daily=dailyPlan();S.len=S.daily.list.length;}
@@ -991,6 +998,7 @@ function askDialog(o){
   });
 }
 async function goHome(){
+  if(S&&MODES.has(S.screen)&&!await MODES.leave())return;
   if(!S||S.screen==="intro"){window.scrollTo({top:0});return;}
   closeBook();repClose();
   if(S.room){
@@ -1030,19 +1038,19 @@ function starHTML(c){if(S.room)return "";const on=bmHas(c.ref);
   return `<p class="reportp"><button class="linkbtn bmstar" type="button" data-ref="${esc(c.ref)}" aria-pressed="${on}">${on?"★ Saved":"★ Save this file"}</button></p>`;}
 function bookmarksHTML(){const a=bmList().map(x=>CASES.find(c=>c.ref===x.ref)).filter(Boolean);if(!a.length)return "";
   return `<section class="savedlist" aria-label="Saved files"><h3>Saved files (${a.length})</h3><p class="savedq"><button class="btn small" id="savedQuiz" type="button">Quiz me on these (${Math.min(a.length,25)})</button></p>${a.map(c=>`<button class="linkbtn" type="button" data-study="${esc(c.ref)}"><b>${esc(c.title)}</b><span>${esc(c.ref)} · ${esc(CH[c.ch]||c.ch)}</span></button>`).join("")}</section>`;}
-function openStudy(ref){S.studyRef=ref;S.screen="study";S.view=null;render();window.scrollTo({top:0});}
-function closeStudy(){S.screen="intro";S.studyRef=null;render();window.scrollTo({top:0});}
+function openStudy(ref,from){S.studyRef=ref;S.studyFrom=from||"intro";S.screen="study";S.view=null;render();window.scrollTo({top:0});}
+function closeStudy(){S.screen=S.studyFrom||"intro";S.studyRef=null;render();window.scrollTo({top:0});}
 function renderStudy(){
   const c=CASES.find(x=>x.ref===S.studyRef);if(!c){closeStudy();return;}
   const perm=[0,1,2,3];
-  $("game").innerHTML=`<div class="lockbar" role="status"><span>Saved file · read only</span><span class="locknav"><button class="btn small" id="studyBack" type="button">Back to home</button></span></div>
+  $("game").innerHTML=`<div class="lockbar" role="status"><span>${S.studyFrom==="intro"?"Saved file":"Case file"} · read only</span><span class="locknav"><button class="btn small" id="studyBack" type="button">${S.studyFrom==="intro"?"Back to home":"Back"}</button></span></div>
     ${folderHTML(c,null,[],false)}
     <p class="q">${esc(c.q)}</p>
     <div class="opts">${perm.map((k,j)=>`<button class="opt locked${k===c.ans?" right":" dim"}" disabled aria-disabled="true"><kbd>${j+1}</kbd><span>${esc(c.opts[k])}</span></button>`).join("")}</div>
     <section class="debrief ok"><h3>Right answer: ${perm.indexOf(c.ans)+1}</h3>${notesHTML(c,perm,-2,"")}
-      <div><button class="btn ghost" id="studyRemove" type="button">Remove from saved</button></div></section>`;
+      ${S.studyFrom==="intro"?'<div><button class="btn ghost" id="studyRemove" type="button">Remove from saved</button></div>':""}</section>`;
   $("studyBack").onclick=closeStudy;
-  $("studyRemove").onclick=()=>{bmToggle(c.ref);closeStudy();};
+  if($("studyRemove"))$("studyRemove").onclick=()=>{bmToggle(c.ref);closeStudy();};
   $("studyBack").focus({preventScroll:true});
 }
 document.addEventListener("click",e=>{
@@ -1159,7 +1167,7 @@ function finish(){
   const best=+lsGet("cdl-best")||0;S.newBest=S.score>best&&S.score>0;if(S.newBest)lsSet("cdl-best",String(S.score));
   streakBump();const before=careerGet(),after=before+S.score;lsSet("cdl-career",String(after));
   S.career=titleOf(after);S.promo=titleOf(before).name!==S.career.name?S.career.name:null;
-  S.newBadges=badgeCheck();const prevTitle=titleOf(before).name;
+  MODES.finished();S.newBadges=badgeCheck();const prevTitle=titleOf(before).name;
   if(prodOf(S.chOnly)&&!S.ended){const pl=prodPlayed(),k=prodOf(S.chOnly).k;pl[k]=(pl[k]||0)+1;lsSet("cdl-prod",JSON.stringify(pl));}
   if(S.mode==="daily"){daySave(S.daily.key);const k="cdl-daily-"+S.daily.key;if(S.score>(+lsGet(k)||0))lsSet(k,String(S.score));}
   render();window.scrollTo({top:0});
@@ -1183,6 +1191,7 @@ function render(){
   if(S.screen==="roomconsole")return renderRoomConsole();
   if(S.screen==="roomreject")return renderRoomReject();
   if(S.screen==="roomerr")return renderRoomErr();
+  if(MODES.has(S.screen))return MODES.render(S.screen);
   if(S.screen==="study")return renderStudy();
   if(S.screen==="intro")return renderIntro();
   if(S.screen==="product")return renderProduct();
@@ -1233,6 +1242,7 @@ function renderIntro(){
       <div class="row" style="margin:0"><button class="btn quick" id="quick" type="button" ${S.loading?"disabled":""}>${quickLabel()}</button></div>
       <p class="note qnote" style="margin:6px 0 0">${quickNote()}${weekHTML()}</p>
       <p class="err" id="nameErr"></p>
+      ${MODES.playCards()}
       <section class="prods" aria-label="Pick a product">${["Foreign money","Indian money"].map(g=>`<div class="prodgrp"><span class="lab">${g}</span><div class="prodrow">${PRODUCTS.filter(x=>x.g===g).map(x=>{const n=prodCount(x);return `<button class="prodc" type="button" data-prod="${x.k}" aria-label="${x.k}, ${x.name}, ${n.ok?n.ok+" of "+n.n+" cleared":n.n+" files"}"><b>${x.k}</b><span>${x.name}</span><small>${n.ok?n.ok+"/"+n.n+" cleared":n.n+" files"}</small>${x.tag?`<small class="ptag">${x.tag}</small>`:""}</button>`;}).join("")}</div></div>`).join("")}${(x=>{const n=prodCount(x);return `<button class="prodc prodw" type="button" data-prod="ROUTE"><b>${x.name}</b><span>FPI, FDI or FVCI? Read the deal and pick the door.</span><small>${n.ok?n.ok+"/"+n.n+" cleared":n.n+" files, all routes mixed"}</small></button>`;})(PRODUCTS.find(x=>x.k==="ROUTE"))}</section>
       <div><span class="lab" id="roleLabel">I work in (optional)</span><div class="lens roles" id="roles" role="group" aria-labelledby="roleLabel">${ROLES.map(r=>`<button class="tog" type="button" data-role="${r}" aria-pressed="${roleGet()===r}">${ROLE_LABEL[r]}</button>`).join("")}</div></div>
       <div class="row" style="margin-top:14px"><button class="btn ghost" id="hostRoom">Host a room</button><button class="btn ghost" id="joinRoom">Join a room</button></div>
@@ -1262,6 +1272,7 @@ function renderIntro(){
     ${dueHTML()}
     </div>
     <div role="tabpanel" id="pane-learn" aria-labelledby="tab-learn" ${tab==="learn"?"":"hidden"}>
+      ${MODES.learnCards()}
       <details class="more" id="areas"><summary>Practise one area</summary><div class="areas">${Object.keys(CH).sort((a,b)=>(b==="CUS")-(a==="CUS")).map(k=>`<button class="tog" type="button" data-area="${k}">${esc(CH[k])} <small>${CASES.filter(c=>c.ch===k).length} files</small></button>`).join("")}</div></details>
       <p class="note"><a href="learn/">Read worked cases by topic</a>, each with its rule quoted.</p>
     </div>
@@ -1299,14 +1310,16 @@ function renderIntro(){
   pubPoll();
 }
 function lawHTML(c){
-  return (c.law||[]).length?c.law.map(([src,t])=>`<figure><figcaption>${esc(src)}</figcaption><blockquote>${esc(t)}</blockquote></figure>`).join(""):`<p class="none">The primary text for this file isn't quoted yet. See the citation below.</p>`;
+  return (c.law||[]).length?c.law.map(([src,t])=>`<figure><figcaption>${esc(src)}</figcaption><blockquote>${MODES.mark(t)}</blockquote></figure>`).join(""):`<p class="none">The primary text for this file isn't quoted yet. See the citation below.</p>`;
 }
+/* after an answer, the fact that decided the file gets a red pen circle */
+function ringHTML(v){return `<span class="keyc"><span class="vh">Deciding fact: </span>${esc(v)}<svg viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" d="M14 7C40 0 88 1 97 17 101 33 60 39 30 37 6 35-2 24 6 13 14 4 44 1 66 4"/></svg></span>`;}
 function folderHTML(c,stamp,flags,clickable){flags=flags||[];
   return `<article class="folder" data-tab="${esc(CH[c.ch]||c.ch)}">
       <span class="clip" aria-hidden="true"></span>
       <div class="fhead"><span>Case file ${esc(c.ref)}</span><span class="fmeta">${clickable&&S.hintFile!==S.cur?`<button class="linkbtn qmark" type="button" aria-label="How flagging works" aria-expanded="${!!S.hintOpen}" title="${esc(flagHintText(c))}">?</button>`:""}<span class="chip rk">${RANK[c.d]}</span>${c.t===SEC?'<span class="chip ver">Verify</span>':""}</span></div>
       <h2>${esc(c.title)}</h2>${newRules(c)?'<p class="newrule">Answer under the rules that start on 1 April 2027</p>':""}
-      <dl class="evidence">${c.facts.map(([k,v],i)=>`<dt class="${flags.includes(i)?"flag":""}">${esc(k)}</dt><dd class="${flags.includes(i)?"flag":""}" ${clickable?`data-fi="${i}"`:""}>${clickable?`<span class="fl" tabindex="0" role="button" aria-pressed="${flags.includes(i)}">${esc(v)}</span>`:esc(v)}</dd>`).join("")}</dl>
+      <dl class="evidence">${c.facts.map(([k,v],i)=>`<dt class="${flags.includes(i)?"flag":""}">${esc(k)}</dt><dd class="${flags.includes(i)?"flag":""}" ${clickable?`data-fi="${i}"`:""}>${clickable?`<span class="fl" tabindex="0" role="button" aria-pressed="${flags.includes(i)}">${esc(v)}</span>`:stamp!==null&&c.key===i?ringHTML(v):esc(v)}</dd>`).join("")}</dl>
       ${stamp===null?"":`<div class="stamp ${stamp?"ok":"bad"}">${stamp?"Cleared":"Escalated"}</div>`}
     </article>`;
 }
@@ -1541,8 +1554,8 @@ function renderEnd(){
     <p class="gridline" role="img" aria-label="${S.correct} of ${S.hist.length} cleared">${S.hist.map(h=>h.timeout?"⬛":h.ok?"🟩":"🟥").join("")}</p>
     ${S.mode==="challenge"&&!S.room?`<p class="note" id="chres">${S.chIn?esc(chResult())+" ":""}Share the card: your friend plays the same ten files.</p>`:""}
     ${(()=>{const tools=`<button class="btn" id="share">Copy scorecard</button><button class="btn ghost" id="shareNative">Share</button><a class="btn ghost" id="shareWa" target="_blank" rel="noopener" href="${esc(WA(shareText()))}">WhatsApp</a><button class="btn ghost" id="shareImg">Save as image</button>`;
-      const card=`<pre class="grid" id="shareTxt" style="font-family:var(--f-type);white-space:pre-wrap;margin:8px 0">${esc(shareText())}</pre>`,weak=weakArea(),pr=S.room?null:prodOf(S.chOnly);
-      return S.room?`${card}<div class="row">${tools}</div>`:`<div class="row">${pr?`<button class="btn" id="prodAgain" type="button">${esc(pr.more||"More "+pr.name)}</button>`:""}<button class="btn${pr?" ghost":""}" id="challengeBtn" type="button">Challenge a colleague</button><button class="btn ghost" id="again">${pr?"Mixed round":"Play again"}</button>${weak?`<button class="btn ghost" id="weak" type="button" data-wk="${weak}">Practise ${esc(CH[weak].replace(/^.*· /,""))}</button>`:""}</div>
+      const card=`<pre class="grid" id="shareTxt" style="font-family:var(--f-type);white-space:pre-wrap;margin:8px 0">${esc(shareText())}</pre>`,weak=weakArea(),pr=S.room?null:prodOf(S.chOnly),bk=S.room?null:MODES.backTo();
+      return S.room?`${card}<div class="row">${tools}</div>`:`<div class="row">${bk?`<button class="btn" id="listBack" type="button">${bk.t}</button>`:""}${pr?`<button class="btn" id="prodAgain" type="button">${esc(pr.more||"More "+pr.name)}</button>`:""}<button class="btn${pr||bk?" ghost":""}" id="challengeBtn" type="button">Challenge a colleague</button><button class="btn ghost" id="again">${pr||bk?"Mixed round":"Play again"}</button>${weak?`<button class="btn ghost" id="weak" type="button" data-wk="${weak}">Practise ${esc(CH[weak].replace(/^.*· /,""))}</button>`:""}</div>
     ${S.mode==="daily"&&!S.room?`<p class="note qnote">New files in ${nextDaily()}. <button class="linkbtn" type="button" id="remind">Remind me on weekdays</button></p>`:""}
     <details class="more" id="endmore"><summary>More</summary>${card}<div class="row">${tools}</div>
       <div class="row endname"><label for="endname">Your name on shared cards</label><input type="text" id="endname" maxlength="24" autocomplete="nickname" value="${esc(typedName())}"><button class="btn ghost" id="endnameSave" type="button">Save name</button></div></details>`;})()}
@@ -1573,7 +1586,8 @@ function renderEnd(){
   $("shareImg").onclick=e=>saveScoreImage(e.currentTarget);
   $("shareNative").onclick=e=>shareOut(shareText(),"",e.currentTarget);
   $("share").onclick=async()=>{const t=shareText();try{await navigator.clipboard.writeText(t);$("share").textContent="Copied";}catch(e){$("share").textContent="Select and copy the card above";}};
-  if($("again"))$("again").onclick=()=>{if(S.mode==="daily"){const m=lsGet("cdl-mode");S.mode=m&&m!=="daily"?m:"classic";}S.screen="intro";render();setTimeout(()=>begin(),0);};
+  if($("listBack"))$("listBack").onclick=()=>{const b=MODES.backTo();S.len=+lsGet("cdl-len")||10;S.marg=b.a||"";MODES.go(b.s);};
+  if($("again"))$("again").onclick=()=>{if(isList(S.chOnly))S.len=+lsGet("cdl-len")||10;if(S.mode==="daily"){const m=lsGet("cdl-mode");S.mode=m&&m!=="daily"?m:"classic";}S.screen="intro";render();setTimeout(()=>begin(),0);};
   if($("remind"))$("remind").onclick=reminder;
   if($("prodAgain"))$("prodAgain").onclick=()=>{const k=prodOf(S.chOnly).k;S.len=+lsGet("cdl-len")||10;S.prod=k;S.screen="product";render();prodStart(k);};
   if($("weak"))$("weak").onclick=e=>{const k=e.currentTarget.dataset.wk;S.screen="intro";S.mode="classic";render();setTimeout(()=>begin(k),0);};
@@ -2169,7 +2183,7 @@ start();BANK.ready=loadBank();roomBoot();
       <ul><li>Each extra right answer in a row: <b>+25</b>, up to +100.</li><li>First time you clear a topic: <b>+25</b>.</li><li>No Rulebook before answering, on Detective and Inspector files: <b>+50</b>.</li></ul>`},
     {t:"Two tools on every file",h:()=>`<p><span class="k">Flag</span>Tap any detail on the case folder to flag it as suspicious. On files with a deciding detail, flag that one (and at most one other) for a <b>+25</b> trap bonus.</p>
       <p><span class="k">Rulebook</span>Search the actual rules at any time. The catch: opening it before you answer a Detective or Inspector file gives up the +50 no-peek bonus.</p>`},
-    {t:"Ways to play",h:()=>`<ul><li><b>Classic</b>: take your time.</li><li><b>Market-open blitz</b>: 60 or 45 seconds a file, up to +50 for speed.</li><li><b>Review my misses</b>: files you got wrong come back after 1, 3 and 7 days.</li><li><b>Today's 5 files</b>: the same set for everyone, new at midnight India time.</li><li><b>Practise one area</b>: a round on one topic, such as domestic custody.</li><li><b>Rooms</b>: host or join with a 5-letter code or QR and race friends or colleagues live. No sign-in.</li></ul>
+    {t:"Ways to play",h:()=>`<ul><li><b>Classic</b>: take your time.</li><li><b>Market-open blitz</b>: 60 or 45 seconds a file, up to +50 for speed.</li><li><b>Review my misses</b>: files you got wrong come back after 1, 3 and 7 days.</li><li><b>Today's 5 files</b>: the same set for everyone, new at midnight India time.</li><li><b>Stamp It</b>, <b>Redacted</b> and <b>A Day on the Desk</b>: quick games that leave your career rank alone.</li><li><b>Learn tab</b>: seven-day paths, what changed, a numbers wall, a case map and practice by area.</li><li><b>Rooms</b>: host or join with a 5-letter code or QR and race friends or colleagues live. No sign-in.</li></ul>
       <p>Optional stakes: <b>audit strikes</b> end your round after three wrong calls, and <b>certify under oath</b> on an Inspector file doubles a right answer but costs ${PTS[3]} if you are wrong.</p>`},
     {t:"Ready when you are",h:()=>`<p>Press <b>Play today's 5 files</b>, or open <b>More ways to play</b> to choose your own round.</p>
       <p>There is no public league table: your score is shown only to you, and your career rank grows as you play. Your name (if you give one), answers, a random device ID and your role are saved privately so the cases can be improved.</p>
