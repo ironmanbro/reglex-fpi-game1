@@ -82,17 +82,16 @@ The start screen shows how many live questions loaded and names any skipped rows
 
 ## Sources
 
-- SEBI (Foreign Portfolio Investors) Regulations, 2019 (consolidated text, amended to Dec 2023)
+- [SEBI (Foreign Portfolio Investors) Regulations, 2019, amended to 7 July 2026](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1785911821382.pdf)
+- [FPI Master Circular, 30 May 2024](https://www.sebi.gov.in/sebi_data/attachdocs/may-2024/1717066343989.pdf). **Read it together with the circulars that changed it**: 5 June 2024 (CIR/2024/76 material changes, CIR/2024/77 selling after expiry), 27 June 2024 (CIR/2024/89 IFSC funds), [17 December 2024 (ODIs)](https://www.sebi.gov.in/sebi_data/attachdocs/dec-2024/1734433925581.pdf), 9 April 2025 (CIR/2025/52, ₹50,000 crore), [10 September 2025 (GS-FPIs)](https://www.sebi.gov.in/sebi_data/attachdocs/sep-2025/1757511993247.pdf), 7 September 2026 (investor groups) and 30 October 2026 (KYC review). On 20 November 2026 SEBI proposed dropping the additional disclosure rules; recheck `INV/DSC`, `INV/EXM`, `INV/RLN` and `INV/ODS` if that becomes final.
+- [Commodity derivatives circular, 27 November 2026](https://www.sebi.gov.in/sebi_data/attachdocs/nov-2026/1795778944519.PDF)
 - [SEBI (Custodian) Regulations 1996, amended to 8 July 2026](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1786106014004.pdf)
 - [SEBI Guidelines for Custodians, circular HO/19/(1)2025-AFD-FPICELL/I/5928/2026 of 4 March 2026](https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1772622419912.pdf)
 - [SEBI (Mutual Funds) Regulations 2026](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792659909505.pdf), Regulation 13
 - [SEBI (AIF) Regulations 2012](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792668513871.pdf), Regulation 20(11) and (11A)
 - [SEBI (Portfolio Managers) Regulations 2020](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1786956716890.pdf), Regulation 26. **By 1 April 2027 move `DOM/PMS/871` to Regulation 19** and recheck chapter PMS against any SEBI circulars, when the [2026 regulations](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791802492923.pdf) take over.
-- SEBI Operational Guidelines for FPIs, DDPs and EFIs (2019; since folded into the FPI Master Circular of 30 May 2024)
 - SEBI circular HO/19/34/14(5)2025-AFD-POD2/I/2703/2026, 16 January 2026 (SWAGAT-FI)
 - CDSSF SOP for Registration as SWAGAT-FI, updated 27 May 2026
-
-Questions tagged **Verify** rely on secondary summaries (GS-FPI circulars of Sep 2025 / Sep 2026).
 
 ## Rooms (host a mini competition)
 
