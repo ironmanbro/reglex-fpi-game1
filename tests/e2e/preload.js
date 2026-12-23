@@ -8,8 +8,8 @@ pw.chromium.launch = async (...a) => {
   const prep = async c => {
     if (!process.env.LIVE_DB) await c.route('**/rest/v1/**', r => r.abort());
     if (!process.env.SHOW_GUIDE) await c.addInitScript(() => { try { localStorage.setItem('cdl-guide', '1'); } catch (e) {} });
-    /* older scripts drive the controls folded under "More ways to play": open it for them. first5.js tests the fold itself. */
-    if (!/first5\.js$/.test(process.argv[1] || '')) await c.addInitScript(() => {
+    /* older scripts drive the controls folded under "More ways to play": open it for them. first5.js and grow.js test the folds themselves. */
+    if (!/(first5|grow)\.js$/.test(process.argv[1] || '')) await c.addInitScript(() => {
       const seen = new WeakSet();
       new MutationObserver(() => { for (const id of ['ways', 'endmore']) { const d = document.getElementById(id); if (d && !seen.has(d)) { seen.add(d); d.open = true; } } }).observe(document, { childList: true, subtree: true });
     });

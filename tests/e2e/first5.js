@@ -77,7 +77,7 @@ const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexO
  for(let i=0;i<5;i++){await answer(p,true);await p.click('#next');await p.waitForTimeout(250);await p.keyboard.press('Escape');}
  await p.waitForSelector('#again');
  const vis=await p.evaluate(()=>[...document.querySelectorAll('.report button,.report a')].filter(e=>e.getClientRects().length&&e.checkVisibility()).map(e=>e.id));
- ok('end screen leads with challenge and play again',vis.join()==='challengeBtn,again'&&await p.evaluate(()=>!document.getElementById('endmore').open),vis.join());
+ ok('end screen leads with challenge and play again',vis.join()==='challengeBtn,again,remind'&&await p.evaluate(()=>!document.getElementById('endmore').open),vis.join());
  await p.evaluate(()=>{window.__sh=[];navigator.share=async d=>{window.__sh.push(d);};});await p.click('#challengeBtn');
  ok('challenge shares the round with its link',await p.evaluate(()=>window.__sh.length===1&&/\?daily=1/.test(window.__sh[0].text)));
  await p.click('#endmore>summary');await p.fill('#endname','Asha');await p.click('#endnameSave');
@@ -101,7 +101,7 @@ const answer=async(p,right)=>{const j=await p.evaluate(r=>{const a=S.perm.indexO
 
 /* ---- task 7: visit counting, privacy line ---- */
 {const p=await open();const q=await p.evaluate(()=>document.querySelectorAll('script[src*="cloudflareinsights"]').length);
- const txt=await p.textContent('.startfile');ok('no token, no beacon; privacy line says what is saved',q===0&&/random device ID/.test(txt)&&/Cloudflare/.test(txt),q);await p.context().close();}
+ const txt=await p.textContent('.startfile');ok('no token, no beacon; privacy line says what is saved',q===0&&/random device ID/.test(txt)&&!/Cloudflare/.test(txt),q);await p.context().close();}
 {const c=await b.newContext();await c.route('**/rest/v1/**',r=>r.fulfill({status:200,contentType:'application/json',body:'[]'}));
  await c.route('**/config.js*',r=>r.fulfill({status:200,contentType:'application/javascript',body:'window.CDL_CONFIG={cfAnalyticsToken:"test-token"};'}));
  await c.route('https://static.cloudflareinsights.com/**',r=>r.fulfill({status:200,contentType:'application/javascript',body:''}));

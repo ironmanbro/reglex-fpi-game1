@@ -23163,5 +23163,1896 @@
   "q2s": "",
   "q2": "",
   "as_of": "Dec 2026"
+ },
+ {
+  "d": 1,
+  "ref": "DOM/CAP/801",
+  "title": "Not quite enough capital",
+  "facts": [
+   [
+    "Applicant",
+    "Banyan Custody Ltd, a new applicant"
+   ],
+   [
+    "Net worth",
+    "₹60 crore"
+   ],
+   [
+    "Systems",
+    "Vaults, staff and manuals all in place"
+   ]
+  ],
+  "q": "Does it meet the capital requirement?",
+  "opts": [
+   "Yes. The minimum is ₹50 crore for new applicants",
+   "No. It needs at least ₹75 crore",
+   "Yes, because its systems are in place",
+   "No. It needs at least ₹100 crore"
+  ],
+  "ans": 1,
+  "why": "The minimum net worth for a custodian is ₹75 crore. It was raised from ₹50 crore with effect from 24 March 2026.",
+  "no": [
+   "₹50 crore was the old figure, before the change took effect in March 2026.",
+   null,
+   "Infrastructure is a separate test. It doesn't make up for a capital shortfall.",
+   "The regulation asks for ₹75 crore, not ₹100 crore."
+  ],
+  "cite": "Custodian Regs 1996, Reg 7(1)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 7(1)",
+  "q1": "The capital requirement referred to in clause (a) of sub-regulation (1) of regulation 6 shall be a net worth of a minimum of rupees seventy-five crores.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DOM/CAP/802",
+  "title": "The older licence",
+  "facts": [
+   [
+    "Custodian",
+    "Neem Trust Services, registered long before the 2025 amendment"
+   ],
+   [
+    "Net worth",
+    "₹55 crore"
+   ],
+   [
+    "Worry",
+    "The minimum is now ₹75 crore"
+   ]
+  ],
+  "q": "What must Neem do?",
+  "opts": [
+   "Stop taking clients until it reaches ₹75 crore",
+   "Nothing. Older licences keep the ₹50 crore minimum",
+   "Raise it to ₹75 crore within one year of the change",
+   "Raise it to ₹75 crore within three years"
+  ],
+  "ans": 3,
+  "why": "Custodians registered before the 2025 amendment commenced get three years from that commencement to reach ₹75 crore.",
+  "no": [
+   "The proviso gives time to catch up. It doesn't freeze the business.",
+   "There is no permanent exemption for older licences, only a transition period.",
+   "One year appears elsewhere in Regulation 7, for custodians approved under 1990s rules. This proviso gives three.",
+   null
+  ],
+  "cite": "Custodian Regs 1996, Reg 7(1), second proviso",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 7(1), second proviso",
+  "q1": "Provided further that a custodian, who was granted a certificate of registration prior to the commencement of the Securities and Exchange Board of India (Custodian) (Amendment) Regulations, 2025, shall, within three years from such commencement, raise its net worth to not less than seventy-five crore rupees",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "DOM/CAP/803",
+  "title": "One pot of capital, two licences",
+  "facts": [
+   [
+    "Applicant",
+    "Peepal Financial, applying to be a custodian"
+   ],
+   [
+    "Net worth",
+    "₹120 crore in total"
+   ],
+   [
+    "Other SEBI activity",
+    "Its own rules require ₹60 crore"
+   ]
+  ],
+  "q": "Is ₹120 crore enough for both?",
+  "opts": [
+   "No. Met separately, it needs ₹135 crore",
+   "Yes. ₹120 crore is above the higher of the two figures",
+   "Yes. Only the custodian figure counts",
+   "No. A custodian can't hold a second SEBI registration"
+  ],
+  "ans": 0,
+  "why": "The custodian must meet its net worth requirement separately and independently of the capital needed for each other activity. ₹75 crore plus ₹60 crore is ₹135 crore, so ₹120 crore falls short.",
+  "no": [
+   null,
+   "Taking the higher figure would count the same rupees twice. The proviso says separately and independently.",
+   "The other activity's own requirement still applies alongside this one.",
+   "Regulation 9(f) lets a custodian carry on other financial services. The issue here is capital."
+  ],
+  "cite": "Custodian Regs 1996, Reg 7(1), first proviso",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 7(1), first proviso",
+  "q1": "Provided that the custodian shall fulfill the net worth requirements under these regulations, separately and independently, of the capital adequacy requirements, if any, for each activity undertaken by it under the relevant regulations.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "DOM/REG/804",
+  "title": "The partnership that wanted a licence",
+  "facts": [
+   [
+    "Applicant",
+    "Gulmohar & Co, a partnership firm"
+   ],
+   [
+    "Capital",
+    "₹90 crore"
+   ],
+   [
+    "Experience",
+    "Twenty years in securities operations"
+   ]
+  ],
+  "q": "Will SEBI consider the application?",
+  "opts": [
+   "Yes, because it has more than ₹75 crore of capital",
+   "Yes, if every partner is fit and proper",
+   "No. The applicant must be a body corporate",
+   "No. Only banks can be custodians"
+  ],
+  "ans": 2,
+  "why": "SEBI doesn't consider an application unless the applicant is a body corporate. A partnership firm doesn't qualify, whatever its capital.",
+  "no": [
+   "Capital matters only once the applicant is the right kind of entity.",
+   "Fit and proper status is a further test. It doesn't change the entity type.",
+   null,
+   "Form A lists foreign banks, domestic banks, financial institutions and others, so it isn't limited to banks."
+  ],
+  "cite": "Custodian Regs 1996, Reg 6(2)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 6(2)",
+  "q1": "Notwithstanding anything contained in sub-regulation (1) the Board shall not consider an application made under regulation 3 unless the applicant is a body corporate.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "DOM/REG/805",
+  "title": "A gap in the form",
+  "facts": [
+   [
+    "Applicant",
+    "Ashoka Custody Ltd"
+   ],
+   [
+    "Problem",
+    "Its Form A is incomplete"
+   ],
+   [
+    "SEBI's next step",
+    "To be decided"
+   ]
+  ],
+  "q": "What must happen before SEBI rejects it?",
+  "opts": [
+   "Nothing. Incomplete forms are rejected as soon as they arrive",
+   "SEBI must give it a chance to remove the objection",
+   "SEBI must hold a public hearing",
+   "The applicant must pay the fee again"
+  ],
+  "ans": 1,
+  "why": "An incomplete application is to be rejected, but only after the applicant has had an opportunity to remove the objection within the time SEBI specifies.",
+  "no": [
+   "The proviso to Regulation 4 requires an opportunity to fix the problem first.",
+   null,
+   "Regulation 4 asks for a chance to remove the objection, not a public hearing.",
+   "Regulation 4 says nothing about a second fee."
+  ],
+  "cite": "Custodian Regs 1996, Reg 4, proviso",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 4, proviso",
+  "q1": "Provided that, before rejecting any such application, the Board shall give the applicant an opportunity to remove the objection, within such time as may be specified by the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DOM/REG/806",
+  "title": "The renewal that never comes",
+  "facts": [
+   [
+    "Custodian",
+    "Registered four years ago"
+   ],
+   [
+    "Conduct",
+    "No action against it"
+   ],
+   [
+    "Desk note",
+    "\"Renew the certificate every three years\""
+   ]
+  ],
+  "q": "Is the desk note right?",
+  "opts": [
+   "Yes. Certificates last three years",
+   "Yes, but the renewal period is now five years",
+   "No. Renewal is every ten years",
+   "No. It stays valid unless suspended or cancelled"
+  ],
+  "ans": 3,
+  "why": "A custodian's certificate has no fixed expiry. It is valid unless SEBI suspends or cancels it. The old three-year validity and renewal rules are gone.",
+  "no": [
+   "Three years was the old rule. It has been replaced.",
+   "There is no five-year period for the certificate. Five years is the record-keeping period.",
+   "No renewal cycle applies at all.",
+   null
+  ],
+  "cite": "Custodian Regs 1996, Reg 9A",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 9A",
+  "q1": "Every certificate granted under sub-regulation (3) of regulation 8, shall be valid unless it is suspended or cancelled by the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "DOM/REG/807",
+  "title": "A new owner for the custodian",
+  "facts": [
+   [
+    "Custodian",
+    "Unlisted company, registered with SEBI"
+   ],
+   [
+    "Deal",
+    "An investor is buying a controlling stake"
+   ],
+   [
+    "Plan",
+    "Tell SEBI after closing"
+   ]
+  ],
+  "q": "Is the plan acceptable?",
+  "opts": [
+   "No. SEBI's prior approval is needed",
+   "Yes, if SEBI is told within 15 days",
+   "Yes, because the company is unlisted",
+   "No. Control of a custodian can never change"
+  ],
+  "ans": 0,
+  "why": "Prior approval of SEBI for a change in control is a condition of the certificate. Telling SEBI afterwards isn't enough.",
+  "no": [
+   null,
+   "The condition is prior approval, so a later notice doesn't meet it.",
+   "The definition of change in control covers unlisted companies too, using the Companies Act meaning of control.",
+   "Control can change. It needs SEBI's approval first."
+  ],
+  "cite": "Custodian Regs 1996, Reg 9(aa)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 9(aa)",
+  "q1": "it shall obtain prior approval of the Board in case of change in control in such manner as specified by the Board;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "DOM/REG/808",
+  "title": "Rejected, and running out of time",
+  "facts": [
+   [
+    "Applicant",
+    "Kadamba Ltd, application rejected"
+   ],
+   [
+    "Letter received",
+    "1 June"
+   ],
+   [
+    "Today",
+    "25 June"
+   ]
+  ],
+  "q": "Can Kadamba still ask SEBI to reconsider?",
+  "opts": [
+   "No. The decision is final",
+   "No. It had only 15 days",
+   "Yes. It has 30 days from the letter",
+   "Yes. It has 90 days from receiving the letter"
+  ],
+  "ans": 2,
+  "why": "An aggrieved applicant can apply to SEBI for reconsideration within 30 days of receiving the communication. 25 June is day 24.",
+  "no": [
+   "Regulation 10(3) expressly allows an application for reconsideration.",
+   "The period is 30 days, not 15.",
+   null,
+   "The outcome is right for today, but the window is 30 days, so waiting would lose it."
+  ],
+  "cite": "Custodian Regs 1996, Reg 10(3)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 10(3)",
+  "q1": "may, within a period of thirty days from the date of receipt of communication under sub-regulation (2), apply to the Board for re-consideration of its decision.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "DOM/AGR/811",
+  "title": "Start now, sign later",
+  "facts": [
+   [
+    "Client",
+    "A new insurance company client"
+   ],
+   [
+    "Custodian",
+    "Ready to accept its securities today"
+   ],
+   [
+    "Agreement",
+    "Not signed yet"
+   ]
+  ],
+  "q": "Can the custodian begin custody first?",
+  "opts": [
+   "Yes, if the client confirms the terms by email",
+   "No. It must have an agreement with the client",
+   "Yes, for up to 30 days",
+   "No, unless SEBI approves the client"
+  ],
+  "ans": 1,
+  "why": "Every custodian must enter into an agreement with each client it acts for. The agreement covers when securities and money are accepted or released, among other things.",
+  "no": [
+   "An email isn't the agreement the regulation describes, with its list of required matters.",
+   null,
+   "There is no 30-day grace period in the regulation.",
+   "SEBI doesn't approve a custodian's individual clients."
+  ],
+  "cite": "Custodian Regs 1996, Reg 17",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 17",
+  "q1": "Every custodian shall enter into an agreement with each client on whose behalf it is acting as custodian and every such agreement shall provide for the following matters",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "DOM/ACC/812",
+  "title": "Two clients, one account",
+  "facts": [
+   [
+    "Client A",
+    "A pension fund"
+   ],
+   [
+    "Client B",
+    "An insurance company"
+   ],
+   [
+    "Proposal",
+    "Hold both in one pooled custody account to save effort"
+   ]
+  ],
+  "q": "Is the proposal allowed?",
+  "opts": [
+   "Yes, if internal records tell the two clients apart",
+   "Yes, if both clients agree",
+   "No, unless the clients are in the same group",
+   "No. Each client needs a separate account"
+  ],
+  "ans": 3,
+  "why": "The custodian must open a separate custody account in each client's name, and must not mix one client's assets with another's.",
+  "no": [
+   "Internal records don't cure mixing. The regulation requires separate accounts.",
+   "The rule has no exception for client consent.",
+   "The rule has no exception for group companies.",
+   null
+  ],
+  "cite": "Custodian Regs 1996, Reg 16",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 16",
+  "q1": "Every custodian shall open a separate custody account for each client, in the name of the client whose securities are in its custody and the assets of one client shall not be mixed with those of another client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "DOM/DEL/814",
+  "title": "Gold in someone else's vault",
+  "facts": [
+   [
+    "Client",
+    "A mutual fund with a gold ETF scheme"
+   ],
+   [
+    "Vault company",
+    "Not a SEBI-registered custodian"
+   ],
+   [
+    "Job",
+    "Physical safekeeping of the gold only"
+   ]
+  ],
+  "q": "If the gold goes missing, who answers to the mutual fund?",
+  "opts": [
+   "The vault company only",
+   "The custodian",
+   "The mutual fund's trustees",
+   "SEBI"
+  ],
+  "ans": 1,
+  "why": "A custodian may use a non-custodian for physical safekeeping of gold, but it stays responsible to its client in all respects, including the associated risks.",
+  "no": [
+   "The vault company may owe the custodian, but the custodian remains responsible to the client.",
+   null,
+   "The trustees are on the client's side. The duty here is the custodian's.",
+   "SEBI regulates custodians. It doesn't guarantee their clients' assets."
+  ],
+  "cite": "Custodian Regs 1996, Reg 15, proviso (a)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 15, proviso (a)",
+  "q1": "the custodian shall remain responsible in all respects to its client for safekeeping of the goods or gold or silver kept with such other person, including any associated risks;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DOM/DEL/815",
+  "title": "Handing the whole job over",
+  "facts": [
+   [
+    "Custodian",
+    "Wants to exit securities custody work quietly"
+   ],
+   [
+    "Delegate",
+    "A back-office firm, not a custodian"
+   ],
+   [
+    "Scope",
+    "All custody functions for equity clients"
+   ]
+  ],
+  "q": "Can it delegate these functions?",
+  "opts": [
+   "No. It can delegate only to another custodian",
+   "Yes, if it stays responsible to clients",
+   "Yes, with 10 days' notice to SEBI",
+   "No. Custody functions can't go to anyone else"
+  ],
+  "ans": 0,
+  "why": "A custodian can't assign or delegate its functions to anyone who isn't a custodian. The exception for non-custodians covers only physical safekeeping of goods, gold or silver.",
+  "no": [
+   null,
+   "Staying responsible is a condition of the gold, silver and goods exception. It doesn't extend to equity custody.",
+   "No notice period makes this delegation valid.",
+   "Delegation to another custodian is allowed."
+  ],
+  "cite": "Custodian Regs 1996, Reg 15",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 15",
+  "q1": "No custodian shall assign or delegate its functions as a custodian to any other person unless such person is a custodian",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DOM/DEL/816",
+  "title": "Where are the gold registers?",
+  "facts": [
+   [
+    "Gold",
+    "Held by a vault company for a gold ETF client"
+   ],
+   [
+    "Registers",
+    "Kept at the vault company's office"
+   ],
+   [
+    "SEBI",
+    "Asks the custodian for them"
+   ]
+  ],
+  "q": "What must the custodian do?",
+  "opts": [
+   "Send SEBI to the vault company's office",
+   "Nothing. The vault company answers for the records it keeps",
+   "Make them available at the custodian's own premises",
+   "Move the gold back to its own vault first"
+  ],
+  "ans": 2,
+  "why": "Records for gold kept with another person must be at the custodian's premises. If they aren't kept there, they must be made available there when SEBI requires.",
+  "no": [
+   "The records come to the custodian's premises. SEBI isn't sent elsewhere.",
+   "The custodian keeps its duties to the client and the records condition is placed on the custodian.",
+   null,
+   "The condition is about records. The gold can stay where it is."
+  ],
+  "cite": "Custodian Regs 1996, Reg 15, proviso (b)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 15, proviso (b)",
+  "q1": "so kept with the other person shall be maintained in the premises of the custodian or if they are not so maintained, they shall be made available therein, if so required by the Board;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DOM/SIL/817",
+  "title": "The silver ETF mandate",
+  "facts": [
+   [
+    "Custodian",
+    "Registered since 2010, already holds gold for a fund"
+   ],
+   [
+    "New mandate",
+    "Silver for a mutual fund's silver ETF"
+   ],
+   [
+    "Approval",
+    "None sought for silver"
+   ]
+  ],
+  "q": "Can it accept the silver?",
+  "opts": [
+   "Yes. Gold approval covers silver",
+   "Yes. Its registration covers all assets a fund can hold",
+   "No. Only banks can hold silver",
+   "No. It needs SEBI's prior approval for silver"
+  ],
+  "ans": 3,
+  "why": "A custodian that was already registered when the 2022 amendment began can provide silver custody to a mutual fund only after SEBI's prior approval.",
+  "no": [
+   "Gold and silver have separate prior-approval clauses, in Regulations 8(4) and 8(7).",
+   "The regulation adds a specific approval step for silver held by mutual funds.",
+   "The regulation doesn't limit silver custody to banks.",
+   null
+  ],
+  "cite": "Custodian Regs 1996, Reg 8(7)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 8(7)",
+  "q1": "may provide custodial services in respect of silver or silver related instruments held by a mutual fund only after taking prior approval of the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "DOM/REC/821",
+  "title": "Clearing out old files",
+  "facts": [
+   [
+    "Records",
+    "Client instruction files"
+   ],
+   [
+    "Age",
+    "Three years"
+   ],
+   [
+    "Plan",
+    "Destroy them to free space"
+   ]
+  ],
+  "q": "Can the custodian destroy them now?",
+  "opts": [
+   "No. It must keep them for five years or more",
+   "Yes. Three years is enough for client instructions",
+   "Yes, if they have been scanned",
+   "No. They must be kept for ten years"
+  ],
+  "ans": 0,
+  "why": "Custody records, including records of client instructions, must be preserved for at least five years.",
+  "no": [
+   null,
+   "The minimum is five years.",
+   "The regulation sets a minimum period. Being three years old, these are still inside it.",
+   "Regulation 19(3) says five years, though other laws may require longer."
+  ],
+  "cite": "Custodian Regs 1996, Reg 19(3)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 19(3)",
+  "q1": "Every custodian shall preserve the records and documents maintained under sub-regulation (1) for a minimum period of five years.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DOM/REC/822",
+  "title": "The records moved house",
+  "facts": [
+   [
+    "Custodian",
+    "Moves client ledgers to a new site"
+   ],
+   [
+    "Quality",
+    "The new site is secure"
+   ],
+   [
+    "SEBI",
+    "Hasn't been told where they are"
+   ]
+  ],
+  "q": "What has been missed?",
+  "opts": [
+   "A client vote on the move",
+   "Nothing, because the site is secure",
+   "Telling SEBI where the records are",
+   "A fresh certificate for the new site"
+  ],
+  "ans": 2,
+  "why": "The custodian must intimate to SEBI the place where its required records and documents are maintained.",
+  "no": [
+   "The regulation doesn't ask for client votes.",
+   "Security is a separate duty. SEBI still has to know the place.",
+   null,
+   "The certificate isn't tied to each records site."
+  ],
+  "cite": "Custodian Regs 1996, Reg 19(2)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 19(2)",
+  "q1": "Every custodian shall intimate to the Board the place where the records and documents under sub-regulation (1) are maintained.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "DOM/INS/823",
+  "title": "The expert's report",
+  "facts": [
+   [
+    "Annual inspection",
+    "Done by an outside expert"
+   ],
+   [
+    "Date of inspection",
+    "10 April"
+   ],
+   [
+    "Report",
+    "Still sitting with the custodian on 20 June"
+   ]
+  ],
+  "q": "By when must the report reach SEBI?",
+  "opts": [
+   "Within one month of the inspection",
+   "Within three months of the inspection",
+   "By the end of the financial year",
+   "Only if SEBI asks for it"
+  ],
+  "ans": 1,
+  "why": "The custodian must have its control mechanisms inspected by an expert every year, and send the report to SEBI within three months of the inspection. Here that means by 10 July.",
+  "no": [
+   "The period is three months, so it still has time.",
+   null,
+   "The deadline runs from the inspection date, not the financial year.",
+   "Forwarding the report is automatic. SEBI doesn't have to ask."
+  ],
+  "cite": "Custodian Regs 1996, Reg 14(2)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 14(2)",
+  "q1": "shall cause to be inspected annually the mechanism referred to in sub-regulation (1) by an expert and forward the inspection report to the Board within three months from the date of inspection.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DOM/INS/824",
+  "title": "Knock on the door",
+  "facts": [
+   [
+    "SEBI",
+    "Plans a routine inspection of the custodian's books"
+   ],
+   [
+    "Urgency",
+    "None. No special order made"
+   ],
+   [
+    "Notice given",
+    "Five days"
+   ]
+  ],
+  "q": "Is five days' notice enough?",
+  "opts": [
+   "Yes. No notice is ever needed",
+   "Yes. Three days is the minimum for a routine visit",
+   "No. It must be at least 30 days",
+   "No. It must be at least ten days"
+  ],
+  "ans": 3,
+  "why": "Before ordering an inspection SEBI gives at least ten days' notice. It can skip notice only through a written order made in the investors' interest, and there is none here.",
+  "no": [
+   "Skipping notice needs an order in writing, in the interest of investors.",
+   "The minimum is ten days.",
+   "Thirty days is the time for a reconsideration request, not for inspection notice.",
+   null
+  ],
+  "cite": "Custodian Regs 1996, Reg 22(1)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 22(1)",
+  "q1": "Before ordering an inspection under regulation 21 the Board shall give not less than ten days notice",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DOM/INS/825",
+  "title": "No warning at all",
+  "facts": [
+   [
+    "SEBI",
+    "Fears client assets are at risk"
+   ],
+   [
+    "Order",
+    "Written, in the interest of investors, directing no notice"
+   ],
+   [
+    "Custodian",
+    "Refuses entry, citing the ten-day rule"
+   ]
+  ],
+  "q": "Who is right?",
+  "opts": [
+   "SEBI. Its written order is enough",
+   "The custodian. Ten days' notice is always required",
+   "SEBI, but only the next working day",
+   "The custodian, unless a client complained"
+  ],
+  "ans": 0,
+  "why": "SEBI can direct an inspection without notice if it is satisfied that the investors' interest requires it, by an order in writing. The custodian must then cooperate.",
+  "no": [
+   null,
+   "The ten-day rule has an express exception for the investors' interest.",
+   "The regulation has no next-day rule.",
+   "A client complaint isn't a condition for this power."
+  ],
+  "cite": "Custodian Regs 1996, Reg 22(2)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 22(2)",
+  "q1": "where the Board is satisfied that in the interest of the investors no such notice should be given, it may by an order in writing direct that the inspection of the affairs of the custodian be taken up without such notice.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "DOM/CMP/826",
+  "title": "The compliance officer's dilemma",
+  "facts": [
+   [
+    "Finding",
+    "A breach of SEBI's rules on the custody desk"
+   ],
+   [
+    "CEO",
+    "Asks for time to fix it quietly"
+   ],
+   [
+    "Compliance officer",
+    "Unsure whether to report"
+   ]
+  ],
+  "q": "What must the compliance officer do?",
+  "opts": [
+   "Wait for the CEO's approval",
+   "Give the CEO a month, then report it to SEBI",
+   "Report it to SEBI at once, independently",
+   "Tell the affected clients only"
+  ],
+  "ans": 2,
+  "why": "The compliance officer must report any non-compliance they observe to SEBI, immediately and independently. The CEO's view doesn't change that.",
+  "no": [
+   "Independently means without needing management's approval.",
+   "The report has to go at once. Giving management a month isn't immediate.",
+   null,
+   "The duty is to report to SEBI."
+  ],
+  "cite": "Custodian Regs 1996, Reg 19A(2)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Regulation 19A(2)",
+  "q1": "The compliance officer shall immediately and independently report to the Board any non-compliance observed by him.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DOM/COD/827",
+  "title": "A stock tip on television",
+  "facts": [
+   [
+    "Speaker",
+    "An employee of a custodian"
+   ],
+   [
+    "Setting",
+    "Recommends a share on a live TV show"
+   ],
+   [
+    "Disclosed",
+    "Only the employee's own holding"
+   ]
+  ],
+  "q": "What else had to be disclosed?",
+  "opts": [
+   "Nothing. The speaker's own holdings are enough",
+   "The holdings of family and employer",
+   "The names of clients holding the share",
+   "The custodian's total assets under custody"
+  ],
+  "ans": 1,
+  "why": "When an employee gives such advice in public media, they must disclose their own interest and that of their dependent family members and employer, including long or short positions.",
+  "no": [
+   "The code goes beyond the speaker's own position.",
+   null,
+   "Naming clients would breach the duty of confidentiality in the same code.",
+   "Assets under custody aren't part of this disclosure."
+  ],
+  "cite": "Custodian Regs 1996, Third Schedule, clause 11(b)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Third Schedule, clause 11(b)",
+  "q1": "he shall also disclose the interest of his dependent family members and employer including their long or short position in the said security, while rendering such advice.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "DOM/COD/828",
+  "title": "Dividends in the drawer",
+  "facts": [
+   [
+    "Collected",
+    "Dividends on a client's shares"
+   ],
+   [
+    "Paid to client",
+    "Not yet, three weeks later"
+   ],
+   [
+    "Reason",
+    "Desk is waiting for month-end"
+   ]
+  ],
+  "q": "Is waiting for month-end acceptable?",
+  "opts": [
+   "Yes, month-end is the standard payment cycle",
+   "Yes, if interest is added",
+   "No, unless the client is a mutual fund",
+   "No. Income must be passed on promptly"
+  ],
+  "ans": 3,
+  "why": "The code of conduct requires a custodian to be prompt in distributing dividends, interest and similar income collected for clients. Internal convenience isn't a reason to hold it.",
+  "no": [
+   "The code asks for promptness, not a month-end cycle.",
+   "Adding interest doesn't remove the duty to be prompt.",
+   "The duty covers all clients.",
+   null
+  ],
+  "cite": "Custodian Regs 1996, Third Schedule, clause 2",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Third Schedule, clause 2",
+  "q1": "shall be prompt in distributing dividends, interest or any such accruals of income received or collected by him on behalf of his clients on the securities held in custody.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DOM/SEG/831",
+  "title": "Shared staff, separate rules",
+  "facts": [
+   [
+    "Custodian",
+    "Also runs another financial service"
+   ],
+   [
+    "Plan",
+    "The same operations team serves both"
+   ],
+   [
+    "Controls",
+    "Chinese walls and need-to-know access are in place"
+   ]
+  ],
+  "q": "Is sharing the team allowed?",
+  "opts": [
+   "Yes, with conflict-of-interest controls",
+   "No. Custody staff can never do any other work",
+   "Yes, with no conditions",
+   "No, unless every client consents"
+  ],
+  "ans": 0,
+  "why": "The March 2026 guidelines let a custodian share manpower, infrastructure and systems with its other financial services, provided it has controls such as Chinese walls and need-to-know access.",
+  "no": [
+   null,
+   "That was the old position. The strict staff separation in Regulation 13 no longer applies, subject to SEBI's conditions.",
+   "The permission comes with conditions on conflicts of interest.",
+   "Client consent isn't the condition SEBI has set here."
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 2.2",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 2.2",
+  "q1": "a Custodian may share manpower resources, infrastructure and systems across other financial services activities undertaken by it, subject to the following conditions:",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "DOM/SEG/832",
+  "title": "Regulated here, unregulated there",
+  "facts": [
+   [
+    "Custodian",
+    "Not a bank or a bank group company"
+   ],
+   [
+    "Services",
+    "Some regulated by SEBI, some outside its purview"
+   ],
+   [
+    "Set-up",
+    "One business unit runs everything"
+   ]
+  ],
+  "q": "What does SEBI require?",
+  "opts": [
+   "Drop the services that fall outside SEBI's purview",
+   "Separate companies for each service",
+   "Separate units with separate accounts",
+   "Nothing, if clients are told"
+  ],
+  "ans": 2,
+  "why": "A custodian outside a banking group must run SEBI-regulated and other financial services through separate strategic business units, with separate accounts kept at arm's length.",
+  "no": [
+   "The services can continue, in separate units.",
+   "Separate units are required, not separate companies.",
+   null,
+   "Telling clients is an additional duty for unregulated services. It doesn't replace separation."
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 2.1.2",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 2.1.2",
+  "q1": "shall undertake financial services activities falling under the purview of SEBI and those outside the purview of SEBI through separate Strategic Business Units (SBU) respectively.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "DOM/SEG/833",
+  "title": "Counting the business unit's books",
+  "facts": [
+   [
+    "Custodian",
+    "Not a bank or a bank group company"
+   ],
+   [
+    "Net worth",
+    "₹90 crore, including ₹25 crore in its SBU's books"
+   ],
+   [
+    "Minimum",
+    "₹75 crore"
+   ]
+  ],
+  "q": "Does it meet the minimum?",
+  "opts": [
+   "Yes. ₹90 crore is comfortably above ₹75 crore",
+   "No. Excluding the SBU leaves ₹65 crore",
+   "Yes, if the SBU is profitable",
+   "No. An SBU disqualifies it"
+  ],
+  "ans": 1,
+  "why": "The custodian's net worth test must be met after excluding the books of the SBU. ₹90 crore less ₹25 crore is ₹65 crore, which is below ₹75 crore.",
+  "no": [
+   "That figure includes the SBU's books, which must be left out.",
+   null,
+   "Profitability doesn't matter. The books are excluded either way.",
+   "Having an SBU is allowed. The problem is the shortfall."
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 2.1.2(ii)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 2.1.2(ii)",
+  "q1": "Net worth criteria for Custodian shall be satisfied after excluding the books of the SBU.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DOM/SEG/834",
+  "title": "No SEBI safety net",
+  "facts": [
+   [
+    "Custodian",
+    "Not a bank or a bank group company"
+   ],
+   [
+    "Service",
+    "A financial service no regulator covers"
+   ],
+   [
+    "Told to client",
+    "That the service is unregulated"
+   ]
+  ],
+  "q": "What else must it get from the client?",
+  "opts": [
+   "A signed agreement to pay a higher fee",
+   "A power of attorney over its account",
+   "A fresh set of identity documents",
+   "An acknowledgement of no SEBI recourse"
+  ],
+  "ans": 3,
+  "why": "Disclosure alone isn't enough. The client must also acknowledge that it has no recourse to SEBI for grievances about the unregulated service.",
+  "no": [
+   "Fees aren't part of this safeguard.",
+   "No power of attorney is needed for this purpose.",
+   "Identity documents are a separate matter.",
+   null
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 2.1.3",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 2.1.3",
+  "q1": "shall obtain an acknowledgement from the client that no recourse is available to them with SEBI for their grievances related to the services obtained by them with respect to such unregulated activities of the Custodian.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DOM/SEG/835",
+  "title": "The bank's custody arm",
+  "facts": [
+   [
+    "Custodian",
+    "A scheduled commercial bank"
+   ],
+   [
+    "Services",
+    "SEBI-regulated and other financial services"
+   ],
+   [
+    "Consultant",
+    "Says SEBI's March 2026 circular requires separate SBUs"
+   ]
+  ],
+  "q": "Does the SBU requirement apply to the bank?",
+  "opts": [
+   "Yes, to every custodian",
+   "Yes, but only from 2029",
+   "No. Banks are outside it",
+   "No, unless it has over 100 clients"
+  ],
+  "ans": 2,
+  "why": "The SBU requirement is for custodians other than a bank or a subsidiary, associate or joint venture of a bank. A bank custodian is outside it.",
+  "no": [
+   "The paragraph carves out banks and their group companies.",
+   "2029 is the deadline for the disaster recovery site, a different rule.",
+   null,
+   "There is no client-count test."
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 2.1.2",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 2.1.2",
+  "q1": "Custodian (except which is a Bank or a subsidiary / associate / joint venture of a Bank) shall undertake financial services activities falling under the purview of SEBI and those outside the purview of SEBI through separate Strategic Business Units (SBU) respectively.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "DOM/VLT/836",
+  "title": "A vault with nothing in it",
+  "facts": [
+   [
+    "Custodian",
+    "Holds only demat securities"
+   ],
+   [
+    "Physical securities",
+    "None"
+   ],
+   [
+    "Auditor",
+    "Asks to see the vault"
+   ]
+  ],
+  "q": "Does it need a vault?",
+  "opts": [
+   "No, because it holds no physical securities",
+   "Yes, every custodian needs one",
+   "Yes, but a small safe will do",
+   "No, provided it can rent one at short notice"
+  ],
+  "ans": 0,
+  "why": "Since March 2026, a custodian that holds no physical securities doesn't need a vault.",
+  "no": [
+   null,
+   "That was the position under the earlier vault chapter, which has been replaced.",
+   "No vault or safe is needed when there are no physical securities.",
+   "Renting isn't the test. Whether it holds physical securities is."
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 4.2.1",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 4.2.1",
+  "q1": "If the Custodian is not holding any physical securities, there shall be no requirement of vaults.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DOM/OUT/837",
+  "title": "Compliance for hire",
+  "facts": [
+   [
+    "Custodian",
+    "Wants to cut costs"
+   ],
+   [
+    "Vendor",
+    "A consulting firm"
+   ],
+   [
+    "Function to outsource",
+    "Compliance"
+   ]
+  ],
+  "q": "Can the custodian outsource it?",
+  "opts": [
+   "Yes, with the approval of its board of directors",
+   "No. Compliance can't be outsourced",
+   "Yes, if the vendor is SEBI-registered",
+   "No, unless clients agree"
+  ],
+  "ans": 1,
+  "why": "Registered intermediaries, custodians included, can outsource non-core activities. They can't outsource core business activities or compliance functions.",
+  "no": [
+   "Board approval doesn't lift the bar on outsourcing compliance.",
+   null,
+   "The vendor's status doesn't matter. The function itself can't go out.",
+   "Client agreement doesn't lift the bar either."
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 3.1",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 3.1",
+  "q1": "The Intermediaries, however, cannot outsource their core business activities and compliance functions.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 2,
+  "ref": "DOM/RSK/841",
+  "title": "How much load is enough?",
+  "facts": [
+   [
+    "Average load last year",
+    "50,000 transactions"
+   ],
+   [
+    "System capacity",
+    "55,000 transactions"
+   ],
+   [
+    "Status",
+    "No outages so far"
+   ]
+  ],
+  "q": "Is the capacity enough?",
+  "opts": [
+   "Yes. It is above last year's average",
+   "Yes, because there were no outages",
+   "No. It needs at least 1,00,000",
+   "No. It needs at least 60,000"
+  ],
+  "ans": 3,
+  "why": "Critical custody systems must handle 1.2 times the previous year's average load. 1.2 x 50,000 is 60,000, so 55,000 falls short.",
+  "no": [
+   "Being above average isn't enough. The multiple is 1.2.",
+   "A clean record doesn't replace the capacity requirement.",
+   "That would be twice the average. The rule is 1.2 times.",
+   null
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 5.3.2",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 5.3.2",
+  "q1": "maintain adequate capacity of critical custody system to ensure ability to process 1.2 times the average transaction load encountered during the preceding year",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DOM/BCP/842",
+  "title": "The yearly fire drill",
+  "facts": [
+   [
+    "Disaster recovery site",
+    "Ready"
+   ],
+   [
+    "Last drill",
+    "A two-hour test on a Sunday"
+   ],
+   [
+    "Operations tested",
+    "Only one of the critical systems"
+   ]
+  ],
+  "q": "Does that drill meet the guidelines?",
+  "opts": [
+   "No. It must cover a full working day",
+   "Yes. Any test done once a year is enough",
+   "Yes. Weekend tests are preferred",
+   "No. Drills must be monthly"
+  ],
+  "ans": 0,
+  "why": "The drill must run all critical operations from the disaster recovery site for at least one working day in a year. A short Sunday test of one system doesn't do that.",
+  "no": [
+   null,
+   "The guidelines say what the yearly drill must include.",
+   "The rule asks for a working day.",
+   "The minimum is one working day a year, not monthly."
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 5.5.6",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 5.5.6",
+  "q1": "DR drills shall include running all critical operations from DRS for at least 1 working day in a year.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DOM/BCP/843",
+  "title": "Too close for comfort",
+  "facts": [
+   [
+    "Primary data centre",
+    "Mumbai"
+   ],
+   [
+    "Recovery site",
+    "180 km away, in the same seismic zone"
+   ],
+   [
+    "Build",
+    "Ordinary, same standard as the primary"
+   ]
+  ],
+  "q": "What is wrong with the recovery site?",
+  "opts": [
+   "Nothing. 100 km is enough",
+   "It must be in another country",
+   "It is under 250 km away and built to the same standard",
+   "It must be in the same city so that data syncs faster"
+  ],
+  "ans": 2,
+  "why": "The recovery site should preferably be in a different seismic zone. If that isn't possible, it must be at least 250 km away or built to the resilience of a higher seismic zone. This one meets none of these.",
+  "no": [
+   "The distance test is 250 km.",
+   "The guidelines ask for separation, not a foreign location.",
+   null,
+   "The same city would expose both sites to the same disaster."
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 5.5.4",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 5.5.4",
+  "q1": "shall be separated from each other by a distance of at least 250 kilometers, or the DRS shall be designed and constructed to meet the resilience requirements of a higher seismic zone vis-a-vis the PDC",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DOM/BCP/844",
+  "title": "Two deadlines, one missed",
+  "facts": [
+   [
+    "Date",
+    "15 December 2026"
+   ],
+   [
+    "Wind-down framework",
+    "Not in place"
+   ],
+   [
+    "Compliant recovery site",
+    "Still being built"
+   ]
+  ],
+  "q": "Which deadline has the custodian missed?",
+  "opts": [
+   "Both",
+   "The wind-down framework only",
+   "The recovery site only",
+   "Neither"
+  ],
+  "ans": 1,
+  "why": "The wind-down framework was due by 23 September 2026, so it is late. The recovery site has until 23 March 2029.",
+  "no": [
+   "The recovery site has a longer deadline, 23 March 2029.",
+   null,
+   "It is the other way round: the recovery site is the one with time left.",
+   "The wind-down date passed in September 2026."
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 7.1",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 7.1",
+  "q1": "The framework for orderly wind down, in terms of provisions of Para 5.4.1 of this Circular, shall be put in place on or before September 23, 2026.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "DOM/RPT/845",
+  "title": "The report nobody reads",
+  "facts": [
+   [
+    "Report",
+    "ISIN-wise assets of FPI clients, every fortnight, to SEBI"
+   ],
+   [
+    "Date",
+    "June 2026"
+   ],
+   [
+    "New joiner",
+    "Asks whether it is still due"
+   ]
+  ],
+  "q": "Is this report still required?",
+  "opts": [
+   "Yes, every fortnight",
+   "Yes, but monthly now",
+   "No, unless FPI assets exceed ₹1,000 crore",
+   "No. SEBI has discontinued it"
+  ],
+  "ans": 3,
+  "why": "SEBI discontinued this report from March 2026, because custodians already give the data to NSDL and CDSL.",
+  "no": [
+   "It was discontinued with effect from 24 March 2026.",
+   "It wasn't moved to a monthly cycle. It was stopped.",
+   "There is no asset threshold.",
+   null
+  ],
+  "cite": "SEBI circular 4 Mar 2026, para 6.2",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI circular 4 Mar 2026 (Guidelines for Custodians), HO/19/(1)2025-AFD-FPICELL/I/5928/2026, para 6.2",
+  "q1": "it has been decided that the following reports to SEBI shall be discontinued: - 6.2.1. Report on fortnightly basis to submit ISIN wise AUC details of FPIs",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "DOM/FEE/846",
+  "title": "The small custodian's fee",
+  "facts": [
+   [
+    "Month",
+    "November 2026"
+   ],
+   [
+    "Assets under custody",
+    "₹5,000 crore"
+   ],
+   [
+    "0.0000416% of that",
+    "₹20,800"
+   ]
+  ],
+  "q": "What is the monthly fee?",
+  "opts": [
+   "₹20,800",
+   "₹10,00,000",
+   "₹85,000",
+   "₹1,05,800"
+  ],
+  "ans": 2,
+  "why": "The monthly fee is ₹85,000 or 0.0000416% of assets under custody, whichever is higher. ₹85,000 is higher than ₹20,800.",
+  "no": [
+   "That is the percentage figure, but the higher of the two applies.",
+   "₹10 lakh was the minimum under the old annual fee, before 1 October 2026.",
+   null,
+   "The two are compared, not added."
+  ],
+  "cite": "Custodian Regs 1996, Second Schedule, Part A (iii)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Second Schedule, Part A (iii)",
+  "q1": "Monthly fee Rs.85,000 or 0.0000416 per cent of the \"assets under custody\" of the custodian, whichever is higher.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "DOM/FEE/847",
+  "title": "The large custodian's fee",
+  "facts": [
+   [
+    "Month",
+    "November 2026"
+   ],
+   [
+    "Assets under custody",
+    "₹10,00,000 crore"
+   ],
+   [
+    "Rate",
+    "0.0000416% a month"
+   ]
+  ],
+  "q": "What is the monthly fee?",
+  "opts": [
+   "₹41.6 lakh",
+   "₹85,000",
+   "₹4.16 lakh",
+   "₹4.16 crore"
+  ],
+  "ans": 0,
+  "why": "₹10,00,000 crore is 10 trillion rupees. 0.0000416% of that is ₹41.6 lakh, which is higher than the ₹85,000 minimum.",
+  "no": [
+   null,
+   "₹85,000 applies only when the percentage gives less.",
+   "This is ten times too low.",
+   "This is ten times too high."
+  ],
+  "cite": "Custodian Regs 1996, Second Schedule, Part A (iii)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Second Schedule, Part A (iii)",
+  "q1": "Monthly fee Rs.85,000 or 0.0000416 per cent of the \"assets under custody\" of the custodian, whichever is higher.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "DOM/FEE/848",
+  "title": "When is the fee due?",
+  "facts": [
+   [
+    "Fee",
+    "SEBI's monthly fee for custodians"
+   ],
+   [
+    "Month",
+    "November 2026, now complete"
+   ],
+   [
+    "Finance team",
+    "Wants the last safe date"
+   ]
+  ],
+  "q": "By when must it be paid?",
+  "opts": [
+   "31 March 2027",
+   "15 December 2026",
+   "30 November 2026",
+   "31 December 2026"
+  ],
+  "ans": 1,
+  "why": "Since 1 October 2026 the fee is monthly and is payable within 15 days of completion of the month.",
+  "no": [
+   "Year-end payment belongs to the old annual fee.",
+   null,
+   "The fee is payable after the month is complete.",
+   "The window is 15 days, not a full month."
+  ],
+  "cite": "Custodian Regs 1996, Second Schedule, Part B, II(1)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Custodian) Regulations, 1996, Second Schedule, Part B, II(1)",
+  "q1": "the monthly fee shall be payable with reference to each month, within 15 days of completion of the month.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "DOM/MFC/851",
+  "title": "Who picks the custodian?",
+  "facts": [
+   [
+    "Client",
+    "A new mutual fund"
+   ],
+   [
+    "In place",
+    "Sponsor, trustees and AMC"
+   ],
+   [
+    "Missing",
+    "A custodian"
+   ]
+  ],
+  "q": "Who appoints the custodian?",
+  "opts": [
+   "The AMC",
+   "The sponsor",
+   "SEBI",
+   "The trustees"
+  ],
+  "ans": 3,
+  "why": "The trustees appoint the custodian for a mutual fund and enter into the custodian agreement.",
+  "no": [
+   "The AMC runs the schemes. The trustees make this appointment.",
+   "The sponsor sets up the fund but doesn't make this appointment.",
+   "SEBI is told of the appointment. It doesn't make it.",
+   null
+  ],
+  "cite": "MF Regs 2026, Reg 13(1)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 13(1)",
+  "q1": "The trustees shall appoint a custodian for the mutual fund and enter into a custodian agreement",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "d": 2,
+  "ref": "DOM/MFC/852",
+  "title": "Telling SEBI about the appointment",
+  "facts": [
+   [
+    "Custodian appointed",
+    "1 July"
+   ],
+   [
+    "Agreement",
+    "Signed the same day"
+   ],
+   [
+    "SEBI told",
+    "Not yet, on 10 July"
+   ]
+  ],
+  "q": "Is the mutual fund late?",
+  "opts": [
+   "No. It has 15 calendar days",
+   "Yes. It had 7 days",
+   "Yes. SEBI must be told first",
+   "No. It has 30 days"
+  ],
+  "ans": 0,
+  "why": "SEBI must be told within fifteen calendar days of the appointment. 10 July is within that period.",
+  "no": [
+   null,
+   "The period is fifteen calendar days.",
+   "The rule asks for intimation after the appointment, not before it.",
+   "The answer for today is right, but the limit is fifteen days, not thirty."
+  ],
+  "cite": "MF Regs 2026, Reg 13(1)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 13(1)",
+  "q1": "send intimation to the Board within fifteen calendar days of such appointment.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "DOM/MFC/853",
+  "title": "A friendly boardroom",
+  "facts": [
+   [
+    "Mutual fund sponsor",
+    "Champa Financial"
+   ],
+   [
+    "Custodian's board",
+    "Ten directors, five representing Champa"
+   ],
+   [
+    "Champa's stake in the custodian",
+    "None"
+   ]
+  ],
+  "q": "Can it be the fund's custodian?",
+  "opts": [
+   "Yes. Champa owns no shares in it",
+   "Yes, if both sign an undertaking",
+   "No. Half its directors represent the sponsor",
+   "No. A custodian can't have even one sponsor director"
+  ],
+  "ans": 2,
+  "why": "A custodian can't be appointed if 50% or more of its directors represent the interest of the fund's sponsor or its associates. Five out of ten is exactly 50%.",
+  "no": [
+   "The board test stands on its own, whatever the shareholding.",
+   "An undertaking is one of the conditions in a different sub-regulation, on shareholding.",
+   null,
+   "The bar starts at 50% of directors, not at one."
+  ],
+  "cite": "MF Regs 2026, Reg 13(4)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 13(4)",
+  "q1": "A custodian in which fifty per cent or more of the directors represent the interest of the mutual fund sponsor or its associates shall not be appointed as custodian for a mutual fund constituted by the same sponsor",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "DOM/MFC/854",
+  "title": "In-house custody",
+  "facts": [
+   [
+    "Sponsor's stake in custodian",
+    "60% of voting rights"
+   ],
+   [
+    "Sponsor's net worth",
+    "₹18,000 crore"
+   ],
+   [
+    "Other conditions",
+    "All met"
+   ]
+  ],
+  "q": "Can this custodian serve the sponsor's own fund?",
+  "opts": [
+   "Yes. A majority stake is fine",
+   "No. The sponsor's net worth is too low",
+   "Yes, because all the other conditions are met",
+   "No. Any related custodian is barred"
+  ],
+  "ans": 1,
+  "why": "Where the sponsor holds 50% or more of the custodian's voting rights, every listed condition must be met. One is a sponsor net worth of at least ₹20,000 crore at all times.",
+  "no": [
+   "A stake of 50% or more is what brings the conditions into play.",
+   null,
+   "All the conditions must be met, including net worth.",
+   "A related custodian is allowed if every condition is met."
+  ],
+  "cite": "MF Regs 2026, Reg 13(5)(a)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Mutual Funds) Regulations, 2026, Regulation 13(5)(a)",
+  "q1": "the sponsor has a net worth of at least twenty thousand crore rupees at all points of time;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "DOM/AIF/861",
+  "title": "Too small to need one?",
+  "facts": [
+   [
+    "Fund",
+    "A Category II AIF"
+   ],
+   [
+    "Corpus",
+    "₹200 crore"
+   ],
+   [
+    "Manager's view",
+    "\"Custodians are only for funds above ₹500 crore\""
+   ]
+  ],
+  "q": "Is the manager right?",
+  "opts": [
+   "Yes. The threshold is ₹500 crore",
+   "Yes, unless the investors ask for a custodian",
+   "No. The threshold is ₹100 crore",
+   "No. Every AIF must have a custodian"
+  ],
+  "ans": 3,
+  "why": "The ₹500 crore threshold went when the rule was replaced in January 2024. The sponsor or manager must now appoint a SEBI-registered custodian whatever the corpus.",
+  "no": [
+   "That was the rule before January 2024.",
+   "It isn't left to investors.",
+   "The current rule has no corpus threshold.",
+   null
+  ],
+  "cite": "AIF Regs 2012, Reg 20(11)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 20(11)",
+  "q1": "The Sponsor or Manager of the Alternative Investment Fund shall appoint a Custodian registered with the Board for safekeeping of the securities of the Alternative Investment Fund",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 3,
+  "ref": "DOM/AIF/862",
+  "title": "One director too many",
+  "facts": [
+   [
+    "Custodian",
+    "An associate of the AIF's manager"
+   ],
+   [
+    "Manager's net worth",
+    "₹25,000 crore"
+   ],
+   [
+    "Boards",
+    "One person sits on both"
+   ]
+  ],
+  "q": "Can the associate be the AIF's custodian?",
+  "opts": [
+   "No. They can't have common directors",
+   "Yes. The net worth test is met",
+   "Yes, if that director abstains from related votes",
+   "No. An associate can never be custodian"
+  ],
+  "ans": 0,
+  "why": "An associate can act as custodian only when all the listed conditions are met. One is that the custodian and the sponsor or manager have no common directors.",
+  "no": [
+   null,
+   "Net worth is only one of five conditions.",
+   "The condition is no common directors. Abstaining doesn't meet it.",
+   "An associate can act if all the conditions are met."
+  ],
+  "cite": "AIF Regs 2012, Reg 20(11A)(d)",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Alternative Investment Funds) Regulations, 2012, Regulation 20(11A)(d)",
+  "q1": "the custodian and the Sponsor or Manager of the Alternative Investment Fund do not have common directors;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 2
+ },
+ {
+  "d": 1,
+  "ref": "DOM/PMS/871",
+  "title": "Advice only",
+  "facts": [
+   [
+    "Portfolio manager",
+    "Gives only advisory services"
+   ],
+   [
+    "Client securities",
+    "Never managed or administered by it"
+   ],
+   [
+    "Question from client",
+    "\"Who is your custodian?\""
+   ]
+  ],
+  "q": "Must this portfolio manager appoint a custodian?",
+  "opts": [
+   "Yes. Every portfolio manager must",
+   "Yes, once it has more than 50 advisory clients",
+   "No. Advisory-only managers are exempt",
+   "No, but only for its first year"
+  ],
+  "ans": 2,
+  "why": "Portfolio managers must appoint a custodian for the securities they manage or administer, but not if they provide only advisory services. The 2026 regulations keep this rule from 1 April 2027.",
+  "no": [
+   "The general rule has an exception for advisory-only managers.",
+   "There is no client-count test.",
+   null,
+   "The exemption isn't limited in time."
+  ],
+  "cite": "PMS Regs 2020, Reg 26, first proviso",
+  "ch": "CUS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2020, Regulation 26, first proviso",
+  "q1": "Provided that this regulation shall not apply to a portfolio manager who provides only advisory services",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
  }
 ]

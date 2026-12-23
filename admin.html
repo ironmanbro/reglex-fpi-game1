@@ -16,6 +16,7 @@ th,td{padding:6px 8px;border-bottom:1px solid #2a2418;text-align:left;font-size:
 <form id="f"><input id="k" type="password" placeholder="Admin key" autocomplete="off" required> <label class="note">min answers per card <input id="min" type="number" min="1" value="5" style="width:70px"></label> <button>Load</button></form>
 <p class="err" id="e" role="status"></p><p class="note" id="sum"></p>
 <div id="tools" hidden><button class="g" id="dl" type="button">Download fix list (CSV)</button></div>
+<h2>Who is playing (last 30 days)</h2><div class="wrap" id="who"></div>
 <h2>Cards players get wrong most often</h2><p class="note">Flags: <span class="flag">Key may be wrong</span> a wrong option is chosen more often than the marked answer. <span class="flag w">Strong distractor</span> one wrong option gets over half the picks. Check the quoted rule before changing anything.</p><div class="wrap" id="hard"></div>
 <h2>Problem reports</h2><div class="wrap" id="rep"></div>
 <script src="config.js"></script>
@@ -45,8 +46,15 @@ async function load(){$("e").textContent="";
       :'<p class="note">No card has that many answers yet. Lower the minimum, or wait for more rounds.</p>';
     $("rep").innerHTML=r.length?"<table><tr><th>When</th><th>Card</th><th>Reason</th><th>Note</th><th>Status</th></tr>"+r.map(x=>{if(x.status==="open")FIX.push([x.ref,"report",x.reason,x.note]);
       return `<tr class="${x.status!=="open"?"dim":""}"><td>${esc((x.created_at||"").slice(0,16).replace("T"," "))}</td><td>${esc(x.ref)}${cardInfo(x.ref)}</td><td>${esc(x.reason)}</td><td>${esc(x.note)}</td><td><select data-id="${x.id}">${["open","fixed","dismissed"].map(s=>`<option ${s===x.status?"selected":""}>${s}</option>`).join("")}</select></td></tr>`;}).join("")+"</table>":'<p class="note">No reports yet.</p>';
-    $("tools").hidden=false;
+    $("tools").hidden=false;stats();
   }catch(x){$("e").textContent=/not_admin/.test(x.message)?"Wrong key.":"Could not load: "+x.message;}}
+const tbl=(h,rows)=>"<table><tr>"+h.map(x=>`<th>${x}</th>`).join("")+"</tr>"+rows.map(r=>"<tr>"+r.map(x=>`<td>${esc(x)}</td>`).join("")+"</tr>").join("")+"</table>";
+const pct=(a,b)=>b?Math.round(100*a/b)+"%":"-";
+async function stats(){try{const s=await rpc("admin_stats",{p_key:KEY,p_days:30});
+    $("who").innerHTML=s.players?tbl(["Players","Finished a round","Came back another day","Rounds","Rounds finished"],[[s.players,s.finished_players+" ("+pct(s.finished_players,s.players)+")",s.returned+" ("+pct(s.returned,s.players)+")",s.rounds,s.finished_rounds+" ("+pct(s.finished_rounds,s.rounds)+")"]])
+      +tbl(["Works in","Players","Rounds","Finished"],s.roles.map(x=>[({custody:"Custody/DDP",global:"Global custodian/FPI",fund:"Fund/broker/adviser",learn:"Just learning"})[x.role]||x.role,x.players,x.rounds,x.finish_pct+"%"]))
+      +tbl(["Day (India)","Players","Rounds","Finished"],s.daily.map(x=>[x.day,x.players,x.rounds,x.finished])):'<p class="note">No rounds in the last 30 days.</p>';
+  }catch(x){$("who").innerHTML='<p class="note">'+(/http_404|admin_stats/.test(x.message)?"Run supabase/stats.sql once to see this.":"Could not load: "+esc(x.message))+"</p>";}}
 $("f").onsubmit=async e=>{e.preventDefault();KEY=$("k").value;await loadBank();load();};
 document.addEventListener("change",async e=>{const s=e.target;if(s.dataset&&s.dataset.id){try{await rpc("admin_set_report",{p_key:KEY,p_id:+s.dataset.id,p_status:s.value});load();}catch(x){$("e").textContent="Could not save: "+x.message;}}});
 $("dl").onclick=()=>{const t="﻿"+[["ref","source","what","detail"],...FIX].map(r=>r.map(csvq).join(",")).join("\r\n"),a=document.createElement("a");a.href=URL.createObjectURL(new Blob([t],{type:"text/csv"}));a.download="reglex-fix-list.csv";document.body.appendChild(a);a.click();a.remove();};

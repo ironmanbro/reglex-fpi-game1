@@ -11,7 +11,7 @@ L = "ABCD"
 COLS = [
  ("ref",16,"Unique ID, e.g. ONB/CAT/105. Never reuse an ID."),
  ("status",10,"live = shown to players · draft = waiting for review · retired = rule changed, hidden"),
- ("chapter",10,"II, III, IV, V, VI, FEE, SW (SWAGAT-FI) or GS (GS-FPI)"),
+ ("chapter",10,"II, III, IV, V, VI, FEE, SW (SWAGAT-FI), GS (GS-FPI) or CUS (domestic custody)"),
  ("difficulty",11,"1 = Easy, 2 = Medium, 3 = Hard"),
  ("title",34,"Short case title shown on the file card"),
 ]
@@ -134,7 +134,7 @@ def dv(formula, colname, prompt):
     v=DataValidation(type="list", formula1=formula, allow_blank=True, showErrorMessage=True, errorTitle="Not allowed", error=prompt)
     v.add(f"{col(colname)}2:{col(colname)}{maxr}"); ws.add_data_validation(v)
 dv('"live,draft,retired"','status','Choose live, draft or retired.')
-dv('"II,III,IV,V,VI,FEE,SW,GS"','chapter','Choose a chapter code.')
+dv('"II,III,IV,V,VI,FEE,SW,GS,CUS"','chapter','Choose a chapter code.')
 dv('"1,2,3"','difficulty','Choose 1, 2 or 3.')
 dv('"A,B,C,D"','answer','Choose A, B, C or D.')
 dv('"Y"','verify','Y or leave blank.')
@@ -158,7 +158,7 @@ hdrs=["Chapter","Live","Draft","Retired","Live Easy","Live Medium","Live Hard"]
 sm.column_dimensions['H'].width=12
 for j,hname in enumerate(hdrs):
     c=sm.cell(5,2+j,hname); c.font=Font(name=F,bold=True,color="FFFFFF"); c.fill=hdr_fill
-chapters=[("II","Ch II · Registration of FPIs"),("III","Ch III · Approval of DDPs"),("IV","Ch IV · Investment conditions"),("V","Ch V · FPI obligations"),("VI","Ch VI · DDP obligations"),("FEE","2nd Schedule · Fees"),("SW","SWAGAT-FI"),("GS","GS-FPI")]
+chapters=[("II","Ch II · Registration of FPIs"),("III","Ch III · Approval of DDPs"),("IV","Ch IV · Investment conditions"),("V","Ch V · FPI obligations"),("VI","Ch VI · DDP obligations"),("FEE","2nd Schedule · Fees"),("SW","SWAGAT-FI"),("GS","GS-FPI"),("CUS","Domestic custody")]
 Q="Questions!"
 chc=f"{Q}${col('chapter')}$2:${col('chapter')}${maxr}"; stc=f"{Q}${col('status')}$2:${col('status')}${maxr}"; dfc=f"{Q}${col('difficulty')}$2:${col('difficulty')}${maxr}"
 r=6
