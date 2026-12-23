@@ -11,6 +11,7 @@ AREAS = [  # chapter, slug, title, one-line summary
  ("FDI", "fdi-rules", "FDI rules for custody and operations teams", "What counts as FDI, pricing, payment, RBI reporting forms and switching an FPI holding to FDI."),
  ("FVC", "fvci-rules", "FVCI rules", "Registration through a depository participant, custodian duties, investment split, fees and records."),
  ("RTE", "fpi-fdi-or-fvci", "FPI, FDI or FVCI: which route?", "How to tell the foreign investment routes into India apart, with worked cases."),
+ ("PMS", "pms-rules", "Portfolio management (PMS) rules from 1 April 2027", "SEBI's 2026 portfolio manager regulations: minimum investment, custodian, client accounts, fees, PRIM and reports. In force from 1 April 2027."),
  ("II", "fpi-registration", "FPI registration and categories", "Who can register as a foreign portfolio investor, Category I and II, KYC and beneficial owners."),
  ("III", "ddp-approval", "Approval of designated depository participants", "Who can be a DDP and how SEBI approves one."),
  ("IV", "fpi-investment-limits", "FPI investment conditions and limits", "What FPIs can buy, the 10% limit, investor groups and offshore derivative instruments."),

@@ -6,7 +6,7 @@
 
 ## What it does
 
-- **Case files** built from public SEBI and RBI material, covering Chapters II–VI and the Second Schedule of the SEBI (FPI) Regulations 2019, plus SWAGAT-FI, GS-FPI, 44 domestic custody cases, and mutual fund, AIF, IPO, FDI and FVCI cases.
+- **Case files** built from public SEBI and RBI material, covering Chapters II–VI and the Second Schedule of the SEBI (FPI) Regulations 2019, plus SWAGAT-FI, GS-FPI, 44 domestic custody cases, and mutual fund, AIF, PMS, IPO, FDI and FVCI cases.
 - **Adaptive difficulty:** a right answer brings a harder case (Easy → Medium → Hard); a wrong answer an easier one. Rounds of 10, 15, 20 or 25.
 - **After every answer:** why the right option is right, why each other option is wrong, and **the exact wording of the regulation** behind it.
 - **Look back during a round:** revisit earlier answers read-only; answers are locked.
@@ -41,14 +41,14 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 - **Roles** (optional): Custody/DDP, Global custodian/FPI, Fund/broker/adviser, Just learning. In Classic and Blitz the role's topics are drawn twice as often (`ROLE_TOPICS` in `index.html`). A first-time player's first two files are Rookie.
 - **Coming back**: the daily set turns over at midnight India time. The first result of each day is kept on the device (`cdl-days`, 14 days) and shown on the start card. "Remind me on weekdays" downloads a calendar file; nothing is sent anywhere.
 - **One area**: "Practise one area", or a link such as `?area=CUS` (codes are the keys of `CH`).
-- **Products**: seven cards on the home page (FPI, FDI, FVCI, MF, AIF, PMS, IPO), each with its own page and link, such as `?product=mf`. `PRODUCTS` in `index.html` decides which files belong to each; a file can sit in more than one. The first round on a product is five of its easiest files. `cdl-prod` counts finished rounds per product on the device. "Which route?" (`?product=route`) is a mixed round under the seven cards. PMS is marked "Coming next" until its files are written on the 2026 regulations.
+- **Products**: seven cards on the home page (FPI, FDI, FVCI, MF, AIF, PMS, IPO), each with its own page and link, such as `?product=mf`. `PRODUCTS` in `index.html` decides which files belong to each; a file can sit in more than one. The first round on a product is five of its easiest files. `cdl-prod` counts finished rounds per product on the device. "Which route?" (`?product=route`) is a mixed round under the seven cards. PMS cases (chapter `PMS`) use the 2026 regulations; `newRules()` labels them "from 1 April 2027" and drops the label on that day.
 - **Glossary**: `GLOSSARY` in `index.html`; every entry has its source. Add a term only with one.
 - **Database**: run `supabase/first5.sql` once, before deploying. It allows 5-file rounds and stores an anonymous device id and role.
 - **Visits**: put a Cloudflare Web Analytics token in `config.js` (`cfAnalyticsToken`). Empty means no beacon.
 
 ## Adding cases and rebuilding
 
-1. Put the cases in `tools/data/<name>.py` (see `domestic.py`, or `release2.py`, which places the right answers evenly for you), then `python3 -I tools/add_cases.py <name>`.
+1. Put the cases in `tools/data/<name>.py` (see `domestic.py`, or `release3.py`, which places the right answers evenly for you), then `python3 -I tools/add_cases.py <name>`.
 2. Check quotes against the source text: `python3 -I tools/check_quotes.py <name> <folder of .txt files>`.
 3. Rebuild: `cd tools && python3 build_question_bank.py`, then from the root `python3 -I tools/sync_fallback.py` and `python3 -I tools/build_learn.py`.
 
@@ -87,7 +87,7 @@ The start screen shows how many live questions loaded and names any skipped rows
 - [SEBI Guidelines for Custodians, circular HO/19/(1)2025-AFD-FPICELL/I/5928/2026 of 4 March 2026](https://www.sebi.gov.in/sebi_data/attachdocs/mar-2026/1772622419912.pdf)
 - [SEBI (Mutual Funds) Regulations 2026](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792659909505.pdf), Regulation 13
 - [SEBI (AIF) Regulations 2012](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1792668513871.pdf), Regulation 20(11) and (11A)
-- [SEBI (Portfolio Managers) Regulations 2020](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1786956716890.pdf), Regulation 26. **Recheck the PMS cases by 1 April 2027**, when the [2026 regulations](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791802492923.pdf) take over.
+- [SEBI (Portfolio Managers) Regulations 2020](https://www.sebi.gov.in/sebi_data/attachdocs/aug-2026/1786956716890.pdf), Regulation 26. **By 1 April 2027 move `DOM/PMS/871` to Regulation 19** and recheck chapter PMS against any SEBI circulars, when the [2026 regulations](https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791802492923.pdf) take over.
 - SEBI Operational Guidelines for FPIs, DDPs and EFIs (2019; since folded into the FPI Master Circular of 30 May 2024)
 - SEBI circular HO/19/34/14(5)2025-AFD-POD2/I/2703/2026, 16 January 2026 (SWAGAT-FI)
 - CDSSF SOP for Registration as SWAGAT-FI, updated 27 May 2026

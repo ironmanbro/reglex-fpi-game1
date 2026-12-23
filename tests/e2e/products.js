@@ -40,7 +40,12 @@ for(const [k,re] of [['ipo',/Initial public/],['fvci',/venture/i],['fdi',/direct
 {const p=await open('/?product=route');ok('link opens the which-route round',/Which route/.test(await p.textContent('#prodT'))&&await p.evaluate(()=>['FPI','FDI','FVCI'].every(k=>document.querySelector('.flow').textContent.includes(k))));await p.click('#prodPlay');await playing(p);
  const s=await finish(p);ok('which-route first round: five easy files',s.length===5&&s.every(x=>x.d===1&&(x.ch==='RTE'||/^(FDI|MON)/.test(x.ref))),JSON.stringify(s));ok('end button reads well',(await p.textContent('#prodAgain'))==='Another route round',await p.textContent('#prodAgain'));await p.context().close();}
 {const p=await open('/?product=fdi');ok('FDI page says new rules are only a draft',/draft/.test(await p.textContent('.prodnews')));await p.context().close();}
-{const p=await open('/?product=pms');ok('PMS says it is coming and has no play button',/1 April 2027/.test(await p.textContent('.product'))&&!await p.$('#prodPlay')&&await p.isVisible('#prodBack'));await p.context().close();}
+/* PMS: playable now, and every file says from when its rules apply, until they do */
+{const p=await open('/?product=pms');ok('PMS page says the rules start on 1 April 2027',/1 April 2027/.test(await p.textContent('.prodnews')));ok('PMS has 36 files',await p.evaluate(()=>CASES.filter(c=>inArea(c,'P:PMS')).length)===36);
+ await p.click('#prodPlay');await playing(p);const r=await p.evaluate(()=>{const n=k=>{const d=document.createElement('div');d.innerHTML=folderHTML(CASES.find(k),null,[],false);return !!d.querySelector('.newrule');};
+  const real=Date.now,a=n(c=>c.ch==='PMS'),b=n(c=>c.ch==='MF');Date.now=()=>Date.parse('2027-03-31T18:29:00Z');const x=n(c=>c.ch==='PMS');Date.now=()=>Date.parse('2027-03-31T18:31:00Z');const y=n(c=>c.ch==='PMS');Date.now=real;return [a,b,x,y].join();});
+ ok('label on PMS files only, gone at midnight India time on 1 April',r==='true,false,true,false',r);
+ const s=await finish(p);ok('PMS first round: five easy files',s.length===5&&s.every(x=>x.d===1&&(x.ch==='PMS'||x.ref==='DOM/PMS/871')),JSON.stringify(s));await p.context().close();}
 {const p=await open('/?product=%3Cb%3E');ok('an unknown product is ignored',await p.isVisible('#quick')&&!p.errs.length);await p.context().close();}
 /* pause and continue keeps the product */
 {const p=await open('/?product=aif');await p.click('#prodPlay');await playing(p);const r=await p.evaluate(()=>{pauseRound();S.screen='intro';render();return resumeRound()+S.chOnly+S.easy;});ok('a saved product round comes back',r==='okP:AIFtrue',r);await p.context().close();}
