@@ -1,4 +1,4 @@
-/* Extra ways to learn: Stamp It, Redacted, A Day on the Desk, learning paths, what changed, numbers wall, case map.
+/* Extra ways to learn: Stamp It, Redacted, A Day on the Desk, Trade Desk, learning paths, what changed, numbers wall, case map.
    Loaded before the main script in index.html and uses its helpers ($, esc, CASES, S, render, begin...) only when called.
    Nothing here touches career rank or the round saved on the server: scores stay on this device. */
 const MODES=(()=>{
@@ -15,6 +15,24 @@ const MODES=(()=>{
   /* a file missed here joins "Review my misses", exactly as in a normal round */
   function miss(ref){const m=memGet();m.cm=m.cm||{};const x=m.cm[ref]||{w:0,r:0};x.w++;x.r=0;x.d=Date.now()+DAY;m.cm[ref]=x;memSet(m);}
 
+  /* ---- files kept for one mode, so that classic rounds don't use them up first ----
+     "redact" and "desk": the files their content is written on. "daily": 30 days of five. "stamp": yes or no files.
+     Any mode may still deal them once nothing else is left (see freshest in index.html). */
+  let hold=null,holdOf=null,daily=null;
+  function holds(){
+    if(holdOf===CASES)return hold;
+    hold=new Map();holdOf=CASES;daily=null;if(CASES.length<400)return hold;
+    D.nums.forEach(n=>hold.set(n[0],"redact"));D.days.forEach(d=>d.mails.forEach(m=>hold.set(m.ref,"desk")));
+    const order=k=>CASES.filter(c=>!hold.has(c.ref)&&c.t!==SEC).map(c=>[hash32(k+c.ref),c]).sort((a,b)=>a[0]-b[0]||(a[1].ref<b[1].ref?-1:1)).map(x=>x[1]);
+    /* a first round on a product starts with five easy files: always leave it those */
+    const easy=PRODUCTS.map(x=>({has:x.has,n:CASES.filter(c=>c.d===1&&x.has(c)&&!hold.has(c.ref)).length})),spare=c=>{if(c.d>1)return true;const a=easy.filter(x=>x.has(c));if(a.some(x=>x.n<=5))return false;a.forEach(x=>{x.n--;});return true;};
+    const o=order("daily-"),L=[[1,60],[2,60],[3,30]].map(([d,n])=>{const a=[];for(const c of o)if(a.length<n&&c.d===d&&spare(c))a.push(c);return a;});
+    if(L[0].length===60&&L[1].length===60&&L[2].length===30){daily=L;L.flat().forEach(c=>hold.set(c.ref,"daily"));}
+    const v={Yes:0,No:0};order("stamp-").forEach(c=>{const x=verdict(c);if(x&&v[x]<45&&spare(c)){v[x]++;hold.set(c.ref,"stamp");}});
+    return hold;
+  }
+  const holder=ref=>holds().get(ref)||"",dailySet=()=>{holds();return daily;};
+
   /* ---- open a screen: these need the full question bank, never the small built-in set ---- */
   async function open(screen,arg){
     if(S.loading)return;const mine=S;mine.loading=true;const from=S.screen;
@@ -28,7 +46,7 @@ const MODES=(()=>{
   function home(){stopClock();S.screen="intro";render();window.scrollTo({top:0});}
   /* asked by the Home button; false keeps the player here */
   async function leave(){
-    const live=(S.screen==="stamp"&&run&&!run.over)||(S.screen==="redact"&&red&&red.log.length&&!red.over);
+    const live=(S.screen==="stamp"&&run&&!run.over)||(S.screen==="redact"&&red&&red.log.length&&!red.over)||(S.screen==="trade"&&shift&&shift.log.length&&!shift.over);
     if(!live)return true;
     const was=run&&run.paused;if(run)run.paused=true;
     const id=await askDialog({title:"Leave this round?",body:"Your score for this round will be lost.",choices:[{id:"leave",label:"Leave round"},{id:"keep",label:"Keep playing",primary:true}],cancelId:"keep"});
@@ -37,6 +55,7 @@ const MODES=(()=>{
   }
 
   /* ================= Stamp It ================= */
+  const AGAIN="You have now met every file this game can use, so some of these came round again.";
   let run=null,clock=null;
   function stopClock(){clearInterval(clock);clock=null;}
   const AUX=/^(is|are|can|may|does|do|did|must|will|should|has|have|would)\b/i,COND=/\b(unless|only if|provided|subject to|except)\b/i;
@@ -47,14 +66,15 @@ const MODES=(()=>{
   function stampNext(){
     const r=run,l=r.log.slice(-2).map(x=>x.v),same=l.length===2&&l[0]===l[1]?l[0]:"";
     let v=Math.random()<.5?"Yes":"No";if(same&&Math.random()<.6)v=same==="Yes"?"No":"Yes";
-    const seen=new Set(r.recent),fresh=a=>a.filter(c=>!r.used.has(c.ref));
+    const fresh=a=>a.filter(c=>!r.used.has(c.ref));
     let a=fresh(r.pool[v]);if(!a.length)a=fresh(r.pool[v==="Yes"?"No":"Yes"]);if(!a.length)return end("stamp");
-    const b=a.filter(c=>!seen.has(c.ref));if(b.length)a=b;
-    r.c=a[Math.floor(Math.random()*a.length)];r.used.add(r.c.ref);r.wrong=null;r.busy=false;stampCard();
+    if(a.every(c=>isMet(c.ref))){const o=fresh(r.pool[v==="Yes"?"No":"Yes"]);if(o.some(c=>!isMet(c.ref)))a=o;}   /* a new file matters more than an even mix */
+    const f=new Set(freshest(a.map(c=>c.ref),"stamp"));a=a.filter(c=>f.has(c.ref));
+    r.c=a[Math.floor(Math.random()*a.length)];if(isMet(r.c.ref))r.again=true;r.used.add(r.c.ref);meet(r.c.ref);r.wrong=null;r.busy=false;stampCard();
   }
   function stampStart(){
-    const m=read("cdl-stamp",{});stopClock();
-    run={left:ROUND_MS,at:performance.now(),paused:false,log:[],streak:0,top:0,used:new Set(),recent:m.recent||[],pool:stampPool(),over:false};
+    stopClock();
+    run={left:ROUND_MS,at:performance.now(),paused:false,log:[],streak:0,top:0,used:new Set(),pool:stampPool(),over:false};
     S.screen="stamp";render();window.scrollTo({top:0});
     clock=setInterval(()=>{const now=performance.now(),d=Math.min(250,now-run.at);run.at=now;   /* a hidden tab barely moves the clock */
       if(S.screen!=="stamp"){stopClock();return;}
@@ -106,9 +126,9 @@ const MODES=(()=>{
   function end(which){
     stopClock();
     if(which==="stamp"){const n=run.log.filter(x=>x.ok).length,m=read("cdl-stamp",{});run.over=true;run.first=!m.best;run.newBest=n>(m.best||0);
-      save("cdl-stamp",{best:Math.max(m.best||0,n),recent:[...run.log.map(x=>x.ref).reverse(),...(m.recent||[])].slice(0,80)});if(run.log.length)streakBump();go("stampend");}
+      save("cdl-stamp",{best:Math.max(m.best||0,n)});if(run.log.length)streakBump();go("stampend");}
     else{const n=red.log.filter(x=>x.ok).length,m=read("cdl-redact",{});red.over=true;red.newBest=n>(m.best||0);
-      save("cdl-redact",{best:Math.max(m.best||0,n),recent:[...red.log.map(x=>x.ref),...(m.recent||[])].slice(0,30)});streakBump();go("redactend");}
+      save("cdl-redact",{best:Math.max(m.best||0,n)});streakBump();go("redactend");}
   }
   /* the list of files at the end of any extra mode, each with its rule */
   function filesHTML(log){return `<ol class="revlist">${log.map((h,i)=>{const c=byRef(h.ref);return c?`<li class="revitem"><details><summary><span class="rnum">${i+1}</span><span class="rmark ${h.ok?"ok":"bad"}">${h.ok?"Right":"Missed"}</span><span class="rtitle">${esc(c.title)}</span><span class="rmeta">${esc(CH[c.ch]||c.ch)} · ${esc(c.ref)}</span></summary>
@@ -116,7 +136,7 @@ const MODES=(()=>{
   function stampEnd(){
     if(!run)return stampIntro();const n=run.log.filter(x=>x.ok).length,b=read("cdl-stamp",{}).best||0;
     $("game").innerHTML=`<section class="panel report"><div class="eyebrow">Stamp It</div><h2>${n} right in a minute</h2>
-      <p>${run.log.length?`You stamped ${run.log.length} file${run.log.length>1?"s":""}${run.top>1?", with a best streak of "+run.top:""}. `:"No files stamped this time. "}${run.newBest&&!run.first?"That is your best yet.":b>n?"Your best is "+b+".":""}${n<run.log.length?" The ones you missed will come back in Review my misses.":""}</p>
+      <p>${run.log.length?`You stamped ${run.log.length} file${run.log.length>1?"s":""}${run.top>1?", with a best streak of "+run.top:""}. `:"No files stamped this time. "}${run.newBest&&!run.first?"That is your best yet.":b>n?"Your best is "+b+".":""}${n<run.log.length?" The ones you missed will come back in Review my misses.":""}${run.again?" "+AGAIN:""}</p>
       <div class="row"><button class="btn" type="button" id="sagain">Play again</button><button class="btn ghost" type="button" data-m="home">Home</button></div></section>
       ${run.log.length?`<section class="panel review"><h2>Your files</h2>${filesHTML([...run.log].sort((a,b)=>a.ok-b.ok))}</section>`:""}`;
     $("sagain").onclick=stampStart;
@@ -133,12 +153,13 @@ const MODES=(()=>{
   }
   const numQuote=n=>{const c=byRef(n[0]);return c&&c.law&&c.law[0]&&c.law[0][1].includes(n[1])?c.law[0][1]:"";};
   function redactStart(){
-    const rec=new Set(read("cdl-redact",{}).recent||[]),all=shuffle(D.nums.filter(numQuote));
-    red={list:[...all.filter(n=>!rec.has(n[0])),...all.filter(n=>rec.has(n[0]))].slice(0,10),i:0,log:[],picked:null,opts:null,over:false};go("redact");
+    const all=shuffle(D.nums.filter(numQuote)),by=new Map(all.map(n=>[n[0],n])),list=[];
+    while(list.length<10&&by.size){const f=freshest([...by.keys()],"redact");if(isMet(f[0])&&list.length>=5&&!isMet(list[0][0]))break;f.slice(0,10-list.length).forEach(r=>{list.push(by.get(r));by.delete(r);});}   /* a short round of new rules beats a full one with repeats */
+    red={list,again:list.some(n=>isMet(n[0])),i:0,log:[],picked:null,opts:null,over:false};go("redact");
   }
   function redactScreen(){
     if(!red||red.over||!red.list.length)return redactIntro();
-    const n=red.list[red.i],c=byRef(n[0]);if(!red.opts)red.opts=shuffle([n[1],...n[2]]);
+    const n=red.list[red.i],c=byRef(n[0]);if(!red.opts){red.opts=shuffle([n[1],...n[2]]);meet(n[0]);}
     const done=red.picked!==null,ok=done&&red.picked===n[1],parts=excerpt(numQuote(n),n[1]).split(n[1]).map(esc);
     const bar=done?`<mark class="lift">${esc(n[1])}</mark>`:`<span class="ink" role="img" aria-label="blacked out">${"█".repeat(8)}</span>`;
     $("game").innerHTML=`<div class="strip">${red.list.map((_,k)=>`<i class="${red.log[k]?(red.log[k].ok?"ok":"bad"):k===red.i?"cur":""}"></i>`).join("")}</div>
@@ -154,13 +175,13 @@ const MODES=(()=>{
   function redactIntro(){
     const m=read("cdl-redact",{});
     $("game").innerHTML=`${back()}<article class="folder startfile" data-tab="Redacted"><h2>Redacted</h2><p class="prodline">Someone has inked out the number in a real regulation. Work out what it says.</p>
-      <ul class="mlist"><li>Ten rules, no clock.</li><li>Every line is quoted from the regulation, circular or guideline itself.</li></ul>
+      <ul class="mlist"><li>Up to ten rules, no clock.</li><li>Every line is quoted from the regulation, circular or guideline itself.</li></ul>
       <div class="row"><button class="btn quick" type="button" id="rgo">Start</button></div><p class="note">${m.best?"Your best: "+m.best+" of 10. ":""}Career rank doesn't change here.</p></article>`;
     $("rgo").onclick=redactStart;
   }
   function redactEnd(){
     if(!red)return redactIntro();const n=red.log.filter(x=>x.ok).length;
-    $("game").innerHTML=`<section class="panel report"><div class="eyebrow">Redacted</div><h2>${n} of ${red.log.length}</h2><p>${n===red.log.length?"Every number right.":"The rules you missed will come back in Review my misses."}${red.newBest?" That is your best yet.":""}</p>
+    $("game").innerHTML=`<section class="panel report"><div class="eyebrow">Redacted</div><h2>${n} of ${red.log.length}</h2><p>${n===red.log.length?"Every number right.":"The rules you missed will come back in Review my misses."}${red.newBest?" That is your best yet.":""}${red.again?" "+AGAIN:""}</p>
       <div class="row"><button class="btn" type="button" id="ragain">Play again</button><button class="btn ghost" type="button" id="rwall">Open the numbers wall</button><button class="btn ghost" type="button" data-m="home">Home</button></div></section>
       <section class="panel review"><h2>Your rules</h2>${filesHTML([...red.log].sort((a,b)=>a.ok-b.ok))}</section>`;
     $("ragain").onclick=redactStart;$("rwall").onclick=()=>open("wall");
@@ -191,10 +212,10 @@ const MODES=(()=>{
   const dayMs=on=>Date.parse(on+"T00:00:00+05:30"),nice=on=>new Date(dayMs(on)+IST).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric",timeZone:"UTC"});
   const soon=x=>dayMs(x.on)>Date.now();
   function changesScreen(){
-    const live=D.changes.filter(x=>x.refs.some(byRef)),row=x=>{const s=soon(x),n=x.refs.filter(byRef).length,left=Math.ceil((dayMs(x.on)-Date.now())/DAY);
+    const live=D.changes.filter(x=>x.refs.some(byRef)),row=x=>{const s=soon(x),n=x.refs.filter(byRef).length,nw=x.refs.filter(r=>byRef(r)&&!isMet(r)).length,left=Math.ceil((dayMs(x.on)-Date.now())/DAY);
       return `<li class="chg${s?" soon":""}"><p class="chd">${s?"Starts "+nice(x.on)+" · "+(left===1?"tomorrow":"in "+left+" days"):"Since "+nice(x.on)}</p><h3>${esc(x.t)}</h3>
         <div class="ba"><div><span class="lab">${s?"Until then":"Before"}</span><p>${esc(x.was)}</p></div><div class="nw"><span class="lab">${s?"From then":"Now"}</span><p>${esc(x.now)}</p></div></div>
-        <button class="btn ghost small" type="button" data-play="chg:${x.id}">Practise ${n} file${n>1?"s":""}</button></li>`;};
+        <button class="btn ghost small" type="button" data-play="chg:${x.id}">${nw?`Practise ${nw} new file${nw>1?"s":""}`:`Go over ${n===1?"this file":"these "+n+" files"} again`}</button></li>`;};
     const a=live.filter(soon).sort((p,q)=>dayMs(p.on)-dayMs(q.on)),b=live.filter(x=>!soon(x)).sort((p,q)=>dayMs(q.on)-dayMs(p.on));
     $("game").innerHTML=`${back()}<h2 class="mh">What changed</h2><p class="mlede">Recent and upcoming rule changes covered by the case files.</p>
       ${a.length?`<h3 class="msub">Coming up</h3><ul class="chgs">${a.map(row).join("")}</ul>`:""}<h3 class="msub">Already in force</h3><ul class="chgs">${b.map(row).join("")}</ul>`;
@@ -218,15 +239,27 @@ const MODES=(()=>{
     if(!id){$("game").innerHTML=`${back()}<h2 class="mh">Learning paths</h2><p class="mlede">Seven short days, five files a day. Go at your own pace.</p><ul class="mcards">${D.paths.map(p=>{const n=Object.keys(paths()[p.id]||{}).length;return `<li><button type="button" class="mcard" data-path="${p.id}"><b>${esc(p.t)}</b><span>${esc(p.s)}</span><small>${n?n===7?"Finished":n+" of 7 days done":"7 days"}</small></button></li>`;}).join("")}</ul>`;
       document.querySelectorAll("[data-path]").forEach(b=>b.onclick=()=>{S.marg=b.dataset.path;go("paths");});return;}
     const p=D.paths.find(x=>x.id===id),got=paths()[id]||{},nx=p.days.findIndex((_,i)=>!got[i]);
-    $("game").innerHTML=`<div class="mtop"><button class="btn ghost small" type="button" id="pall">← All paths</button></div><h2 class="mh">${esc(p.t)}</h2><p class="mlede">${nx<0?"You have finished this path. Replay any day.":esc(p.s)+"."}</p>
-      <ol class="pdays">${p.days.map((d,i)=>`<li class="${got[i]?"done":i===nx?"next":""}"><span class="pdn">${DAY_NAMES(i)}</span><span class="pdt"><b>${esc(d[0])}</b><small>${got[i]?"Best "+got[i]+" of "+d[1].length:d[1].length+" files"}</small></span><button class="btn${i===nx?"":" ghost"} small" type="button" data-play="path:${id}:${i}" aria-label="${got[i]?"Replay":"Start"} ${DAY_NAMES(i)}, ${esc(d[0])}">${got[i]?"Replay":"Start"}</button></li>`).join("")}</ol>`;
+    $("game").innerHTML=`<div class="mtop"><button class="btn ghost small" type="button" id="pall">← All paths</button></div><h2 class="mh">${esc(p.t)}</h2><p class="mlede">${nx<0?"You have finished this path. Play any day again with new files on the same subject, while there are some.":esc(p.s)+"."}</p>
+      <ol class="pdays">${p.days.map((d,i)=>`<li class="${got[i]?"done":i===nx?"next":""}"><span class="pdn">${DAY_NAMES(i)}</span><span class="pdt"><b>${esc(d[0])}</b><small>${got[i]?"Best "+got[i]+" of "+d[1].length:d[1].length+" files"}</small></span><button class="btn${i===nx?"":" ghost"} small" type="button" data-play="path:${id}:${i}" aria-label="${got[i]?"Play again":"Start"} ${DAY_NAMES(i)}, ${esc(d[0])}">${got[i]?"Play again":"Start"}</button></li>`).join("")}</ol>`;
     $("pall").onclick=()=>{S.marg="";go("paths");};
   }
   /* a fixed list of files plays as a normal round: S.chOnly is "L:" plus one of these codes */
   function refsOf(code){const [k,a,b]=code.replace(/^L:/,"").split(":");
+    const pk=read("cdl-pick",{});if(pk.code===code&&Array.isArray(pk.refs)&&pk.refs.length&&pk.refs.every(byRef))return pk.refs;
+    return base(k,a,b);}
+  function base(k,a,b){
     if(k==="chg"){const x=D.changes.find(x=>x.id===a);return x?x.refs:[];}
     if(k==="path"){const x=D.paths.find(x=>x.id===a);return x&&x.days[+b]?x.days[+b][1]:[];}return [];}
-  function play(ch){S.prevMode=S.mode;S.mode="classic";S.quick=true;begin(ch);}
+  /* what to deal for a path day or a rule change. A file already met is swapped for a new one on the same subject;
+     a rule change has only its own files, so it plays the new ones, or all of them when none is new */
+  function pick(code){
+    const [,k,a,b]=code.split(":"),refs=base(k,a,b).filter(byRef),out=refs.filter(r=>!isMet(r));
+    if(k==="chg")return out.length?out:refs;
+    const tp=new Set(refs.map(r=>topicOf(byRef(r)))),chs=new Set(refs.map(r=>byRef(r).ch)),later=new Set(D.paths.flatMap(p=>p.days.flatMap(d=>d[1]))),free=f=>shuffle(CASES.filter(c=>f(c)&&!isMet(c.ref)&&!holder(c.ref)&&!later.has(c.ref)&&!refs.includes(c.ref)).map(c=>c.ref));
+    const spare=[...free(c=>tp.has(topicOf(c))),...free(c=>chs.has(c.ch)&&!tp.has(topicOf(c)))];
+    return refs.map(r=>isMet(r)&&spare.length?spare.shift():r);
+  }
+  function play(ch){if(ch.startsWith("L:")&&/^L:(path|chg):/.test(ch))save("cdl-pick",{code:ch,refs:pick(ch)});S.prevMode=S.mode;S.mode="classic";S.quick=true;begin(ch);}
   function backTo(){const c=typeof S.chOnly==="string"&&S.chOnly.startsWith("L:")?S.chOnly.split(":"):null;return !c?null:c[1]==="path"?{t:"Back to the path",s:"paths",a:c[2]}:{t:"Back to what changed",s:"changes"};}
   function finished(){const c=typeof S.chOnly==="string"?S.chOnly.split(":"):[];if(c[1]!=="path"||c[0]!=="L"||S.ended)return;const p=paths();p[c[2]]=p[c[2]]||{};p[c[2]][c[3]]=Math.max(+p[c[2]][c[3]]||0,S.correct)||"0";save("cdl-paths",p);}
 
@@ -268,7 +301,7 @@ const MODES=(()=>{
   function deskPick(i){
     if(!desk||desk.sent!==null)return;const fu=desk.stage==="late",m=fu?null:deskDay().mails[desk.pos],o=(fu?LATER[desk.late.eff].a:m.a)[i],e=fu?o[1]:EFF[o[1]];
     desk.sent=i;desk.trust=clamp(desk.trust+e.trust);desk.risk=clamp(desk.risk+e.risk);
-    const ok=fu?i===0:o[1]==="ok";if(!fu){desk.log.push({eff:o[1],ref:m.ref});if(!ok)miss(m.ref);}
+    const ok=fu?i===0:o[1]==="ok";if(!fu){desk.log.push({eff:o[1],ref:m.ref});meet(m.ref);if(!ok)miss(m.ref);}
     if(ok)SND.ok(0);else SND.bad();deskScreen();const d=document.querySelector(".debrief");if(d)d.scrollIntoView({block:"nearest",behavior:calm()?"auto":"smooth"});
   }
   function deskAdvance(){
@@ -294,20 +327,77 @@ const MODES=(()=>{
     $("dmenu").onclick=()=>{desk=null;go("deskmenu");};
   }
 
+  /* ================= Trade Desk =================
+     Tickets come from tickets.js. A rule you get wrong comes back later in the shift with new numbers. */
+  let shift=null;const SHIFT=8,BACK=2;
+  const deskKey=k=>Object.prototype.hasOwnProperty.call(TICKETS.DESKS,k)?k:"all";
+  const tkLaw=k=>k.ref?((byRef(k.ref)||{}).law||[]):k.law,tkCite=k=>k.ref?(byRef(k.ref)||{}).cite||"":k.cite;
+  /* every rule on the desk comes up once before any comes up again */
+  function deal(d,n){
+    const m=read("cdl-trade",{}),bags=m.bags||(m.bags={}),ids=TICKETS.ids(d);let bag=(bags[d]||[]).filter(x=>ids.includes(x));const out=[];
+    while(out.length<n){if(!bag.length)bag=shuffle(ids.filter(x=>!out.includes(x)));const last=out.length&&TICKETS._.T.find(t=>t.id===out[out.length-1]).g;
+      let j=d==="all"?bag.findIndex(x=>TICKETS._.T.find(t=>t.id===x).g!==last):0;if(j<0)j=0;out.push(bag.splice(j,1)[0]);}
+    bags[d]=bag;save("cdl-trade",m);return out;
+  }
+  function tradeMenu(){
+    const m=read("cdl-trade",{}),b=m.best||{},SUB={all:"A bit of everything",trade:"Orders, holdings and bid sizes",money:"Settlement, fees and last dates",tax:"Gains, dividends, STT and stamp duty"};
+    $("game").innerHTML=`${back()}<h2 class="mh">Trade Desk</h2><p class="mlede">Eight tickets a shift. Names, amounts and dates are new every time, so learn the rule, not the answer.</p>
+      <ul class="mcards">${Object.keys(TICKETS.DESKS).map(k=>`<li><button type="button" class="mcard" data-desk="${k}"><b>${esc(TICKETS.DESKS[k][0])}</b><span>${SUB[k]}</span><small>${b[k]!==undefined?"Best "+b[k]+" of "+SHIFT:TICKETS.ids(k).length+" kinds of ticket"}</small></button></li>`).join("")}</ul>
+      <p class="note">${m.n?num(m.n)+" tickets worked so far. ":""}Every fund and company on a ticket is invented. The tax tickets are for practice, not tax advice. Career rank doesn't change here.</p>`;
+    document.querySelectorAll("[data-desk]").forEach(x=>x.onclick=()=>shiftStart(x.dataset.desk));
+  }
+  const num=n=>Number(n).toLocaleString("en-IN");
+  function shiftStart(d){d=deskKey(d);shift={d,q:deal(d,SHIFT).map(id=>({id})),i:0,log:[],back:0,over:false,k:null,sent:null,order:null};go("trade");}
+  function tradeScreen(){
+    if(!shift||shift.over)return tradeMenu();
+    if(!shift.k){shift.k=TICKETS.build(shift.q[shift.i].id);shift.order=shuffle([0,1,2,3]);}
+    const k=shift.k,sent=shift.sent,done=sent!==null,ok=sent===0,back2=shift.q[shift.i].again,no=shift.i+1;
+    $("game").innerHTML=`<div class="strip">${shift.q.map((_,i)=>`<i class="${shift.log[i]?(shift.log[i].ok?"ok":"bad"):i===shift.i?"cur":""}"></i>`).join("")}</div>
+      <article class="slip${done||calm()?"":" enter"}"><p class="sno1"><span>Ticket ${no} of ${shift.q.length}</span><span>${back2?"Same rule, new numbers":esc(TICKETS.DESKS[shift.d][0])}</span></p><h2>${esc(k.t)}</h2>
+        <dl class="evidence">${k.facts.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl><p class="sq">${esc(k.q)}</p>${done?`<div class="stamp ${ok?"ok":"bad"}">${ok?"Cleared":"Rejected"}</div>`:""}</article>
+      <div class="opts">${shift.order.map((i,j)=>`<button class="opt${done?i===0?" right":i===sent?" wrong":" dim":""}" type="button" data-t="${i}" ${done?"disabled":""}><kbd>${j+1}</kbd><span>${esc(k.opts[i][0])}</span></button>`).join("")}</div>
+      ${done?`<section class="debrief ${ok?"ok":"bad"}"><h3>${ok?"Right":"The answer: "+esc(k.opts[0][0])}</h3>${ok?"":`<p><b>${esc(k.opts[sent][1])}</b></p>`}
+        <h4>How it works out</h4><ol class="work">${k.work.map(w=>`<li>${esc(w)}</li>`).join("")}</ol>${k.note?`<p class="note">${esc(k.note)}</p>`:""}
+        <div class="law"><p class="sec">What the ${k.g==="tax"?"law":"regulation"} says</p>${tkLaw(k).map(([a,t])=>`<p class="lsrc">${esc(a)}</p><blockquote>${mark(t)}</blockquote>`).join("")}${k.fii?`<p class="note">${esc(k.fii)}</p>`:""}</div><span class="cite">Filed under: ${esc(tkCite(k))}</span></section>
+        <div class="nextrow"><button class="btn" type="button" id="tnext">${shift.i+1<shift.q.length?"Next ticket":"End the shift"}</button></div>`:""}`;
+    document.querySelectorAll("[data-t]").forEach(b=>b.onclick=()=>tradePick(+b.dataset.t));
+    if($("tnext")){$("tnext").onclick=tradeNext;$("tnext").focus({preventScroll:true});}
+  }
+  function tradePick(i){
+    if(!shift||shift.sent!==null||!shift.k)return;const ok=i===0,q=shift.q[shift.i];shift.sent=i;shift.log.push({id:q.id,ok,again:!!q.again,t:shift.k.t,a:shift.k.opts[0][0],q:shift.k.q,facts:shift.k.facts});
+    if(!ok&&!q.again&&shift.back<BACK){shift.back++;shift.q.splice(Math.min(shift.q.length,shift.i+3),0,{id:q.id,again:true});}
+    if(ok)SND.ok(0);else SND.bad();const m=read("cdl-trade",{});m.n=(m.n||0)+1;save("cdl-trade",m);
+    tradeScreen();const d=document.querySelector(".debrief");if(d)d.scrollIntoView({block:"nearest",behavior:calm()?"auto":"smooth"});
+  }
+  function tradeNext(){
+    shift.i++;shift.k=null;shift.sent=null;shift.order=null;
+    if(shift.i>=shift.q.length){const n=shift.log.filter(x=>x.ok&&!x.again).length,m=read("cdl-trade",{}),b=m.best||(m.best={});shift.over=true;shift.newBest=b[shift.d]!==undefined&&n>b[shift.d];b[shift.d]=Math.max(b[shift.d]||0,n);save("cdl-trade",m);streakBump();go("tradeend");return;}
+    tradeScreen();window.scrollTo({top:0});
+  }
+  function tradeEnd(){
+    if(!shift)return tradeMenu();const n=shift.log.filter(x=>x.ok&&!x.again).length,ag=shift.log.filter(x=>x.again),fx=ag.filter(x=>x.ok).length;
+    $("game").innerHTML=`<section class="panel report"><div class="eyebrow">Trade Desk · ${esc(TICKETS.DESKS[shift.d][0])}</div><h2>${n} of ${SHIFT} right first time</h2>
+      <p>${ag.length?`${ag.length===1?"One rule":ag.length+" rules"} came back with new numbers, and you got ${ag.length===1?fx?"it right":"it wrong again":fx+" right"}. `:n===SHIFT?"A clean shift. ":""}${shift.newBest?"That is your best on this desk.":""}</p>
+      <div class="row"><button class="btn" type="button" id="tagain">Another shift</button><button class="btn ghost" type="button" id="tmenu">Change desk</button><button class="btn ghost" type="button" data-m="home">Home</button></div></section>
+      <section class="panel review"><h2>Your tickets</h2><ol class="revlist">${[...shift.log].sort((a,b)=>a.ok-b.ok).map((h,i)=>`<li class="revitem"><details><summary><span class="rnum">${i+1}</span><span class="rmark ${h.ok?"ok":"bad"}">${h.ok?"Right":"Missed"}</span><span class="rtitle">${esc(h.t)}</span><span class="rmeta">${h.again?"Same rule, new numbers":""}</span></summary>
+        <div class="rbody"><p>${h.facts.map(([a,b])=>`<b>${esc(a)}:</b> ${esc(b)}`).join("<br>")}</p><p class="rq">${esc(h.q)}</p><p class="rwhy"><b>${esc(h.a)}</b></p></div></details></li>`).join("")}</ol></section>`;
+    $("tagain").onclick=()=>shiftStart(shift.d);$("tmenu").onclick=()=>go("tickets");
+  }
+
   /* ---- home page cards ---- */
-  const ICON={stamp:'<path d="M9 3h6v5l2 5H7l2-5zM5 16h14v3H5z"/>',redact:'<path d="M4 5h16v2H4zM4 10h7v4H4zM13 11h7v2h-7zM4 17h12v2H4z"/>',desk:'<path d="M3 5h18v14H3zm2 3v9h14V8l-7 5z"/>'};
+  const ICON={trade:'<path d="M5 2h14v20l-2.3-1.6L14.4 22 12 20.4 9.6 22l-2.3-1.6L5 22zm3 5v2h8V7zm0 4v2h8v-2zm0 4v2h5v-2z"/>',stamp:'<path d="M9 3h6v5l2 5H7l2-5zM5 16h14v3H5z"/>',redact:'<path d="M4 5h16v2H4zM4 10h7v4H4zM13 11h7v2h-7zM4 17h12v2H4z"/>',desk:'<path d="M3 5h18v14H3zm2 3v9h14V8l-7 5z"/>'};
   const icon=k=>`<svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor">${ICON[k]}</svg>`;
   function playCards(){
-    const s=read("cdl-stamp",{}).best,r=read("cdl-redact",{}).best,k=deskLoad();
-    return `<section class="gmodes" aria-label="Quick games"><span class="lab">Quick games</span><div class="grow">${[["stamp","Stamp It","Yes or no? 60 seconds",s?"Best "+s:""],["redact","Redacted","Find the hidden number",r?"Best "+r+" of 10":""],["deskmenu","A Day on the Desk","Run the inbox, 9 to 5",k?"Continue":""]].map(([m,t,d,b])=>`<button class="gcard" type="button" data-mode="${m}">${icon(m==="deskmenu"?"desk":m)}<span><b>${t}</b><small>${d}${b?" · "+b:""}</small></span></button>`).join("")}</div></section>`;
+    const s=read("cdl-stamp",{}).best,r=read("cdl-redact",{}).best,k=deskLoad(),t=(read("cdl-trade",{}).best||{}).all;
+    return `<section class="gmodes" aria-label="Quick games"><span class="lab">Quick games</span><div class="grow">${[["tickets","Trade Desk","Orders, settlements and tax",t!==undefined?"Best "+t+" of 8":""],["stamp","Stamp It","Yes or no? 60 seconds",s?"Best "+s:""],["redact","Redacted","Find the hidden number",r?"Best "+r+" of 10":""],["deskmenu","A Day on the Desk","Run the inbox, 9 to 5",k?"Continue":""]].map(([m,t,d,b])=>`<button class="gcard" type="button" data-mode="${m}">${icon(m==="deskmenu"?"desk":m==="tickets"?"trade":m)}<span><b>${t}</b><small>${d}${b?" · "+b:""}</small></span></button>`).join("")}</div></section>`;
   }
   function learnCards(){
     const n=D.changes.filter(soon).length,g=paths(),done=Object.values(g).reduce((a,x)=>a+Object.keys(x).length,0);
     return `<ul class="mcards">${[["paths","Learning paths","Seven short days on one subject",done?done+" day"+(done>1?"s":"")+" done":"3 paths"],["changes","What changed","Old rule, new rule, and files to practise",n?n+" coming up":"Up to date"],["wall","Numbers wall","Limits, fees and deadlines on cards",D.nums.length+" cards"],["map","Case map","See which topics you have covered","All areas"]].map(([m,t,d,b])=>`<li><button type="button" class="mcard" data-mode="${m}"><b>${t}</b><span>${d}</span><small>${b}</small></button></li>`).join("")}</ul>`;
   }
 
-  const SCREENS={stamp:stampScreen,stampend:stampEnd,redact:redactScreen,redactend:redactEnd,wall:wallScreen,changes:changesScreen,map:mapScreen,paths:pathsScreen,deskmenu:deskMenu,desk:deskScreen,deskend:deskEnd};
-  const LINKS={stamp:"stamp",redacted:"redact",desk:"deskmenu",paths:"paths",changes:"changes",numbers:"wall",map:"map"};
+  const SCREENS={tickets:tradeMenu,trade:tradeScreen,tradeend:tradeEnd,stamp:stampScreen,stampend:stampEnd,redact:redactScreen,redactend:redactEnd,wall:wallScreen,changes:changesScreen,map:mapScreen,paths:pathsScreen,deskmenu:deskMenu,desk:deskScreen,deskend:deskEnd};
+  const LINKS={trade:"tickets",stamp:"stamp",redacted:"redact",desk:"deskmenu",paths:"paths",changes:"changes",numbers:"wall",map:"map"};
   document.addEventListener("click",e=>{
     const t=e.target.closest&&e.target.closest("[data-mode],[data-m=home],[data-play],[data-file]");if(!t||typeof S==="undefined"||!S)return;
     if(t.dataset.mode){if(t.dataset.mode==="stamp")run=null;if(t.dataset.mode==="redact")red=null;open(t.dataset.mode);}
@@ -318,8 +408,8 @@ const MODES=(()=>{
   document.addEventListener("keydown",e=>{
     if(typeof S==="undefined"||!S||$("dlg")||e.ctrlKey||e.metaKey||e.altKey||e.repeat)return;
     if(S.screen==="stamp"&&run&&!run.over){if(e.key==="ArrowLeft"||e.key.toLowerCase()==="n"){e.preventDefault();stampPick("No");}else if(e.key==="ArrowRight"||e.key.toLowerCase()==="y"){e.preventDefault();stampPick("Yes");}}
-    else if(/^[1-4]$/.test(e.key)){if(S.screen==="redact")redactPick(+e.key-1);else if(S.screen==="desk"&&desk&&desk.sent===null&&desk.order&&desk.order[+e.key-1]!==undefined)deskPick(desk.order[+e.key-1]);}
+    else if(/^[1-4]$/.test(e.key)){if(S.screen==="redact")redactPick(+e.key-1);else if(S.screen==="trade"){if(shift&&shift.order&&shift.sent===null)tradePick(shift.order[+e.key-1]);}else if(S.screen==="desk"&&desk&&desk.sent===null&&desk.order&&desk.order[+e.key-1]!==undefined)deskPick(desk.order[+e.key-1]);}
   });
-  return {has:s=>Object.prototype.hasOwnProperty.call(SCREENS,s),render:s=>SCREENS[s](),open,leave,refsOf,backTo,finished,mark,playCards,learnCards,LINKS,go,
-    _test:{verdict,stampPool,excerpt,numQuote,run:()=>run,red:()=>red,desk:()=>desk,end}};
+  return {holder,dailySet,has:s=>Object.prototype.hasOwnProperty.call(SCREENS,s),render:s=>SCREENS[s](),open,leave,refsOf,backTo,finished,mark,playCards,learnCards,LINKS,go,
+    _test:{verdict,stampPool,excerpt,numQuote,run:()=>run,red:()=>red,desk:()=>desk,shift:()=>shift,holds,end}};
 })();

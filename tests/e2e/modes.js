@@ -46,10 +46,11 @@ await p.click('[data-file]');ok('opens the rule',await scr()==='study'&&await p.
 await p.click('[data-g="PMS"]');ok('PMS cards say April 2027',true);await p.click('#wallall');ok('turn all',await p.locator('.wa').count()===await p.locator('[data-w]').count()&&/1 April 2027/.test(await txt('.wall')));ok('no sideways scroll',await wide());
 await p.click('.mtop [data-m=home]');
 /* what changed */
+await p.evaluate(()=>{const m=memGet();delete m.seen;delete m.at;memSet(m);});   /* a clean record, so all three files are new */
 await tab('learn','changes');ok('coming up and in force',await p.locator('.chg').count()===10&&await wide());
-await p.click('[data-play="chg:bonds"]');await p.waitForTimeout(150);ok('practises exactly those files',await p.evaluate(()=>S.screen==='play'&&S.len===3&&MODES.refsOf(S.chOnly).includes(CASES[S.cur].ref)));
+await p.click('[data-play="chg:bonds"]');await p.waitForTimeout(150);ok('practises the new ones among those files',await p.evaluate(()=>S.screen==='play'&&S.len===MODES.refsOf(S.chOnly).length&&S.len>0&&S.len<=3&&MODES.refsOf(S.chOnly).includes(CASES[S.cur].ref)));
 await p.evaluate(()=>pick(S.perm.indexOf(CASES[S.cur].ans)));await p.waitForTimeout(200);await p.click('#homeBtn');await p.click('[data-choice=save]');ok('a list round can be saved',await scr()==='intro');
-await p.evaluate(()=>{const b=document.querySelector('.resumebtns .btn');b.click();});await p.waitForTimeout(400);ok('and carried on',await p.evaluate(()=>S.screen==='play'&&S.chOnly==='L:chg:bonds'&&S.len===3));
+await p.evaluate(()=>{const b=document.querySelector('.resumebtns .btn');b.click();});await p.waitForTimeout(400);ok('and carried on',await p.evaluate(()=>S.screen==='play'&&S.chOnly==='L:chg:bonds'&&S.len===MODES.refsOf(S.chOnly).length));
 for(let i=0;i<3&&await scr()==='play';i++){await p.evaluate(()=>{if(S.picked===null)pick(S.perm.indexOf(CASES[S.cur].ans));});await p.waitForTimeout(80);await p.evaluate(()=>next());await p.waitForTimeout(120);}
 if(await scr()==='play'){await p.evaluate(()=>next());await p.waitForTimeout(150);}
 ok('end screen leads back',await scr()==='end'&&/what changed/i.test(await txt('#listBack')));await p.click('#listBack');ok('back to what changed',await scr()==='changes');

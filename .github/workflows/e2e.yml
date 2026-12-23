@@ -14,4 +14,5 @@ jobs:
       - run: node -e "const s=require('fs').readFileSync('index.html','utf8');const m=[...s.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(x=>x[1]).join('\n');new Function(m)" && echo "inline script parses"
       - run: python3 -I tools/check_bank.py || true
       - run: node tests/check_modes.js
+      - run: node tests/check_tickets.js
       - run: NODE_PATH=$PWD/node_modules tests/e2e/run.sh local

@@ -532,7 +532,7 @@ body{min-height:100vh;min-height:100dvh}
 @media (max-width:960px){body[data-screen=intro] aside.board{display:none}}
 @media (max-width:640px){.prodc>span,.ptag{display:none}.prodrow{grid-template-columns:repeat(auto-fit,minmax(64px,1fr))!important}.prodw>span{display:block}.prodc{padding:8px!important;min-height:58px!important}}
 </style>
-<link rel="stylesheet" href="modes.css?v=1">
+<link rel="stylesheet" href="modes.css?v=2">
 </head>
 <body>
 <div class="wrap">
@@ -583,6 +583,7 @@ body{min-height:100vh;min-height:100dvh}
   <div class="clogin"><h2 id="clogt">What changed in the cases</h2>
     <p class="note" style="margin:0">All cases currently carry the date <b>Dec 2026</b> as their "rules as of" date. If a rule changes, the affected cases are rewritten and listed here.</p>
     <ul class="clog">
+      <li><b>23 Dec 2026</b> New: Trade Desk, with trades, settlements, deadlines and tax worked out from the rules. Files you meet in one mode no longer come up in another until you have met them all. No case changed.</li>
       <li><b>23 Dec 2026</b> New ways to learn: Stamp It, Redacted, A Day on the Desk, learning paths, a list of rule changes, a numbers wall and a case map. They use the existing files. No case changed.</li>
       <li><b>23 Dec 2026</b> Corrected after a second read of the 181 newest files: a startup file no longer suggests that foreign investors may fund an online shop selling its own stock, one PMS file loses a misleading label, one FVCI file has a corrected registration date, and two explanations are clearer.</li>
       <li><b>23 Dec 2026</b> Added 35 files on portfolio management services. They use SEBI's 2026 regulations, which start on 1 April 2027, and say so on the files until then.</li>
@@ -616,7 +617,8 @@ body{min-height:100vh;min-height:100dvh}
   <button class="btn ghost small" id="dclose">Close</button>
 </aside>
 <script src="modes-data.js?v=1"></script>
-<script src="modes.js?v=1"></script>
+<script src="tickets.js?v=1"></script>
+<script src="modes.js?v=2"></script>
 <script>
 const LENGTHS=[10,15,20,25];
 const PTS={1:100,2:200,3:300};
@@ -688,7 +690,14 @@ function planFor(seedStr,plan,elig){
   });
   return {list,perms};
 }
-function dailyPlan(){const key=todayKey();return Object.assign({key},planFor("reglex-"+key,[1,1,2,2,3]));}
+/* the daily five come from their own 30-day set, which the other modes leave alone: same files for everyone, no repeat for 30 days */
+function dailyPlan(key=todayKey()){
+  const L=MODES.dailySet();if(!L)return Object.assign({key},planFor("reglex-"+key,[1,1,2,2,3]));
+  const day=((Math.floor(Date.parse(key+"T00:00:00Z")/864e5)%30)+30)%30,left=L.map(a=>a.slice());let refs=[];
+  for(let i=0;i<=day;i++){const t=new Set();refs=[1,1,2,2,3].map(d=>{const a=left[d-1];let j=a.findIndex(c=>!t.has(topicOf(c)));if(j<0)j=0;const c=a.splice(j,1)[0];t.add(topicOf(c));return c.ref;});}
+  const rnd=rngFrom(hash32("reglex-"+key)),pos=posSeq(5,rnd),list=refs.map(r=>CASES.findIndex(c=>c.ref===r));
+  return {key,list,perms:list.map((k,i)=>permWith(CASES[k].ans,pos[i],rnd))};
+}
 function pickTxt(h,c){return h.picked<0?"(time ran out)":(c.opts[h.picked]||"");}
 function progressHTML(){
   const cs=memGet().cs||{},rows=Object.keys(CH).filter(k=>cs[k]&&cs[k].a>0).map(k=>({k,a:cs[k].a,c:cs[k].c,p:Math.round(100*cs[k].c/cs[k].a)})).sort((x,y)=>x.p-y.p);
@@ -866,6 +875,18 @@ function start(){
 function topicOf(c){return c.ref.split("/").slice(0,2).join("/");}
 function memGet(){try{return JSON.parse(lsGet("cdl-mem")||"{}");}catch(e){return {};}}
 function memSet(m){lsSet("cdl-mem",JSON.stringify(m));}
+/* One record of every file met on this device, in any mode, so that a file met in one mode isn't dealt in another.
+   seen: how often. at: when, as a running number. */
+function meet(ref){const m=memGet();m.seen=m.seen||{};m.at=m.at||{};m.seen[ref]=(m.seen[ref]||0)+1;m.n=(m.n||0)+1;m.at[ref]=m.n;memSet(m);}
+const isMet=ref=>!!(memGet().seen||{})[ref];
+/* narrows a list of refs to the ones to deal from: files never met and not kept for another mode, then any never met,
+   then, only when all have been met, the ones met least often and longest ago */
+function freshest(refs,who){
+  const m=memGet(),n=r=>(m.seen||{})[r]||0,un=refs.filter(r=>!n(r)),own=un.filter(r=>{const h=MODES.holder(r);return !h||h===who;});
+  if(own.length)return own;if(un.length)return un;if(!refs.length)return refs;
+  const lo=Math.min(...refs.map(n)),a=refs.filter(r=>n(r)===lo).sort((x,y)=>((m.at||{})[x]||0)-((m.at||{})[y]||0));
+  return a.slice(0,Math.max(1,Math.ceil(a.length/2)));
+}
 /* topics (first part of a case ref) that each role sees twice as often */
 const ROLE_TOPICS={custody:["DOM","DDO","DDP","KYC","ONB","CMD","SET","MFU","AIF","IPO","FDI","FVC","RTE","PMS"],global:["ONB","KYC","SWG","GSF","FEE","IPO","FDI","FVC","RTE"],fund:["DOM","INV","OBL","MON","CMD","MFU","AIF","IPO","PMS"],learn:[]};
 /* a first-time player's first two files are Rookie */
@@ -895,6 +916,9 @@ function dueHTML(){const n=dueSet().size;return n?`<div class="due"><span><b>${n
 function drawNext(){
   let avail=CASES.map((c,k)=>k).filter(k=>!S.used.includes(k));
   if(S.chOnly&&!S.room){const a=avail.filter(k=>inArea(CASES[k],S.chOnly));if(a.length)avail=a;}
+  if((S.mode==="classic"||S.mode==="blitz")&&!S.room&&!isList(S.chOnly)&&avail.length){
+    const f=new Set(freshest(avail.map(k=>CASES[k].ref),"")),q=new Set(S.used.map(k=>CASES[k].law&&CASES[k].law[0]&&CASES[k].law[0][1]).filter(Boolean));avail=avail.filter(k=>f.has(CASES[k].ref));
+    const b=S.easy?[]:avail.filter(k=>!(CASES[k].law&&CASES[k].law[0]&&q.has(CASES[k].law[0][1])));if(b.length)avail=b;}   /* and not two files on the same line of the rules in one round */
   if(S.easy&&!S.room&&avail.length){const lo=Math.min(...avail.map(k=>CASES[k].d));avail=avail.filter(k=>CASES[k].d===lo);}   /* first round on a product: easiest files first */
   if(S.mode==="saved"){const have=new Set(bmList().map(x=>x.ref)),a=avail.filter(k=>have.has(CASES[k].ref));if(a.length)avail=a;}
   if(S.mode==="review"&&!S.room){const pool=new Set(reviewPool()),due=dueSet();let a=avail.filter(k=>due.has(k));if(!a.length)a=avail.filter(k=>pool.has(k));if(a.length)avail=a;}
@@ -905,7 +929,7 @@ function drawNext(){
   for(let i=0;i<avail.length;i++){r-=ws[i];if(r<=0)return avail[i];}
   return avail[avail.length-1];
 }
-function draw(){const P=S.room?S.room.plan:(S.mode==="daily"||S.mode==="challenge")?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.oath=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();if(!S.room){const m=memGet();m.seen=m.seen||{};const r=CASES[S.cur].ref;m.seen[r]=(m.seen[r]||0)+1;memSet(m);}S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;S.hide=[];S.f5=false;S.fT=false;}
+function draw(){const P=S.room?S.room.plan:(S.mode==="daily"||S.mode==="challenge")?S.daily:null;S.cur=P?P.list[S.used.length]:drawNext();S.used.push(S.cur);S.peeked=false;S.oath=false;S.deadline=Date.now()+BMS();S.qStart=Date.now();meet(CASES[S.cur].ref);S.perm=P?P.perms[S.used.length-1].slice():permWith(CASES[S.cur].ans,S.pos&&S.pos[S.used.length-1]!==undefined?S.pos[S.used.length-1]:Math.floor(Math.random()*4),Math.random);S.picked=null;S.hide=[];S.f5=false;S.fT=false;}
 /* the one-tap daily: everyone is dealt the same five files */
 function quickStart(again){
   if(S.loading||$("dlg"))return;
@@ -933,6 +957,9 @@ async function waitForBank(ch){
   S.quick=false;if(S.prevMode){S.mode=S.prevMode;S.prevMode=null;}
   renderIntro();$("nameErr").textContent="Could not load the question bank. Check your connection and try again.";
 }
+/* a challenge's ten files follow from its seed. When you start one, use the seed with the fewest files you have met */
+const CH_PLAN=[1,1,2,2,2,2,3,3,3,3];
+function freshSeed(){let best=null,low=1e9;const m=memGet().seen||{};for(let i=0;i<25&&low>0;i++){const s=newSeed(),n=planFor("ch-"+s,CH_PLAN).list.reduce((a,k)=>a+(m[CASES[k].ref]?20:0)+(MODES.holder(CASES[k].ref)?1:0),0);if(n<low){low=n;best=s;}}return best;}
 function begin(ch){
   S.chOnly=typeof ch==="string"?ch:null;
   applyBank();
@@ -948,7 +975,7 @@ function begin(ch){
   S.easy=!!prodOf(S.chOnly)&&!prodPlayed()[prodOf(S.chOnly).k];if(S.easy)S.len=Math.min(5,CASES.filter(c=>inArea(c,S.chOnly)).length);
   Object.assign(S,{ll:{f:1,t:1},screen:"play",level:2,used:[],score:0,correct:0,streak:0,hist:[],view:null,rid:newId(),flags:{},promo:null,strikeN:0,strikesOn:lsGet("cdl-strikes")==="1",ended:false,suspended:false,oath:false});
   if(S.mode==="daily"){S.daily=dailyPlan();S.len=S.daily.list.length;}
-  if(S.mode==="challenge"){S.chSeed=S.chIn?S.chIn.seed:newSeed();S.daily=Object.assign({key:S.chSeed},planFor("ch-"+S.chSeed,[1,1,2,2,2,2,3,3,3,3]));S.len=S.daily.list.length;}
+  if(S.mode==="challenge"){S.chSeed=S.chIn?S.chIn.seed:freshSeed();S.daily=Object.assign({key:S.chSeed},planFor("ch-"+S.chSeed,CH_PLAN));S.len=S.daily.list.length;}
   if(S.mode==="review"){const n=reviewPool().length;if(!n){S.mode="classic";$("nameErr").textContent="No missed files to review yet. Play a round first.";return;}S.len=Math.min(S.len,n);}
   if(S.mode==="saved"){const n=bmList().length;if(!n){S.mode="classic";$("nameErr").textContent="No saved files yet.";return;}S.len=Math.min(S.len,n);}
   const casual=S.mode==="classic"||S.mode==="blitz";
@@ -2183,7 +2210,7 @@ start();BANK.ready=loadBank();roomBoot();
       <ul><li>Each extra right answer in a row: <b>+25</b>, up to +100.</li><li>First time you clear a topic: <b>+25</b>.</li><li>No Rulebook before answering, on Detective and Inspector files: <b>+50</b>.</li></ul>`},
     {t:"Two tools on every file",h:()=>`<p><span class="k">Flag</span>Tap any detail on the case folder to flag it as suspicious. On files with a deciding detail, flag that one (and at most one other) for a <b>+25</b> trap bonus.</p>
       <p><span class="k">Rulebook</span>Search the actual rules at any time. The catch: opening it before you answer a Detective or Inspector file gives up the +50 no-peek bonus.</p>`},
-    {t:"Ways to play",h:()=>`<ul><li><b>Classic</b>: take your time.</li><li><b>Market-open blitz</b>: 60 or 45 seconds a file, up to +50 for speed.</li><li><b>Review my misses</b>: files you got wrong come back after 1, 3 and 7 days.</li><li><b>Today's 5 files</b>: the same set for everyone, new at midnight India time.</li><li><b>Stamp It</b>, <b>Redacted</b> and <b>A Day on the Desk</b>: quick games that leave your career rank alone.</li><li><b>Learn tab</b>: seven-day paths, what changed, a numbers wall, a case map and practice by area.</li><li><b>Rooms</b>: host or join with a 5-letter code or QR and race friends or colleagues live. No sign-in.</li></ul>
+    {t:"Ways to play",h:()=>`<ul><li><b>Classic</b>: take your time.</li><li><b>Market-open blitz</b>: 60 or 45 seconds a file, up to +50 for speed.</li><li><b>Review my misses</b>: files you got wrong come back after 1, 3 and 7 days.</li><li><b>Today's 5 files</b>: the same set for everyone, new at midnight India time.</li><li><b>Trade Desk</b>: orders, settlements and tax. Every ticket has new names, amounts and dates.</li><li><b>Stamp It</b>, <b>Redacted</b> and <b>A Day on the Desk</b>: quick games that leave your career rank alone.</li><li>A file you meet in one mode stays out of the others until you have met them all. Only challenges, rooms and Review my misses can bring one back.</li><li><b>Learn tab</b>: seven-day paths, what changed, a numbers wall, a case map and practice by area.</li><li><b>Rooms</b>: host or join with a 5-letter code or QR and race friends or colleagues live. No sign-in.</li></ul>
       <p>Optional stakes: <b>audit strikes</b> end your round after three wrong calls, and <b>certify under oath</b> on an Inspector file doubles a right answer but costs ${PTS[3]} if you are wrong.</p>`},
     {t:"Ready when you are",h:()=>`<p>Press <b>Play today's 5 files</b>, or open <b>More ways to play</b> to choose your own round.</p>
       <p>There is no public league table: your score is shown only to you, and your career rank grows as you play. Your name (if you give one), answers, a random device ID and your role are saved privately so the cases can be improved.</p>
