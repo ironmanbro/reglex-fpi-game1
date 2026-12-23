@@ -572,7 +572,7 @@ S Regulation 36(4) :: by simple majority of unitholders participating in the vot
 @MFU/WND/164 | 3 | 1 | The investors say no
 F Trustees = Wanted to wind up a scheme ; Vote = Most units voted against ; Results = Published today
 Q What happens to the scheme?
-+ It reopens in two days
++ It reopens in two business days
 - It is wound up anyway :: Without consent it must reopen.
 - It stays frozen for 45 days :: It reopens on the second business day.
 - SEBI takes it over :: The rule simply reopens it.

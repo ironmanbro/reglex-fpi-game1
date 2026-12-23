@@ -42354,5 +42354,3013 @@
   "q2": "",
   "as_of": "Dec 2026",
   "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "PMS/DEF/101",
+  "title": "Who decides?",
+  "facts": [
+   [
+    "Contract",
+    "The manager picks every share without asking"
+   ],
+   [
+    "Client",
+    "Only gets reports"
+   ],
+   [
+    "Question",
+    "What kind of service is this?"
+   ]
+  ],
+  "q": "What is this service called?",
+  "opts": [
+   "Discretionary",
+   "Non-discretionary",
+   "Advisory only",
+   "Custody"
+  ],
+  "ans": 0,
+  "why": "A discretionary portfolio manager may use full discretion over what to buy and sell for the client.",
+  "no": [
+   null,
+   "There the manager follows the client's directions.",
+   "There the manager only advises. The client acts.",
+   "Custody is safekeeping, not picking shares."
+  ],
+  "cite": "PMS Regs 2026, Reg 2(1)(j)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 2(1)(j)",
+  "q1": "exercises or may exercise, complete discretion as to the investment of funds and management of the portfolio of securities of the client",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "PMS/DEF/102",
+  "title": "Nothing moves without a yes",
+  "facts": [
+   [
+    "Contract",
+    "The manager acts only on the client's directions"
+   ],
+   [
+    "Manager",
+    "Places and tracks the trades"
+   ],
+   [
+    "Client",
+    "Approves each one"
+   ]
+  ],
+  "q": "What is this service called?",
+  "opts": [
+   "Discretionary",
+   "Independent fund management",
+   "Non-discretionary",
+   "Co-investment"
+  ],
+  "ans": 2,
+  "why": "A non-discretionary manager runs the portfolio as the client directs.",
+  "no": [
+   "There the manager decides alone.",
+   "That is a manager who works alongside a registered firm.",
+   null,
+   "That is investing beside an AIF."
+  ],
+  "cite": "PMS Regs 2026, Reg 2(1)(w)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 2(1)(w)",
+  "q1": "manages the funds and portfolio of securities of the client in accordance with the direction of the client",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DEF/103",
+  "title": "A ten-crore label",
+  "facts": [
+   [
+    "Client",
+    "Accredited investor"
+   ],
+   [
+    "Agreement",
+    "Minimum investment of ₹8 crore"
+   ],
+   [
+    "Manager calls the client",
+    "\"Large value accredited investor\""
+   ]
+  ],
+  "q": "Is the label right?",
+  "opts": [
+   "Yes. Accredited is enough",
+   "No. It needs ₹25 crore",
+   "Yes. ₹5 crore is enough",
+   "No. It needs ₹10 crore"
+  ],
+  "ans": 3,
+  "why": "A large value accredited investor has an agreement for at least ₹10 crore.",
+  "no": [
+   "The amount matters too.",
+   "₹25 crore is for AIF large value funds.",
+   "The line is ₹10 crore.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 2(1)(s)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 2(1)(s)",
+  "q1": "for a minimum investment amount of ten crore rupees",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DEF/104",
+  "title": "Twenty-two per cent",
+  "facts": [
+   [
+    "Company",
+    "Makes software"
+   ],
+   [
+    "Shares",
+    "The manager's director holds 22 per cent"
+   ],
+   [
+    "Manager",
+    "\"It's nothing to do with us\""
+   ]
+  ],
+  "q": "Is the company an associate of the manager?",
+  "opts": [
+   "No. It must be above 50 per cent",
+   "Yes. It is above 20 per cent",
+   "No. Directors' holdings don't count",
+   "Yes, at any holding at all"
+  ],
+  "ans": 1,
+  "why": "A company is an associate if the manager's directors or partners hold more than 20 per cent of it. The rule works the other way round too.",
+  "no": [
+   "More than 20 per cent is enough.",
+   null,
+   "The definition is about them.",
+   "It must be more than 20 per cent."
+  ],
+  "cite": "PMS Regs 2026, Reg 2(1)(d)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 2(1)(d)(i)",
+  "q1": "a body corporate in which a director or partner of the portfolio manager holds, either individually or collectively, more than twenty percent",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DEF/105",
+  "title": "Metal instead of money",
+  "facts": [
+   [
+    "Client's commodity contract",
+    "Settled by delivery of metal"
+   ],
+   [
+    "Manager",
+    "\"We can only deal in securities\""
+   ],
+   [
+    "Custodian",
+    "Ready to store it"
+   ]
+  ],
+  "q": "Can the manager deal with the metal?",
+  "opts": [
+   "No. Only securities are allowed",
+   "Yes, as it came from settlement",
+   "Yes, and it can buy more metal",
+   "No. It must go to the exchange"
+  ],
+  "ans": 1,
+  "why": "A portfolio manager may deal in goods received when a commodity derivative is physically settled.",
+  "no": [
+   "Goods from settled contracts are allowed.",
+   null,
+   "Only goods from physical settlement are covered.",
+   "The client is entitled to it."
+  ],
+  "cite": "PMS Regs 2026, Reg 2(1)(y), proviso",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 2(1)(y), proviso",
+  "q1": "may deal in goods received in delivery against physical settlement of commodity derivatives",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DEF/106",
+  "title": "The buck stops here",
+  "facts": [
+   [
+    "Role",
+    "Answers for investment decisions and all operations"
+   ],
+   [
+    "Works for",
+    "The portfolio manager"
+   ],
+   [
+    "Question",
+    "Which role?"
+   ]
+  ],
+  "q": "What is this person called?",
+  "opts": [
+   "The compliance officer",
+   "The custodian",
+   "The independent auditor",
+   "The principal officer"
+  ],
+  "ans": 3,
+  "why": "The principal officer is the employee responsible for investment decisions and all other operations.",
+  "no": [
+   "That person watches the rules and handles complaints.",
+   "The custodian is a separate firm.",
+   "The auditor comes from outside.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 2(1)(aa)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 2(1)(aa)",
+  "q1": "the decisions made by the portfolio manager for the management or administration of portfolio of securities or the funds of the client",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "PMS/DEF/107",
+  "title": "Net worth, minus the loan",
+  "facts": [
+   [
+    "Applicant",
+    "Capital and free reserves of ₹6 crore"
+   ],
+   [
+    "Loan given",
+    "₹2 crore to a sister company"
+   ],
+   [
+    "Accountant",
+    "Reports ₹6 crore"
+   ]
+  ],
+  "q": "What is the net worth under these rules?",
+  "opts": [
+   "₹4 crore",
+   "₹6 crore",
+   "₹8 crore",
+   "₹5 crore"
+  ],
+  "ans": 0,
+  "why": "Net worth is worked out after taking off loans and advances given, including to related parties and associates.",
+  "no": [
+   null,
+   "Loans and advances the manager gave must be taken off.",
+   "The loan is taken off, not added.",
+   "The whole ₹2 crore comes off."
+  ],
+  "cite": "PMS Regs 2026, Reg 2(1)(u)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 2(1)(u)",
+  "q1": "any loans and advances given by Portfolio Manager including to their related parties or associates",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/REG/108",
+  "title": "One person, big plans",
+  "facts": [
+   [
+    "Applicant",
+    "An individual with twenty years' experience"
+   ],
+   [
+    "Wants",
+    "A portfolio manager's licence"
+   ],
+   [
+    "Net worth",
+    "₹9 crore"
+   ]
+  ],
+  "q": "Can this person be registered?",
+  "opts": [
+   "Yes. The experience is enough",
+   "Yes. The net worth is enough",
+   "No. It must be a body corporate",
+   "Yes, with a custodian in place"
+  ],
+  "ans": 2,
+  "why": "Only a body corporate, such as a company, can be registered as a portfolio manager.",
+  "no": [
+   "Only a body corporate can apply.",
+   "Net worth is a separate test.",
+   null,
+   "That doesn't change who can apply."
+  ],
+  "cite": "PMS Regs 2026, Reg 4(a)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 4(a)(i)",
+  "q1": "Applicant shall be a body corporate.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REG/109",
+  "title": "The incomplete form",
+  "facts": [
+   [
+    "Application",
+    "Two documents missing"
+   ],
+   [
+    "SEBI",
+    "Points this out"
+   ],
+   [
+    "Applicant asks",
+    "\"How long do I have?\""
+   ]
+  ],
+  "q": "What is the least time SEBI must give?",
+  "opts": [
+   "Seven calendar days",
+   "Fifteen calendar days",
+   "None. It can be rejected at once",
+   "Thirty calendar days"
+  ],
+  "ans": 3,
+  "why": "Before rejecting an incomplete application SEBI must give at least thirty calendar days to put it right.",
+  "no": [
+   "The rule says no less than thirty.",
+   "The rule says no less than thirty.",
+   "The applicant must get a chance to fix it.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 3(4)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 3(4)",
+  "q1": "which shall not be less than thirty calendar days.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REG/110",
+  "title": "Approved. Now pay",
+  "facts": [
+   [
+    "SEBI's intimation",
+    "Received on 1 June"
+   ],
+   [
+    "Registration fee paid",
+    "Not yet"
+   ],
+   [
+    "Today",
+    "10 July"
+   ]
+  ],
+  "q": "Is the applicant late?",
+  "opts": [
+   "No. It has sixty calendar days",
+   "Yes. It had thirty days",
+   "No. It has three months",
+   "Yes. It had seven calendar days"
+  ],
+  "ans": 1,
+  "why": "The registration fee is due within thirty calendar days of SEBI's intimation.",
+  "no": [
+   "The limit is thirty.",
+   null,
+   "Three months is about renewal fees.",
+   "The limit is thirty."
+  ],
+  "cite": "PMS Regs 2026, Reg 3(6)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 3(6)",
+  "q1": "within thirty calendar days of receiving intimation from the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/REG/111",
+  "title": "How long does it last?",
+  "facts": [
+   [
+    "Manager",
+    "Newly registered"
+   ],
+   [
+    "Certificate",
+    "No end date printed"
+   ],
+   [
+    "Assistant",
+    "\"Do we reapply each year?\""
+   ]
+  ],
+  "q": "How long is the registration valid?",
+  "opts": [
+   "Until SEBI ends it",
+   "One year",
+   "Three years, then reapply",
+   "Five years, then reapply"
+  ],
+  "ans": 0,
+  "why": "Registration stays valid unless SEBI suspends or cancels it. Fees are due every three years to keep it alive.",
+  "no": [
+   null,
+   "There is no yearly renewal.",
+   "Fees are paid every three years. There is no fresh application.",
+   "There is no fixed term."
+  ],
+  "cite": "PMS Regs 2026, Reg 3(8)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 3(8)",
+  "q1": "shall be valid unless it is suspended or cancelled by the Board.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REG/112",
+  "title": "The fee cycle",
+  "facts": [
+   [
+    "Manager",
+    "Registered three years ago"
+   ],
+   [
+    "Renewal fee",
+    "Forgotten"
+   ],
+   [
+    "Block paid for",
+    "Ends next week"
+   ]
+  ],
+  "q": "How often is the renewal fee due?",
+  "opts": [
+   "Every year",
+   "Every five years",
+   "Every three years",
+   "Once, at registration"
+  ],
+  "ans": 2,
+  "why": "Renewal fees are paid for each block of three years, in the three months before the block ends.",
+  "no": [
+   "It is paid for a block of three years.",
+   "Five years is the FVCI cycle.",
+   null,
+   "It must be paid again for each block."
+  ],
+  "cite": "PMS Regs 2026, Reg 7(1)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 7(1)",
+  "q1": "within three months prior to expiry of the block of three years for which fees has been paid.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REG/113",
+  "title": "Suspended for non-payment",
+  "facts": [
+   [
+    "Manager",
+    "Didn't pay the renewal fee"
+   ],
+   [
+    "SEBI",
+    "Suspended its certificate"
+   ],
+   [
+    "Manager",
+    "Wants to keep trading for clients"
+   ]
+  ],
+  "q": "Can it keep managing portfolios?",
+  "opts": [
+   "Yes, for existing clients",
+   "Yes, for thirty days",
+   "No. It must stop at once",
+   "Yes, if clients agree"
+  ],
+  "ans": 2,
+  "why": "While suspended, the manager must immediately stop acting as a portfolio manager.",
+  "no": [
+   "It must stop the activity altogether.",
+   "No such period is given.",
+   null,
+   "Clients can't waive a suspension."
+  ],
+  "cite": "PMS Regs 2026, Reg 7(2)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 7(2)",
+  "q1": "shall immediately cease to carry on the activity as a portfolio manager for the entire duration of suspension.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REG/114",
+  "title": "A licence on the shelf",
+  "facts": [
+   [
+    "Manager",
+    "Registered in May 2027"
+   ],
+   [
+    "Clients",
+    "None"
+   ],
+   [
+    "Plan",
+    "Start in 2031"
+   ]
+  ],
+  "q": "Is the plan fine?",
+  "opts": [
+   "No. It has three years to start",
+   "Yes. There is no deadline",
+   "No. It has only one year to start",
+   "Yes, if it pays its fees"
+  ],
+  "ans": 0,
+  "why": "A portfolio manager must begin business within three years of registration.",
+  "no": [
+   null,
+   "There is one: three years.",
+   "The limit is three years.",
+   "Fees don't replace starting business."
+  ],
+  "cite": "PMS Regs 2026, Reg 6(7)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 6(7)",
+  "q1": "shall commence its business activities within three years from the date of registration",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REG/115",
+  "title": "Under new ownership",
+  "facts": [
+   [
+    "Manager",
+    "About to be bought by a bank"
+   ],
+   [
+    "Shares change hands",
+    "Next Friday"
+   ],
+   [
+    "SEBI",
+    "Not told"
+   ]
+  ],
+  "q": "What is missing?",
+  "opts": [
+   "RBI's prior approval",
+   "SEBI's prior approval",
+   "A vote by the clients",
+   "Nothing, if the brand stays"
+  ],
+  "ans": 1,
+  "why": "A change in control of a portfolio manager needs SEBI's approval beforehand.",
+  "no": [
+   "The PMS rules ask for SEBI's.",
+   null,
+   "The rules don't ask for a vote.",
+   "Control is changing, whatever the name."
+  ],
+  "cite": "PMS Regs 2026, Reg 6(5)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 6(5)",
+  "q1": "shall obtain prior approval of the Board in case of change in control",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REG/116",
+  "title": "Refused, but not finished",
+  "facts": [
+   [
+    "Applicant",
+    "Refused registration"
+   ],
+   [
+    "Letter received",
+    "5 August"
+   ],
+   [
+    "Today",
+    "20 August"
+   ]
+  ],
+  "q": "Can the applicant ask SEBI to think again?",
+  "opts": [
+   "No. A refusal is final",
+   "Yes, within one year of the letter",
+   "No. The time was seven days",
+   "Yes, within thirty days of the letter"
+  ],
+  "ans": 3,
+  "why": "A refused applicant can ask SEBI to reconsider within thirty days of getting the letter.",
+  "no": [
+   "SEBI can be asked to reconsider.",
+   "The limit is thirty days.",
+   "The time is thirty days.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 5(2)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 5(2)",
+  "q1": "within thirty days from the date of receipt of such communication.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REG/117",
+  "title": "Two people and a dream",
+  "facts": [
+   [
+    "Applicant's team",
+    "A principal officer and a compliance officer"
+   ],
+   [
+    "Others",
+    "Nobody"
+   ],
+   [
+    "Services",
+    "Full portfolio management"
+   ]
+  ],
+  "q": "Is the team large enough?",
+  "opts": [
+   "Yes. Those two roles are enough",
+   "No. One more employee is needed",
+   "No. Five people are needed",
+   "Yes, if both are certified"
+  ],
+  "ans": 1,
+  "why": "The applicant needs a principal officer, a compliance officer and one more employee.",
+  "no": [
+   "Two are enough only for a firm that offers just PRIM.",
+   null,
+   "The rule asks for three.",
+   "Certificates don't replace the third person."
+  ],
+  "cite": "PMS Regs 2026, Reg 4(a)(iii)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 4(a)(iii)",
+  "q1": "The applicant has appointed a principal officer, compliance … officer and one additional employee.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "PMS/REG/118",
+  "title": "Eight years, wrong desk",
+  "facts": [
+   [
+    "Proposed principal officer",
+    "Graduate, certified"
+   ],
+   [
+    "Experience",
+    "Eight years at a stock broker"
+   ],
+   [
+    "Portfolio or fund work",
+    "None"
+   ]
+  ],
+  "q": "Does the experience meet the rule?",
+  "opts": [
+   "Yes. Five years is enough",
+   "No. Ten years are needed",
+   "Yes, as they are certified",
+   "No. Fund work is missing"
+  ],
+  "ans": 3,
+  "why": "The principal officer needs five years in the securities market, with at least two in portfolio management, investment advice or fund management.",
+  "no": [
+   "Two of the five must be in portfolio, advisory or fund work.",
+   "Five years is the total.",
+   "The certificate is a separate test.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 4(b)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 4(b)(i)",
+  "q1": "years, at least two years of … relevant experience shall … be in portfolio … management or … investment advisory",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/REG/119",
+  "title": "What does registration cost?",
+  "facts": [
+   [
+    "Applicant",
+    "Cleared by SEBI"
+   ],
+   [
+    "Question",
+    "Registration fee"
+   ],
+   [
+    "Year",
+    "2027"
+   ]
+  ],
+  "q": "How much is the registration fee?",
+  "opts": [
+   "₹1 lakh",
+   "₹5 lakh",
+   "₹10 lakh",
+   "₹25 lakh"
+  ],
+  "ans": 2,
+  "why": "A portfolio manager pays ₹1 lakh to apply, ₹10 lakh to register and ₹5 lakh every three years.",
+  "no": [
+   "That is the application fee.",
+   "That is the renewal fee.",
+   null,
+   "That is a mutual fund's registration fee."
+  ],
+  "cite": "PMS Regs 2026, First Schedule, para 1",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), First Schedule, para 1",
+  "q1": "Registration fees payable by portfolio managers Rupees ten lakh",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "PMS/REG/120",
+  "title": "Two licences, one pot of money",
+  "facts": [
+   [
+    "Firm",
+    "Portfolio manager and stock broker"
+   ],
+   [
+    "Total net worth",
+    "₹5 crore"
+   ],
+   [
+    "It says",
+    "\"The same ₹5 crore covers both\""
+   ]
+  ],
+  "q": "Is that right?",
+  "opts": [
+   "No. Each needs its own",
+   "Yes. Net worth is one figure",
+   "Yes, if SEBI licensed both",
+   "No. PMS firms can't be brokers"
+  ],
+  "ans": 0,
+  "why": "The ₹5 crore for portfolio management is on top of whatever capital other activities need.",
+  "no": [
+   null,
+   "Each activity's requirement is met on its own.",
+   "Two licences mean two requirements.",
+   "They can hold other licences."
+  ],
+  "cite": "PMS Regs 2026, Reg 4(a)(iv)(b)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 4(a)(iv)(b)",
+  "q1": "The net worth requirement under this regulation shall be … fulfilled separately and independently, of the capital",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/DOC/121",
+  "title": "Papers before the signature",
+  "facts": [
+   [
+    "New client",
+    "Ready to sign"
+   ],
+   [
+    "Disclosure Document",
+    "\"We'll send it next week\""
+   ],
+   [
+    "Manager",
+    "In a hurry"
+   ]
+  ],
+  "q": "Can the client sign today?",
+  "opts": [
+   "No. The document must come first",
+   "Yes, if it comes within a week",
+   "Yes, if fees are explained",
+   "No. SEBI must meet the client first"
+  ],
+  "ans": 0,
+  "why": "The client must get the Disclosure Document before signing the agreement.",
+  "no": [
+   null,
+   "It must be given before the agreement.",
+   "The full document is required.",
+   "There is no such step."
+  ],
+  "cite": "PMS Regs 2026, Reg 15(2)(a)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(2)(a)",
+  "q1": "Prior to entering into an agreement with client as referred in sub–regulation (1), the portfolio manager shall provide to the client a Disclosure Document",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "PMS/DOC/122",
+  "title": "On paper, please",
+  "facts": [
+   [
+    "Client",
+    "Prefers paper"
+   ],
+   [
+    "Asks for",
+    "A printed Disclosure Document"
+   ],
+   [
+    "Manager",
+    "\"That'll be ₹500\""
+   ]
+  ],
+  "q": "Can the manager charge for it?",
+  "opts": [
+   "Yes, for printing costs",
+   "Yes, up to ₹1,000",
+   "No. The printed copy is free",
+   "No, and it needn't provide one"
+  ],
+  "ans": 2,
+  "why": "The document is sent in digital form. A paper copy is free on request.",
+  "no": [
+   "It must be given without any cost.",
+   "No amount is allowed.",
+   null,
+   "It must, if the client asks."
+  ],
+  "cite": "PMS Regs 2026, Reg 15(2)(b)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(2)(b)",
+  "q1": "provide a physical copy of the Disclosure Document without any cost.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DOC/123",
+  "title": "Who checks the document?",
+  "facts": [
+   [
+    "Disclosure Document",
+    "Updated for the year"
+   ],
+   [
+    "Certified by",
+    "The firm's own finance head"
+   ],
+   [
+    "Finance head",
+    "A chartered accountant"
+   ]
+  ],
+  "q": "Is that certificate good enough?",
+  "opts": [
+   "Yes. The finance head is qualified",
+   "Yes, if a director also signs",
+   "No. Only SEBI can certify it",
+   "No. It must be an independent one"
+  ],
+  "ans": 3,
+  "why": "An independent chartered accountant must certify the document at registration and every year.",
+  "no": [
+   "Qualified, but not independent.",
+   "That doesn't make it independent.",
+   "An independent chartered accountant does it.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 15(2)(d)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(2)(d)",
+  "q1": "shall be certified by an independent chartered accountant",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DOC/124",
+  "title": "The yearly refresh",
+  "facts": [
+   [
+    "Financial year ended",
+    "31 March"
+   ],
+   [
+    "Disclosure Document",
+    "Last updated 14 months ago"
+   ],
+   [
+    "Today",
+    "15 October"
+   ]
+  ],
+  "q": "Is the update late?",
+  "opts": [
+   "No. It has twelve months",
+   "Yes. It was due within six months",
+   "No. It is updated every three years",
+   "Yes. It was due within one month"
+  ],
+  "ans": 1,
+  "why": "The document is updated every year, within six months of the financial year end.",
+  "no": [
+   "The limit is six.",
+   null,
+   "It is updated yearly.",
+   "The limit is six months."
+  ],
+  "cite": "PMS Regs 2026, Reg 15(2)(e)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(2)(e)",
+  "q1": "is updated annually within six months from the end of the financial year.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/DOC/125",
+  "title": "Hidden in a drawer",
+  "facts": [
+   [
+    "Disclosure Document",
+    "Emailed to clients"
+   ],
+   [
+    "Website",
+    "Says \"ask us for a copy\""
+   ],
+   [
+    "Registration",
+    "Two years old"
+   ]
+  ],
+  "q": "Is that enough?",
+  "opts": [
+   "Yes. Clients already have it",
+   "No. It must be on the website",
+   "Yes, if copies are sent quickly",
+   "No. It must be in a newspaper"
+  ],
+  "ans": 1,
+  "why": "The latest Disclosure Document must be on the manager's website at all times.",
+  "no": [
+   "It must also be online at all times.",
+   null,
+   "It must be there without asking.",
+   "The rule names the website."
+  ],
+  "cite": "PMS Regs 2026, Reg 15(2)(h)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(2)(h)",
+  "q1": "is available on its website at all times and as soon as registration is granted.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DOC/126",
+  "title": "How good were we?",
+  "facts": [
+   [
+    "Service",
+    "Discretionary"
+   ],
+   [
+    "Performance shown",
+    "A simple average chosen by the manager"
+   ],
+   [
+    "Years shown",
+    "Three"
+   ]
+  ],
+  "q": "Is the method right?",
+  "opts": [
+   "Yes. Any fair method will do",
+   "Yes, as three years are shown",
+   "No. Performance can't be shown",
+   "No. It must be time weighted"
+  ],
+  "ans": 3,
+  "why": "A discretionary manager shows performance for the last three years using the Time Weighted Rate of Return.",
+  "no": [
+   "One method is fixed.",
+   "The period is right but the method isn't.",
+   "It must be shown.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 15(2)(c)(ix)(a)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(2)(c)(ix)(a)",
+  "q1": "shall be calculated using ‘Time Weighted Rate of Return’ for the immediately preceding three years",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/DOC/127",
+  "title": "Two sets of numbers",
+  "facts": [
+   [
+    "Website",
+    "Shows 18 per cent for last year"
+   ],
+   [
+    "Report to SEBI",
+    "Shows 14 per cent"
+   ],
+   [
+    "Portfolio",
+    "The same one"
+   ]
+  ],
+  "q": "What is wrong?",
+  "opts": [
+   "The figures must match everywhere",
+   "Nothing. Marketing can differ",
+   "SEBI's copy needs the higher figure",
+   "Websites can't show performance"
+  ],
+  "ans": 0,
+  "why": "Performance must be the same in reports to SEBI, marketing, client reports and the website.",
+  "no": [
+   null,
+   "Performance must be reported uniformly.",
+   "The same figure is needed in both.",
+   "They can, if it matches."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(19)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(19)",
+  "q1": "shall report its performance uniformly in the disclosures to the Board, marketing materials, reports to the clients and on its website.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/FEE/128",
+  "title": "A share of the gain",
+  "facts": [
+   [
+    "Manager",
+    "Proposes 1 per cent a year plus 10 per cent of gains"
+   ],
+   [
+    "Client",
+    "Agrees in writing"
+   ],
+   [
+    "Friend",
+    "\"That's illegal\""
+   ]
+  ],
+  "q": "Is this fee allowed?",
+  "opts": [
+   "No. Only a fixed fee is allowed",
+   "No. Only a share of gains is allowed",
+   "Yes. Fixed and return-based can mix",
+   "Yes, if paid in advance"
+  ],
+  "ans": 2,
+  "why": "The fee can be fixed, based on returns, or both. It must be agreed, with no promise of any return.",
+  "no": [
+   "A return-based fee is allowed too.",
+   "A fixed fee is allowed too.",
+   null,
+   "Up-front fees are barred."
+  ],
+  "cite": "PMS Regs 2026, Reg 15(3)(a)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(3)(a)",
+  "q1": "may be a fixed fee or a return based fee or a combination of both.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/FEE/129",
+  "title": "Surprise costs",
+  "facts": [
+   [
+    "Agreement",
+    "Silent on custody and brokerage costs"
+   ],
+   [
+    "First bill",
+    "Includes both"
+   ],
+   [
+    "Manager",
+    "\"Everyone knows about those\""
+   ]
+  ],
+  "q": "What went wrong?",
+  "opts": [
+   "Clients never pay custody charges",
+   "Only brokerage must be mentioned",
+   "Nothing. Those costs are normal",
+   "The charges weren't set out first"
+  ],
+  "ans": 3,
+  "why": "The agreement must set out each fee and cost, such as management, brokerage and custody, and how it is paid.",
+  "no": [
+   "They can, if it is agreed.",
+   "Every head of charge must be.",
+   "Normal or not, they must be in the agreement.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Third Schedule, para 13",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Third Schedule, para 13",
+  "q1": "The quantum and manner of payment of fees and charges for each activity",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/SEG/130",
+  "title": "The manager's own money",
+  "facts": [
+   [
+    "Bank account",
+    "Holds client money"
+   ],
+   [
+    "Also in it",
+    "The manager's office rent"
+   ],
+   [
+    "Bank",
+    "A scheduled commercial bank"
+   ]
+  ],
+  "q": "Is this arrangement allowed?",
+  "opts": [
+   "Yes. The bank is a good one",
+   "No. Client money must be kept apart",
+   "Yes, if records are clear",
+   "No. It must be in the client's own bank"
+  ],
+  "ans": 1,
+  "why": "Client money stays separate from the manager's own, in a separate account with a scheduled commercial bank.",
+  "no": [
+   "The money must also be separate from the manager's.",
+   null,
+   "Records don't replace separation.",
+   "A separate account kept by the manager is allowed."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(3)(e)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(e)",
+  "q1": "shall segregate each clients' funds and portfolio of securities and keep them separately from its own funds and securities",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/SEG/131",
+  "title": "Which bank?",
+  "facts": [
+   [
+    "Manager",
+    "Opening an account for client money"
+   ],
+   [
+    "Bank offered",
+    "A small co-operative society with a high rate"
+   ],
+   [
+    "Status",
+    "Not a scheduled commercial bank"
+   ]
+  ],
+  "q": "Can client money go there?",
+  "opts": [
+   "No. It must be a scheduled bank",
+   "Yes. The rate helps clients",
+   "Yes, up to ₹5 lakh a client",
+   "Yes, with clients' consent"
+  ],
+  "ans": 0,
+  "why": "Client funds are kept in a separate account with a scheduled commercial bank.",
+  "no": [
+   null,
+   "Safety rules come first.",
+   "No amount is allowed.",
+   "Consent doesn't change the rule."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(9)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(9)",
+  "q1": "shall keep the funds of all clients in a separate account to be maintained by it in a Scheduled Commercial Bank.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "PMS/SEG/132",
+  "title": "Parking everyone's cash together",
+  "facts": [
+   [
+    "Client cash",
+    "Idle for three days"
+   ],
+   [
+    "Manager",
+    "Puts it in one liquid mutual fund holding for all"
+   ],
+   [
+    "Checker",
+    "\"That breaks segregation\""
+   ]
+  ],
+  "q": "Is the checker right?",
+  "opts": [
+   "Yes. Money can never be pooled",
+   "No, and shares can be pooled too",
+   "No. Short cash parking is excepted",
+   "Yes, unless SEBI approves each time"
+  ],
+  "ans": 2,
+  "why": "Client money can be placed together in liquid mutual funds for a short time, for cash management, within SEBI's limits.",
+  "no": [
+   "Liquid funds for cash management are an exception.",
+   "The exception is only for liquid funds.",
+   null,
+   "The rule itself allows it."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(3)(f)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(f)",
+  "q1": "shall not apply to short term deployment of client’s funds by the portfolio manager in liquid mutual funds for the purpose of cash management",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/INV/133",
+  "title": "Dealing desk in Dubai",
+  "facts": [
+   [
+    "Manager",
+    "Registered in India"
+   ],
+   [
+    "Plan",
+    "Run all client portfolios from Dubai"
+   ],
+   [
+    "Clients",
+    "Hold Indian shares"
+   ]
+  ],
+  "q": "Is the plan allowed?",
+  "opts": [
+   "Yes, as clients are Indian",
+   "Yes, if the custodian is in India",
+   "No. The work must be done in India",
+   "Yes, for discretionary clients"
+  ],
+  "ans": 2,
+  "why": "Managing portfolios and placing trades must be done in India. Trades in foreign securities are the exception.",
+  "no": [
+   "Where the work is done is what counts.",
+   "That doesn't cover the manager's work.",
+   null,
+   "The rule covers all of them."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(2)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(2)",
+  "q1": "shall not carry out its investment management operations or execution of transactions relating to portfolio management services, outside the territory of India",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/INV/134",
+  "title": "A loan at 14 per cent",
+  "facts": [
+   [
+    "Client's cash",
+    "₹1 crore, idle"
+   ],
+   [
+    "Offer",
+    "A builder will borrow it at 14 per cent"
+   ],
+   [
+    "Security",
+    "Good"
+   ]
+  ],
+  "q": "Can the manager place it there?",
+  "opts": [
+   "No. Client money can't be lent",
+   "Yes. The security is good",
+   "Yes, with the client's consent",
+   "Yes, up to 25 per cent"
+  ],
+  "ans": 0,
+  "why": "Client money can't go into bill discounting, badla financing, or loans to companies or anyone else.",
+  "no": [
+   null,
+   "Lending is barred, secured or not.",
+   "The bar has no consent route.",
+   "No share is allowed."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(2)(a)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(2)(a)(i)",
+  "q1": "deploy the clients' funds in bill discounting, badla financing or for the purpose of lending or placement with corporate or non–corporate bodies",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/INV/135",
+  "title": "Tips from a friend",
+  "facts": [
+   [
+    "Manager",
+    "Buys whatever a research website suggests"
+   ],
+   [
+    "Website",
+    "Not its independent fund manager"
+   ],
+   [
+    "Clients",
+    "Haven't been told"
+   ]
+  ],
+  "q": "Is this allowed?",
+  "opts": [
+   "Yes, if the website is popular",
+   "No, it isn't allowed",
+   "Yes, if the client is told",
+   "Yes, for part of the portfolio"
+  ],
+  "ans": 1,
+  "why": "A manager can't invest client money on another entity's advice. The one exception is an independent fund manager as permitted.",
+  "no": [
+   "Popularity doesn't matter.",
+   null,
+   "Telling the client doesn't lift the bar.",
+   "No part is allowed."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(2)(a)(iii)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(2)(a)(iii)",
+  "q1": "invest client’s fund based on the advice of any other entity except as permitted for independent fund manager",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/INV/136",
+  "title": "No fund-like pooling",
+  "facts": [
+   [
+    "Manager",
+    "Runs one common strategy for 300 discretionary clients"
+   ],
+   [
+    "Holdings",
+    "One pool, units given to each"
+   ],
+   [
+    "Pitch",
+    "\"Just like a mutual fund\""
+   ]
+  ],
+  "q": "What is the problem?",
+  "opts": [
+   "It needs 1,000 clients to do this",
+   "Nothing, if results are good",
+   "Only the pitch is wrong",
+   "PMS can't work like a mutual fund"
+  ],
+  "ans": 3,
+  "why": "A discretionary manager must run each client's money individually, in a way that isn't like a mutual fund.",
+  "no": [
+   "No number makes it allowed.",
+   "Results don't matter here.",
+   "The pooling itself is the problem.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 16(1)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(1)",
+  "q1": "in a manner which does not partake character of a Mutual Fund",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/INV/137",
+  "title": "A rating? What rating?",
+  "facts": [
+   [
+    "Bond",
+    "Issued by the manager's sister company"
+   ],
+   [
+    "Rating",
+    "None"
+   ],
+   [
+    "Client",
+    "Has agreed in writing"
+   ]
+  ],
+  "q": "Can the client's money buy it?",
+  "opts": [
+   "Yes, as the client agreed",
+   "No, even with the client's consent",
+   "Yes, up to 10 per cent",
+   "Only for accredited clients"
+  ],
+  "ans": 1,
+  "why": "Client money can't be put in unrated securities of the manager's related parties or associates.",
+  "no": [
+   "Consent opens related party deals, but not unrated ones.",
+   null,
+   "No amount is allowed.",
+   "The rule makes no such exception."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(1)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(i)",
+  "q1": "shall not be allowed to invest clients’ funds in unrated securities of its related parties or associates.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "PMS/INV/138",
+  "title": "Watching the limits",
+  "facts": [
+   [
+    "Manager",
+    "Checks investment limits by hand each month"
+   ],
+   [
+    "System alerts",
+    "None"
+   ],
+   [
+    "Clients",
+    "400"
+   ]
+  ],
+  "q": "Is that good enough?",
+  "opts": [
+   "Yes. Monthly checks are enough",
+   "Yes, for under 500 clients",
+   "No. The custodian must do it",
+   "No. It needs an alert system"
+  ],
+  "ans": 3,
+  "why": "The manager must have an alert-based system to watch the limits on investments.",
+  "no": [
+   "The rule asks for an alert-based system.",
+   "The number doesn't matter.",
+   "The duty is the manager's.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 17(1)(j)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(j)",
+  "q1": "shall put in place an alert based system to monitor compliance with the prudential limits on investments.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/INV/139",
+  "title": "Futures for a client",
+  "facts": [
+   [
+    "Client",
+    "Discretionary"
+   ],
+   [
+    "Trade",
+    "A futures contract on a stock exchange"
+   ],
+   [
+    "Colleague",
+    "\"PMS can't use derivatives\""
+   ]
+  ],
+  "q": "Is the colleague right?",
+  "opts": [
+   "Yes. Derivatives are barred",
+   "No, and private contracts are fine too",
+   "No. Exchange traded ones are allowed",
+   "Yes, unless the client is accredited"
+  ],
+  "ans": 2,
+  "why": "A manager may invest or advise in exchange traded derivatives, within SEBI's limits.",
+  "no": [
+   "Exchange traded derivatives are permitted, with limits.",
+   "The rule names exchange traded instruments.",
+   null,
+   "The rule isn't limited to them."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(1)(e)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(1)(e)",
+  "q1": "may invest or advise for investment in exchange traded derivative instruments",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/TRD/140",
+  "title": "Moving shares off the market",
+  "facts": [
+   [
+    "Transfer",
+    "Shares from the client's account to the clearing system"
+   ],
+   [
+    "Reason",
+    "The client's own sale yesterday"
+   ],
+   [
+    "Trainee",
+    "\"Off-market moves are banned\""
+   ]
+  ],
+  "q": "Is this transfer allowed?",
+  "opts": [
+   "Yes. It settles their own trade",
+   "No. All off-market moves are banned",
+   "Yes, but only with SEBI's approval",
+   "No, unless the client signs for it"
+  ],
+  "ans": 0,
+  "why": "Off-market transfers are allowed for settling the client's own trades, for margin, and in a few other cases.",
+  "no": [
+   null,
+   "There are listed exceptions, and this is one.",
+   "No approval is needed for it.",
+   "Fresh consent isn't needed to settle a trade."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(3)(d)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(d)(i)",
+  "q1": "for settlement of the clients’ own trades",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 2,
+  "ref": "PMS/TRD/141",
+  "title": "Collateral for the client's bet",
+  "facts": [
+   [
+    "Transfer",
+    "Client's shares to the broker as margin"
+   ],
+   [
+    "For",
+    "The client's own futures position"
+   ],
+   [
+    "Consent",
+    "Nothing special"
+   ]
+  ],
+  "q": "Can the shares be moved?",
+  "opts": [
+   "Yes. It is margin for their own trade",
+   "No. Shares can't be used as margin",
+   "Yes, and for other clients too",
+   "No. Specific consent is needed"
+  ],
+  "ans": 0,
+  "why": "Client shares can be moved off-market as margin or collateral for that client's own positions.",
+  "no": [
+   null,
+   "They can, for the client's own positions.",
+   "Only for that client's own positions.",
+   "That is for transfers outside the listed cases."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(3)(d)(ii)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(3)(d)(ii)",
+  "q1": "for providing margin/ collateral for clients’ own positions",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 1,
+  "ref": "PMS/TRD/142",
+  "title": "Borrowing shares to sell",
+  "facts": [
+   [
+    "Client",
+    "Wants a short position in shares"
+   ],
+   [
+    "Idea",
+    "The manager borrows shares for the client"
+   ],
+   [
+    "Lender",
+    "Ready"
+   ]
+  ],
+  "q": "Can the manager borrow them?",
+  "opts": [
+   "Yes. Only cash borrowing is barred",
+   "Yes, with written consent",
+   "No. It can't borrow for a client",
+   "Yes, for one day"
+  ],
+  "ans": 2,
+  "why": "A manager can't borrow money or securities on a client's behalf.",
+  "no": [
+   "Borrowing securities is barred too.",
+   "Consent is for lending, not borrowing.",
+   null,
+   "No period is allowed."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(12)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(12)",
+  "q1": "shall not borrow funds or securities on behalf of the client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/CUS/143",
+  "title": "Advice only",
+  "facts": [
+   [
+    "Firm",
+    "Only gives advice; clients trade for themselves"
+   ],
+   [
+    "Holds",
+    "No client assets"
+   ],
+   [
+    "Question",
+    "\"Do we need a custodian?\""
+   ]
+  ],
+  "q": "Must it appoint a custodian?",
+  "opts": [
+   "Yes. Every manager needs one",
+   "Yes, after ₹100 crore of advice",
+   "No, if it has under fifty clients",
+   "No. Advice-only firms are exempt"
+  ],
+  "ans": 3,
+  "why": "A manager that provides only advisory services doesn't need a custodian.",
+  "no": [
+   "Firms that only advise are left out.",
+   "There is no size line.",
+   "The service decides it, not the number.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 19",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 19",
+  "q1": "other than a portfolio manager who provides only advisory services",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "PMS/CUS/144",
+  "title": "Beside the AIF",
+  "facts": [
+   [
+    "Firm",
+    "Co-investment portfolio manager"
+   ],
+   [
+    "Clients",
+    "Investors of its own AIF"
+   ],
+   [
+    "Custodian",
+    "None appointed under the PMS rules"
+   ]
+  ],
+  "q": "Has it broken the PMS custodian rule?",
+  "opts": [
+   "Yes. Every manager needs one",
+   "No. That rule doesn't apply to it",
+   "Yes, once it has ten clients",
+   "No, as unlisted shares are exempt"
+  ],
+  "ans": 1,
+  "why": "Several rules, including the one on appointing a custodian, don't apply to co-investment portfolio managers.",
+  "no": [
+   "Regulation 19 is switched off for this kind.",
+   null,
+   "The number doesn't matter.",
+   "The type of manager decides it, not the shares."
+  ],
+  "cite": "PMS Regs 2026, Reg 13",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 13",
+  "q1": "shall mutatis mutandis apply to co–investment portfolio managers: … Regulation 19;",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026"
+ },
+ {
+  "d": 2,
+  "ref": "PMS/COI/145",
+  "title": "A better price for friends",
+  "facts": [
+   [
+    "AIF",
+    "Bought shares at ₹100"
+   ],
+   [
+    "Co-investor",
+    "Offered the same shares at ₹90"
+   ],
+   [
+    "Manager",
+    "The same firm"
+   ]
+  ],
+  "q": "Is this allowed?",
+  "opts": [
+   "Yes. The deals are separate",
+   "No. The terms can't be better",
+   "Yes, if the AIF's investors know",
+   "Yes, up to 10 per cent cheaper"
+  ],
+  "ans": 1,
+  "why": "A co-investor's terms can't be more favourable than the AIF's.",
+  "no": [
+   "The rule links their terms.",
+   null,
+   "Telling them doesn't change it.",
+   "No better price is allowed."
+  ],
+  "cite": "PMS Regs 2026, Reg 12(3)(a)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 12(3)(a)",
+  "q1": "shall not be more favourable than the terms of investment of the Alternative Investment Fund",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "PMS/COI/146",
+  "title": "One person, two roles, one exception",
+  "facts": [
+   [
+    "Firm",
+    "Co-investment portfolio manager"
+   ],
+   [
+    "Principal officer",
+    "Also the compliance officer"
+   ],
+   [
+    "Checker",
+    "\"Those roles must be split\""
+   ]
+  ],
+  "q": "Is the checker right?",
+  "opts": [
+   "Yes. They must always be split",
+   "Yes, unless SEBI agrees",
+   "No. Every firm may combine them",
+   "No. This kind of firm may combine them"
+  ],
+  "ans": 3,
+  "why": "A co-investment portfolio manager may give the compliance role to its principal officer.",
+  "no": [
+   "That is the rule for other managers.",
+   "No approval is needed.",
+   "Only this kind of firm may.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 12(6)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 12(6)",
+  "q1": "may assign the role of compliance officer to the principal officer",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/COI/147",
+  "title": "An outsider wants in",
+  "facts": [
+   [
+    "Firm",
+    "Co-investment portfolio manager"
+   ],
+   [
+    "New client",
+    "Not an investor in any of its AIFs"
+   ],
+   [
+    "Cheque",
+    "₹5 crore"
+   ]
+  ],
+  "q": "Can it take this client?",
+  "opts": [
+   "No. AIF investors only",
+   "Yes. The cheque is large enough",
+   "Yes, if they are accredited",
+   "Yes, once a custodian is hired"
+  ],
+  "ans": 0,
+  "why": "A co-investment portfolio manager serves only investors of the Category I or II AIFs it manages.",
+  "no": [
+   null,
+   "The client must be an investor in its AIF.",
+   "Accreditation doesn't replace that link.",
+   "That doesn't change who it can serve."
+  ],
+  "cite": "PMS Regs 2026, Reg 2(1)(i)(i)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 2(1)(i)(i)",
+  "q1": "provides services only to the investors of such Category I or Category II Alternative … Investment Fund(s)",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/WTH/148",
+  "title": "The manager goes bust",
+  "facts": [
+   [
+    "Contract",
+    "Three-year lock-in"
+   ],
+   [
+    "Manager",
+    "Now bankrupt"
+   ],
+   [
+    "Client",
+    "Wants the shares back"
+   ]
+  ],
+  "q": "Can the client take them out now?",
+  "opts": [
+   "No. The lock-in still holds",
+   "Yes, but only the cash",
+   "Yes, whatever the contract says",
+   "No. A court must allow it first"
+  ],
+  "ans": 2,
+  "why": "If the manager is bankrupt or in liquidation, the client can withdraw early despite the contract.",
+  "no": [
+   "Bankruptcy overrides it.",
+   "Funds and securities can both be withdrawn.",
+   null,
+   "The regulations give the right."
+  ],
+  "cite": "PMS Regs 2026, Reg 17(4)(a)(iii)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 17(4)(a)(iii)",
+  "q1": "bankruptcy or liquidation of the portfolio manager.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/WTH/149",
+  "title": "The contract ends",
+  "facts": [
+   [
+    "Contract",
+    "Ended last week"
+   ],
+   [
+    "Client",
+    "Wants a full account of the money"
+   ],
+   [
+    "Manager",
+    "\"Your last quarterly report is enough\""
+   ]
+  ],
+  "q": "What must the manager give?",
+  "opts": [
+   "Nothing more",
+   "The last quarterly report again",
+   "A copy of its own balance sheet",
+   "A detailed statement of accounts"
+  ],
+  "ans": 3,
+  "why": "When the contract ends, the manager gives a detailed statement and settles the account.",
+  "no": [
+   "A final statement is due.",
+   "A detailed statement is needed at the end.",
+   "The client needs their own account.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 24(3)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 24(3)",
+  "q1": "shall give a detailed statement of accounts to the client and settle the account with the client as agreed in the contract.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/WTH/150",
+  "title": "Starting again below the line",
+  "facts": [
+   [
+    "Client",
+    "Not accredited"
+   ],
+   [
+    "Agreement",
+    "Expired, up for renewal"
+   ],
+   [
+    "Portfolio",
+    "Now worth ₹35 lakh"
+   ]
+  ],
+  "q": "Can it simply be renewed?",
+  "opts": [
+   "Yes. The first ₹50 lakh counts",
+   "No. A renewal counts as new money",
+   "Yes, for one more year",
+   "No. The client must join a mutual fund"
+  ],
+  "ans": 1,
+  "why": "Renewing on maturity counts as a fresh investment, so the ₹50 lakh minimum applies again.",
+  "no": [
+   "On renewal the minimum is tested afresh.",
+   null,
+   "No grace is given.",
+   "They can top up to ₹50 lakh."
+  ],
+  "cite": "PMS Regs 2026, Reg 16(6)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 16(6)",
+  "q1": "Any renewal of portfolio on maturity of the initial period of agreement shall be deemed as a fresh investment.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REP/151",
+  "title": "What did the middleman earn?",
+  "facts": [
+   [
+    "Client",
+    "Came through a distributor"
+   ],
+   [
+    "Commission paid",
+    "₹40,000"
+   ],
+   [
+    "Client's report",
+    "Doesn't mention it"
+   ]
+  ],
+  "q": "Should the report show it?",
+  "opts": [
+   "Yes, in every case",
+   "No. It is a private matter",
+   "Only if it tops ₹1 lakh",
+   "Only if the client complains"
+  ],
+  "ans": 0,
+  "why": "The client's report must include the commission paid to distributors for that client.",
+  "no": [
+   null,
+   "The report must show it.",
+   "The rule sets no amount.",
+   "It must be there anyway."
+  ],
+  "cite": "PMS Regs 2026, Reg 24(1)(g)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 24(1)(g)",
+  "q1": "details of commission paid to distributor(s) for the particular client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/REP/152",
+  "title": "A bond goes bad",
+  "facts": [
+   [
+    "Portfolio",
+    "Includes a company's bond"
+   ],
+   [
+    "Event",
+    "The company missed an interest payment"
+   ],
+   [
+    "Report to client",
+    "Silent on it"
+   ]
+  ],
+  "q": "Is the report complete?",
+  "opts": [
+   "Yes, if the bond is small",
+   "Yes, until the year end",
+   "No. The default must be reported",
+   "No, but only the custodian can tell"
+  ],
+  "ans": 2,
+  "why": "The report must show missed coupons, other payment defaults and downgrades to default rating.",
+  "no": [
+   "Size doesn't matter.",
+   "It belongs in this report.",
+   null,
+   "The manager's report must say so."
+  ],
+  "cite": "PMS Regs 2026, Reg 24(1)(f)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 24(1)(f)",
+  "q1": "default in payment of coupons or any other default in payments in the underlying debt security",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/REP/153",
+  "title": "My portfolio, please",
+  "facts": [
+   [
+    "Client",
+    "Asks for details of their portfolio"
+   ],
+   [
+    "Next report",
+    "Due in two months"
+   ],
+   [
+    "Manager",
+    "\"Please wait for it\""
+   ]
+  ],
+  "q": "Can the manager make the client wait?",
+  "opts": [
+   "Yes, until the next report",
+   "Yes, if the contract says so",
+   "No. The client has a right to it",
+   "Yes, unless they pay a fee"
+  ],
+  "ans": 2,
+  "why": "Clients have the right to get details of their portfolio from the manager.",
+  "no": [
+   "Reports are also due when the client asks.",
+   "The right is in the regulations.",
+   null,
+   "The right doesn't depend on paying."
+  ],
+  "cite": "PMS Regs 2026, Reg 24(4)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 24(4)",
+  "q1": "The client shall have the right to obtain details of his portfolio from the portfolio managers.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/AUD/154",
+  "title": "The client's own auditor",
+  "facts": [
+   [
+    "Client",
+    "Wants an accountant to check their transactions"
+   ],
+   [
+    "Manager",
+    "\"We're already audited\""
+   ],
+   [
+    "Accountant",
+    "Chartered"
+   ]
+  ],
+  "q": "Can the manager refuse?",
+  "opts": [
+   "No. It must cooperate with the audit",
+   "Yes. One audit is enough",
+   "Yes, unless SEBI orders it",
+   "No, but the manager picks the auditor"
+  ],
+  "ans": 0,
+  "why": "A client can have a chartered accountant audit the books on their own transactions, and the manager must cooperate.",
+  "no": [
+   null,
+   "The client may appoint their own.",
+   "No order is needed.",
+   "The client picks."
+  ],
+  "cite": "PMS Regs 2026, Reg 23(6)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 23(6)",
+  "q1": "The client may appoint a chartered accountant to audit the books and accounts of the portfolio manager relating to his transactions",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/AUD/155",
+  "title": "Fixing what the auditor found",
+  "facts": [
+   [
+    "Auditor's report",
+    "Dated 1 July, lists two failings"
+   ],
+   [
+    "Today",
+    "1 October"
+   ],
+   [
+    "Manager",
+    "Still fixing them"
+   ]
+  ],
+  "q": "Is the manager late?",
+  "opts": [
+   "No. It has six months",
+   "Yes. It had two months",
+   "No. It has a full year",
+   "Yes. It had two weeks"
+  ],
+  "ans": 1,
+  "why": "Failings in the auditor's report must be fixed within two months of the report.",
+  "no": [
+   "Six months is for filing the audit certificate.",
+   null,
+   "The limit is two months.",
+   "The limit is two months."
+  ],
+  "cite": "PMS Regs 2026, Reg 25",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 25",
+  "q1": "within two months from the date of the auditor’s report",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/AUD/156",
+  "title": "One audit for the firm, one for clients",
+  "facts": [
+   [
+    "Firm's books",
+    "Audited yearly"
+   ],
+   [
+    "Clients' portfolio accounts",
+    "Never audited"
+   ],
+   [
+    "Manager",
+    "\"One audit is plenty\""
+   ]
+  ],
+  "q": "Is anything missing?",
+  "opts": [
+   "No. The firm's audit covers it",
+   "Yes. They need an audit every quarter",
+   "No, unless a client asks",
+   "Yes. They need a yearly audit"
+  ],
+  "ans": 3,
+  "why": "An independent chartered accountant audits the portfolio accounts every year, and the client gets a copy of the certificate.",
+  "no": [
+   "Portfolio accounts are audited separately.",
+   "It is done once a year.",
+   "It is done every year regardless.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 23(5)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 23(5)",
+  "q1": "shall be audited annually by an independent chartered accountant",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/AUD/157",
+  "title": "Why did we buy this?",
+  "facts": [
+   [
+    "Trade",
+    "Shares bought for forty clients"
+   ],
+   [
+    "Record",
+    "Only the contract note"
+   ],
+   [
+    "Reasons",
+    "\"In my head\""
+   ]
+  ],
+  "q": "What else must be on file?",
+  "opts": [
+   "Nothing. The note is enough",
+   "The reasons for the trade",
+   "The company's full share price history",
+   "Each client's signature"
+  ],
+  "ans": 1,
+  "why": "The principal officer must keep records of the data, facts and opinion behind every investment decision.",
+  "no": [
+   "The note doesn't show why.",
+   null,
+   "The rule asks for the reasons, not a history.",
+   "The principal officer keeps the record. No signatures are asked for."
+  ],
+  "cite": "PMS Regs 2026, Reg 20(2)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 20(2)",
+  "q1": "which will indicate the data, facts and opinion leading to that investment decision shall be maintained by the Principal Officer",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/COM/158",
+  "title": "Tell the boss first?",
+  "facts": [
+   [
+    "Compliance officer",
+    "Spots a breach"
+   ],
+   [
+    "Firm's policy",
+    "\"Raise it with the CEO and wait\""
+   ],
+   [
+    "SEBI",
+    "Not told"
+   ]
+  ],
+  "q": "What should the officer do?",
+  "opts": [
+   "Follow the firm's policy",
+   "Wait for the next audit",
+   "Tell the clients instead",
+   "Tell SEBI at once, independently"
+  ],
+  "ans": 3,
+  "why": "The compliance officer reports breaches to SEBI immediately and independently.",
+  "no": [
+   "The policy can't delay the report.",
+   "The report must be immediate.",
+   "The report goes to SEBI.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 27(4)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 27(4)",
+  "q1": "shall immediately and independently report to the Board any non– compliance observed by him.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/ETH/159",
+  "title": "Trading against the client",
+  "facts": [
+   [
+    "Manager",
+    "Holds shares for itself too"
+   ],
+   [
+    "Knows",
+    "A client is about to sell a large lot"
+   ],
+   [
+    "Acts",
+    "Sells its own shares first"
+   ]
+  ],
+  "q": "What is wrong here?",
+  "opts": [
+   "Managers can't own any shares",
+   "Nothing, as it used its own money",
+   "It traded against the client's interest",
+   "It should have sold after a day"
+  ],
+  "ans": 2,
+  "why": "A manager can't trade for itself against the interest of its clients.",
+  "no": [
+   "They can, but not against clients.",
+   "The harm to the client is the problem.",
+   null,
+   "Waiting a day doesn't cure it."
+  ],
+  "cite": "PMS Regs 2026, Second Schedule, para 4",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Second Schedule, para 4",
+  "q1": "shall not execute any trade against the interest of the clients in its proprietary account.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/ETH/160",
+  "title": "A client with inside knowledge",
+  "facts": [
+   [
+    "New client",
+    "Sits on a listed company's board"
+   ],
+   [
+    "Form",
+    "Doesn't ask about such links"
+   ],
+   [
+    "Manager",
+    "\"Not our concern\""
+   ]
+  ],
+  "q": "What should the manager have asked for?",
+  "opts": [
+   "Their company links, in writing",
+   "The client's political views",
+   "The names of any friends who also trade",
+   "Nothing more than KYC"
+  ],
+  "ans": 0,
+  "why": "At signing, the manager gets in writing the client's interests in companies that could give them inside information.",
+  "no": [
+   null,
+   "The rule doesn't ask for them.",
+   "The rule asks for the client's own interests.",
+   "The code asks for this too."
+  ],
+  "cite": "PMS Regs 2026, Second Schedule, para 7",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Second Schedule, para 7",
+  "q1": "his interest in various corporate bodies which enables him to obtain unpublished price–sensitive information",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/ETH/161",
+  "title": "A famous client",
+  "facts": [
+   [
+    "Client",
+    "A film star"
+   ],
+   [
+    "Manager",
+    "Tells other clients what the star owns"
+   ],
+   [
+    "Reason",
+    "\"It's good advertising\""
+   ]
+  ],
+  "q": "Is this allowed?",
+  "opts": [
+   "No. It is private",
+   "Yes. It is true",
+   "Yes, without the amounts",
+   "Yes, for public figures"
+  ],
+  "ans": 0,
+  "why": "A manager can't tell other clients or the press confidential information about a client.",
+  "no": [
+   null,
+   "True or not, it is private.",
+   "What the client owns is private too.",
+   "The rule covers every client."
+  ],
+  "cite": "PMS Regs 2026, Second Schedule, para 8",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Second Schedule, para 8",
+  "q1": "shall not disclose to any clients, or press any confidential information about his client",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 1,
+  "ref": "PMS/ETH/162",
+  "title": "Dividends left behind",
+  "facts": [
+   [
+    "Client's shares",
+    "Paid a dividend last year"
+   ],
+   [
+    "Money",
+    "Never claimed"
+   ],
+   [
+    "Manager",
+    "\"The client should have asked\""
+   ]
+  ],
+  "q": "Whose job was it to follow up?",
+  "opts": [
+   "The client's",
+   "The stock exchange's",
+   "The manager's",
+   "Nobody's"
+  ],
+  "ans": 2,
+  "why": "The manager must take steps to claim and receive dividends, interest and other rights for the client.",
+  "no": [
+   "The code gives this job to the manager.",
+   "The exchange doesn't collect dividends.",
+   null,
+   "The code covers it."
+  ],
+  "cite": "PMS Regs 2026, Second Schedule, para 9",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Second Schedule, para 9",
+  "q1": "for claiming and receiving dividends, interest payments and other rights accruing to the client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/AGR/163",
+  "title": "A new clause by email",
+  "facts": [
+   [
+    "Manager",
+    "Wants to change the exit terms"
+   ],
+   [
+    "Method",
+    "Sends an email: \"This applies from Monday\""
+   ],
+   [
+    "Client",
+    "Hasn't replied"
+   ]
+  ],
+  "q": "Does the change apply on Monday?",
+  "opts": [
+   "Yes. Email is enough notice",
+   "Yes, after fifteen days",
+   "No. Terms can never change",
+   "No. The client must agree first"
+  ],
+  "ans": 3,
+  "why": "The manager can't change the agreement without the client's prior consent.",
+  "no": [
+   "Notice isn't consent.",
+   "Silence doesn't become consent.",
+   "They can, if the client agrees first.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Third Schedule, para 11",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Third Schedule, para 11",
+  "q1": "shall not change any terms of the agreement without prior consent of the client.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/AGR/164",
+  "title": "Could I owe you money?",
+  "facts": [
+   [
+    "Client's investment",
+    "₹1 crore"
+   ],
+   [
+    "Loss in the portfolio",
+    "Everything, and more"
+   ],
+   [
+    "Manager",
+    "Asks the client to pay the rest"
+   ]
+  ],
+  "q": "How far does the client's liability go?",
+  "opts": [
+   "Up to double the investment",
+   "Up to the ₹1 crore invested",
+   "To any amount that is lost",
+   "Nothing at all is at risk"
+  ],
+  "ans": 1,
+  "why": "The agreement must limit the client's liability to the amount invested.",
+  "no": [
+   "It stops at the amount invested.",
+   null,
+   "The agreement must cap it.",
+   "The invested money is at risk."
+  ],
+  "cite": "PMS Regs 2026, Third Schedule, para 16",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Third Schedule, para 16",
+  "q1": "restricting the liability of the client to the extent of his investment.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/AGR/165",
+  "title": "Freedom at ten crore",
+  "facts": [
+   [
+    "Client",
+    "Large value accredited investor"
+   ],
+   [
+    "Draft agreement",
+    "Leaves out several items on SEBI's list"
+   ],
+   [
+    "Checker",
+    "\"It must have them all\""
+   ]
+  ],
+  "q": "Is the checker right?",
+  "opts": [
+   "Yes. The list applies to all clients",
+   "No. The list isn't binding here",
+   "No. No agreement is needed at all",
+   "Yes, unless SEBI approves the draft"
+  ],
+  "ans": 1,
+  "why": "SEBI's list of agreement contents doesn't apply to agreements with large value accredited investors.",
+  "no": [
+   "This kind of client is left out.",
+   null,
+   "A written agreement is still needed.",
+   "No approval is asked for."
+  ],
+  "cite": "PMS Regs 2026, Reg 15(1)(b)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 15(1)(b)",
+  "q1": "shall not apply to the agreement between the portfolio managers and the large value accredited investors.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 0
+ },
+ {
+  "d": 3,
+  "ref": "PMS/EFM/166",
+  "title": "Cash for a fund abroad",
+  "facts": [
+   [
+    "Client",
+    "An eligible investment fund"
+   ],
+   [
+    "Invests in",
+    "Foreign securities only"
+   ],
+   [
+    "Checker",
+    "\"Its money must sit in a scheduled bank in India\""
+   ]
+  ],
+  "q": "Is the checker right?",
+  "opts": [
+   "Yes. All client money must",
+   "Yes, at least half of it",
+   "No. Such funds have no rules at all",
+   "No. That fund is excepted"
+  ],
+  "ans": 3,
+  "why": "An eligible fund manager keeps funds in scheduled banks, unless the fund doesn't intend to invest in Indian securities.",
+  "no": [
+   "It doesn't apply if the fund won't buy Indian securities.",
+   "The rule has no half measure.",
+   "Other duties still apply.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 11(1)(k)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 11(1)(k)",
+  "q1": "shall not apply in case an eligible investment fund does not intend to invest in Indian securities",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 3,
+  "ref": "PMS/EFM/167",
+  "title": "Which door into India?",
+  "facts": [
+   [
+    "Client",
+    "An eligible investment fund abroad"
+   ],
+   [
+    "Buying",
+    "Listed Indian shares"
+   ],
+   [
+    "Manager",
+    "In India"
+   ]
+  ],
+  "q": "Which rules must these purchases follow?",
+  "opts": [
+   "The FPI Regulations",
+   "The Mutual Funds Regulations",
+   "The AIF Regulations",
+   "None beyond the PMS contract"
+  ],
+  "ans": 0,
+  "why": "When such a fund buys Indian securities, the manager must follow the SEBI (FPI) Regulations, 2019.",
+  "no": [
+   null,
+   "The fund isn't an Indian mutual fund.",
+   "The fund isn't an Indian AIF.",
+   "The FPI rules must be followed."
+  ],
+  "cite": "PMS Regs 2026, Reg 11(1)(l)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 11(1)(l)",
+  "q1": "adhere to the Securities and Exchange Board of India (Foreign Portfolio Investors) … Regulations, 2019 for making investment in Indian securities",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/PRM/168",
+  "title": "A smaller licence",
+  "facts": [
+   [
+    "Applicant",
+    "Will offer only mutual fund portfolios"
+   ],
+   [
+    "Net worth",
+    "₹2.5 crore"
+   ],
+   [
+    "Checker",
+    "\"It needs ₹5 crore\""
+   ]
+  ],
+  "q": "Is the checker right?",
+  "opts": [
+   "Yes. ₹5 crore is the only figure",
+   "No. PRIM has no minimum",
+   "No. ₹2 crore is enough for PRIM",
+   "Yes, after the first year"
+  ],
+  "ans": 2,
+  "why": "A firm that offers only PRIM needs a net worth of at least ₹2 crore at all times.",
+  "no": [
+   "That is for full portfolio management.",
+   "It has one: ₹2 crore.",
+   null,
+   "The figure doesn't rise with time."
+  ],
+  "cite": "PMS Regs 2026, Reg 31(1)(iii)(a)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 31(1)(iii)(a)",
+  "q1": "The applicant shall maintain minimum net worth … requirement of at least two crore rupees at all times",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/PRM/169",
+  "title": "Regular or direct?",
+  "facts": [
+   [
+    "Portfolio",
+    "PRIM"
+   ],
+   [
+    "Plan chosen",
+    "Regular plans, which pay a commission"
+   ],
+   [
+    "Manager",
+    "\"Same funds, after all\""
+   ]
+  ],
+  "q": "Is the choice allowed?",
+  "opts": [
+   "Yes. The funds are the same",
+   "Yes, if the commission is disclosed",
+   "No. PRIM can't hold mutual funds",
+   "No. Only direct plans can be used"
+  ],
+  "ans": 3,
+  "why": "PRIM money goes only into direct plans of mutual funds in India, including index funds and ETFs.",
+  "no": [
+   "The plan matters.",
+   "Disclosure doesn't open regular plans.",
+   "That is all it holds.",
+   null
+  ],
+  "cite": "PMS Regs 2026, Reg 32",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 32",
+  "q1": "shall invest funds of the client only in direct plans of mutual funds in India",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
+ },
+ {
+  "d": 2,
+  "ref": "PMS/INS/170",
+  "title": "No warning this time",
+  "facts": [
+   [
+    "SEBI",
+    "Inspects a manager with no notice"
+   ],
+   [
+    "Reason",
+    "Written down: to protect investors"
+   ],
+   [
+    "Manager",
+    "\"You must warn us\""
+   ]
+  ],
+  "q": "Can SEBI do this?",
+  "opts": [
+   "No. Notice is always needed",
+   "Yes, as it recorded its reasons",
+   "Yes, and no reasons are needed",
+   "No, unless a court agrees"
+  ],
+  "ans": 1,
+  "why": "SEBI normally gives reasonable notice. It can skip this for reasons recorded in writing.",
+  "no": [
+   "SEBI can skip it in investors' interest.",
+   null,
+   "Reasons must be recorded in writing.",
+   "No court order is needed."
+  ],
+  "cite": "PMS Regs 2026, Reg 36(2)",
+  "ch": "PMS",
+  "status": "live",
+  "q1s": "SEBI (Portfolio Managers) Regulations, 2026 (in force from 1 April 2027), Regulation 36(2)",
+  "q1": "may dispense with the requirement of such notice in the interest of the investors or in public interest.",
+  "q2s": "",
+  "q2": "",
+  "as_of": "Dec 2026",
+  "key": 1
  }
 ]
