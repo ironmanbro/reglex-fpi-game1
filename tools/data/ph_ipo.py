@@ -4,11 +4,11 @@ TEXT = """
 %icdr Schedule XIII, Part A, para 10(c)(I)(ii) :: a minimum of 5 such investors and a maximum of 15 such investors for allocation up to two hundred fifty crore rupees and an additional 15 such investors for every additional two hundred fifty crore rupees or part thereof, shall be permitted
 @3|0|N|How many anchors at ₹600 crore?
 F Anchor book = ₹600 crore ; Exchange = Main board ; Banker's list = 48 investors
-Q Is the list short enough?
-+ No. It can have 45 at most
-- No. It can have 30 at most :: The part above ₹500 crore adds another 15.
-- Yes. It can have 60 at most :: 15 plus 15 for each extra ₹250 crore or part gives 45.
-- Yes. There is no limit above ₹250 crore :: The number grows with size, but it is still limited.
+Q Is the list too long?
++ Yes. It can have 45 at most
+- Yes. It can have 30 at most :: The part above ₹500 crore adds another 15.
+- No. It can have 60 at most :: 15 plus 15 for each extra ₹250 crore or part gives 45.
+- No. There is no limit above ₹250 crore :: The number grows with size, but it is still limited.
 W 15 for the first ₹250 crore, 15 for the next ₹250 crore and 15 for the part left: 45.
 @3|0|T|How many anchors at ₹500 crore?
 F Anchor book = ₹500 crore ; Exchange = Main board ; Banker's list = 32 investors
@@ -135,11 +135,11 @@ W Cut-off is for retail individual investors. A trust has to name its price.
 %=IPO/BID/007
 @2|1|E|A QIB that pays at the end
 F Bidder = Insurance company ; Bid = ₹50 crore ; Blocked with the bid = ₹5 crore ; Its reason = "We are an institution, the rest comes on allotment"
-Q Is the bid in order?
-+ No. All applicants pay the full amount
-- Yes. Institutions pay 10 per cent first :: That isn't the rule. The full amount is due.
-- Yes, if a bank guarantees the rest :: A guarantee doesn't replace the money.
-- No. Institutions have to pay 25 per cent :: It is the full amount.
+Q Is something wrong with the bid?
++ Yes. All applicants pay the full amount
+- No. Institutions pay 10 per cent first :: That isn't the rule. The full amount is due.
+- No, if a bank guarantees the rest :: A guarantee doesn't replace the money.
+- Yes. Institutions have to pay 25 per cent :: It is the full amount.
 W The entire application money is payable as margin by every applicant.
 %=IPO/BID/002
 @2|1|T|The fund that isn't yet registered
@@ -223,11 +223,11 @@ W Capital expenditure includes repaying existing loans taken for that purpose, s
 %=IPO/PRO/119
 @3|2|N|Counting the promoters' twenty
 F Shares after the issue = 10 crore ; Promoters hold = 2.6 crore ; Of these, pledged to a bank = 70 lakh
-Q Do the promoters have their 20 per cent?
-+ No. Only 19 per cent can be counted
-- Yes. They hold 26 per cent :: Pledged shares can't be part of the minimum.
-- Yes, if the bank gives a letter :: The rule leaves out pledged shares.
-- No. They need 26 per cent free :: The minimum is 20.
+Q Are the promoters short of their 20 per cent?
++ Yes. Only 19 per cent can be counted
+- No. They hold 26 per cent :: Pledged shares can't be part of the minimum.
+- No, if the bank gives a letter :: The rule leaves out pledged shares.
+- Yes. They need 26 per cent free :: The minimum is 20.
 W Take off the 70 lakh pledged: 1.9 crore of 10 crore is 19 per cent.
 %=IPO/LCK/044
 @3|1|T|The pledge that came good
@@ -250,11 +250,11 @@ W Locked-in shares can move to another holder of locked-in shares, and the rest 
 %=IPO/OFS/115
 @3|1|N|How much can this holder sell?
 F Company = Filing under the route for companies without a profit record ; Holder has = 24 per cent, before the issue ; Wants to sell = 15 per cent of the company
-Q Is that allowed?
-+ No. It can sell 12 per cent at most
-- Yes. It keeps more than 5 per cent :: The limit is half of what it holds.
-- No. It can sell 10 per cent at most :: That is for holders of up to 20 per cent.
-- Yes. There is no limit on an offer for sale :: On this route there is.
+Q Is that too much?
++ Yes. It can sell 12 per cent at most
+- No. It keeps more than 5 per cent :: The limit is half of what it holds.
+- Yes. It can sell 10 per cent at most :: That is for holders of up to 20 per cent.
+- No. There is no limit on an offer for sale :: On this route there is.
 W A holder with more than 20 per cent can sell up to half of its stake.
 @3|1|T|The holder just under the line
 F Company = Filing under the route for companies without a profit record ; Holder has = 18 per cent, before the issue ; Wants to sell = 12 per cent of the company
@@ -285,11 +285,11 @@ W The cap may be up to and including 120 per cent of the floor.
 %=IPO/PRC/134
 @3|1|N|Squeezing the band
 F Floor = ₹400 ; Cap = ₹415 ; Reason = "Investors like certainty"
-Q Is the band allowed?
-+ No. The cap has to be at least ₹420
-- Yes. It is under ₹480 :: That is the upper end. There is a lower end too.
-- No. The cap has to be at least ₹440 :: The gap has to be 5 per cent, not 10.
-- Yes. A narrow band is always fine :: A band has a minimum width.
+Q Is the band too narrow?
++ Yes. The cap has to be at least ₹420
+- No. It is under ₹480 :: That is the upper end. There is a lower end too.
+- Yes. The cap has to be at least ₹440 :: The gap has to be 5 per cent, not 10.
+- No. A narrow band is always fine :: A band has a minimum width.
 W The cap must be at least 105 per cent of the floor: ₹420.
 %=IPO/PRC/138
 @3|2|N|A new band on the last day
@@ -339,11 +339,11 @@ W 30 lakh shares make 1 lakh lots. Nobody gets less than a lot, so a draw decide
 %=IPO/GSO/153
 @2|1|N|The green shoe, and then some
 F Issue = 2 crore shares ; Over-allotment planned = 34 lakh shares
-Q Is the over-allotment within the limit?
-+ No. It can be 30 lakh at most
-- Yes. It can be 40 lakh at most :: The limit is 15 per cent, not 20.
-- No. It can be 20 lakh at most :: The limit is 15 per cent, not 10.
-- Yes. The agent sets the size :: The rules cap it.
+Q Is the over-allotment over the limit?
++ Yes. It can be 30 lakh at most
+- No. It can be 40 lakh at most :: The limit is 15 per cent, not 20.
+- Yes. It can be 20 lakh at most :: The limit is 15 per cent, not 10.
+- No. The agent sets the size :: The rules cap it.
 W 15 per cent of 2 crore is 30 lakh shares.
 %=IPO/GSO/061
 @3|1|N|Still buying on day 34
@@ -384,11 +384,11 @@ W Bids using someone else's bank account or UPI are liable to be rejected.
 %icdr Regulation 164(1) :: the price of the equity shares to be allotted pursuant to the preferential issue shall be not less than higher of the following:
 @3|2|N|The higher of two averages
 F Average price, 90 trading days = ₹210 ; Average price, 10 trading days = ₹235 ; Price agreed with the investor = ₹225
-Q Is the agreed price allowed?
-+ No. It has to be at least ₹235
-- Yes. It is above the 90-day average :: It has to be at or above the higher of the two.
-- Yes. It is above the average of both :: The two aren't averaged.
-- No. It has to be at least ₹258.50 :: No 10 per cent is added here.
+Q Is the agreed price too low?
++ Yes. It has to be at least ₹235
+- No. It is above the 90-day average :: It has to be at or above the higher of the two.
+- No. It is above the average of both :: The two aren't averaged.
+- Yes. It has to be at least ₹258.50 :: No 10 per cent is added here.
 W The floor is the higher of the 90-day and 10-day volume weighted averages.
 @3|1|T|When the price has been falling
 F Average price, 90 trading days = ₹260 ; Average price, 10 trading days = ₹225 ; Market price today = ₹220 ; Price agreed = ₹230
@@ -444,11 +444,11 @@ W Unlisted convertibles and warrants are locked in for one year from allotment.
 %icdr Regulation 162(1) :: The tenure of the convertible securities of the issuer shall not exceed eighteen months from the date of their allotment.
 @2|1|T|How long can a warrant live?
 F Issue = Preferential warrants of a listed company ; Holder can convert = Any time in three years
-Q Is the term allowed?
-+ No. It has to be 18 months or less
-- Yes. Up to 60 months is allowed :: 60 months is for a QIP.
-- Yes. The shareholders approved it :: They can't approve a longer term.
-- No. It has to be 12 months or less :: The limit is 18.
+Q Is the term too long?
++ Yes. It has to be 18 months or less
+- No. Up to 60 months is allowed :: 60 months is for a QIP.
+- No. The shareholders approved it :: They can't approve a longer term.
+- Yes. It has to be 12 months or less :: The limit is 18.
 W Convertibles from a preferential issue can run for up to 18 months.
 %icdr Regulation 177 :: placement shall not exceed sixty months from the date of allotment.
 @3|0|T|Convertibles sold in a QIP
@@ -480,11 +480,11 @@ W Anyone who sold the company's shares in the 90 trading days before the relevan
 %icdr Regulation 180(1) :: five, where the issue size is greater than two hundred and fifty crore rupees:
 @2|1|N|How many buyers does a QIP need?
 F QIP size = ₹400 crore ; Allottees = Four unrelated funds ; Largest share = 35 per cent
-Q Is this enough?
-+ No. It needs at least five
-- Yes. It needs at least two :: Two is enough up to ₹250 crore.
-- Yes. No one has more than half :: That test is passed, but the number falls short.
-- No. It needs at least ten :: Five is enough.
+Q Is this too few?
++ Yes. It needs at least five
+- No. It needs at least two :: Two is enough up to ₹250 crore.
+- No. No one has more than half :: That test is passed, but the number falls short.
+- Yes. It needs at least ten :: Five is enough.
 W Above ₹250 crore a QIP needs at least five allottees.
 %icdr Regulation 180(2) :: Qualified institutional buyers belonging to the same group or who are under same control shall be deemed to be a single allottee.
 @3|1|T|Five names, one family
@@ -516,20 +516,20 @@ W For one year from allotment, QIP shares can be sold only on a recognised stock
 %=IPO/QIP/182
 @3|1|T|A preferential issue is not a QIP
 F Company = Closed a QIP last week ; Now plans = Another QIP next week
-Q Is the gap long enough?
-+ No. Two weeks have to pass
-- Yes. One week is enough :: The gap is two weeks.
-- No. Six months have to pass :: That was the older rule.
-- Yes. There is no gap between QIPs :: There is one.
+Q Is the gap too short?
++ Yes. Two weeks have to pass
+- No. One week is enough :: The gap is two weeks.
+- Yes. Six months have to pass :: That was the older rule.
+- No. There is no gap between QIPs :: There is one.
 W A second QIP has to wait until two weeks after the first.
 %=IPO/RTS/197
 @2|1|N|A rights issue of 35 days
 F Rights issue opens = 1 June 2026 ; Closes = 5 July 2026
-Q Is the period allowed?
-+ No. It can't be over 30 days
-- Yes. It is above the minimum of 7 days :: There is a maximum too.
-- No. It can't be over 15 days :: The maximum is 30.
-- Yes. The company sets the period :: Only from 7 to 30 days.
+Q Is the period too long?
++ Yes. It can't be over 30 days
+- No. It is above the minimum of 7 days :: There is a maximum too.
+- Yes. It can't be over 15 days :: The maximum is 30.
+- No. The company sets the period :: Only from 7 to 30 days.
 W A rights issue stays open for at least 7 and at most 30 days.
 %=IPO/RTS/196
 @3|1|N|Three for every eight
@@ -597,11 +597,11 @@ W The main board needs at least 1,000 prospective allottees and the SME exchange
 %=IPO/DOC/129
 @3|1|N|Numbers that go stale
 F Latest audited figures in the document = 31 December 2025 ; Issue opens = 10 July 2026
-Q Are the figures fresh enough?
-+ No. They are over six months old
-- Yes. They are under a year old :: The limit is six months.
-- Yes. They were fresh when filed :: The test is at the opening of the issue.
-- No. They have to be under three months old :: Six months is the limit.
+Q Are the figures too old?
++ Yes. They are over six months old
+- No. They are under a year old :: The limit is six months.
+- No. They were fresh when filed :: The test is at the opening of the issue.
+- Yes. They have to be under three months old :: Six months is the limit.
 W Audited figures can't be more than six months old when the issue opens.
 %=IPO/ALC/151
 @3|1|T|A promoter's gift

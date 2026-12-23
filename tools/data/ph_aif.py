@@ -12,11 +12,11 @@ Q Is the ₹1 crore enough?
 W An investor can join with a spouse, a parent or a child to meet the minimum once. Not more than two people can do this.
 @3|2|T|Two brothers, one cheque
 F Fund = Category II AIF ; Minimum = ₹1 crore an investor ; Joining together = Two brothers ; Cheque = ₹1 crore in all
-Q Is the ₹1 crore enough?
-+ No. Each brother has to bring ₹1 crore
-- Yes. Close family can share one minimum :: The list is spouse, parent and child. Siblings aren't on it.
-- Yes, if both hold in one demat account :: The demat account doesn't change the minimum.
-- No. Two people can never hold jointly :: They can. Only the shared minimum is refused here.
+Q Is the ₹1 crore too little?
++ Yes. Each brother has to bring ₹1 crore
+- No. Close family can share one minimum :: The list is spouse, parent and child. Siblings aren't on it.
+- No, if both hold in one demat account :: The demat account doesn't change the minimum.
+- Yes. Two people can never hold jointly :: They can. Only the shared minimum is refused here.
 W Siblings aren't on the list for a shared minimum, so the full minimum applies to each of them.
 @3|2|C|Three names on the form
 F Fund = Category III AIF ; Joining together = Husband, wife and son ; Cheque = ₹1 crore in all
@@ -38,11 +38,11 @@ W An investor that stops meeting the conditions stays in the fund, but no more m
 %aifmc para 5.1.3 :: Such investments shall not exceed 25% of the investable funds of the scheme of the AIF.
 @2|1|N|A quarter abroad
 F Corpus = ₹500 crore ; Investable funds = ₹460 crore ; Plan = ₹120 crore in overseas start-ups
-Q Is the plan within the limit?
-+ No. The most is ₹115 crore
-- Yes. The most is ₹125 crore :: The 25 per cent is on investable funds, not on the corpus.
-- No. The most is ₹46 crore :: The overseas limit is 25 per cent, not 10.
-- Yes. SEBI's approval sets the only limit :: The scheme's own 25 per cent applies too.
+Q Is the plan over the limit?
++ Yes. The most is ₹115 crore
+- No. The most is ₹125 crore :: The 25 per cent is on investable funds, not on the corpus.
+- Yes. The most is ₹46 crore :: The overseas limit is 25 per cent, not 10.
+- No. SEBI's approval sets the only limit :: The scheme's own 25 per cent applies too.
 W 25 per cent of the investable funds of ₹460 crore is ₹115 crore.
 %aifmc para 5.1.2 :: means a foreign company whose shares are not listed on any of the recognized stock exchange in India or abroad.
 @3|1|C|Listed, but only in London
@@ -145,11 +145,11 @@ W The choice is disclosed up front and can't change during the term of the schem
 %aifmc para 7.2.3 :: The leverage of a Category III AIF shall not exceed 2 times of the NAV of the fund.
 @2|2|N|Longs plus shorts
 F NAV = ₹100 crore ; Long positions = ₹130 crore ; Short positions = ₹90 crore ; Offsetting = None allowed
-Q Is the fund within its leverage limit?
-+ No. Its leverage is 2.2 times
-- Yes. Its leverage is 0.4 times :: Longs and shorts are added, not netted.
-- Yes. Its leverage is 1.3 times :: Shorts count as well as longs.
-- No. Any leverage above 1 is barred :: The limit is 2 times the NAV.
+Q Is the fund over its leverage limit?
++ Yes. Its leverage is 2.2 times
+- No. Its leverage is 0.4 times :: Longs and shorts are added, not netted.
+- No. Its leverage is 1.3 times :: Shorts count as well as longs.
+- Yes. Any leverage above 1 is barred :: The limit is 2 times the NAV.
 W ₹130 crore plus ₹90 crore is ₹220 crore, or 2.2 times the NAV. The limit is 2 times.
 @3|3|T|Longs, shorts and a hedge
 F NAV = ₹100 crore ; Long positions = ₹130 crore ; Short positions = ₹90 crore ; Offsetting = ₹40 crore of the total, a hedge that qualifies
@@ -276,20 +276,20 @@ W Accreditation lowers the minimum here to ₹5 crore. It doesn't remove it.
 %aifmc para 9.1 :: Each scheme of SSF shall have a corpus of at least INR 100 crore.
 @2|1|T|How big must it be?
 F Fund = Special situation fund ; First scheme's corpus = ₹60 crore
-Q Is the scheme large enough?
-+ No. It needs at least ₹100 crore
-- Yes. It is above ₹20 crore :: ₹20 crore is the floor for other schemes.
-- Yes. It is above ₹50 crore :: There is no ₹50 crore test.
-- No. It needs at least ₹500 crore :: The floor is ₹100 crore.
+Q Is the scheme too small?
++ Yes. It needs at least ₹100 crore
+- No. It is above ₹20 crore :: ₹20 crore is the floor for other schemes.
+- No. It is above ₹50 crore :: There is no ₹50 crore test.
+- Yes. It needs at least ₹500 crore :: The floor is ₹100 crore.
 W A special situation fund's scheme needs a corpus of at least ₹100 crore, five times the usual floor.
 %aifmc para 10.2.2 :: A determination made by a Manager shall be recognised across Managers of the same Group for AIFs, SIFs and portfolio management services during the validity period.
 @3|1|T|Accredited next door
 F Investor = Accredited by an AIF manager last year ; Now joining = A portfolio manager in the same group
-Q Must the portfolio manager check again?
-+ No. The group can rely on the first check
-- Yes. Each manager has to check for itself :: Managers of the same group recognise each other's check.
-- Yes. AIF and portfolio clients are checked apart :: The check covers AIFs, specialised funds and portfolio services.
-- No. Accreditation holds with every manager :: Right outcome, wrong reason. It travels only within the group.
+Q Can the portfolio manager skip its own check?
++ Yes. The group can rely on the first check
+- No. Each manager has to check for itself :: Managers of the same group recognise each other's check.
+- No. AIF and portfolio clients are checked apart :: The check covers AIFs, specialised funds and portfolio services.
+- Yes. Accreditation holds with every manager :: Right outcome, wrong reason. It travels only within the group.
 W A manager's accreditation is good across its own group while it is valid.
 @3|1|T|Accredited down the road
 F Investor = Accredited by an AIF manager last year ; Certificate from an agency = None ; Now joining = A manager in another group
@@ -311,11 +311,11 @@ W Status is fixed when the investor joins the scheme and lasts for that scheme's
 %aifmc para 10.3.3 :: the value of the primary residence of the individual, Karta of HUF and the Sole Proprietor respectively, shall not be considered for calculation of net worth.
 @2|2|N|The house doesn't count
 F Net worth, all in = ₹9 crore ; Financial assets = ₹4 crore ; Own home, included above = ₹2.5 crore ; Yearly income = ₹60 lakh
-Q Does this person pass the ₹7.5 crore net worth test?
-+ No. It is ₹6.5 crore without the home
-- Yes. It is ₹9 crore, over the line :: The home the person lives in is left out.
-- Yes. Half of it is in financial assets :: The asset split is fine, but the total falls short.
-- No. The income is below ₹1 crore :: The net worth test stands without income.
+Q Does this person miss the ₹7.5 crore net worth test?
++ Yes. It is ₹6.5 crore without the home
+- No. It is ₹9 crore, over the line :: The home the person lives in is left out.
+- No. Half of it is in financial assets :: The asset split is fine, but the total falls short.
+- Yes. The income is below ₹1 crore :: The net worth test stands without income.
 W The main home comes out first: ₹9 crore less ₹2.5 crore is ₹6.5 crore, below ₹7.5 crore.
 %aifmc para 10.3.4 :: Where the joint holders are spouses, their combined income/ net worth should meet the eligibility criteria for AI.
 @3|1|T|Husband and wife together

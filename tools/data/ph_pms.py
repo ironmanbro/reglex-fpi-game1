@@ -5,11 +5,11 @@ TEXT = """
 %pmsmc para 2.5.1.1 :: the first single lump- sum investment amount received as funds or securities from clients should not be less than ₹50 Lakh
 @2|1|C|Fifty lakh in five parts
 F Client = Not accredited ; Plan = ₹10 lakh a month for five months ; Total = ₹50 lakh
-Q Can the account open on this plan?
-+ No. The first payment itself must be ₹50 lakh
-- Yes. The total reaches ₹50 lakh :: The minimum is on the first single amount, not on the total.
-- Yes, if the plan is in the agreement :: The agreement can't lower the minimum.
-- No. ₹50 lakh a year is needed :: There is no yearly minimum.
+Q Is there a problem with opening the account on this plan?
++ Yes. The first payment itself must be ₹50 lakh
+- No. The total reaches ₹50 lakh :: The minimum is on the first single amount, not on the total.
+- No, if the plan is in the agreement :: The agreement can't lower the minimum.
+- Yes. ₹50 lakh a year is needed :: There is no yearly minimum.
 W The first single lump sum, in money or securities, has to be ₹50 lakh.
 %pmsmc para 2.5.1.2 :: Portfolio Managers shall not organize investment portfolios as ‘Schemes’ akin to Mutual Fund Schemes while marketing their services to clients.
 @2|1|E|A familiar kind of brochure
@@ -23,11 +23,11 @@ W Portfolio managers can't market portfolios as schemes in the way mutual funds 
 %pmsmc para 2.2.2.4 :: Portfolio Managers shall reconcile the client-wise funds with the funds in the aforesaid bank account on daily basis.
 @2|1|N|Matching the pooled account
 F Client money = Held together in one separate bank account ; Records = Kept client by client ; Reconciled = Every Friday
-Q Is the reconciliation often enough?
-+ No. It has to be done every day
-- Yes. Weekly is the usual standard :: The circular asks for daily matching.
-- Yes. Client statements go out monthly :: Statements are monthly at least, but matching is daily.
-- No. Client money can't share an account :: It can, with separate records and daily matching.
+Q Is the reconciliation too rare?
++ Yes. It has to be done every day
+- No. Weekly is the usual standard :: The circular asks for daily matching.
+- No. Client statements go out monthly :: Statements are monthly at least, but matching is daily.
+- Yes. Client money can't share an account :: It can, with separate records and daily matching.
 W A common client bank account is allowed only with client-wise records that are matched daily.
 %pmsmc para 2.2.2.2 :: Portfolio Managers shall not use the funds of one client for another client
 @2|2|C|Just until tomorrow
@@ -50,11 +50,11 @@ W A client who comes in directly pays only statutory charges at that point.
 %pmsmc para 2.4.1.2 :: Pay fees or commission to distributors only on trail-basis.
 @2|1|T|Paying the distributor up front
 F Client's money = ₹2 crore ; Distributor's deal = 1 per cent on day one, nothing later ; Paid by = The portfolio manager
-Q Is the deal allowed?
-+ No. Commission can only be a trail
-- Yes. The manager pays it, not the client :: Who pays doesn't settle how it is paid.
-- Yes. 1 per cent is a modest rate :: The rate isn't the issue. The timing is.
-- No. Portfolio managers can't pay distributors :: They can, on a trail basis.
+Q Does the deal break a rule?
++ Yes. Commission can only be a trail
+- No. The manager pays it, not the client :: Who pays doesn't settle how it is paid.
+- No. 1 per cent is a modest rate :: The rate isn't the issue. The timing is.
+- Yes. Portfolio managers can't pay distributors :: They can, on a trail basis.
 W Distributors are paid only over time, and only out of the fees the manager has received.
 @3|2|T|Paying the distributor from the wrong pocket
 F Distributor's deal = 0.4 per cent a year for as long as the client stays ; Client = Told about it ; Paid from = The client's account, as a separate charge
@@ -137,11 +137,11 @@ Q Does the manager pass the test for May?
 W The test looks at the current month and the two before it: 11 per cent.
 @3|2|T|The same trades, one weak month
 F Bond trades in March = ₹40 crore ; In April = ₹30 crore ; Platform share = ₹1, ₹2 and ₹5 crore ; In May = ₹30 crore
-Q Does the manager pass the test for May?
-+ No. It is ₹8 crore of ₹100 crore
-- Yes. May alone was above 10 per cent :: One good month isn't enough.
-- No. March alone was below 10 per cent :: Right outcome, wrong test. The three months are added.
-- Yes. Two of the three months are close enough :: The total decides.
+Q Does the manager fail the test for May?
++ Yes. It is ₹8 crore of ₹100 crore
+- No. May alone was above 10 per cent :: One good month isn't enough.
+- Yes. March alone was below 10 per cent :: Right outcome, wrong test. The three months are added.
+- No. Two of the three months are close enough :: The total decides.
 W Over the three months it is only 8 per cent, below the 10 per cent needed.
 %pmsmc para 3.1.1.3 :: All transactions in CBs wherein Portfolio Managers is on both sides of the trade shall be executed through RFQ in OTO mode.
 @3|1|C|Portfolio manager to portfolio manager
@@ -155,11 +155,11 @@ W When both sides are portfolio managers, the bond trade goes through the platfo
 %pmsmc para 3.2.3 :: The total exposure of the portfolio client in derivatives should not exceed his portfolio funds placed with the Portfolio Manager
 @2|1|N|Futures bigger than the portfolio
 F Client's portfolio = ₹80 lakh ; Derivatives exposure planned = ₹95 lakh ; Agreement = Allows derivatives
-Q Is the plan within the limit?
-+ No. Exposure can't pass ₹80 lakh
-- Yes. The agreement allows derivatives :: It can, but only up to the portfolio's size.
-- Yes. The margin is only ₹15 lakh :: The limit is on exposure, not on margin.
-- No. Clients can't use derivatives at all :: They can, on recognised exchanges.
+Q Is the plan over the limit?
++ Yes. Exposure can't pass ₹80 lakh
+- No. The agreement allows derivatives :: It can, but only up to the portfolio's size.
+- No. The margin is only ₹15 lakh :: The limit is on exposure, not on margin.
+- Yes. Clients can't use derivatives at all :: They can, on recognised exchanges.
 W A client's derivative exposure can't be more than the funds placed with the manager. It should invest, not borrow.
 %pmsmc para 3.3.2.1 :: Portfolio Managers shall appoint SEBI registered Custodians before dealing in Exchange Traded Commodity Derivatives.
 @2|1|T|Advisory on paper, commodities in practice
@@ -182,19 +182,19 @@ W The portfolio manager has to sell the goods as early as possible, within the t
 %pmsmc para 3.4.2 :: Equity 15% 25% … Equity + Debt + Hybrid 30%
 @3|3|N|Shares of one sister company
 F Client's assets = ₹2 crore ; Shares of one associate = ₹36 lakh ; Other associates = None ; Client's consent = Given
-Q Is the holding within limits?
-+ No. One associate stops at ₹30 lakh
-- Yes. All associates together can reach ₹50 lakh :: That is the total. One associate has a lower limit.
-- Yes. The client has agreed :: Consent is needed, but it doesn't lift the limit.
-- No. One associate stops at ₹20 lakh :: The limit is 15 per cent, not 10.
+Q Is the holding over a limit?
++ Yes. One associate stops at ₹30 lakh
+- No. All associates together can reach ₹50 lakh :: That is the total. One associate has a lower limit.
+- No. The client has agreed :: Consent is needed, but it doesn't lift the limit.
+- Yes. One associate stops at ₹20 lakh :: The limit is 15 per cent, not 10.
 W One associate's equity is limited to 15 per cent of the client's assets: ₹30 lakh.
 @3|2|T|Three sisters, shares and bonds
 F Client's assets = ₹2 crore ; Associates' shares = ₹40 lakh, over three companies ; Associates' bonds = ₹26 lakh, over three companies ; Client's consent = Given
-Q Are the holdings within limits?
-+ No. Together they can't pass ₹60 lakh
-- Yes. Shares are under 25 per cent and so are bonds :: Each passes alone, but they have a joint limit.
-- No. The shares can't pass ₹30 lakh :: 15 per cent is for one associate, not for several.
-- Yes. The joint limit is ₹1 crore :: The joint limit is 30 per cent.
+Q Are the holdings over a limit?
++ Yes. Together they can't pass ₹60 lakh
+- No. Shares are under 25 per cent and so are bonds :: Each passes alone, but they have a joint limit.
+- Yes. The shares can't pass ₹30 lakh :: 15 per cent is for one associate, not for several.
+- No. The joint limit is ₹1 crore :: The joint limit is 30 per cent.
 W Shares, debt and hybrids of all associates together stop at 30 per cent: ₹60 lakh. This client has ₹66 lakh.
 %pmsmc para 3.4.3 :: not to any investments in the Mutual Funds.
 @3|1|T|Units of the group's mutual fund
@@ -350,11 +350,11 @@ W All managed portfolios go into the firm-level audit.
 %pmsmc para 6.1.3.3 :: Operating expenses excluding brokerage, over and above the fees charged for Portfolio Management Service, shall not exceed 0.50% per annum of the client’s average daily AUM.
 @3|2|N|What the extras can add up to
 F Average daily assets = ₹4 crore ; Brokerage = ₹1.6 lakh ; Custody, audit and other costs = ₹2.4 lakh ; Management fee = Charged apart
-Q Are the extras within the cap?
-+ No. Other costs stop at ₹2 lakh
-- Yes. The cap is ₹4 lakh :: It is 0.50 per cent, not 1.
-- No. Brokerage pushes it to ₹4 lakh :: Brokerage isn't counted in the cap.
-- Yes. Only the management fee is capped :: Operating costs have this cap.
+Q Are the extras over the cap?
++ Yes. Other costs stop at ₹2 lakh
+- No. The cap is ₹4 lakh :: It is 0.50 per cent, not 1.
+- Yes. Brokerage pushes it to ₹4 lakh :: Brokerage isn't counted in the cap.
+- No. Only the management fee is capped :: Operating costs have this cap.
 W The cap is 0.50 per cent of average daily assets, leaving out brokerage: ₹2 lakh.
 @3|1|T|The same costs, a busier broker
 F Average daily assets = ₹4 crore ; Brokerage = ₹3.1 lakh ; Custody, audit and other costs = ₹1.7 lakh ; Management fee = Charged apart
@@ -367,11 +367,11 @@ W Brokerage is charged at actual cost and is left out of the 0.50 per cent cap.
 %pmsmc para 6.1.3.4 :: shall be capped at 20% by value per associate (including self) per service.
 @3|2|N|Trading through the family broker
 F Year's brokerage, all clients = ₹10 crore ; Paid to the manager's own broking arm = ₹2.6 crore ; Rate = The same as outside brokers
-Q Is this allowed?
-+ No. One associate stops at ₹2 crore
-- Yes. The rate is the same as outsiders' :: That is needed too, but the share is also capped.
-- Yes. One associate can take ₹5 crore :: The cap is 20 per cent, not 50.
-- No. Associates can't be paid for services :: They can, within 20 per cent for each service.
+Q Is this over a limit?
++ Yes. One associate stops at ₹2 crore
+- No. The rate is the same as outsiders' :: That is needed too, but the share is also capped.
+- No. One associate can take ₹5 crore :: The cap is 20 per cent, not 50.
+- Yes. Associates can't be paid for services :: They can, within 20 per cent for each service.
 W Any one associate can take up to 20 per cent by value of a service.
 %pmsmc para 6.1.3.6 :: The portfolio manager shall charge performance based fee only on increase in portfolio value in excess of the previously achieved high water mark.
 @3|2|N|Up, down and up again
@@ -509,11 +509,11 @@ W A partly filled order is shared pro rata: 70 per cent and 30 per cent.
 %=PMS/MFU/015
 @2|1|E|Units through a distributor
 F Client's portfolio = Mutual fund units, regular plan ; Commission = Passed back to the client in full
-Q Is this in order?
-+ No. It has to be the direct plan
-- Yes. The client gets the commission back :: Passing it back doesn't make the plan right.
-- Yes. The client pays nothing extra :: The regular plan itself isn't allowed.
-- No. A portfolio manager can't buy fund units :: It can, in direct plans.
+Q Is there a problem with this?
++ Yes. It has to be the direct plan
+- No. The client gets the commission back :: Passing it back doesn't make the plan right.
+- No. The client pays nothing extra :: The regular plan itself isn't allowed.
+- Yes. A portfolio manager can't buy fund units :: It can, in direct plans.
 W Portfolio managers use only direct plans.
 %=PMS/REL/018
 @3|1|T|Rated, but by whom?
@@ -543,14 +543,6 @@ Q Does the manager have to appoint a custodian for it?
 - Yes, but only if it also buys foreign shares :: Indian securities are what matters.
 W The manager is excused only when the fund has already appointed a custodian under its own rules.
 %=PMS/COI/022
-@3|1|T|A little in listed shares
-F Service = Co-investment portfolio management ; Client = An investor in the AIF ; Plan = 90 per cent unlisted, 10 per cent in listed shares for liquidity
-Q Is the plan allowed?
-+ No. All of it goes into unlisted investee companies
-- Yes. Unlisted is the main part :: It has to be the whole.
-- Yes, if the listed part is under 25 per cent :: There is no listed part at all.
-- No. At least 25 per cent has to be listed :: It is the other way round.
-W A co-investment manager puts 100 per cent into unlisted securities of the AIF's investee companies.
 %=PMS/PRM/024
 @2|1|T|Thirty lakh, two plans
 F Client = Not accredited ; Money = ₹30 lakh ; Wants = Either ordinary PMS, or a portfolio of mutual funds only
@@ -632,11 +624,11 @@ W Portfolio managers can use derivatives that trade on an exchange.
 %=PMS/TRD/141
 @3|2|T|Whose margin is it?
 F Client A's shares = Pledged as margin ; Trade = Futures ; Trade belongs to = Client B, of the same family
-Q Is the pledge allowed?
-+ No. A's shares can back only A's trades
-- Yes. The two are one family :: Each client is separate, family or not.
-- Yes, if both have signed an agreement :: The rule allows only the client's own positions.
-- No. Client shares can never be used as margin :: They can, for the client's own positions.
+Q Does the pledge break a rule?
++ Yes. A's shares can back only A's trades
+- No. The two are one family :: Each client is separate, family or not.
+- No, if both have signed an agreement :: The rule allows only the client's own positions.
+- Yes. Client shares can never be used as margin :: They can, for the client's own positions.
 W Client securities can be used as margin only for that client's own positions.
 %=PMS/COI/146
 @3|1|T|Can one person do both jobs?
@@ -660,11 +652,11 @@ W A client can withdraw early when either side ends the service, whatever the ag
 %=PMS/MIN/009
 @2|1|N|Thirty in cash, sixteen in shares
 F Client = Not accredited ; Brings = ₹30 lakh in cash and ₹16 lakh in shares ; Service = Ordinary PMS
-Q Is the minimum met?
-+ No. Cash and shares come to ₹46 lakh
-- No. The cash alone has to be ₹50 lakh :: Right outcome, wrong reason. Shares count too.
-- Yes. The minimum is only ₹25 lakh :: That is for the mutual-fund-only route.
-- Yes, if the shares are likely to rise :: Only today's worth counts.
+Q Is the account short of the minimum?
++ Yes. Cash and shares come to ₹46 lakh
+- Yes. The cash alone has to be ₹50 lakh :: Right outcome, wrong reason. Shares count too.
+- No. The minimum is only ₹25 lakh :: That is for the mutual-fund-only route.
+- No, if the shares are likely to rise :: Only today's worth counts.
 W Money and securities are added, and here they fall short of ₹50 lakh.
 %=PMS/WTH/150
 @3|1|T|Rolling over, above the line
@@ -713,11 +705,11 @@ W Clients are told before the change takes effect, and get at least 30 calendar 
 %pmsmc para 1.5.1.2 :: The prior approval granted by SEBI shall be valid for a period of six months from the date of such approval.
 @2|1|N|The sale that dragged on
 F SEBI's approval for new owners = 10 January 2026 ; Sale completed = 25 August 2026
-Q Was the approval still good?
-+ No. It ended on 10 July 2026
-- Yes. It is good for one year :: Six months is the period.
-- No. It ended on 10 April 2026 :: Three months is for in-principle approval before an NCLT filing.
-- Yes. An approval has no end date :: This one has.
+Q Had the approval run out?
++ Yes. It ended on 10 July 2026
+- No. It is good for one year :: Six months is the period.
+- Yes. It ended on 10 April 2026 :: Three months is for in-principle approval before an NCLT filing.
+- No. An approval has no end date :: This one has.
 W SEBI's prior approval for a change in control is valid for six months.
 %pmsmc para 1.5.1.5.3 :: The validity of such in-principle approval shall be three months from the date of such approval, within which the relevant application shall be made to NCLT
 @3|1|T|The same sale, through a court scheme
@@ -756,7 +748,7 @@ Q Which figure should it show?
 - 14.5 per cent :: Fees come off as well.
 W Performance is shown net of all fees and expenses, taxes included.
 %pmsmc para 4.6A.2 :: Each IA shall be tagged to one and only one Strategy from the Strategies as above.
-@2|1|C|A bit of both
+@2|1|C|One tag too many
 F Investment approach = Mixes shares and bonds ; Tagged as = Both "Equity" and "Debt"
 Q What is wrong with the tag?
 + It can have only one, such as Hybrid
@@ -821,11 +813,11 @@ W An investment approach's published performance is the time-weighted return wit
 %pmsmc para 5.6.3 :: Model Portfolio returns … The performance of one or more cherry-picked investor(s)
 @2|1|E|Our happiest client
 F Slide = "A client who joined in 2021 has doubled their money" ; Figure = True, and checked by the auditor
-Q Can the slide be used?
-+ No. It picks out one client's result
-- Yes. The auditor has checked it :: Being true doesn't make it allowed.
-- Yes, if the name isn't shown :: The bar isn't about the name.
-- No. It needs a benchmark next to it :: A benchmark wouldn't cure it.
+Q Does the slide break a rule?
++ Yes. It picks out one client's result
+- No. The auditor has checked it :: Being true doesn't make it allowed.
+- No, if the name isn't shown :: The bar isn't about the name.
+- Yes. It needs a benchmark next to it :: A benchmark wouldn't cure it.
 W Portfolio managers can't show the results of chosen clients or of model portfolios.
 %pmsmc para 5.6.6 :: Portfolio Managers shall also submit the monthly reports to APMI in addition to SEBI within 7 working days from the end of each month.
 @2|1|C|One report, two readers

@@ -4,28 +4,28 @@ TEXT = """
 %mfmc para 3.8.1, items 2 and 3 :: cap companies- 80% of total assets … cap companies- 35% of total assets
 @2|1|N|Large cap, by name
 F Scheme = Large Cap Fund ; Large cap shares = 74 per cent of total assets ; Mid cap shares = 20 per cent ; Cash = 6 per cent
-Q Is the scheme true to its label?
-+ No. It needs 80 per cent in large caps
-- Yes. It is above the 65 per cent floor :: 65 per cent is for a flexi cap, mid cap or small cap fund.
-- Yes. Equity in all is above 80 per cent :: It is the large cap part that must reach 80.
-- No. It can't hold any mid cap shares :: It can, within the other 20 per cent.
+Q Does the scheme fall short of its label?
++ Yes. It needs 80 per cent in large caps
+- No. It is above the 65 per cent floor :: 65 per cent is for a flexi cap, mid cap or small cap fund.
+- No. Equity in all is above 80 per cent :: It is the large cap part that must reach 80.
+- Yes. It can't hold any mid cap shares :: It can, within the other 20 per cent.
 W A Large Cap Fund keeps at least 80 per cent of total assets in large cap companies.
 @3|1|T|Large and mid cap, by name
 F Scheme = Large & Mid Cap Fund ; Large cap shares = 62 per cent of total assets ; Mid cap shares = 31 per cent ; Cash = 7 per cent
-Q Is the scheme true to its label?
-+ No. Mid caps must be at least 35 per cent
-- Yes. The two together are above 80 per cent :: Each part has its own floor of 35 per cent.
-- No. Large caps must be at least 80 per cent :: That is the Large Cap Fund's floor.
-- Yes. Large caps are above 35 per cent :: That half is met, but mid caps fall short.
+Q Does the scheme fall short of its label?
++ Yes. Mid caps must be at least 35 per cent
+- No. The two together are above 80 per cent :: Each part has its own floor of 35 per cent.
+- Yes. Large caps must be at least 80 per cent :: That is the Large Cap Fund's floor.
+- No. Large caps are above 35 per cent :: That half is met, but mid caps fall short.
 W A Large & Mid Cap Fund needs at least 35 per cent in each. Mid caps are at 31.
 %mfmc para 3.8.1, item 1 :: Minimum investment in equity & An open ended equity … equity related instruments- 75% of
 @3|2|N|Three quarters, split three ways
 F Scheme = Multi Cap Fund ; Large caps = 40 per cent ; Mid caps = 22 per cent ; Small caps = 28 per cent
-Q Is the split allowed?
-+ No. Mid caps have to be at least 25 per cent
-- Yes. Equity adds up to 90 per cent :: The total is fine, but each part needs 25 per cent.
-- Yes. The manager can choose any mix :: That is a Flexi Cap Fund.
-- No. Large caps can't go above 25 per cent :: 25 per cent is a floor, not a ceiling.
+Q Does the split break a rule?
++ Yes. Mid caps have to be at least 25 per cent
+- No. Equity adds up to 90 per cent :: The total is fine, but each part needs 25 per cent.
+- No. The manager can choose any mix :: That is a Flexi Cap Fund.
+- Yes. Large caps can't go above 25 per cent :: 25 per cent is a floor, not a ceiling.
 W A Multi Cap Fund holds 75 per cent in equity, with at least 25 per cent in each of large, mid and small caps.
 @3|0|T|The same mix under another name
 F Scheme = Flexi Cap Fund ; Large caps = 40 per cent ; Mid caps = 22 per cent ; Small caps = 28 per cent
@@ -92,11 +92,11 @@ W Until the portfolio is rebalanced, the asset manager can't launch any new sche
 %mfmc para 5.3.1(b) :: Restrictions on redemption may be imposed for a specified period of time not exceeding 10 working days in any 90 calendar days period.
 @2|1|N|Slowing the exits
 F Event = A market-wide freeze in bond trading ; Redemptions restricted = 12 working days in a row
-Q Is the restriction within the rules?
-+ No. The most is 10 working days in 90 days
-- Yes. A crisis has no fixed limit :: Even then there is a limit.
-- Yes. The most is 15 working days :: The limit is 10.
-- No. Redemptions can never be restricted :: They can, in a systemic crisis.
+Q Does the restriction go too far?
++ Yes. The most is 10 working days in 90 days
+- No. A crisis has no fixed limit :: Even then there is a limit.
+- No. The most is 15 working days :: The limit is 10.
+- Yes. Redemptions can never be restricted :: They can, in a systemic crisis.
 W A restriction can last up to 10 working days in any 90 calendar days.
 %mfmc para 5.3.1(a) :: restriction on redemption due to illiquidity of a specific security in the portfolio of a scheme due to a poor investment decision, shall not be allowed.
 @3|1|C|One bond nobody wants
@@ -154,11 +154,11 @@ W Money from a new fund offer is invested within 30 business days of allotment.
 %mfmc para 13.1, item 1 :: Such limit shall not be … applicable for investment in … index fund or ETF or Sector or
 @3|1|T|Twelve per cent in one bank, active fund
 F Scheme = Flexi Cap Fund, actively managed ; Holding in one bank's shares = 12 per cent of NAV
-Q Is this within the single-company limit?
-+ No. The limit is 10 per cent of NAV
-- Yes. The board can raise it to 12 per cent :: That extra 2 per cent is for debt, not equity.
-- Yes. Banks have a limit of 15 per cent :: There is no such limit for banks.
-- No. The limit is 5 per cent of NAV :: The limit is 10.
+Q Is this over the single-company limit?
++ Yes. The limit is 10 per cent of NAV
+- No. The board can raise it to 12 per cent :: That extra 2 per cent is for debt, not equity.
+- No. Banks have a limit of 15 per cent :: There is no such limit for banks.
+- Yes. The limit is 5 per cent of NAV :: The limit is 10.
 W An active equity scheme can hold up to 10 per cent of NAV in one company's shares.
 @3|0|T|Twelve per cent in one bank, index fund
 F Scheme = Index fund on a broad index ; Holding in one bank's shares = 12 per cent of NAV, as in the index
@@ -171,11 +171,11 @@ W An index fund follows its index, so the 10 per cent limit doesn't apply to it.
 %mfmc para 13.1, item 2 :: 10% of its … 8% of its … 6% of its
 @3|1|N|How much of a AA issuer?
 F Scheme = Medium term debt fund ; Issuer's rating = AA ; Holding = 9 per cent of NAV ; Special approval = None
-Q Is the holding within limits?
-+ No. For AA paper it stops at 8 per cent
-- Yes. Any one issuer can go to 10 per cent :: That is for AAA paper.
-- No. For AA paper it stops at 6 per cent :: 6 per cent is for A and below.
-- Yes. AA paper can go to 12 per cent :: 12 is the overall top, for AAA with approval.
+Q Is the holding over a limit?
++ Yes. For AA paper it stops at 8 per cent
+- No. Any one issuer can go to 10 per cent :: That is for AAA paper.
+- Yes. For AA paper it stops at 6 per cent :: 6 per cent is for A and below.
+- No. AA paper can go to 12 per cent :: 12 is the overall top, for AAA with approval.
 W The limits are 10 per cent for AAA, 8 for AA and 6 for A and below.
 @3|3|T|The same issuer, with approval
 F Scheme = Medium term debt fund ; Issuer's rating = AA ; Holding = 9 per cent of NAV ; Approval = Trustees and the asset manager's board, beforehand
@@ -188,20 +188,20 @@ W With prior approval of both boards, 2 per cent can be added: 10 per cent here.
 %mfmc para 13.1, item 4 :: 5% of the net
 @2|1|N|No rating on this one
 F Scheme = Credit risk fund ; Unrated debt = 7 per cent of net assets ; Approvals = Both boards agreed beforehand
-Q Is this allowed?
-+ No. Unrated debt stops at 5 per cent
-- Yes. Both boards agreed beforehand :: Their approval is always needed, but it doesn't raise the limit.
-- Yes. Unrated debt can go to 10 per cent :: 10 per cent is for simple unlisted debentures.
-- No. A scheme can't hold unrated debt at all :: It can, up to 5 per cent with approval.
+Q Is this over a limit?
++ Yes. Unrated debt stops at 5 per cent
+- No. Both boards agreed beforehand :: Their approval is always needed, but it doesn't raise the limit.
+- No. Unrated debt can go to 10 per cent :: 10 per cent is for simple unlisted debentures.
+- Yes. A scheme can't hold unrated debt at all :: It can, up to 5 per cent with approval.
 W Unrated debt is limited to 5 per cent of net assets, and needs both boards' approval as well.
 %mfmc para 13.1, item 6 :: 25% of NAV
 @3|1|N|Shares in the sponsor's family
 F Scheme = Actively managed equity ; Listed shares of the sponsor's group = 28 per cent of NAV, in four companies
-Q Is this allowed?
-+ No. The group limit is 25 per cent of NAV
-- Yes. Each company is under 10 per cent :: The group has its own limit on top.
-- Yes. The group limit is 35 per cent of NAV :: 35 per cent is the cap for some index funds and ETFs.
-- No. It can't hold any sponsor group shares :: Listed shares are allowed up to 25 per cent.
+Q Is this over a limit?
++ Yes. The group limit is 25 per cent of NAV
+- No. Each company is under 10 per cent :: The group has its own limit on top.
+- No. The group limit is 35 per cent of NAV :: 35 per cent is the cap for some index funds and ETFs.
+- Yes. It can't hold any sponsor group shares :: Listed shares are allowed up to 25 per cent.
 W An active scheme can hold up to 25 per cent of NAV in listed securities of the sponsor's group.
 @3|1|T|A private placement from the sponsor's family
 F Scheme = Actively managed debt ; Offer = Bonds privately placed by a company in the sponsor's group ; Size = 1 per cent of NAV
@@ -240,11 +240,11 @@ W One bank, with its subsidiaries, can hold up to 10 per cent of the scheme's ne
 %mfmc para 13.7.1(a) :: "Short Term" shall be treated as a period not exceeding 91 calendar days.
 @2|0|C|Six months at a better rate
 F Deposit offered = 180 days ; Reason = Money waiting to be invested ; Rate = Higher than for 90 days
-Q Can the scheme take it?
-+ No. The longest is 91 days
-- Yes. The better rate helps investors :: The rate doesn't matter. The term does.
-- Yes. The longest is one year :: The cap is 91 days.
-- No. Waiting money can't go into deposits :: It can, for a short term.
+Q Is the term too long?
++ Yes. The longest is 91 days
+- No. The better rate helps investors :: The rate doesn't matter. The term does.
+- No. The longest is one year :: The cap is 91 days.
+- Yes. Waiting money can't go into deposits :: It can, for a short term.
 W Deposits for money waiting to be invested can't run beyond 91 days.
 %mfmc para 13.7.4 :: Trustees/AMCs shall ensure that no funds of a scheme is parked in STD of a bank which has invested in that scheme.
 @3|1|C|You scratch my back
@@ -267,11 +267,11 @@ W No management fee can be charged on money parked in short-term bank deposits.
 %mfmc para 13.2.1 :: shall make investment in /purchase debt and money market securities with maturity of upto 91 days only.
 @2|1|N|Ninety-five days to go
 F Buyer = Liquid fund ; Offered = A treasury bill with 95 days left ; Seller = Another scheme of the same fund house
-Q Can the liquid fund buy it?
-+ No. It has to be 91 days or less
-- Yes. Treasury bills have no credit risk :: The limit is on time, not on credit.
-- Yes. Moves between schemes are let off :: The rule covers those as well.
-- No. It has to be 30 days or less :: 30 days is for overnight funds' collateral.
+Q Is the bill too long for the liquid fund?
++ Yes. It has to be 91 days or less
+- No. Treasury bills have no credit risk :: The limit is on time, not on credit.
+- No. Moves between schemes are let off :: The rule covers those as well.
+- Yes. It has to be 30 days or less :: 30 days is for overnight funds' collateral.
 W Liquid funds buy paper of up to 91 days, even from a sister scheme.
 %mfmc para 3.8.2, item 1 :: Overnight funds can deploy, … assets of the scheme in G-secs
 @3|2|T|Collateral for the overnight fund
@@ -389,11 +389,11 @@ W Payouts for the same requests are made on one day for all investors.
 %mfmc para 13.11.2 :: Overseas US $ 1 Billion US $ 7 Billion … Overseas ETFs US $ 300 Million US $ 1 Billion
 @2|1|N|How much can one fund house send abroad?
 F Fund house = All its schemes together ; Overseas shares held = USD 1.2 billion ; Industry total = USD 5 billion
-Q Is the fund house within its overseas limit?
-+ No. One mutual fund stops at USD 1 billion
-- Yes. The industry is under USD 7 billion :: Each mutual fund has its own limit too.
-- No. One mutual fund stops at USD 300 million :: That is the limit for overseas ETFs.
-- Yes. The limit applies to each scheme :: It applies to the whole mutual fund.
+Q Is the fund house over its overseas limit?
++ Yes. One mutual fund stops at USD 1 billion
+- No. The industry is under USD 7 billion :: Each mutual fund has its own limit too.
+- Yes. One mutual fund stops at USD 300 million :: That is the limit for overseas ETFs.
+- No. The limit applies to each scheme :: It applies to the whole mutual fund.
 W Overseas securities: USD 1 billion for one mutual fund and USD 7 billion for the industry.
 @3|1|T|The same question for overseas ETFs
 F Fund house = All its schemes together ; Overseas ETFs held = USD 400 million ; Industry total = USD 800 million
@@ -432,11 +432,11 @@ W From 2026 REITs count as equity-related, while InvITs stay hybrid.
 %mfmc para 13.13.5 :: 5% of NAV of
 @3|1|N|One infrastructure trust
 F Scheme = Multi asset fund ; Units of one InvIT = 7 per cent of NAV ; Units of other InvITs = None
-Q Is this within the limits?
-+ No. One issuer stops at 5 per cent of NAV
-- Yes. The scheme can hold up to 10 per cent :: That is for all InvITs taken together.
-- No. The scheme can hold none :: It can, within the limits.
-- Yes. The limit is 10 per cent of the units issued :: That is a third limit, for the whole mutual fund.
+Q Is this over a limit?
++ Yes. One issuer stops at 5 per cent of NAV
+- No. The scheme can hold up to 10 per cent :: That is for all InvITs taken together.
+- Yes. The scheme can hold none :: It can, within the limits.
+- No. The limit is 10 per cent of the units issued :: That is a third limit, for the whole mutual fund.
 W For InvITs the limits are 5 per cent of NAV in one issuer and 10 per cent in all.
 %mfmc para 13.16.2 :: For Gold and Silver: - 180 calendar days from the date of holding of physical goods
 @3|1|N|Silver in the vault
@@ -468,20 +468,20 @@ W A registered custodian for goods is appointed before the scheme starts in comm
 %mfmc para 4.3.1(a) :: The index shall have a minimum of 10 stocks as its constituents
 @2|1|N|An index of eight
 F Planned ETF = Tracks a thematic index ; Stocks in the index = 8 ; Largest weight = 20 per cent
-Q Can the ETF track this index?
-+ No. It needs at least 10 stocks
-- Yes. No stock is above 35 per cent :: The weight is fine, but the number isn't.
-- No. It needs at least 30 stocks :: 30 is the ceiling for a focused fund.
-- Yes. Thematic indices are let off :: They get a higher weight limit, not fewer stocks.
+Q Is the index too narrow for the ETF?
++ Yes. It needs at least 10 stocks
+- No. No stock is above 35 per cent :: The weight is fine, but the number isn't.
+- Yes. It needs at least 30 stocks :: 30 is the ceiling for a focused fund.
+- No. Thematic indices are let off :: They get a higher weight limit, not fewer stocks.
 W An index for an ETF or index fund needs at least 10 stocks.
 %mfmc para 4.3.1(b) :: Weight of single 25% of index … Weight of single 35% of index
 @3|2|T|Thirty per cent in one name
 F Planned index fund = Tracks a broad market index ; Stocks = 50 ; Largest weight = 30 per cent
-Q Does the index pass?
-+ No. One stock can't pass 25 per cent here
-- Yes. One stock can go to 35 per cent :: That is for sector and thematic indices.
-- Yes. The top three are under 65 per cent :: That test is separate.
-- No. One stock can't pass 10 per cent :: 10 per cent is for active schemes.
+Q Does the index fail the test?
++ Yes. One stock can't pass 25 per cent here
+- No. One stock can go to 35 per cent :: That is for sector and thematic indices.
+- No. The top three are under 65 per cent :: That test is separate.
+- Yes. One stock can't pass 10 per cent :: 10 per cent is for active schemes.
 W In a broad index one stock can weigh up to 25 per cent. In a sector or thematic index, 35.
 @3|0|T|Thirty per cent in a banking index
 F Planned index fund = Tracks a banking index ; Stocks = 12 ; Largest weight = 30 per cent ; Top three together = 71 per cent
@@ -520,11 +520,11 @@ W When the investor's own trade causes the breach, the units are frozen and a 30
 %mfmc para 21.4.2 :: shall apply exclusively to investments under SIF and shall not include investments made by the investor in regular MF schemes of the same AMC.
 @2|1|C|Counting the other funds
 F Investor = Has ₹25 lakh in the fund house's regular schemes ; Now wants = ₹4 lakh in its specialised investment fund
-Q Is ₹4 lakh enough?
-+ No. Regular schemes don't count to the ₹10 lakh
-- Yes. The total is above ₹10 lakh :: Only money in the specialised fund counts.
-- Yes. Existing clients have a lower minimum :: There is no such rule.
-- No. The minimum is ₹25 lakh :: The minimum is ₹10 lakh.
+Q Is ₹4 lakh too little?
++ Yes. Regular schemes don't count to the ₹10 lakh
+- No. The total is above ₹10 lakh :: Only money in the specialised fund counts.
+- No. Existing clients have a lower minimum :: There is no such rule.
+- Yes. The minimum is ₹25 lakh :: The minimum is ₹10 lakh.
 W The ₹10 lakh is counted only across the specialised fund's own strategies.
 @3|1|T|Split over two strategies
 F Investor = Not in this fund house before ; Now puts = ₹6 lakh in one specialised strategy and ₹5 lakh in another ; Both = Under the same specialised investment fund
@@ -537,20 +537,20 @@ W The ₹10 lakh is measured at PAN level across all strategies of the specialis
 %mfmc para 21.6.1(a) :: This provision allows an investment strategy under the SIF to take unhedged short exposure through derivative instruments of up to 25% of net assets
 @2|1|N|How short can it go?
 F Vehicle = Specialised investment fund ; Net assets = ₹400 crore ; Unhedged short futures = ₹120 crore
-Q Is the short position allowed?
-+ No. It can go up to ₹100 crore
-- Yes. It can go up to ₹200 crore :: 50 per cent isn't the limit.
-- No. It can't take unhedged shorts at all :: It can, up to 25 per cent. That is its special feature.
-- Yes. It can go up to twice its net assets :: That is a Category III AIF.
+Q Is the short position too large?
++ Yes. It can go up to ₹100 crore
+- No. It can go up to ₹200 crore :: 50 per cent isn't the limit.
+- Yes. It can't take unhedged shorts at all :: It can, up to 25 per cent. That is its special feature.
+- No. It can go up to twice its net assets :: That is a Category III AIF.
 W Unhedged short exposure can reach 25 per cent of net assets: ₹100 crore here.
 %mfmc para 21.7.2 :: Maximum duration of notice period shall not exceed 15 working days.
 @2|1|C|A month's notice, please
 F Vehicle = Specialised investment fund ; Redemptions = Once a week ; Notice period planned = 20 working days
-Q Is the notice period allowed?
-+ No. The longest is 15 working days
-- Yes. The fund sets its own terms :: It can, but only up to the limit.
-- No. The longest is 10 working days :: 10 working days is the limit on restricting redemptions.
-- Yes. Weekly redemption allows any notice :: The limit applies to all strategies.
+Q Is the notice period too long?
++ Yes. The longest is 15 working days
+- No. The fund sets its own terms :: It can, but only up to the limit.
+- Yes. The longest is 10 working days :: 10 working days is the limit on restricting redemptions.
+- No. Weekly redemption allows any notice :: The limit applies to all strategies.
 W Notice for redemption can't be longer than 15 working days.
 """
 A = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards2.py"))["parse"]

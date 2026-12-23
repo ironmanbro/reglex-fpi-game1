@@ -30,11 +30,11 @@ W FDI that drops below 10 per cent is still treated as FDI.
 %fimd para 4.3.2 :: Twenty five percent of the total consideration amount (including share premium, if any), has to be received upfront and the balance consideration towards fully-paid equity shares should be received within a period of twelve months
 @3|2|T|Partly paid shares, month fifteen
 F Instrument = Partly paid shares, unlisted company ; Paid at issue = 25 per cent ; Rest paid = After 15 months ; Monitoring agency = None
-Q Was the balance in time?
-+ No. It had 12 months
-- Yes. It had 18 months :: 18 months is for share warrants.
-- No. It had 6 months :: 12 is the period.
-- Yes. The company sets the time :: Only if a monitoring agency has been appointed.
+Q Was the balance late?
++ Yes. It had 12 months
+- No. It had 18 months :: 18 months is for share warrants.
+- Yes. It had 6 months :: 12 is the period.
+- No. The company sets the time :: Only if a monitoring agency has been appointed.
 W Partly paid shares are paid up within 12 months, unless there is a monitoring agency.
 @3|0|T|Warrants, month fifteen
 F Instrument = Share warrants ; Paid at issue = 25 per cent ; Rest paid = After 15 months
@@ -46,11 +46,11 @@ Q Was the balance in time?
 W The balance on share warrants is due within eighteen months.
 @3|2|N|A quarter of what?
 F Partly paid shares = Face value ₹10, premium ₹90 ; Paid at issue = ₹10 a share ; Company = "That's the whole face value"
-Q Is enough paid?
-+ No. At least ₹25 is needed
-- Yes. ₹2.50 would have been enough :: The premium counts too.
-- Yes. The face value is paid in full :: The quarter is of the total price.
-- No. At least ₹50 is needed :: A quarter is enough.
+Q Is too little paid?
++ Yes. At least ₹25 is needed
+- No. ₹2.50 would have been enough :: The premium counts too.
+- No. The face value is paid in full :: The quarter is of the total price.
+- Yes. At least ₹50 is needed :: A quarter is enough.
 W A quarter of the total price, premium included: 25 per cent of ₹100.
 %fimd para 4.3.4 :: In case of an unlisted Indian company too, the balance consideration amount can be received after 12 months
 @3|1|C|Paying for shares over two years
@@ -100,11 +100,11 @@ W Conversion can't be below the fair value worked out when the instrument was is
 %=FDI/INS/120
 @3|2|C|Out after 14 months
 F Exit option used = Month 14 ; Sector rule = A lock-in of three years ; Price = Fair value on that day
-Q Is the exit allowed?
-+ No. The sector's three years win
-- Yes. One year is over :: The longer lock-in applies.
-- Yes. The price isn't an assured one :: The price is fine, but the time isn't.
-- No. An exit option is never allowed :: It is, without an assured price.
+Q Is it too early to exit?
++ Yes. The sector's three years win
+- No. One year is over :: The longer lock-in applies.
+- No. The price isn't an assured one :: The price is fine, but the time isn't.
+- Yes. An exit option is never allowed :: It is, without an assured price.
 W The lock-in is one year or the sector's own, whichever is longer.
 %=FDI/PRI/020
 @2|1|T|An exit at the day's price
@@ -170,11 +170,11 @@ W Without the licence the money is repatriated, unless the company fits the rule
 %=FDI/RTE/129
 @3|2|N|Counting minimum capital
 F Sector rule = Minimum capital of ₹50 crore ; New shares issued = Face value ₹5 crore, premium ₹40 crore ; Bought from a founder = ₹20 crore
-Q Is the minimum met?
-+ No. Only ₹45 crore counts
-- Yes. ₹65 crore counts :: What a founder received doesn't count.
-- No. Only ₹5 crore counts :: The premium counts too.
-- Yes. ₹60 crore counts, without face value :: Face value counts, and the founder's sale doesn't.
+Q Is it short of the minimum?
++ Yes. Only ₹45 crore counts
+- No. ₹65 crore counts :: What a founder received doesn't count.
+- Yes. Only ₹5 crore counts :: The premium counts too.
+- No. ₹60 crore counts, without face value :: Face value counts, and the founder's sale doesn't.
 W What the company received on issue counts, premium included. Money paid to a seller doesn't.
 %=FDI/RTE/128
 @2|1|T|The investor who names no one
@@ -197,11 +197,11 @@ W The company receiving the foreign investment must comply with the cap.
 %=FDI/DEF/104
 @3|2|N|Three layers, one cap
 F Cap = 74 per cent ; Direct foreign holding = 45 per cent ; Indirect foreign holding = 26 per cent ; New foreign investor wants = 5 per cent
-Q Is there room for the 5 per cent?
-+ No. The total would be 76
-- Yes. Direct holding would be only 50 :: Indirect holding is added.
-- Yes. Indirect holding isn't counted :: The cap is a composite one.
-- No. The cap is already crossed :: 71 per cent is still inside it.
+Q Would the 5 per cent break the cap?
++ Yes. The total would be 76
+- No. Direct holding would be only 50 :: Indirect holding is added.
+- No. Indirect holding isn't counted :: The cap is a composite one.
+- Yes. The cap is already crossed :: 71 per cent is still inside it.
 W 45 + 26 + 5 = 76, above 74. Only 3 per cent more would fit.
 %fimd para 2.27.1 :: FCCBs and DRs having underlying of instruments being in the nature of debt shall not be included in the sectoral cap.
 @3|2|N|What counts towards the cap?
@@ -322,11 +322,11 @@ W The duty falls on the resident, or on the holder without repatriation.
 %=FDI/REP/014
 @3|2|N|Money first, shares later
 F Money received = 5 March ; Shares transferred = 20 April ; Form FC-TRS filed = 10 May
-Q Was the form in time?
-+ No. It was due by 4 May
-- Yes. It was due by 19 June :: The earlier event starts the clock.
-- No. It was due by 4 April :: It has 60 days, not 30.
-- Yes. It was due by 20 May :: 30 days from the transfer isn't the rule.
+Q Was the form late?
++ Yes. It was due by 4 May
+- No. It was due by 19 June :: The earlier event starts the clock.
+- Yes. It was due by 4 April :: It has 60 days, not 30.
+- No. It was due by 20 May :: 30 days from the transfer isn't the rule.
 W 60 days run from whichever comes first, here the money on 5 March.
 %=FDI/REP/016
 @2|1|N|The yearly return
@@ -349,11 +349,11 @@ W Fair value is a floor when shares go out to foreigners and a ceiling when they
 %fimd para 8.2 :: The price of equity instruments of an Indian company transferred by a person resident in India to a person resident outside India should not be less than:
 @3|2|T|A founder in a hurry
 F Seller = Founder living in India ; Buyer = Foreign fund, repatriable ; Fair value = ₹500 a share, unlisted ; Agreed price = ₹450
-Q Is the price allowed?
-+ No. It has to be ₹500 or more
-- Yes. The founder may sell cheaply :: Not to a foreign buyer on a repatriable basis.
-- Yes. It is within 10 per cent :: There is no such margin.
-- No. It has to be ₹500 or less :: That is for a sale by a foreigner to a resident.
+Q Is the price too low?
++ Yes. It has to be ₹500 or more
+- No. The founder may sell cheaply :: Not to a foreign buyer on a repatriable basis.
+- No. It is within 10 per cent :: There is no such margin.
+- Yes. It has to be ₹500 or less :: That is for a sale by a foreigner to a resident.
 W A resident can't sell to a foreign holder below fair value.
 %=FDI/PRC/152
 @3|1|T|The same discount, two buyers
@@ -454,7 +454,7 @@ Q What applies to the sale?
 - Neither :: Form FC-TRS is needed.
 W A sale to a person outside India is reported in FC-TRS, but the pricing guidelines don't apply.
 %=FDI/DWN/169
-@3|1|N|When does the clock start?
+@3|1|N|Which day starts the 30?
 F Company A bought 30 per cent of B = 2021, while Indian owned ; A became foreign owned = 10 May 2026 ; Form DI filed = 5 June 2026
 Q Was it in time?
 + Yes. It had 30 days from 10 May
@@ -483,11 +483,11 @@ W Internal accruals are profits moved to reserves after tax.
 %=FDI/TRF/143
 @3|2|N|Two gifts in one year
 F Gift in May = Shares worth USD 30,000 to a brother abroad ; Gift planned in January = Shares worth USD 25,000 to a sister abroad ; Same financial year = Yes
-Q Is the second gift within the limit?
-+ No. The two add up to USD 55,000
-- Yes. The limit is for each person :: It covers all gifts to people abroad.
-- Yes. Each gift is under USD 50,000 :: The year's total counts.
-- No. Only one gift a year is allowed :: The number isn't limited, the value is.
+Q Is the second gift over the limit?
++ Yes. The two add up to USD 55,000
+- No. The limit is for each person :: It covers all gifts to people abroad.
+- No. Each gift is under USD 50,000 :: The year's total counts.
+- Yes. Only one gift a year is allowed :: The number isn't limited, the value is.
 W All securities gifted to people abroad in a financial year count towards USD 50,000.
 %fimd para 7.7.1 :: The gift does not exceed 5 percent of the paid up capital of the Indian company
 @3|2|N|Small in money, large in shares
@@ -537,11 +537,11 @@ W The pledge period has to match the loan's maturity.
 %=FDI/NOT/025
 @3|1|C|Two halves of a note
 F Start-up's convertible note = ₹30 lakh in all ; Foreign investor pays = ₹15 lakh now, ₹15 lakh in March
-Q Is the investment allowed?
-+ No. ₹25 lakh has to come in one go
-- Yes. The total is above ₹25 lakh :: A single tranche has to reach it.
-- Yes, if both come within a year :: No such period is given.
-- No. The minimum is ₹50 lakh :: It is ₹25 lakh.
+Q Does the investment break the rule on notes?
++ Yes. ₹25 lakh has to come in one go
+- No. The total is above ₹25 lakh :: A single tranche has to reach it.
+- No, if both come within a year :: No such period is given.
+- Yes. The minimum is ₹50 lakh :: It is ₹25 lakh.
 W ₹25 lakh or more is needed in a single tranche.
 %=FDI/CON/138
 @3|1|T|Who chooses the ending?
@@ -554,12 +554,12 @@ Q Whose choice is it?
 W Shares or repayment within ten years, at the holder's option.
 %fimd para 6.14.2 :: can issue convertible notes to a person resident outside India only with such approval.
 @3|1|C|A note isn't a share yet
-F Start-up's sector = Government route ; Instrument = Convertible note of ₹40 lakh ; Founder = "Approval can wait until it converts"
+F Start-up's sector = Government route ; Instrument = Convertible note of ₹40 lakh ; Founder = "We need approval before the note"
 Q Is the founder right?
-+ No. Approval comes before the note
-- Yes. A note is only a debt :: The rule covers the note itself.
-- Yes. ₹40 lakh is below the limit :: There is no such let-off.
-- No. Such start-ups can't issue notes :: They can, with approval.
++ Yes. Approval comes before the note
+- No. A note is only a debt :: The rule covers the note itself.
+- No. ₹40 lakh is below the limit :: There is no such let-off.
+- Yes. Such start-ups can't issue notes :: They can, with approval.
 W In a Government route sector the convertible note itself needs prior approval.
 %=FDI/CON/139
 @3|1|T|A loan, a note and a share
@@ -653,12 +653,12 @@ Q What are the bonus shares?
 W Bonus and rights shares keep the nature of the holding they come from.
 %=FDI/DEF/101
 @3|1|T|One investor, two companies
-F Foreign investor = Holds Company A as FDI ; Also holds = Company B as portfolio investment ; Desk = "It has to choose one"
+F Foreign investor = Holds Company A as FDI ; Also holds = Company B as portfolio investment ; Desk = "It can be FDI in one and portfolio in the other"
 Q Is the desk right?
-+ No. The choice is for each company
-- Yes. An investor can be only one kind :: The bar is within one company.
-- Yes, if both companies are listed :: That isn't the test.
-- No. It can mix them in one company too :: That it can't.
++ Yes. The choice is for each company
+- No. An investor can be only one kind :: The bar is within one company.
+- No, if both companies are listed :: That isn't the test.
+- Yes. It can mix them in one company too :: That it can't.
 W FDI and portfolio investment can't be mixed in the same company. In different companies they can.
 %=FDI/NRI/160
 @3|2|T|Many small holders
@@ -753,11 +753,11 @@ W New capital goes in LLP (I) within 30 days, and a transfer in LLP (II) within 
 %fimd para 8.9.2 :: the transfer should be for a consideration which is not more than the fair price of the capital contribution/ profit share of an LLP.
 @3|1|T|Selling an LLP share home
 F Seller = Foreign partner ; Buyer = Resident ; Fair price = ₹3 crore ; Agreed price = ₹3.4 crore
-Q Is the price allowed?
-+ No. Fair price is the most
-- Yes. An LLP has no pricing rules :: It has its own, much like company shares.
-- Yes. It is above the fair price :: That is right for a sale to a foreigner.
-- No. Fair price is the least :: Here it is a ceiling.
+Q Is the price too high?
++ Yes. Fair price is the most
+- No. An LLP has no pricing rules :: It has its own, much like company shares.
+- No. It is above the fair price :: That is right for a sale to a foreigner.
+- Yes. Fair price is the least :: Here it is a ceiling.
 W From a foreign partner to a resident, the price can't be above the fair price.
 %fimd para 9.3.3 :: Indirect foreign Investment is permitted in an LLP in sectors where foreign investment is allowed 100% under automatic route and there are no FDI linked performance conditions.
 @3|2|C|Through an Indian company into an LLP
@@ -778,7 +778,7 @@ Q Is this indirect foreign investment in the borrower?
 - No. A bank's holdings never count :: Its strategic ones do.
 W Shares a bank gets through loan defaults, restructuring or its trading book aren't counted. Strategic stakes are.
 %=FDI/REP/176
-@2|1|T|Units, not shares
+@2|1|T|A form for fund units
 F Foreign investor = Buys units of an Indian REIT ; REIT's desk = Preparing Form FC-GPR
 Q What is the right form?
 + Form InVI, within 30 days of issue

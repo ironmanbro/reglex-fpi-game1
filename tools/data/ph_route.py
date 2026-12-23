@@ -20,11 +20,11 @@ Q How is this stake classed?
 W In a listed company, a stake below 10 per cent of the fully diluted capital is portfolio investment. The only change from the twin file is that this company is listed.
 @3|2|N|The options tip it over
 F Company = Listed ; Shares issued today = 100 lakh ; If every option and warrant converts = 125 lakh ; Foreign buyer will hold = 11 lakh shares
-Q Is the stake FDI?
-+ No. It is 8.8 per cent of the fully diluted capital
-- Yes. It is 11 per cent of the shares issued today :: The test uses fully diluted capital, not today's shares.
-- Yes. It is over 10 per cent on either count :: 11 of 125 is 8.8 per cent.
-- No. It is 11 per cent, but the line is 26 per cent :: The line is 10 per cent.
+Q Is the stake below the FDI line?
++ Yes. It is 8.8 per cent of the fully diluted capital
+- No. It is 11 per cent of the shares issued today :: The test uses fully diluted capital, not today's shares.
+- No. It is over 10 per cent on either count :: 11 of 125 is 8.8 per cent.
+- Yes. It is 11 per cent, but the line is 26 per cent :: The line is 10 per cent.
 W The 10 per cent test is on a fully diluted basis: 11 lakh over 125 lakh is 8.8 per cent, so it isn't FDI.
 @3|2|T|The same shares, fewer options
 F Company = Listed ; Shares issued today = 100 lakh ; If every option and warrant converts = 108 lakh ; Foreign buyer will hold = 11 lakh shares
@@ -88,11 +88,11 @@ W The rule speaks of "any particular Indian company". Different companies can be
 %=RTE/FVC/014
 @2|1|T|A dairy with a stock exchange listing
 F Investor = FVCI ; Target = Dairy company, listed for years ; Buying = New shares from the company
-Q Does this clause of the FVCI route cover the deal?
-+ No. The securities are listed at the time of issue
-- Yes. Dairy is on the list of sectors :: The sector passes, but the listing test fails.
-- Yes. New shares are always treated as unlisted :: These shares belong to a listed company.
-- No. Dairy isn't on the list of sectors :: Dairy is on it. The listing is the problem.
+Q Is the deal outside this clause of the FVCI route?
++ Yes. The securities are listed at the time of issue
+- No. Dairy is on the list of sectors :: The sector passes, but the listing test fails.
+- No. New shares are always treated as unlisted :: These shares belong to a listed company.
+- Yes. Dairy isn't on the list of sectors :: Dairy is on it. The listing is the problem.
 W Both tests must be met: a listed sector, and securities that aren't listed when issued. The sector is right but the shares are listed.
 @2|1|T|A dairy that isn't listed
 F Investor = FVCI ; Target = Unlisted dairy company, ten years old ; Buying = New shares from the company
@@ -104,11 +104,11 @@ Q Can the FVCI route be used?
 W Dairy is a named sector and the shares are unlisted, so the FVCI route is open.
 @3|1|C|New medicines or old ones
 F Investor = FVCI ; Target = Unlisted drug maker, 15 years old ; Business = Makes well-known generic tablets
-Q Does the pharma entry on the sector list help it?
-+ No. The list covers research into new chemical entities
-- Yes. The whole pharmaceutical sector is listed :: Only one kind of pharma work is listed.
-- Yes. Generic makers count as biotechnology :: Making generic tablets isn't biotechnology.
-- No. Pharma is barred for venture investors :: Research into new chemical entities is on the list.
+Q Is it outside the pharma entry on the sector list?
++ Yes. The list covers research into new chemical entities
+- No. The whole pharmaceutical sector is listed :: Only one kind of pharma work is listed.
+- No. Generic makers count as biotechnology :: Making generic tablets isn't biotechnology.
+- Yes. Pharma is barred for venture investors :: Research into new chemical entities is on the list.
 W The entry is "research and development of new chemical entities in pharmaceutical sector". Making generics isn't that.
 @2|1|C|Farm technology
 F Investor = FVCI ; Target = Unlisted company, not a startup ; Business = Develops new seed varieties
@@ -146,11 +146,11 @@ Q Can it hold these as an FVCI?
 W An FVCI can buy units of a venture capital fund or a Category I AIF.
 @3|1|T|Units of a Category II fund
 F Investor = FVCI ; Wants = Units of a Category II private equity AIF ; Argues = "AIF units are allowed"
-Q Does the FVCI route cover these units?
-+ No. It names Category I AIFs, not Category II
-- Yes. All AIF units are covered :: Only Category I is named.
-- Yes, up to 25 per cent of its money :: No such allowance is given.
-- No. FVCIs can't buy units of any fund :: They can buy Category I AIF and venture capital fund units.
+Q Are these units outside the FVCI route?
++ Yes. It names Category I AIFs, not Category II
+- No. All AIF units are covered :: Only Category I is named.
+- No. It can put 25 per cent of its money there :: No such allowance is given.
+- Yes. FVCIs can't buy units of any fund :: They can buy Category I AIF and venture capital fund units.
 W The FVCI route lists venture capital funds and Category I AIFs. Category II units would need the route for investment vehicles.
 %=RTE/LLP/009
 @2|0|T|An overseas company joins an LLP
@@ -163,19 +163,19 @@ Q Can it put capital into the LLP?
 W A foreign investor other than an FPI or FVCI can contribute to an LLP whose sector allows 100 per cent foreign money automatically with no performance conditions.
 @3|2|T|An LLP in a capped sector
 F Investor = Overseas company, not an FPI or FVCI ; Target = Indian LLP ; Sector = Foreign money allowed up to 74 per cent ; Plan = Put in 20 per cent
-Q Can it put capital into the LLP?
-+ No. The sector must allow 100 per cent
-- Yes. 20 per cent is well under the cap :: The LLP rule asks for a fully open sector, not a small stake.
-- Yes, with government approval :: The route needs an automatic, fully open sector.
-- No. The investor should be an FPI :: FPIs are kept out of LLPs altogether.
+Q Is it kept out of the LLP?
++ Yes. The sector must allow 100 per cent
+- No. 20 per cent is well under the cap :: The LLP rule asks for a fully open sector, not a small stake.
+- No. Government approval opens the way :: The route needs an automatic, fully open sector.
+- Yes. The investor should be an FPI :: FPIs are kept out of LLPs altogether.
 W For LLPs the sector itself must be open to 100 per cent on the automatic route. A small stake doesn't cure that.
 @3|0|T|A venture investor and an LLP
 F Investor = FVCI ; Target = Biotech business run as an LLP ; Sector = 100 per cent automatic, no conditions
-Q Can it put capital into the LLP?
-+ No. FVCIs are kept out of LLPs, like FPIs
-- Yes. Biotechnology is on the FVCI list :: That list covers companies, not LLP capital.
-- Yes. Only FPIs are kept out of LLPs :: FVCIs are named too.
-- No. Biotech LLPs can't take foreign money :: They can, from other foreign investors.
+Q Is it kept out of the LLP?
++ Yes. FVCIs are kept out of LLPs, like FPIs
+- No. Biotechnology is on the FVCI list :: That list covers companies, not LLP capital.
+- No. Only FPIs are kept out of LLPs :: FVCIs are named too.
+- Yes. Biotech LLPs can't take foreign money :: They can, from other foreign investors.
 W The LLP route leaves out both FPIs and FVCIs, even when the sector is open.
 %=RTE/IND/006
 @2|0|C|An engineer in Germany
@@ -230,12 +230,12 @@ Q How is it treated now?
 W Only the basis changed. Repatriable money in an unlisted company is foreign direct investment, NRI or not.
 %fimd Annex 4 para 1.1 :: Any capital instrument issued by a company without any limit either on the stock exchange or outside it.
 @3|1|N|Eighteen per cent and still counting
-F Investor = OCI ; Basis = Non-repatriation ; Holds = 18 per cent of a listed company ; Dealer's note = "Stop at 10 per cent"
+F Investor = OCI ; Basis = Non-repatriation ; Holds = 18 per cent of a listed company ; Dealer's note = "No cap on this basis"
 Q Is the dealer right?
-+ No. On this basis there is no limit
-- Yes. No individual abroad can reach 10 per cent :: That is for holdings on a repatriation basis.
-- No. The limit on this basis is 24 per cent :: No limit is set for this basis.
-- Yes, but only for shares bought off the exchange :: On or off the exchange, there is no limit.
++ Yes. On this basis there is no limit
+- No. No individual abroad can reach 10 per cent :: That is for holdings on a repatriation basis.
+- Yes, once the shareholders pass a resolution :: No resolution is needed on this basis.
+- No. That is true only off the exchange :: On or off the exchange, there is no limit.
 W On a non-repatriation basis an NRI or OCI can buy without limit, on or off the exchange.
 @2|0|C|A family trust abroad
 F Investor = Trust set up abroad, owned and controlled by NRIs ; Basis = Non-repatriation ; Buying = Shares of an Indian company
@@ -317,11 +317,11 @@ W The route lets foreigners buy convertible notes "issued by an Indian startup c
 %=RTE/FDI/010
 @3|2|T|Eight per cent and no control
 F Investor = Overseas company, not registered with SEBI ; Holds = 8 per cent of a listed company ; Control = None ; Wants = 2 per cent more on the exchange
-Q Can it buy on the exchange under the FDI route?
-+ No. It needs control under the takeover rules first
-- Yes. The purchase takes it to 10 per cent :: Reaching 10 per cent isn't the test for buying on the exchange.
-- Yes. Any existing foreign holder can :: The holder needs control, acquired under the takeover rules.
-- No. The FDI route never allows exchange purchases :: It does, for an investor with control.
+Q Is the FDI route on the exchange shut to it?
++ Yes. It needs control under the takeover rules first
+- No. The purchase takes it to 10 per cent :: Reaching 10 per cent isn't the test for buying on the exchange.
+- No. Any existing foreign holder can :: The holder needs control, acquired under the takeover rules.
+- Yes. The FDI route never allows exchange purchases :: It does, for an investor with control.
 W Under the FDI route, exchange purchases are for an investor who already has control acquired under the takeover rules and keeps it.
 @3|2|C|Control that was given up
 F Investor = Overseas company ; History = Took control under the takeover rules in 2022 ; Now = Sold control in 2025, still holds 6 per cent ; Wants = To buy more on the exchange
@@ -419,14 +419,6 @@ Q How is the target's new shareholder treated?
 - As FDI, as foreigners hold over 10 per cent :: That test is for a listed company's own holders.
 W Foreign holders in the buyer don't matter here, because residents own and control it.
 %=FDI/REP/012
-@2|1|R|New shares, new form
-F Event = Unlisted company issues new shares to an overseas parent ; Date = 1 June
-Q Which form goes in, and by when?
-+ FC-GPR, within 30 days of the issue
-- FC-TRS, within 60 days of the money :: That is for transfers of existing shares.
-- FC-GPR, within 60 days of the money :: The clock is 30 days from the issue.
-- LEC (FII), the same day :: That covers FPI trades on the exchange.
-W An FDI issue of new shares is reported in Form FC-GPR within 30 days.
 %=FDI/REP/014
 @2|0|R|Old shares, new owner
 F Event = Resident sells existing shares of an unlisted company to a foreign buyer ; Money received = 1 June ; Shares moved = 20 June
@@ -509,14 +501,6 @@ Q Which account can fund the purchase?
 - Neither. The money must come from abroad each time :: It can also come from an SNRR or foreign currency account.
 W An FVCI can pay from abroad, or from its foreign currency or SNRR account.
 %=FDI/NRI/157
-@3|1|T|Paid from NRE, sold for cash
-F Investor = NRI, non-repatriation basis ; Paid from = NRE account ; Now = Sells the shares
-Q Where must the sale money go?
-+ To the NRO account only
-- Back to the NRE account it came from :: The paying account doesn't matter.
-- Abroad, after tax :: This money can't leave India.
-- To any account the NRI picks :: Only the NRO account is allowed.
-W On a non-repatriation basis the proceeds go only to the NRO account, whatever account paid for the shares.
 %f395 Schedule II B :: may be remitted outside India or credited to the foreign currency account or a SNRR account of the FPI.
 @2|1|T|The FPI sells
 F Investor = FPI ; Now = Sells listed shares ; Asks for = Payment into its SNRR account
@@ -538,11 +522,11 @@ W The pricing guidelines don't apply to investment on a non-repatriation basis.
 %=FDI/PRI/018
 @3|0|T|The same price, a different buyer
 F Buyer = Overseas company, FDI ; Target = New shares of an unlisted company ; Fair value = ₹100 ; Offer = ₹92
-Q Can the company issue at ₹92?
-+ No. It can't issue below ₹100
-- Yes. The two sides agreed the price :: Agreement doesn't override the floor.
-- Yes, within 10 per cent of fair value :: There is no such margin.
-- No. It can't issue above ₹92 :: The rule sets a floor for new shares, not a cap.
+Q Is ₹92 too low?
++ Yes. It can't issue below ₹100
+- No. The two sides agreed the price :: Agreement doesn't override the floor.
+- No. It is within 10 per cent of fair value :: There is no such margin.
+- Yes. It has to be ₹110 at least :: No 10 per cent is added.
 W New shares can't go to a foreign investor below the fair value. Only certain routes, such as FVCI, let the parties agree a price.
 %=RTE/FVC/013
 @3|0|T|The venture investor's price
@@ -573,12 +557,12 @@ Q Who can buy them?
 W FPIs, NRIs and OCIs can all buy, hold and sell IDRs.
 %fimd Annex 7 para 1.4 :: The portfolio investment by an AIF (Cat III) which has foreign investment is restricted to the securities/ instruments permitted for FPIs under NDI Rules .
 @3|0|C|Foreign money changes the menu
-F Fund = Category III AIF ; Investors = Mostly Indian, some foreign ; Manager's view = "We are an Indian fund, so FPI rules don't touch us"
+F Fund = Category III AIF ; Investors = Mostly Indian, some foreign ; Manager's view = "One foreign investor, and FPI rules limit what we buy"
 Q Is the manager right?
-+ No. Its portfolio is held to what FPIs can buy
-- Yes. An AIF is an Indian fund :: Foreign money in a Category III fund brings the FPI list in.
-- No. The fund must register as an FPI :: No registration is needed. Only the list applies.
-- Yes, as most investors are Indian :: The rule isn't about the majority.
++ Yes. Its portfolio is held to what FPIs can buy
+- No. An AIF is an Indian fund :: Foreign money in a Category III fund brings the FPI list in.
+- Yes. The fund must register as an FPI :: No registration is needed. Only the list applies.
+- No, as most investors are Indian :: The rule isn't about the majority.
 W A Category III AIF with foreign investment can make portfolio investments only in what FPIs are allowed to buy.
 %=RTE/FPI/011
 @2|1|C|A listed bank, no control
@@ -591,12 +575,12 @@ Q What is wrong with the advice?
 W Without control, the FDI route doesn't allow exchange purchases. Registering as an FPI is the way in.
 %fimd Annex 2 para 1.6 :: An FPI is permitted to purchase equity instruments of an Indian company through public offer/ private placement, subject to the individual and aggregate limits
 @2|1|C|Must an FPI buy on the exchange?
-F Investor = FPI ; Offer = Shares in a listed company's private placement ; Desk's view = "FPIs can buy only on the exchange"
+F Investor = FPI ; Offer = Shares in a listed company's private placement ; Desk's view = "An FPI can take part in a placement"
 Q Is the desk right?
-+ No. Public offers and placements are open too
-- Yes. The FPI route is exchange only :: Public offers and private placements are allowed.
-- No. FPIs can buy in any off-market deal :: Too wide. Only named ways are allowed.
-- Yes, unless RBI approves :: No approval is needed.
++ Yes. Public offers and placements are open too
+- No. The FPI route is exchange only :: Public offers and private placements are allowed.
+- Yes. FPIs can buy in any off-market deal :: Too wide. Only named ways are allowed.
+- No, unless RBI approves :: No approval is needed.
 W An FPI can also buy through a public offer or private placement, inside its limits.
 %fimd para 1.3 :: Such investment will be held by such person on a non-repatriable basis.
 @3|0|C|Inherited shares

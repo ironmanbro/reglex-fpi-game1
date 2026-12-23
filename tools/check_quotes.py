@@ -6,7 +6,7 @@ rbic.txt and rbi.txt (RBI circular No. 31 and the Directions of 4 Dec 2026, copi
 f395.txt (FEMA 395, to 13 Jun 2026), rec.txt (RBI Circular No. 19 of 11 Nov 2024), fvci.txt (FVCI Regs, to 10 Jul 2026), pms26.txt (PMS Regs 2026, Gazette), aifmc.txt, mfmc.txt and pmsmc.txt (Master Circulars for AIFs of 3 Jun 2026 as updated on 5 Nov 2026, mutual funds of 20 Mar 2026 and portfolio managers of 16 Jul 2025). Only the files a case file cites are needed.
 Amendment-footnote numbers, square brackets, omission marks (***), hyphens (line breaks split words) and spacing are ignored on both sides; nothing else is. A " … " in a quote joins pieces of a table whose columns
 the text version mixes; each piece must be in the source."""
-import os, re, runpy, sys
+import json, os, re, runpy, sys
 here = os.path.dirname(os.path.abspath(__file__))
 cases = runpy.run_path(os.path.join(here, "data", sys.argv[1] + ".py"))["CASES"]
 FILE = {"SEBI (Custodian)": "cust", "SEBI circular 4 Mar 2026": "mar", "SEBI (Mutual Funds)": "mf", "SEBI (Alternative": "aif", "SEBI (Portfolio Managers) Regulations, 2026": "pms26", "SEBI (Portfolio": "pms20",
@@ -16,7 +16,11 @@ FILE = {"SEBI (Custodian)": "cust", "SEBI circular 4 Mar 2026": "mar", "SEBI (Mu
         "SEBI (Foreign Portfolio": "fpireg", "SEBI FPI Master": "fpimc", "SEBI circular 29 May 2025": "deriv", "SEBI circular 1 Sep 2025": "intra",
         "SEBI circular 5 Nov 2026 (cur": "curr", "SEBI circular 5 Nov 2026 (net": "mfnet", "SEBI circular 27 Nov 2026": "fpicmd", "SWAGAT-FI": "swsop",
         "SEBI press release 15 May": "pan", "SEBI press release 8 Jan": "dsc"}
-for c in cases: c["file"] = next(v for k, v in FILE.items() if c["q1s"].startswith(k))
+known = {c["q1"] for c in json.load(open(os.path.join(here, "data", "questions.json"), encoding="utf-8")) if c["ref"] not in {x["ref"] for x in cases}}
+for c in cases: c["file"] = next((v for k, v in FILE.items() if c["q1s"].startswith(k)), None)
+skip = [c for c in cases if not c["file"]]   # sources without a text file here: only a quote that an earlier, checked case already uses may pass
+assert all(c["q1"] in known for c in skip), [c["ref"] for c in skip if c["q1"] not in known]
+cases = [c for c in cases if c["file"]]
 def norm(t):
     t = re.sub(r"Page \d+ of \d+", " ", t)
     t = re.sub(r"(?m)^[ \t]*\d{1,3}([ \t]+\d{1,3})*[ \t]*$", " ", t)   # lines holding only footnote numbers
@@ -27,4 +31,4 @@ bad = 0
 for c in cases:
     f = c["file"]
     if not all((n := norm(q))[0] in text[f][0] or n[1] in text[f][1] for q in c["q1"].split(" … ")): bad += 1; print("NOT FOUND", c["ref"], "in", f)
-print(len(cases), "quotes,", bad, "not found"); sys.exit(bool(bad))
+print(len(cases), "quotes,", bad, "not found;", len(skip), "reused from checked cases"); sys.exit(bool(bad))
