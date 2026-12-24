@@ -202,7 +202,7 @@ const MODES=(()=>{
     const re=GROUPS.find(g=>g[0]===wall.g)[1],list=D.nums.filter(n=>re.test(n[0])&&byRef(n[0])),all=list.every(n=>wall.open.has(n[0]));
     $("game").innerHTML=`${back()}<h2 class="mh">Numbers wall</h2><p class="mlede">Limits, fees and deadlines. Say the answer first, then turn the card.</p>
       <div class="chips" role="group" aria-label="Choose an area">${GROUPS.map(g=>`<button class="mchip" type="button" data-g="${g[0]}" aria-pressed="${g[0]===wall.g}">${g[0]}</button>`).join("")}</div>
-      <div><button class="btn ghost small" type="button" id="wallall">${all?"Turn all back":"Turn all"}</button></div>
+      <div class="wbar"><span>${list.length} cards</span><button class="linkbtn" type="button" id="wallall">${all?"Turn all cards back":"Turn all cards over"}</button></div>
       <ul class="wall">${list.map(n=>{const c=byRef(n[0]),on=wall.open.has(n[0]);return `<li class="wcard${on?" on":""}"><button type="button" data-w="${esc(n[0])}" aria-expanded="${on}"><span class="wq">${esc(n[3])}</span>${on?`<b class="wa">${esc(n[4])}</b>`:'<span class="wt" aria-hidden="true">Turn</span>'}</button>${on?`${label(c)}<button class="linkbtn" type="button" data-file="${esc(n[0])}">Read the rule</button>`:""}</li>`;}).join("")}</ul>`;
     document.querySelectorAll("[data-g]").forEach(b=>b.onclick=()=>{wall.g=b.dataset.g;wallScreen();const x=document.querySelector(`[data-g="${wall.g}"]`);if(x)x.focus();});
     document.querySelectorAll("[data-w]").forEach(b=>b.onclick=()=>{const r=b.dataset.w;wall.open.has(r)?wall.open.delete(r):wall.open.add(r);wallScreen();const x=document.querySelector(`[data-w="${r}"]`);if(x){x.focus({preventScroll:true});if(!calm())x.parentElement.classList.add("turn");}});
@@ -342,7 +342,7 @@ const MODES=(()=>{
   }
   function tradeMenu(){
     const m=read("cdl-trade",{}),b=m.best||{},SUB={all:"A bit of everything",trade:"Orders, holdings and bid sizes",money:"Settlement, fees and last dates",tax:"Gains, dividends, STT and stamp duty"};
-    $("game").innerHTML=`${back()}<h2 class="mh">Trade Desk</h2><p class="mlede">Eight tickets a shift. Names, amounts and dates are new every time, so learn the rule, not the answer.</p>
+    $("game").innerHTML=`${back()}<h2 class="mh">Trade Desk</h2><p class="mlede">Eight tickets a shift. Names, amounts and dates are new every time, so remembered answers won't help.</p>
       <ul class="mcards">${Object.keys(TICKETS.DESKS).map(k=>`<li><button type="button" class="mcard" data-desk="${k}"><b>${esc(TICKETS.DESKS[k][0])}</b><span>${SUB[k]}</span><small>${b[k]!==undefined?"Best "+b[k]+" of "+SHIFT:TICKETS.ids(k).length+" kinds of ticket"}</small></button></li>`).join("")}</ul>
       <p class="note">${m.n?num(m.n)+" tickets worked so far. ":""}Every fund and company on a ticket is invented. The tax tickets are for practice, not tax advice. Career rank doesn't change here.</p>`;
     document.querySelectorAll("[data-desk]").forEach(x=>x.onclick=()=>shiftStart(x.dataset.desk));
@@ -355,7 +355,7 @@ const MODES=(()=>{
     const k=shift.k,sent=shift.sent,done=sent!==null,ok=sent===0,back2=shift.q[shift.i].again,no=shift.i+1;
     $("game").innerHTML=`<div class="strip">${shift.q.map((_,i)=>`<i class="${shift.log[i]?(shift.log[i].ok?"ok":"bad"):i===shift.i?"cur":""}"></i>`).join("")}</div>
       <article class="slip${done||calm()?"":" enter"}"><p class="sno1"><span>Ticket ${no} of ${shift.q.length}</span><span>${back2?"Same rule, new numbers":esc(TICKETS.DESKS[shift.d][0])}</span></p><h2>${esc(k.t)}</h2>
-        <dl class="evidence">${k.facts.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl><p class="sq">${esc(k.q)}</p>${done?`<div class="stamp ${ok?"ok":"bad"}">${ok?"Cleared":"Rejected"}</div>`:""}</article>
+        <dl class="evidence">${k.facts.map(([a,b])=>`<dt>${esc(a)}</dt><dd>${esc(b)}</dd>`).join("")}</dl><p class="sq"><span>${esc(k.q).replace("income-tax",'<span class="nb">income-tax</span>')}</span></p>${done?`<div class="stamp ${ok?"ok":"bad"}">${ok?"Cleared":"Rejected"}</div>`:""}</article>
       <div class="opts">${shift.order.map((i,j)=>`<button class="opt${done?i===0?" right":i===sent?" wrong":" dim":""}" type="button" data-t="${i}" ${done?"disabled":""}><kbd>${j+1}</kbd><span>${esc(k.opts[i][0])}</span></button>`).join("")}</div>
       ${done?`<section class="debrief ${ok?"ok":"bad"}"><h3>${ok?"Right":"The answer: "+esc(k.opts[0][0])}</h3>${ok?"":`<p><b>${esc(k.opts[sent][1])}</b></p>`}
         <h4>How it works out</h4><ol class="work">${k.work.map(w=>`<li>${esc(w)}</li>`).join("")}</ol>${k.note?`<p class="note">${esc(k.note)}</p>`:""}
