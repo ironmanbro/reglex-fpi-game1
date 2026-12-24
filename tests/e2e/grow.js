@@ -16,7 +16,7 @@ const finish=async(p,right)=>{const n=await p.evaluate(()=>S.len);
 {const p=await open();const x=await p.evaluate(()=>{const d=CASES.filter(c=>c.ch==='CUS');return {n:d.length,lv:[1,2,3].map(l=>d.filter(c=>c.d===l).length),law:d.every(c=>c.law.length&&c.law[0][1]&&c.cite),name:CH.CUS};});
  ok('44 domestic custody cases, all levels, all quoted',x.n===44&&x.lv.every(n=>n>=10)&&x.law&&/Domestic custody/.test(x.name),JSON.stringify(x));
  ok('custody and fund roles see them more',await p.evaluate(()=>ROLE_TOPICS.custody.includes('DOM')&&ROLE_TOPICS.fund.includes('DOM')));
- await p.click('#areas summary');ok('one button per area, with counts',await p.evaluate(()=>document.querySelectorAll('#areas [data-area]').length===Object.keys(CH).length&&/44/.test(document.querySelector('[data-area=CUS]').textContent)));
+ await p.click('#tab-learn');await p.click('#areas summary');ok('one button per area, with counts',await p.evaluate(()=>document.querySelectorAll('#areas [data-area]').length===Object.keys(CH).length&&/44/.test(document.querySelector('[data-area=CUS]').textContent)));
  await p.click('[data-area=CUS]');await playing(p);const seen=[];
  for(let i=0;i<4;i++){seen.push(await p.evaluate(()=>CASES[S.cur].ch));await p.evaluate(()=>pick(0));await p.click('#next');}
  ok('area round stays in that area',seen.every(c=>c==='CUS'),seen.join());await p.context().close();}
