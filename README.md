@@ -147,6 +147,7 @@ The home page has three tabs: **Play**, **Learn** and **Progress**.
 - Stamp It, Redacted and A Day on the Desk keep their scores in the browser. They don't change career rank or send anything to the database. Missed files join "Review my misses".
 - After an answer, the deciding fact (`key_fact`) gets a red circle, and the number listed in `modes-data.js` is highlighted in the quote.
 - If you change `modes.js`, `tickets.js`, `modes.css` or `modes-data.js`, raise its `?v=` number in both `index.html` and `sw.js`.
+- **Look and feel.** Text sizes are 12, 14, 16, 18, 20, 24 and 28px, plus larger headings; nothing goes below 12px. Icons come from `ICON` in `index.html`, not emoji. Never show right or wrong by colour alone. `tests/e2e/looks.js` checks these.
 
 ## Practice, streaks, desks and names
 
