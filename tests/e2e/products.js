@@ -54,7 +54,10 @@ for(const k of ['route','pms']){const p=await open('/?product='+k);await p.click
  const r=await p.evaluate(()=>{pauseRound();S.screen='intro';render();return resumeRound()+S.expert;});ok(k+' hard round survives a pause',r==='oktrue',r);
  const s=await p.evaluate(()=>{const o=[];S.len=10;while(S.used.length<10){draw();o.push(S.pair);}return {u:S.used.map(i=>CASES[i]).map(c=>[!!c.kind,c.d,c.cite,inArea(c,S.chOnly)]),pairs:o};});
  ok(k+' hard round: every file is in the product, styled and not easy',new Set(s.u.map(String)).size>1&&s.u.every(x=>x[0]&&x[1]>1&&x[3]),JSON.stringify(s));
- ok(k+' hard round: a file marked as a pair shares its rule with the one before',s.pairs.every((q,i)=>!q||s.u[i+1][2]===s.u[i][2])&&s.pairs.some(Boolean),JSON.stringify(s.pairs));
+ /* a single round can have no pair by chance (about 1 in 12 on PMS), so look across twelve rounds; every marked pair must be a real one */
+ const m=await p.evaluate(()=>{const o=[];for(let n=0;n<12;n++){S.used=[];draw();const pairs=[];while(S.used.length<10){draw();pairs.push(S.pair);}o.push({c:S.used.map(i=>CASES[i].cite),pairs});}return o;});
+ ok(k+' hard round: a file marked as a pair shares its rule with the one before',[{c:s.u.map(x=>x[2]),pairs:s.pairs},...m].every(r=>r.pairs.every((q,i)=>!q||r.c[i+1]===r.c[i])),JSON.stringify(m));
+ ok(k+' hard round: pairs do turn up',m.some(r=>r.pairs.some(Boolean)),JSON.stringify(m.map(r=>r.pairs)));
  ok(k+' hard round does not use up the easy first round',await p.evaluate(()=>!prodPlayed()[prodOf(S.chOnly).k])&&!p.errs.length,p.errs.join());await p.context().close();}
 /* labels: 2026 rules are flagged wherever they appear, the 2025 Master Circular is not */
 {const p=await open('/?product=pms');await p.click('#prodPlay');await playing(p);const r=await p.evaluate(()=>{const n=f=>CASES.filter(f).map(c=>!!newRules(c));return [n(c=>c.ch==='PMS'&&/^PMS Master Circular/.test(c.cite)),n(c=>c.ch==='RTE'&&/^PMS Regs 2026/.test(c.cite))].map(a=>a.length+':'+a.filter(Boolean).length);});
