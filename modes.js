@@ -17,13 +17,14 @@ const MODES=(()=>{
 
   /* ---- files kept for one mode, so that classic rounds don't use them up first ----
      "redact" and "desk": the files their content is written on. "daily": 30 days of five. "stamp": yes or no files.
+     Twins, close calls and sums (c.kind) are left for product head rounds, so that pairs stay together.
      Any mode may still deal them once nothing else is left (see freshest in index.html). */
   let hold=null,holdOf=null,daily=null;
   function holds(){
     if(holdOf===CASES)return hold;
     hold=new Map();holdOf=CASES;daily=null;if(CASES.length<400)return hold;
     D.nums.forEach(n=>hold.set(n[0],"redact"));D.days.forEach(d=>d.mails.forEach(m=>hold.set(m.ref,"desk")));
-    const order=k=>CASES.filter(c=>!hold.has(c.ref)&&c.t!==SEC).map(c=>[hash32(k+c.ref),c]).sort((a,b)=>a[0]-b[0]||(a[1].ref<b[1].ref?-1:1)).map(x=>x[1]);
+    const order=k=>CASES.filter(c=>!hold.has(c.ref)&&!c.kind&&c.t!==SEC).map(c=>[hash32(k+c.ref),c]).sort((a,b)=>a[0]-b[0]||(a[1].ref<b[1].ref?-1:1)).map(x=>x[1]);
     /* a first round on a product starts with five easy files: always leave it those */
     const easy=PRODUCTS.map(x=>({has:x.has,n:CASES.filter(c=>c.d===1&&x.has(c)&&!hold.has(c.ref)).length})),spare=c=>{if(c.d>1)return true;const a=easy.filter(x=>x.has(c));if(a.some(x=>x.n<=5))return false;a.forEach(x=>{x.n--;});return true;};
     const o=order("daily-"),L=[[1,60],[2,60],[3,30]].map(([d,n])=>{const a=[];for(const c of o)if(a.length<n&&c.d===d&&spare(c))a.push(c);return a;});

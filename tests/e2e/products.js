@@ -12,7 +12,7 @@ const finish=async p=>{const n=await p.evaluate(()=>S.len);const seen=[];
 
 /* the bank */
 {const p=await open();const n=await p.evaluate(()=>Object.fromEntries(PRODUCTS.map(x=>[x.k,CASES.filter(c=>inArea(c,'P:'+x.k)).length])));
- ok('files per product',n.MF>=25&&n.IPO>=30&&n.AIF>=20&&n.FPI>=450&&n.FDI>=40&&n.FVCI>=28&&n.ROUTE>=20,JSON.stringify(n));
+ ok('files per product',Object.keys(n).length>=8&&['FPI','FDI','FVCI','MF','AIF','PMS','IPO','ROUTE'].every(k=>n[k]>=200),JSON.stringify(n));
  ok('every file belongs to a product or is general custody',await p.evaluate(()=>CASES.every(c=>c.ch==='CUS'||PRODUCTS.some(x=>inArea(c,'P:'+x.k)))));
  ok('withdrawn debt rules are gone',await p.evaluate(()=>!CASES.some(c=>/^INV\/D(FL|BT)/.test(c.ref)&&/prevalent corporate debt limit|reckoned as investments in corporate debt|domestic investor or/.test(JSON.stringify(c)))));
 /* home */
@@ -41,13 +41,24 @@ for(const [k,re] of [['ipo',/Initial public/],['fvci',/venture/i],['fdi',/direct
  const s=await finish(p);ok('which-route first round: five easy files',s.length===5&&s.every(x=>x.d===1&&(x.ch==='RTE'||/^(FDI|MON)/.test(x.ref))),JSON.stringify(s));ok('end button reads well',(await p.textContent('#prodAgain'))==='Another route round',await p.textContent('#prodAgain'));await p.context().close();}
 {const p=await open('/?product=fdi');ok('FDI page says new rules are only a draft',/draft/.test(await p.textContent('.prodnews')));await p.context().close();}
 /* PMS: playable now, and every file says from when its rules apply, until they do */
-{const p=await open('/?product=pms');ok('PMS page says the rules start on 1 April 2027',/1 April 2027/.test(await p.textContent('.prodnews')));ok('PMS has 103 files',await p.evaluate(()=>CASES.filter(c=>inArea(c,'P:PMS')).length)===103);
+{const p=await open('/?product=pms');ok('PMS page says the rules start on 1 April 2027',/1 April 2027/.test(await p.textContent('.prodnews')));ok('PMS has at least 200 files',await p.evaluate(()=>CASES.filter(c=>inArea(c,'P:PMS')).length)>=200);
  await p.click('#prodPlay');await playing(p);const r=await p.evaluate(()=>{const n=k=>{const d=document.createElement('div');d.innerHTML=folderHTML(CASES.find(k),null,[],false);return !!d.querySelector('.newrule');};
   const real=Date.now,a=n(c=>c.ch==='PMS'),b=n(c=>c.ch==='MF');Date.now=()=>Date.parse('2027-03-31T18:29:00Z');const x=n(c=>c.ch==='PMS');Date.now=()=>Date.parse('2027-03-31T18:31:00Z');const y=n(c=>c.ch==='PMS');Date.now=real;return [a,b,x,y].join();});
  ok('label on PMS files only, gone at midnight India time on 1 April',r==='true,false,true,false',r);
  ok('no label on the case whose answer is the 2020 rules',await p.evaluate(()=>{const d=document.createElement('div');d.innerHTML=folderHTML(CASES.find(c=>c.ref==='PMS/DAT/034'),null,[],false);return !d.querySelector('.newrule');}));
  const s=await finish(p);ok('PMS first round: five easy files',s.length===5&&s.every(x=>x.d===1&&(x.ch==='PMS'||x.ref==='DOM/PMS/871')),JSON.stringify(s));await p.context().close();}
 {const p=await open('/?product=%3Cb%3E');ok('an unknown product is ignored',await p.isVisible('#quick')&&!p.errs.length);await p.context().close();}
+/* product head round: only the new styles, never easy ones, the second file on the same rule as the first where there is one */
+for(const k of ['route','pms']){const p=await open('/?product='+k);await p.click('#prodHard');await playing(p);
+ ok(k+' hard round: the file says how it is built',/Twin file|Close call|Do the sum|Find the error|Pick the route/.test(await p.textContent('.kindline')));
+ const r=await p.evaluate(()=>{pauseRound();S.screen='intro';render();return resumeRound()+S.expert;});ok(k+' hard round survives a pause',r==='oktrue',r);
+ const s=await p.evaluate(()=>{const o=[];S.len=10;while(S.used.length<10){draw();o.push(S.pair);}return {u:S.used.map(i=>CASES[i]).map(c=>[!!c.kind,c.d,c.cite,inArea(c,S.chOnly)]),pairs:o};});
+ ok(k+' hard round: every file is in the product, styled and not easy',new Set(s.u.map(String)).size>1&&s.u.every(x=>x[0]&&x[1]>1&&x[3]),JSON.stringify(s));
+ ok(k+' hard round: a file marked as a pair shares its rule with the one before',s.pairs.every((q,i)=>!q||s.u[i+1][2]===s.u[i][2])&&s.pairs.some(Boolean),JSON.stringify(s.pairs));
+ ok(k+' hard round does not use up the easy first round',await p.evaluate(()=>!prodPlayed()[prodOf(S.chOnly).k])&&!p.errs.length,p.errs.join());await p.context().close();}
+/* labels: 2026 rules are flagged wherever they appear, the 2025 Master Circular is not */
+{const p=await open('/?product=pms');await p.click('#prodPlay');await playing(p);const r=await p.evaluate(()=>{const n=f=>CASES.filter(f).map(c=>!!newRules(c));return [n(c=>c.ch==='PMS'&&/^PMS Master Circular/.test(c.cite)),n(c=>c.ch==='RTE'&&/^PMS Regs 2026/.test(c.cite))].map(a=>a.length+':'+a.filter(Boolean).length);});
+ ok('rules in force now carry no start date, new ones do',/^[1-9]\d*:0$/.test(r[0])&&r[1].split(':')[0]===r[1].split(':')[1]&&r[1]!=='0:0',r.join());await p.context().close();}
 /* pause and continue keeps the product */
 {const p=await open('/?product=aif');await p.click('#prodPlay');await playing(p);const r=await p.evaluate(()=>{pauseRound();S.screen='intro';render();return resumeRound()+S.chOnly+S.easy;});ok('a saved product round comes back',r==='okP:AIFtrue',r);await p.context().close();}
 /* rooms: the database takes up to eight codes, or all */
