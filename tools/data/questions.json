@@ -22,12 +22,12 @@
     "Category II"
    ]
   ],
-  "q": "Can the DDP register it?",
+  "q": "Must the DDP turn it down?",
   "opts": [
-   "No. It fails the home-regulator test in Reg 4(d)",
-   "Yes, if its manager is from a FATF member country",
-   "Yes, as Category I, because it is regulated",
-   "Yes, as Category II"
+   "Yes. It fails the home-regulator test in Reg 4(d)",
+   "No, if its manager is from a FATF member country",
+   "No. It fits Category I, because it is regulated",
+   "No. It fits Category II"
   ],
   "ans": 0,
   "why": "Reg 4(d) requires the applicant to be resident in a country whose securities regulator has signed the IOSCO MMoU (Appendix A) or has a bilateral MoU with SEBI. The two exceptions are a government investor from a country approved by the Government of India, and an applicant set up in an IFSC.",
@@ -499,12 +499,12 @@
     "Listed Indian equity"
    ]
   ],
-  "q": "Can the DDP make the change?",
+  "q": "Does the fund need a new FPI registration?",
   "opts": [
-   "Yes, because both countries are FATF members",
-   "Yes. Update the registration and its country code",
-   "No. It needs a new FPI registration",
-   "Yes, but only with SEBI's prior written approval"
+   "No, because both countries are FATF members",
+   "No. Update the registration and its country code",
+   "Yes. The country can't simply be changed",
+   "No, but SEBI must approve the change in writing"
   ],
   "ans": 2,
   "why": "A change of jurisdiction is a Type I change, and the DDP must ask for a fresh registration. It can't simply update the old one.",
@@ -1263,12 +1263,12 @@
     "No special rule"
    ]
   ],
-  "q": "Is the 2029 date right?",
+  "q": "Is the 2029 date too early?",
   "opts": [
-   "Yes, but only because it's a pension fund",
-   "Yes. KYC review is every 3 years for every FPI",
-   "No. The default for SWAGAT-FIs is every 10 years",
-   "No. Once tagged SWAGAT-FI, it never needs a KYC review again"
+   "No. Pension funds have a 3-year cycle of their own",
+   "No. KYC review is every 3 years for every FPI",
+   "Yes. The default for SWAGAT-FIs is every 10 years",
+   "Yes. Once tagged SWAGAT-FI, it never needs a KYC review again"
   ],
   "ans": 2,
   "why": "For SWAGAT-FIs, both continuance and KYC review move to a 10-year cycle. The SOP leaves room for a different period set by RBI, for RBI-regulated entities, or by the DDP's own risk policy.",
@@ -1643,12 +1643,12 @@
     "30%"
    ]
   ],
-  "q": "Is there a contributor problem?",
+  "q": "Is the fund fine on its contributors?",
   "opts": [
-   "Yes. Both of the contributor conditions fail",
-   "Yes. The largest NRI is above the 25% cap",
-   "No. Both contributor conditions are met",
-   "Yes. Resident Indians can't invest in FPIs at all"
+   "No. Both of the contributor conditions fail",
+   "No. The largest NRI is above the 25% cap",
+   "Yes. Both contributor conditions are met",
+   "No. Resident Indians can't invest in FPIs at all"
   ],
   "ans": 2,
   "t": "secondary",
@@ -2249,12 +2249,12 @@
     "SEBI-registered"
    ]
   ],
-  "q": "Is this allowed?",
+  "q": "Would this plan break the rules?",
   "opts": [
-   "Yes, up to 10% of the company",
-   "Yes, through a registered broker",
-   "No. FPIs must take and give delivery",
-   "Yes, for Category I only"
+   "No, if it stays under 10% of the company",
+   "No, as it uses a registered broker",
+   "Yes. FPIs must take and give delivery",
+   "No. Category II funds are free to do it"
   ],
   "ans": 2,
   "why": "Under Reg 20(4)(a), FPIs deal in securities only by taking and giving delivery. The exceptions include exchange-traded derivatives, short selling under SEBI's framework, and market-making arrangements. Selling against purchases that haven't settled isn't allowed either.",
@@ -2480,12 +2480,12 @@
     "None"
    ]
   ],
-  "q": "Is this allowed?",
+  "q": "Would this pledge break the rules?",
   "opts": [
-   "Yes, as long as the prime broker is regulated",
-   "Yes, up to 10% of its Indian holdings",
-   "Yes. FPIs can pledge their holdings freely",
-   "No. Only regulatory encumbrances are allowed"
+   "No, as long as the prime broker is regulated",
+   "No, if it stays under 10% of its Indian holdings",
+   "No. FPIs can pledge their holdings freely",
+   "Yes. Only regulatory encumbrances are allowed"
   ],
   "ans": 3,
   "why": "Under Reg 22(1)(k), an FPI must keep its securities free from all encumbrances. Encumbrances created to meet statutory or regulatory requirements, such as margin obligations, don't count.",
@@ -2574,12 +2574,12 @@
     "Approved DDPs"
    ]
   ],
-  "q": "Can it split them?",
+  "q": "Must both roles sit with one bank?",
   "opts": [
-   "No. They must be the same entity",
-   "Yes, with SEBI's prior approval",
-   "Yes, because both are approved DDPs",
-   "Yes. Any custodian bank will do"
+   "Yes. They must be the same entity",
+   "No, with SEBI's prior approval",
+   "No, because both are approved DDPs",
+   "No. Any custodian bank will do"
   ],
   "ans": 0,
   "why": "Under Reg 24, the FPI's DDP and its custodian must be the same entity at all times. Before investing, the FPI or its global custodian signs a custody agreement with that DDP (Reg 25).",
@@ -3970,12 +3970,12 @@
     "Category II"
    ]
   ],
-  "q": "Can it be registered?",
+  "q": "Does the country rule the applicant out?",
   "opts": [
-   "Yes, as Category II with enhanced KYC checks",
-   "No. It's ineligible under Reg 4(f)",
-   "Yes, if its investors are from other countries",
-   "Yes, with SEBI's approval"
+   "No, if it goes through enhanced KYC checks",
+   "Yes. It's ineligible under Reg 4(f)",
+   "No, if its investors are from other countries",
+   "No, with SEBI's approval"
   ],
   "ans": 1,
   "why": "Reg 4(f) bars applicants resident in a country identified by FATF as having strategic AML/CFT deficiencies to which counter-measures apply, or that hasn't made sufficient progress on its action plan.",
@@ -5374,12 +5374,12 @@
     "Not yet complete"
    ]
   ],
-  "q": "Can it sell now?",
+  "q": "Must it hold on to them for now?",
   "opts": [
-   "Yes, up to half the quantity",
-   "Yes, if it borrows the shares under SLB first",
-   "Yes, through a registered broker",
-   "No. It must wait for settlement"
+   "No. It can sell up to half now",
+   "No, if it borrows the shares under SLB first",
+   "No, if it uses a registered broker",
+   "Yes. It must wait for settlement"
   ],
   "ans": 3,
   "why": "FPIs can't short sell except under SLB or another SEBI framework, and sales against open purchases aren't permitted. FPIs can sell such securities only after settlement.",
@@ -10008,12 +10008,12 @@
     "Regulatory margin on derivatives"
    ]
   ],
-  "q": "Is it a breach?",
+  "q": "Is this margin allowed?",
   "opts": [
-   "Yes, every encumbrance is a breach",
-   "Yes, unless SEBI approves each margin call",
-   "No, because margin is not a form of encumbrance",
-   "No. An encumbrance created to meet a statutory or regulatory requirement does not count"
+   "No, every encumbrance is a breach",
+   "No, unless SEBI approves each margin call",
+   "Yes, because margin is not a form of encumbrance",
+   "Yes. An encumbrance created to meet a statutory or regulatory requirement does not count"
   ],
   "ans": 3,
   "why": "The Explanation to Reg 22(1)(k) provides that an encumbrance created to meet statutory or regulatory requirements is not considered under the clause.",
@@ -11598,12 +11598,12 @@
     "Quote the ID in the CAF"
    ]
   ],
-  "q": "Must it list every constituent?",
+  "q": "Can it leave out the full list of constituents?",
   "opts": [
-   "Yes, always list all",
-   "Yes, but only Category I members",
-   "No, and it need not mention the group at all",
-   "No. It may submit the unique group ID instead of full details of all constituents"
+   "No, always list all",
+   "No, but it can list only Category I members",
+   "Yes, and it need not mention the group at all",
+   "Yes. It may submit the unique group ID instead of full details of all constituents"
   ],
   "ans": 3,
   "why": "An applicant in an existing FPI investor group may submit its unique group ID in the CAF instead of details of all constituents; to add more FPIs to the group it gives details of only those additional FPIs.",
@@ -12447,12 +12447,12 @@
     "Reviews the client roster"
    ]
   ],
-  "q": "Is Westgate's client roster allowed?",
+  "q": "Is there a problem with Westgate's client roster?",
   "opts": [
-   "Yes, any clients",
-   "Yes, if each client is regulated",
-   "Yes, if clients are under 10",
-   "No. Clients of such an FPI can only be individuals and family offices"
+   "No. Any clients are fine",
+   "No, if each client is regulated",
+   "No, if clients are under 10",
+   "Yes. Clients of such an FPI can only be individuals and family offices"
   ],
   "ans": 3,
   "why": "Where appropriately regulated entities invest on behalf of clients as Category II FPIs, clients can only be individuals and family offices, must themselves be eligible for FPI registration and must not deal on behalf of third parties.",
@@ -12851,12 +12851,12 @@
     "Validity date has passed"
    ]
   ],
-  "q": "May it make fresh purchases?",
+  "q": "Must fresh purchases stop for now?",
   "opts": [
-   "No. No further purchases until the DDP gives intimation of continuance",
-   "Yes, the fee is paid",
-   "Yes, up to 10% of holdings",
-   "Yes, for 30 days"
+   "Yes. No further purchases until the DDP gives intimation of continuance",
+   "No, the fee is paid",
+   "No, if they stay under 10% of holdings",
+   "No. It has 30 days"
   ],
   "ans": 0,
   "why": "If the DDP received the fee before validity but the due-diligence is incomplete because the FPI did not submit information, no further purchases are permitted until the DDP intimates continuance.",
@@ -13498,12 +13498,12 @@
     "Waits for the request"
    ]
   ],
-  "q": "Can Atlas request the change without explicit client authorisation?",
+  "q": "Must Atlas get the clients' explicit authorisation first?",
   "opts": [
-   "Yes, global custodians may always act",
-   "No. It needs explicit authorisation from the client",
-   "Yes, if the client is Category I",
-   "Yes, with SEBI’s consent"
+   "No, global custodians may always act",
+   "Yes. It needs explicit authorisation from the client",
+   "No, if the client is Category I",
+   "No, with SEBI’s consent"
   ],
   "ans": 1,
   "why": "A Global Custodian may send the change request on behalf of its FPI clients only if explicitly authorised by the client.",
@@ -14521,12 +14521,12 @@
     "Is it allowed?"
    ]
   ],
-  "q": "May Yew appoint a different custodian for each depository account?",
+  "q": "Must Yew use one custodian for both accounts?",
   "opts": [
-   "Yes, one per depository",
-   "Yes, with SEBI approval",
-   "Yes, for Category II",
-   "No. It may appoint only one custodian"
+   "No. It can have one per depository",
+   "No, with SEBI approval",
+   "No, for Category II",
+   "Yes. It may appoint only one custodian"
   ],
   "ans": 3,
   "why": "If an FPI holds separate depository accounts in both NSDL and CDSL, it may appoint only one custodian.",
@@ -15022,12 +15022,12 @@
     "Wants to clear out Xenon's KYC records"
    ]
   ],
-  "q": "Can the custodian discard the records now?",
+  "q": "Must the custodian keep the records?",
   "opts": [
-   "No. Records must be kept until the proceedings are complete",
-   "Yes after five years",
-   "Yes after ten years",
-   "Yes with SEBI approval"
+   "Yes. Records must be kept until the proceedings are complete",
+   "No. Five years is enough",
+   "No. Ten years is enough",
+   "No, if SEBI approves"
   ],
   "ans": 0,
   "why": "If any litigation is pending, KYC records are maintained until the completion of the proceedings.",
@@ -15431,7 +15431,7 @@
    ],
    [
     "Age",
-    "Three months old"
+    "One month old"
    ],
    [
     "DDP",
@@ -15444,17 +15444,17 @@
   ],
   "q": "Is the gas bill valid address proof?",
   "opts": [
-   "Yes, any age",
-   "Yes, up to 6 months",
-   "Yes, up to 12 months",
-   "No. A utility bill must be not more than 2 months old"
+   "Yes. Any age is fine",
+   "Yes. The limit is 6 months",
+   "No. Gas bills aren't accepted",
+   "Yes. It can be up to 2 months old"
   ],
   "ans": 3,
   "why": "Utility bills such as telephone, electricity or gas bills are admissible as proof of address if not more than 2 months old.",
   "no": [
    "Age matters.",
    "Six months is too long.",
-   "A year is too long.",
+   "Gas bills are accepted if recent.",
    null
   ],
   "cite": "Master Circular (30 May 2024) Part B para 9",
@@ -16140,12 +16140,12 @@
     "Must it disclose?"
    ]
   ],
-  "q": "Must this government-related investor make the additional disclosures?",
+  "q": "Is this government-related investor exempt from the additional disclosures?",
   "opts": [
-   "Yes",
-   "No. They are exempt from the additional disclosures",
-   "Yes above INR 10,000 crore",
-   "Yes after 90 days"
+   "No. One group holds too much of its money",
+   "Yes. Government investors are left out",
+   "No, once it holds over INR 10,000 crore",
+   "No. It has 90 days to disclose"
   ],
   "ans": 1,
   "why": "Government and Government related investors registered as FPIs under Regulation 5(a)(i) need not make the additional disclosures.",
@@ -17656,12 +17656,12 @@
     "Does the approval affect tax?"
    ]
   ],
-  "q": "Does the DDP's approval affect Jade's tax position?",
+  "q": "Can Jade still owe tax after the DDP's approval?",
   "opts": [
-   "Yes, tax is waived",
-   "No. Approval is without prejudice to the provisions of taxation",
-   "Yes, tax is deferred",
-   "Yes, tax is settled"
+   "No, tax is waived",
+   "Yes. Approval is without prejudice to the provisions of taxation",
+   "No, tax is deferred",
+   "No, tax is settled"
   ],
   "ans": 1,
   "why": "Any such approval of off-market transactions of assets by DDPs is without prejudice to the provisions of taxation.",
@@ -18162,12 +18162,12 @@
     "Better price for the unrelated fund"
    ]
   ],
-  "q": "Can part of the trade be allocated to the unrelated FPI?",
+  "q": "Must the unrelated FPI be left out?",
   "opts": [
-   "No. Allocation is permitted only among such related FPIs",
-   "Yes any FPI",
-   "Yes with broker consent",
-   "Yes within the day"
+   "Yes. Allocation is permitted only among such related FPIs",
+   "No. Any FPI can share it",
+   "No, if the broker consents",
+   "No, if it is done within the day"
   ],
   "ans": 0,
   "why": "Stock exchanges put in place a mechanism ensuring that allocation of trade is permitted only among such related FPIs.",
@@ -19262,12 +19262,12 @@
     "Is it eligible?"
    ]
   ],
-  "q": "Is the resident person eligible as an EFI?",
+  "q": "Does living in India rule this person out as an EFI?",
   "opts": [
-   "Yes",
-   "Yes if Indian citizen abroad",
-   "No. An EFI must not be resident in India",
-   "Yes for small amounts"
+   "No. Residence doesn't matter",
+   "No, if they hold an Indian passport",
+   "Yes. An EFI must not be resident in India",
+   "No, for small amounts"
   ],
   "ans": 2,
   "why": "An EFI must not be resident in India, not resident in a country named in FATF public statements for AML/CFT deficiencies, and not prohibited from dealing in the Indian securities market.",
@@ -19856,12 +19856,12 @@
     "The freeze is still in force"
    ]
   ],
-  "q": "Must Marlow make the additional disclosure while the freeze lasts?",
+  "q": "Is Marlow exempt from the disclosure while the freeze lasts?",
   "opts": [
-   "Yes at once",
-   "Yes in 10 days",
-   "Yes in 90 days",
-   "No. It is exempt while the restriction exists"
+   "No. It is due at once",
+   "No. It is due in 10 days",
+   "No. It is due in 90 days",
+   "Yes. It is exempt while the restriction exists"
   ],
   "ans": 3,
   "why": "ODI subscribers unable to liquidate excess positions due to statutory restrictions such as freezes by regulatory orders are exempt till the restrictions exist.",
@@ -21922,12 +21922,12 @@
     "Is notarisation or apostille still needed?"
    ]
   ],
-  "q": "Is notarisation, apostille or consularisation still needed for Amberley's PoA?",
+  "q": "Can Amberley's PoA be used without a notary, apostille or consulate?",
   "opts": [
-   "Yes, notarisation",
-   "Yes, apostille",
-   "No. It removes that need",
-   "Yes, consularisation"
+   "No. It needs notarisation",
+   "No. It needs an apostille",
+   "Yes. The digital signature removes that need",
+   "No. It needs consularisation"
   ],
   "ans": 2,
   "why": "A digitally signed PoA under the IT Act, 2000 eliminates notarisation, apostillisation or consularisation.",
@@ -22929,12 +22929,12 @@
     "Vaults, staff and manuals all in place"
    ]
   ],
-  "q": "Does it meet the capital requirement?",
+  "q": "Does it need more capital?",
   "opts": [
-   "Yes. The minimum is ₹50 crore for new applicants",
-   "No. It needs at least ₹75 crore",
-   "Yes, because its systems are in place",
-   "No. It needs at least ₹100 crore"
+   "No. The minimum is ₹50 crore for new applicants",
+   "Yes. It needs at least ₹75 crore",
+   "No, because its systems are in place",
+   "Yes. It needs at least ₹100 crore"
   ],
   "ans": 1,
   "why": "The minimum net worth for a custodian is ₹75 crore. It was raised from ₹50 crore with effect from 24 March 2026.",
@@ -23141,15 +23141,15 @@
    ],
    [
     "Desk note",
-    "\"Renew the certificate every three years\""
+    "\"Nothing to renew. The certificate has no end date\""
    ]
   ],
   "q": "Is the desk note right?",
   "opts": [
-   "Yes. Certificates last three years",
-   "Yes, but the renewal period is now five years",
+   "No. Certificates last three years",
+   "No. The renewal period is now five years",
    "No. Renewal is every ten years",
-   "No. It stays valid unless suspended or cancelled"
+   "Yes. It stays valid unless suspended or cancelled"
   ],
   "ans": 3,
   "why": "A custodian's certificate has no fixed expiry. It is valid unless SEBI suspends or cancels it. The old three-year validity and renewal rules are gone.",
@@ -23657,18 +23657,18 @@
    ],
    [
     "Notice given",
-    "Five days"
+    "Twelve days"
    ]
   ],
-  "q": "Is five days' notice enough?",
+  "q": "Is twelve days' notice enough?",
   "opts": [
    "Yes. No notice is ever needed",
    "Yes. Three days is the minimum for a routine visit",
    "No. It must be at least 30 days",
-   "No. It must be at least ten days"
+   "Yes. Ten days is the minimum"
   ],
   "ans": 3,
-  "why": "Before ordering an inspection SEBI gives at least ten days' notice. It can skip notice only through a written order made in the investors' interest, and there is none here.",
+  "why": "Before ordering an inspection SEBI gives at least ten days' notice, so twelve days is enough. It can skip notice only through a written order made in the investors' interest.",
   "no": [
    "Skipping notice needs an order in writing, in the interest of investors.",
    "The minimum is ten days.",
@@ -23832,12 +23832,12 @@
     "Desk is waiting for month-end"
    ]
   ],
-  "q": "Is waiting for month-end acceptable?",
+  "q": "Should the client have had the money already?",
   "opts": [
-   "Yes, month-end is the standard payment cycle",
-   "Yes, if interest is added",
-   "No, unless the client is a mutual fund",
-   "No. Income must be passed on promptly"
+   "No, month-end is the standard payment cycle",
+   "No, if interest is added",
+   "Yes, unless the client is a mutual fund",
+   "Yes. Income must be passed on promptly"
   ],
   "ans": 3,
   "why": "The code of conduct requires a custodian to be prompt in distributing dividends, interest and similar income collected for clients. Internal convenience isn't a reason to hold it.",
@@ -23954,7 +23954,7 @@
    ],
    [
     "Net worth",
-    "₹90 crore, including ₹25 crore in its SBU's books"
+    "₹105 crore, including ₹25 crore in its SBU's books"
    ],
    [
     "Minimum",
@@ -23963,18 +23963,18 @@
   ],
   "q": "Does it meet the minimum?",
   "opts": [
-   "Yes. ₹90 crore is comfortably above ₹75 crore",
-   "No. Excluding the SBU leaves ₹65 crore",
+   "Yes. ₹105 crore is comfortably above ₹75 crore",
+   "Yes. Without the SBU it is ₹80 crore",
    "Yes, if the SBU is profitable",
    "No. An SBU disqualifies it"
   ],
   "ans": 1,
-  "why": "The custodian's net worth test must be met after excluding the books of the SBU. ₹90 crore less ₹25 crore is ₹65 crore, which is below ₹75 crore.",
+  "why": "The custodian's net worth test must be met after excluding the books of the SBU. ₹105 crore less ₹25 crore is ₹80 crore, which is above ₹75 crore.",
   "no": [
    "That figure includes the SBU's books, which must be left out.",
    null,
    "Profitability doesn't matter. The books are excluded either way.",
-   "Having an SBU is allowed. The problem is the shortfall."
+   "Having an SBU is allowed. Its books are just left out."
   ],
   "cite": "SEBI circular 4 Mar 2026, para 2.1.2(ii)",
   "ch": "CUS",
@@ -24047,12 +24047,12 @@
     "Says SEBI's March 2026 circular requires separate SBUs"
    ]
   ],
-  "q": "Does the SBU requirement apply to the bank?",
+  "q": "Is the bank free of the SBU requirement?",
   "opts": [
-   "Yes, to every custodian",
-   "Yes, but only from 2029",
-   "No. Banks are outside it",
-   "No, unless it has over 100 clients"
+   "No. It covers every custodian",
+   "No, but it starts only in 2029",
+   "Yes. Banks are outside it",
+   "Yes, unless it has over 100 clients"
   ],
   "ans": 2,
   "why": "The SBU requirement is for custodians other than a bank or a subsidiary, associate or joint venture of a bank. A bank custodian is outside it.",
@@ -24090,12 +24090,12 @@
     "Asks to see the vault"
    ]
   ],
-  "q": "Does it need a vault?",
+  "q": "Can it do without a vault?",
   "opts": [
-   "No, because it holds no physical securities",
-   "Yes, every custodian needs one",
-   "Yes, but a small safe will do",
-   "No, provided it can rent one at short notice"
+   "Yes, because it holds no physical securities",
+   "No, every custodian needs one",
+   "No, but a small safe will do",
+   "Yes, provided it can rent one at short notice"
   ],
   "ans": 0,
   "why": "Since March 2026, a custodian that holds no physical securities doesn't need a vault.",
@@ -24169,7 +24169,7 @@
    ],
    [
     "System capacity",
-    "55,000 transactions"
+    "62,000 transactions"
    ],
    [
     "Status",
@@ -24181,10 +24181,10 @@
    "Yes. It is above last year's average",
    "Yes, because there were no outages",
    "No. It needs at least 1,00,000",
-   "No. It needs at least 60,000"
+   "Yes. 60,000 would be enough"
   ],
   "ans": 3,
-  "why": "Critical custody systems must handle 1.2 times the previous year's average load. 1.2 x 50,000 is 60,000, so 55,000 falls short.",
+  "why": "Critical custody systems must handle 1.2 times the previous year's average load. 1.2 x 50,000 is 60,000, so 62,000 is enough.",
   "no": [
    "Being above average isn't enough. The multiple is 1.2.",
    "A clean record doesn't replace the capacity requirement.",
@@ -24219,12 +24219,12 @@
     "Only one of the critical systems"
    ]
   ],
-  "q": "Does that drill meet the guidelines?",
+  "q": "Does that drill fall short of the guidelines?",
   "opts": [
-   "No. It must cover a full working day",
-   "Yes. Any test done once a year is enough",
-   "Yes. Weekend tests are preferred",
-   "No. Drills must be monthly"
+   "Yes. It must cover a full working day",
+   "No. Any test done once a year is enough",
+   "No. Weekend tests are preferred",
+   "Yes. Drills must be monthly"
   ],
   "ans": 0,
   "why": "The drill must run all critical operations from the disaster recovery site for at least one working day in a year. A short Sunday test of one system doesn't do that.",
@@ -24348,12 +24348,12 @@
     "Asks whether it is still due"
    ]
   ],
-  "q": "Is this report still required?",
+  "q": "Can the desk stop sending it?",
   "opts": [
-   "Yes, every fortnight",
-   "Yes, but monthly now",
-   "No, unless FPI assets exceed ₹1,000 crore",
-   "No. SEBI has discontinued it"
+   "No. It is due every fortnight",
+   "No, but it is monthly now",
+   "Yes, unless FPI assets exceed ₹1,000 crore",
+   "Yes. SEBI has discontinued it"
   ],
   "ans": 3,
   "why": "SEBI discontinued this report from March 2026, because custodians already give the data to NSDL and CDSL.",
@@ -24562,12 +24562,12 @@
     "Not yet, on 10 July"
    ]
   ],
-  "q": "Is the mutual fund late?",
+  "q": "Is the mutual fund still in time?",
   "opts": [
-   "No. It has 15 calendar days",
-   "Yes. It had 7 days",
-   "Yes. SEBI must be told first",
-   "No. It has 30 days"
+   "Yes. It has 15 calendar days",
+   "No. It had 7 days",
+   "No. SEBI must be told first",
+   "Yes. It has 30 days"
   ],
   "ans": 0,
   "why": "SEBI must be told within fifteen calendar days of the appointment. 10 July is within that period.",
@@ -24688,15 +24688,15 @@
    ],
    [
     "Manager's view",
-    "\"Custodians are only for funds above ₹500 crore\""
+    "\"We need a custodian, even at this size\""
    ]
   ],
   "q": "Is the manager right?",
   "opts": [
-   "Yes. The threshold is ₹500 crore",
-   "Yes, unless the investors ask for a custodian",
-   "No. The threshold is ₹100 crore",
-   "No. Every AIF must have a custodian"
+   "No. The threshold is ₹500 crore",
+   "No, unless the investors ask for a custodian",
+   "Yes. The threshold is ₹100 crore",
+   "Yes. Every AIF must have a custodian"
   ],
   "ans": 3,
   "why": "The ₹500 crore threshold went when the rule was replaced in January 2024. The sponsor or manager must now appoint a SEBI-registered custodian whatever the corpus.",
@@ -25645,12 +25645,12 @@
     "Twelve"
    ]
   ],
-  "q": "Is a weekly NAV enough?",
+  "q": "Must it work out the NAV more often?",
   "opts": [
-   "Yes, for schemes with steady prices",
-   "No. NAV is worked out daily",
-   "Yes, if unitholders are told",
-   "No. NAV is worked out twice a week"
+   "No, for schemes with steady prices",
+   "Yes. NAV is worked out daily",
+   "No, if unitholders are told",
+   "Yes. NAV is worked out twice a week"
   ],
   "ans": 1,
   "why": "The asset management company works out each scheme's net asset value every day.",
@@ -26197,19 +26197,19 @@
    ],
    [
     "Bid",
-    "₹3 lakh in an IPO"
+    "₹1.8 lakh in an IPO"
    ],
    [
     "Category ticked",
     "Retail"
    ]
   ],
-  "q": "Is the category right?",
+  "q": "Is the bid too big for retail?",
   "opts": [
-   "Yes. All individuals are retail",
-   "Yes. Retail goes up to ₹5 lakh",
-   "No. Retail stops at ₹2 lakh",
-   "No. Retail stops at ₹1 lakh"
+   "No. All individuals are retail",
+   "No. Retail goes up to ₹5 lakh",
+   "No. Retail goes up to ₹2 lakh",
+   "Yes. Retail stops at ₹1 lakh"
   ],
   "ans": 2,
   "why": "A retail individual investor is an individual who bids for ₹2 lakh or less.",
@@ -26247,12 +26247,12 @@
     "Wants to cut the bid to ₹20 crore"
    ]
   ],
-  "q": "Can it cut the bid?",
+  "q": "Is it held to ₹40 crore?",
   "opts": [
-   "No. A QIB can't lower its bid",
-   "Yes, until the issue closes",
-   "Yes, once only",
-   "No, but it can withdraw completely"
+   "Yes. A QIB can't lower its bid",
+   "No, if it acts before the issue closes",
+   "No. It can cut the bid once",
+   "Yes, but it can withdraw completely"
   ],
   "ans": 0,
   "why": "Once placed, a QIB's bid can't be withdrawn or made smaller at any stage of the issue. The desk should check the size before it goes in.",
@@ -27069,22 +27069,22 @@
    ],
    [
     "Bids received",
-    "₹170 crore"
+    "₹185 crore"
    ],
    [
     "Company",
-    "Wants to go ahead with ₹170 crore"
+    "Wants to go ahead with ₹185 crore"
    ]
   ],
   "q": "Can it go ahead?",
   "opts": [
    "Yes. Any amount above half is enough",
-   "No. It needs at least ₹180 crore",
+   "Yes. ₹180 crore is enough",
    "Yes, if the lead manager agrees",
    "No. It needs the full ₹200 crore"
   ],
   "ans": 1,
-  "why": "The minimum subscription is 90 per cent of the offer. 90 per cent of ₹200 crore is ₹180 crore, so the application money goes back.",
+  "why": "The minimum subscription is 90 per cent of the offer. 90 per cent of ₹200 crore is ₹180 crore, so ₹185 crore is enough.",
   "no": [
    "The minimum is 90 per cent of the offer.",
    null,
@@ -27291,12 +27291,12 @@
     "The agent wants to keep buying"
    ]
   ],
-  "q": "Can stabilisation carry on?",
+  "q": "Must the agent stop?",
   "opts": [
-   "Yes, for as long as the price is weak",
-   "No. It ends within 30 days",
-   "Yes, for up to 90 days",
-   "No. It ends when trading begins"
+   "No, not while the price is weak",
+   "Yes. It ends within 30 days",
+   "No. It has 90 days",
+   "Yes. It ends when trading begins"
   ],
   "ans": 1,
   "why": "A green shoe option lets an agent steady the price after listing, for no more than 30 days from the date trading permission is given.",
@@ -27331,14 +27331,14 @@
    ],
    [
     "Offer to invest",
-    "₹60 lakh"
+    "₹1.2 crore"
    ]
   ],
   "q": "Can the fund accept it?",
   "opts": [
    "Yes. The minimum is ₹50 lakh",
    "Yes. The minimum is ₹25 lakh",
-   "No. The minimum is ₹1 crore",
+   "Yes. The minimum is ₹1 crore",
    "No. Individuals can't invest in an AIF"
   ],
   "ans": 2,
@@ -27510,12 +27510,12 @@
     "80 are accredited investors"
    ]
   ],
-  "q": "Is the scheme over the limit?",
+  "q": "Is the scheme within the limit?",
   "opts": [
-   "Yes. 1,060 is more than 1,000",
-   "No. It counts as 980",
-   "Yes. The limit is 200 investors",
-   "No. AIF schemes have no investor limit"
+   "No. 1,060 is more than 1,000",
+   "Yes. It counts as 980",
+   "No. The limit is 200 investors",
+   "Yes. AIF schemes have no investor limit"
   ],
   "ans": 1,
   "why": "A scheme can have up to 1,000 investors, not counting accredited ones. 1,060 less 80 is 980.",
@@ -27682,12 +27682,12 @@
     "All agree"
    ]
   ],
-  "q": "Is two years long enough?",
+  "q": "Is the term too short?",
   "opts": [
-   "Yes, because all the investors agree",
-   "Yes. There is no minimum term",
-   "No. The minimum is five years",
-   "No. The minimum is three years"
+   "No, because all the investors agree",
+   "No. There is no minimum term",
+   "Yes. The minimum is five years",
+   "Yes. The minimum is three years"
   ],
   "ans": 3,
   "why": "Category I and II funds and their schemes run for at least three years.",
@@ -27722,18 +27722,18 @@
    ],
    [
     "Votes in favour",
-    "60 per cent of holders by value"
+    "70 per cent of holders by value"
    ]
   ],
   "q": "Is the vote enough?",
   "opts": [
    "Yes. A simple majority is enough",
-   "No. It needs two-thirds by value",
+   "Yes. Two-thirds by value is enough",
    "Yes. An extension needs no vote",
    "No. It needs every investor"
   ],
   "ans": 1,
-  "why": "A close-ended AIF can be extended by up to two years if two-thirds of unitholders, by value, approve. 60 per cent falls short.",
+  "why": "A close-ended AIF can be extended by up to two years if two-thirds of unitholders, by value, approve. 70 per cent is enough.",
   "no": [
    "An extension needs two-thirds.",
    null,
@@ -29845,19 +29845,19 @@
    ],
    [
     "Age",
-    "Three years"
+    "Six years"
    ],
    [
     "Clients",
     "Left long ago"
    ]
   ],
-  "q": "Can the records go?",
+  "q": "Is it too soon to delete them?",
   "opts": [
-   "Yes. The clients have left",
-   "Yes. Three years is enough",
-   "No. They are kept for five years",
-   "No. They are kept for eight years"
+   "No. The clients have left",
+   "No. Three years is enough",
+   "No. Five years is the rule",
+   "Yes. They are kept for eight years"
   ],
   "ans": 2,
   "why": "A portfolio manager keeps its books and records for at least five years.",
@@ -30110,12 +30110,12 @@
     "Foreign company"
    ]
   ],
-  "q": "Is this FDI?",
+  "q": "Does this count as debt?",
   "opts": [
-   "Yes. Any convertible debenture counts",
-   "Yes, once the holder promises to convert",
-   "No. It is debt",
-   "No. Debentures can never be FDI"
+   "No. Any convertible debenture is FDI",
+   "No, if the holder promises to convert",
+   "Yes. Converting is only a choice",
+   "Yes. All debentures are debt"
   ],
   "ans": 2,
   "why": "Only debentures that must convert into shares count as equity instruments. If conversion is optional, it is debt and follows other rules.",
@@ -30712,12 +30712,12 @@
     "₹420, \"as a goodwill gesture\""
    ]
   ],
-  "q": "Is the price allowed?",
+  "q": "Is the price too low?",
   "opts": [
-   "Yes, if the board agrees",
-   "Yes, as the shares are unlisted",
+   "No, if the board agrees",
+   "No, as the shares are unlisted",
    "No. It can't be above fair value",
-   "No. It can't be below fair value"
+   "Yes. It can't be below fair value"
   ],
   "ans": 3,
   "why": "New shares can't go to a foreign investor below fair value. For an unlisted company, a qualified professional certifies that value.",
@@ -31491,15 +31491,15 @@
    ],
    [
     "In unlisted venture shares",
-    "₹150 crore"
+    "₹210 crore"
    ]
   ],
-  "q": "Is the split right?",
+  "q": "Is it short of the unlisted minimum?",
   "opts": [
-   "Yes. Half is enough",
-   "Yes. There is no minimum for an FVCI",
-   "No. At least ₹200 crore was needed",
-   "No. All ₹300 crore was needed"
+   "No. Half is enough",
+   "No. There is no minimum for an FVCI",
+   "No. About ₹200 crore was needed",
+   "Yes. All ₹300 crore was needed"
   ],
   "ans": 2,
   "why": "At least 66.67 per cent of investible funds goes into unlisted equity or equity-linked instruments. On ₹300 crore that is about ₹200 crore.",
@@ -32038,7 +32038,7 @@
   "facts": [
    [
     "FVCI",
-    "Wants to destroy records from six years ago"
+    "Wants to destroy records from nine years ago"
    ],
    [
     "Records",
@@ -32048,7 +32048,7 @@
   "q": "Can it destroy them?",
   "opts": [
    "Yes. Five years is enough",
-   "No. They are kept for eight years",
+   "Yes. Eight years is the rule",
    "Yes, if the deals are closed",
    "No. They are kept for ever"
   ],
@@ -32471,12 +32471,12 @@
     "December 2026"
    ]
   ],
-  "q": "Is the note right?",
+  "q": "Can the teacher buy them this way?",
   "opts": [
-   "No. Any individual abroad can",
-   "Yes. They must register as an FPI",
-   "Yes. They must use FDI",
-   "No, but they can buy only mutual funds"
+   "Yes. Any individual abroad can",
+   "No. They must register as an FPI",
+   "No. They must use FDI",
+   "Yes, but only mutual fund units"
   ],
   "ans": 0,
   "why": "The rules now speak of an individual living outside India, including NRIs and OCIs. The change came with the June 2026 amendments. Each person stays under 10 per cent of a company.",
@@ -32776,12 +32776,12 @@
     "\"FDI has a price floor\""
    ]
   ],
-  "q": "Does the floor stop this deal?",
+  "q": "Can the deal go ahead at this price?",
   "opts": [
-   "Yes. The floor covers all foreign buyers",
-   "Yes, unless SEBI approves the price",
-   "No, because the shares are unlisted",
-   "No. FVCIs can agree any price"
+   "No. The floor covers all foreign buyers",
+   "No, unless SEBI approves the price",
+   "Yes, because the shares are unlisted",
+   "Yes. FVCIs can agree any price"
   ],
   "ans": 3,
   "why": "An FVCI buys and sells its permitted securities at any price both sides accept. This is one of the main differences from FDI.",
@@ -33958,19 +33958,19 @@
    ],
    [
     "Sponsor",
-    "Invests ₹4 crore"
+    "Invests ₹7 crore"
    ],
    [
     "Analyst",
     "\"2.5 per cent is only ₹3 crore\""
    ]
   ],
-  "q": "Is the sponsor's stake enough?",
+  "q": "Must the sponsor put in more?",
   "opts": [
-   "No. It needs ₹6 crore",
-   "Yes. It is over 2.5 per cent",
-   "No. It needs ₹10 crore",
-   "Yes. ₹4 crore is over 3 per cent"
+   "No. It needs only ₹6 crore",
+   "No. It is over 2.5 per cent",
+   "Yes. It needs ₹10 crore",
+   "No. ₹7 crore is over 3 per cent"
   ],
   "ans": 0,
   "why": "Category III needs 5 per cent of the corpus or ₹10 crore, whichever is lower. Here 5 per cent is ₹6 crore.",
@@ -34223,12 +34223,12 @@
     "\"They can ask us\""
    ]
   ],
-  "q": "Is the draft complete?",
+  "q": "Does the draft need more?",
   "opts": [
-   "No. Fees and conflicts must be in it",
-   "Yes. Fees can be shared on request",
-   "Yes, if the website shows them",
-   "No, but only the fees matter"
+   "Yes. Fees and conflicts must be in it",
+   "No. Fees can be shared on request",
+   "No, if the website shows them",
+   "Yes, but only the fees matter"
   ],
   "ans": 0,
   "why": "The memorandum must hold everything an investor needs to decide, including fees and expenses, conflicts of interest and how the fund will be wound up.",
@@ -34653,15 +34653,15 @@
    ],
    [
     "Investors in favour",
-    "70 per cent by value"
+    "76 per cent by value"
    ]
   ],
-  "q": "Can the fund go ahead?",
+  "q": "Does the fund need more votes in favour?",
   "opts": [
-   "Yes. Two-thirds is enough",
-   "Yes. No vote is needed for AIF units",
+   "No. Two-thirds is enough",
+   "No. No vote is needed for AIF units",
    "No. This is banned outright",
-   "No. It needs 75 per cent"
+   "No. 75 per cent is enough"
   ],
   "ans": 3,
   "why": "Investing in associates, or in AIFs run by the same manager or sponsor, needs approval from investors holding 75 per cent by value.",
@@ -34828,12 +34828,12 @@
     "Needs cash for a week"
    ]
   ],
-  "q": "Can it borrow again this year?",
+  "q": "Has it used up its borrowing for the year?",
   "opts": [
-   "No. Four times is the limit",
-   "Yes. The earlier loans were repaid",
-   "Yes, if it is under 10 per cent",
-   "No. The limit is two times"
+   "Yes. Four times is the limit",
+   "No. The earlier loans were repaid",
+   "No, if it is under 10 per cent",
+   "Yes. The limit is two times"
   ],
   "ans": 0,
   "why": "A Category II fund can borrow on no more than four occasions in a year.",
@@ -34958,13 +34958,13 @@
    ],
    [
     "In unlisted start-ups",
-    "₹70 crore"
+    "₹78 crore"
    ]
   ],
   "q": "Has it met its investment condition?",
   "opts": [
    "Yes. Two-thirds is enough",
-   "No. It needed ₹75 crore",
+   "Yes. It needed ₹75 crore",
    "Yes. Half is enough",
    "No. It needed ₹90 crore"
   ],
@@ -35090,12 +35090,12 @@
     "To sell after six months"
    ]
   ],
-  "q": "Can it sell?",
+  "q": "Must it wait longer?",
   "opts": [
-   "No. The shares are locked in for a year",
-   "Yes. The lock-in is six months",
-   "Yes, after telling the exchange",
-   "No. The lock-in is three years"
+   "Yes. The shares are locked in for a year",
+   "No. The lock-in is six months",
+   "No, if it tells the exchange",
+   "Yes. The lock-in is three years"
   ],
   "ans": 0,
   "why": "Shares bought this way are locked in for one year from the date of investment.",
@@ -35262,12 +35262,12 @@
     "Nothing back"
    ]
   ],
-  "q": "Can the fund accept the grant?",
+  "q": "Must the fund refuse the grant?",
   "opts": [
-   "No. The minimum grant is ₹10 lakh",
-   "Yes. Grants have no minimum",
-   "No. AIFs can't take grants",
-   "Yes, as the donor wants nothing"
+   "Yes. The minimum grant is ₹10 lakh",
+   "No. Grants have no minimum",
+   "Yes. AIFs can't take grants",
+   "No, as the donor wants nothing"
   ],
   "ans": 0,
   "why": "A social impact fund can take grants of ₹10 lakh or more. Accredited investors can give less. The giver can't earn any profit from it.",
@@ -35520,12 +35520,12 @@
     "\"₹25 lakh minimum\""
    ]
   ],
-  "q": "Is there a minimum?",
+  "q": "Can the fund take ₹3 lakh?",
   "opts": [
-   "Yes, ₹25 lakh",
-   "Yes, ₹1 crore",
-   "Yes, ₹10 lakh",
-   "No. There isn't one"
+   "No. The minimum is ₹25 lakh",
+   "No. The minimum is ₹1 crore",
+   "No. The minimum is ₹10 lakh",
+   "Yes. There is no minimum"
   ],
   "ans": 3,
   "why": "No minimum investment applies to an angel investor in an angel fund.",
@@ -35563,12 +35563,12 @@
     "Declare the first close"
    ]
   ],
-  "q": "Can it declare its first close?",
+  "q": "Does it need more investors first?",
   "opts": [
-   "Yes. Two is enough",
-   "No. It needs at least five",
-   "No. It needs at least twenty",
-   "Yes. No number is set"
+   "No. Two is enough",
+   "Yes. It needs at least five",
+   "Yes. It needs at least twenty",
+   "No. No number is set"
   ],
   "ans": 1,
   "why": "An angel fund needs at least five accredited investors before its first close.",
@@ -35606,12 +35606,12 @@
     "Ten accredited investors approve"
    ]
   ],
-  "q": "Is the deal within the limit?",
+  "q": "Is the deal too big?",
   "opts": [
-   "Yes. Enough investors approved",
-   "No. The most is ₹25 crore",
-   "No. The most is ₹10 crore",
-   "Yes. Angel funds have no upper limit"
+   "No. Enough investors approved",
+   "Yes. The most is ₹25 crore",
+   "Yes. The most is ₹10 crore",
+   "No. Angel funds have no upper limit"
   ],
   "ans": 1,
   "why": "An angel fund puts between ₹10 lakh and ₹25 crore in any one company.",
@@ -35818,15 +35818,15 @@
    ],
    [
     "Manager's share",
-    "₹30,000"
+    "₹60,000"
    ]
   ],
-  "q": "Is the manager's share enough?",
+  "q": "Must the manager put in more?",
   "opts": [
-   "Yes. It is half a per cent",
-   "No. It needs ₹50,000",
-   "No. It needs ₹1.5 lakh",
-   "Yes. No share is needed"
+   "No. It needs only ₹30,000",
+   "No. It needs only ₹50,000",
+   "Yes. It needs ₹1.5 lakh",
+   "No. No share is needed"
   ],
   "ans": 1,
   "why": "In each angel deal the manager or sponsor keeps half a per cent of the amount or ₹50,000, whichever is higher.",
@@ -36208,12 +36208,12 @@
     "Not accredited"
    ]
   ],
-  "q": "Can it join a co-investment scheme?",
+  "q": "Is a co-investment scheme closed to this investor?",
   "opts": [
-   "Yes. Any investor of the fund can",
-   "Yes, if it puts in ₹1 crore",
-   "No. Co-investment is banned",
-   "No. It must be accredited"
+   "No. Any investor of the fund can",
+   "No, if it puts in ₹1 crore",
+   "Yes. Co-investment is banned",
+   "Yes. It must be accredited"
   ],
   "ans": 3,
   "why": "Only accredited investors of a Category I or II fund can invest through a co-investment scheme.",
@@ -36458,7 +36458,7 @@
    ],
    [
     "Wound up",
-    "Six years ago"
+    "Nine years ago"
    ],
    [
     "Request",
@@ -36468,7 +36468,7 @@
   "q": "Can the records go?",
   "opts": [
    "Yes. Five years is enough",
-   "No. They stay for eight years",
+   "Yes. Eight years is the rule",
    "No. They stay for ten years",
    "Yes. A closed fund has no duty"
   ],
@@ -36508,12 +36508,12 @@
     "\"We're too small to need a custodian\""
    ]
   ],
-  "q": "Is the manager right?",
+  "q": "Does this fund need a custodian?",
   "opts": [
-   "Yes. The line is ₹500 crore",
-   "Yes. Only Category III needs one",
-   "Yes, if holdings are in demat",
-   "No. Every AIF needs one"
+   "No. The line is ₹500 crore",
+   "No. Only Category III needs one",
+   "No, if holdings are in demat",
+   "Yes. Every AIF needs one"
   ],
   "ans": 3,
   "why": "The sponsor or manager must appoint a SEBI-registered custodian to keep the fund's securities, whatever its size.",
@@ -36594,12 +36594,12 @@
     "Wants to start today"
    ]
   ],
-  "q": "Can the custodian start?",
+  "q": "Is something still missing?",
   "opts": [
-   "Yes. The board tests are enough",
-   "Yes. It can sign within a year",
-   "No. The undertaking comes first",
-   "No. SEBI must approve it first"
+   "No. The board tests are enough",
+   "No. It can sign within a year",
+   "Yes. The undertaking comes first",
+   "Yes. SEBI must approve it first"
   ],
   "ans": 2,
   "why": "The custodian and the manager must sign an undertaking to act independently of each other. It is one of the five conditions.",
@@ -37109,12 +37109,12 @@
     "72 per cent by value"
    ]
   ],
-  "q": "Can it move to yearly valuation?",
+  "q": "Must it keep valuing every six months?",
   "opts": [
-   "Yes. Two-thirds is enough",
-   "No. Six months can never change",
-   "No. It needs 75 per cent in favour",
-   "Yes. The manager can decide"
+   "No. Two-thirds is enough",
+   "Yes. Six months can never change",
+   "Yes. It needs 75 per cent in favour",
+   "No. The manager can decide"
   ],
   "ans": 2,
   "why": "Categories I and II value holdings every six months. This can stretch to one year if 75 per cent of investors by value approve.",
@@ -37195,12 +37195,12 @@
     "Yearly"
    ]
   ],
-  "q": "Is this arrangement fine?",
+  "q": "Must this arrangement change?",
   "opts": [
-   "No. NAV work must be independent",
-   "Yes. The yearly audit covers it",
-   "Yes, if a director signs it",
-   "No. SEBI must work out the NAV"
+   "Yes. NAV work must be independent",
+   "No. The yearly audit covers it",
+   "No, if a director signs it",
+   "Yes. SEBI must work out the NAV"
   ],
   "ans": 0,
   "why": "In a Category III fund, working out the NAV must be independent of the people managing the money.",
@@ -37360,19 +37360,19 @@
    ],
    [
     "Wound up",
-    "Three years ago"
+    "Six years ago"
    ],
    [
     "Old records",
     "Filling a storeroom"
    ]
   ],
-  "q": "Can the records be destroyed?",
+  "q": "Is it too soon to destroy them?",
   "opts": [
-   "Yes. The fund is closed",
-   "Yes. Two years is enough",
-   "No. They stay for eight years",
-   "No. They stay for five years"
+   "No. The fund is closed",
+   "No. Two years is enough",
+   "Yes. They stay for eight years",
+   "No. Five years is the rule"
   ],
   "ans": 3,
   "why": "The manager or sponsor keeps the fund's records for five years after it is wound up.",
@@ -37453,12 +37453,12 @@
     "Has found one last bargain"
    ]
   ],
-  "q": "Can the fund buy it?",
+  "q": "Must the manager let it go?",
   "opts": [
-   "Yes, during the liquidation year",
-   "Yes, with money already called",
-   "No. New investments have stopped",
-   "Yes, with 75 per cent approval"
+   "No. The liquidation year allows it",
+   "No, if it uses money already called",
+   "Yes. New investments have stopped",
+   "No, with 75 per cent approval"
   ],
   "ans": 2,
   "why": "From the date SEBI and investors are told of the winding up, the fund can make no more investments.",
@@ -37496,12 +37496,12 @@
     "Wants nine years"
    ]
   ],
-  "q": "Can the dissolution period be nine years?",
+  "q": "Is nine years too long?",
   "opts": [
-   "Yes, with 75 per cent approval",
-   "No. One year is the most",
-   "Yes. There is no limit",
-   "No. Seven years is the most"
+   "No, with 75 per cent approval",
+   "Yes. One year is the most",
+   "No. There is no limit",
+   "Yes. Seven years is the most"
   ],
   "ans": 3,
   "why": "A dissolution period can't be longer than the scheme's original term, and it can't be extended.",
@@ -37829,7 +37829,7 @@
    ],
    [
     "Assets in infrastructure debt",
-    "85 per cent"
+    "92 per cent"
    ],
    [
     "Rest",
@@ -37840,7 +37840,7 @@
   "opts": [
    "Yes. 65 per cent is enough",
    "Yes. 75 per cent is enough",
-   "No. It needs at least 90 per cent",
+   "Yes. 90 per cent is enough",
    "No. It needs 100 per cent"
   ],
   "ans": 2,
@@ -38004,12 +38004,12 @@
     "\"We have until 30 April\""
    ]
   ],
-  "q": "Was the fee on time?",
+  "q": "Was the fee late?",
   "opts": [
-   "Yes. It had until 30 April",
-   "No. It was due before 15 April",
-   "No. It was due on 1 April",
-   "Yes. It is due by 30 June"
+   "No. It had until 30 April",
+   "Yes. It was due before 15 April",
+   "Yes. It was due on 1 April",
+   "No. It is due by 30 June"
   ],
   "ans": 1,
   "why": "The yearly fee is due before 15 April. If there is a good reason, SEBI may accept it within two months from the start of the year.",
@@ -38040,19 +38040,19 @@
    ],
    [
     "In financial services for",
-    "Three years"
+    "Six years"
    ],
    [
     "Profits",
     "Every year"
    ]
   ],
-  "q": "Does it meet the experience test?",
+  "q": "Does it need more years of experience?",
   "opts": [
-   "Yes. Three years is enough",
-   "No. Route 1 needs ten years",
-   "Yes, as it is profitable",
-   "No. Route 1 needs five years"
+   "No. Three years is enough",
+   "Yes. Route 1 needs ten years",
+   "No, as it is profitable",
+   "No. Route 1 needs only five years"
   ],
   "ans": 3,
   "why": "On Route 1 the sponsor must have been in financial services for at least five years.",
@@ -38090,12 +38090,12 @@
     "Doing well"
    ]
   ],
-  "q": "Is the net worth enough?",
+  "q": "Does it need more net worth?",
   "opts": [
-   "Yes. ₹35 crore is enough",
-   "No. It needs at least ₹50 crore",
-   "No. It needs at least ₹150 crore",
-   "Yes, while it is profitable"
+   "No. ₹35 crore is enough",
+   "Yes. It needs at least ₹50 crore",
+   "Yes. It needs at least ₹150 crore",
+   "No, while it is profitable"
   ],
   "ans": 1,
   "why": "On Route 1 the asset manager's net worth must be at least ₹50 crore at all times.",
@@ -38383,19 +38383,19 @@
    ],
    [
     "Independent",
-    "Five"
+    "Six"
    ],
    [
     "Others",
     "Linked to the sponsor"
    ]
   ],
-  "q": "Are there enough independent directors?",
+  "q": "Does the board need another independent director?",
   "opts": [
-   "Yes. More than half is enough",
-   "No. It needs at least six",
-   "No. All nine must be independent",
-   "Yes. One is enough"
+   "No. More than half is enough",
+   "No. Two-thirds of nine is six",
+   "Yes. All nine must be independent",
+   "No. One is enough"
   ],
   "ans": 1,
   "why": "At least two-thirds of the trustee company's directors must be independent. Two-thirds of nine is six.",
@@ -38433,12 +38433,12 @@
     "Plenty"
    ]
   ],
-  "q": "Can they accept?",
+  "q": "Must they turn it down?",
   "opts": [
-   "No. One is the limit",
-   "Yes. Two is the limit",
-   "Yes, if both trustees agree",
-   "Yes, if the funds are small"
+   "Yes. One is the limit",
+   "No. Two is the limit",
+   "No, if both trustees agree",
+   "No, if the funds are small"
   ],
   "ans": 0,
   "why": "A person can't be a trustee if they are already a trustee of any other mutual fund.",
@@ -38600,12 +38600,12 @@
     "Mutual fund"
    ]
   ],
-  "q": "Can the deed say this?",
+  "q": "Must this clause come out?",
   "opts": [
-   "Yes, if unitholders are told",
-   "Yes. Trustees need protection",
-   "Yes, with the sponsor's consent",
-   "No. That clause isn't allowed"
+   "No, if unitholders are told",
+   "No. Trustees need protection",
+   "No, with the sponsor's consent",
+   "Yes. That clause isn't allowed"
   ],
   "ans": 3,
   "why": "A trust deed can't limit the trustee's duties or cover the trustee or manager for losses caused by negligence.",
@@ -38640,15 +38640,15 @@
    ],
    [
     "Colleague",
-    "\"Two is plenty\""
+    "\"Two won't be enough\""
    ]
   ],
   "q": "Is the colleague right?",
   "opts": [
-   "No. They must meet every quarter",
-   "Yes. Two a year is enough",
-   "No. They must meet every month",
-   "Yes, if reports are emailed"
+   "Yes. They must meet every quarter",
+   "No. Two a year is enough",
+   "Yes. They must meet every month",
+   "No, if reports are emailed"
   ],
   "ans": 0,
   "why": "The trust deed must require at least one trustee meeting every quarter and four in a financial year.",
@@ -38729,12 +38729,12 @@
     "A scheme still lost money"
    ]
   ],
-  "q": "Are the trustees liable?",
+  "q": "Are the trustees protected here?",
   "opts": [
-   "Yes. They answer for every loss",
-   "Yes, up to their fees",
-   "No, as they did proper checks",
-   "No. Trustees are never liable"
+   "No. They answer for every loss",
+   "No. They pay up to their fees",
+   "Yes, as they did proper checks",
+   "Yes. Trustees are never liable"
   ],
   "ans": 2,
   "why": "Trustees aren't liable for acts done in good faith if they used adequate due diligence.",
@@ -38858,12 +38858,12 @@
     "Haven't seen it"
    ]
   ],
-  "q": "Can it be signed now?",
+  "q": "Is a step missing?",
   "opts": [
-   "Yes. The manager's approval is enough",
-   "No. The trustees come first",
-   "Yes, if the terms are standard",
-   "No. SEBI must approve it first"
+   "No. The manager's approval is enough",
+   "Yes. The trustees come first",
+   "No, if the terms are standard",
+   "Yes. SEBI must approve it first"
   ],
   "ans": 1,
   "why": "The mutual fund signs the custodian agreement only after the trustees approve the contract and terms.",
@@ -38933,19 +38933,19 @@
    ],
    [
     "Not linked to the sponsor or trustees",
-    "Four"
+    "Five"
    ],
    [
     "Others",
     "Sponsor's nominees"
    ]
   ],
-  "q": "Is the board well formed?",
+  "q": "Does the board need more unlinked directors?",
   "opts": [
-   "Yes. A third is enough",
-   "No. At least five must be unlinked",
-   "No. At least seven must be unlinked",
-   "Yes. The sponsor owns the company"
+   "No. A third is enough",
+   "No. Half the board is enough",
+   "Yes. At least seven must be unlinked",
+   "No. The sponsor owns the company"
   ],
   "ans": 1,
   "why": "At least half of the asset manager's directors must have no link to the sponsor or the trustees.",
@@ -38983,12 +38983,12 @@
     "To keep both"
    ]
   ],
-  "q": "Can they hold both seats?",
+  "q": "Must they give up one of the seats?",
   "opts": [
-   "Yes. It is a different mutual fund",
-   "Yes, as an independent director",
-   "No. The two don't mix",
-   "Yes, for one year"
+   "No. It is a different mutual fund",
+   "No, as an independent director",
+   "Yes. The two don't mix",
+   "No, for the first year"
   ],
   "ans": 2,
   "why": "An asset manager's directors can't sit on the board of any mutual fund's trustee company at the same time.",
@@ -39069,12 +39069,12 @@
     "Hasn't replied"
    ]
   ],
-  "q": "Can the deal close?",
+  "q": "Does the deal need another approval?",
   "opts": [
-   "No. SEBI must approve it as well",
-   "Yes. The trustees' approval is enough",
-   "Yes, if unitholders are told",
-   "No. Unitholders must vote first"
+   "Yes. SEBI must approve it as well",
+   "No. The trustees' approval is enough",
+   "No, if unitholders are told",
+   "Yes. Unitholders must vote first"
   ],
   "ans": 0,
   "why": "Control can change only after both the trustees and SEBI have approved.",
@@ -39105,7 +39105,7 @@
    ],
    [
     "Voted in favour",
-    "70 per cent"
+    "78 per cent"
    ],
    [
     "Trustees",
@@ -39116,7 +39116,7 @@
   "opts": [
    "Yes. A simple majority is enough",
    "Yes. Two-thirds is enough",
-   "No. It needs 75 per cent",
+   "Yes. 75 per cent is enough",
    "No. Unitholders can't do this"
   ],
   "ans": 2,
@@ -39155,12 +39155,12 @@
     "Twenty years"
    ]
   ],
-  "q": "Can it?",
+  "q": "Is that role closed to it?",
   "opts": [
-   "Yes, for its own funds only",
-   "No. It can't be a trustee",
-   "Yes, for other managers' funds",
-   "Yes, with SEBI's approval"
+   "No, if it is only for its own funds",
+   "Yes. It can't be a trustee",
+   "No, if it is for other managers' funds",
+   "No, with SEBI's approval"
   ],
   "ans": 1,
   "why": "An asset manager can't act as trustee of a mutual fund. The trustee's job is to watch the manager.",
@@ -39277,7 +39277,7 @@
    ],
    [
     "Details filed",
-    "25 July"
+    "12 July"
    ],
    [
     "File holds",
@@ -39286,7 +39286,7 @@
   ],
   "q": "Was the filing on time?",
   "opts": [
-   "No. It had 15 calendar days",
+   "Yes. It had 15 calendar days",
    "Yes. It had 30 calendar days",
    "No. It had 7 working days",
    "Yes. It is due half-yearly"
@@ -39320,7 +39320,7 @@
    ],
    [
     "Share of the fund's trades",
-    "8 per cent this quarter"
+    "4 per cent this quarter"
    ],
    [
     "Brokerage",
@@ -39331,8 +39331,8 @@
   "opts": [
    "Yes. The limit is 10 per cent",
    "Yes. Fair brokerage is what counts",
-   "Yes, if recorded in writing",
-   "No. The limit is 5 per cent"
+   "No, unless it is recorded in writing",
+   "Yes. The limit is 5 per cent"
   ],
   "ans": 3,
   "why": "Trades through a broker linked to the sponsor can't go above 5 per cent of the fund's trades, taken over three months.",
@@ -39628,12 +39628,12 @@
     "\"Just talk to me\""
    ]
   ],
-  "q": "Is that good enough?",
+  "q": "Does the asset manager need more than that?",
   "opts": [
-   "No. It must have a written policy",
-   "Yes. Talking to a manager is enough",
-   "Yes, for small asset managers",
-   "No. SEBI must run the channel"
+   "Yes. It must have a written policy",
+   "No. Talking to a manager is enough",
+   "No, for small asset managers",
+   "Yes. SEBI must run the channel"
   ],
   "ans": 0,
   "why": "Every asset manager needs a written whistleblower policy with a confidential channel and protection for those who use it.",
@@ -39671,12 +39671,12 @@
     "Transfer of units"
    ]
   ],
-  "q": "Can it hire this firm?",
+  "q": "Is this firm ruled out?",
   "opts": [
-   "Yes, as the trustees can watch it",
-   "Yes, for schemes in demat",
-   "No. Only a bank can do this work",
-   "No. It must be registered"
+   "No, as the trustees can watch it",
+   "No, for schemes in demat",
+   "Yes. Only a bank can do this work",
+   "Yes. It must be registered"
   ],
   "ans": 3,
   "why": "Registrars and share transfer agents used by a mutual fund must be registered with SEBI.",
@@ -39714,12 +39714,12 @@
     "Booked for Monday"
    ]
   ],
-  "q": "Can the scheme launch on Monday?",
+  "q": "Must the launch wait?",
   "opts": [
-   "Yes. The trustees' approval is enough",
-   "No. SEBI comes first",
-   "Yes, if the document has been filed",
-   "No. It must wait 90 days"
+   "No. The trustees' approval is enough",
+   "Yes. SEBI comes first",
+   "No, if the document has been filed",
+   "Yes. It must wait 90 days"
   ],
   "ans": 1,
   "why": "A scheme can launch only after the trustees approve it and SEBI gives its final observations on the offer document.",
@@ -39968,12 +39968,12 @@
     "Wants the fund to buy back units"
    ]
   ],
-  "q": "Can the scheme buy them back?",
+  "q": "Must the scheme refuse?",
   "opts": [
-   "Yes, with an exit load",
-   "Yes, after one year",
-   "No. Not before maturity",
-   "Yes, with the trustees' approval"
+   "No, but it can charge an exit load",
+   "No. One year is long enough",
+   "Yes. Not before maturity",
+   "No, with the trustees' approval"
   ],
   "ans": 2,
   "why": "A close-ended scheme can't repurchase units before it matures. The investor can sell them on the exchange instead.",
@@ -40268,12 +40268,12 @@
     "\"Units can't be transferred\""
    ]
   ],
-  "q": "Is the teller right?",
+  "q": "Can the units go to the sister?",
   "opts": [
-   "Yes. They can only be redeemed",
-   "No. Units are freely transferable",
-   "Yes, unless they are listed",
-   "No, but SEBI must approve each one"
+   "No. They can only be redeemed",
+   "Yes. Units are freely transferable",
+   "No, unless they are listed",
+   "Yes, but SEBI must approve each one"
   ],
   "ans": 1,
   "why": "Unless the scheme restricts it, units can be transferred freely.",
@@ -40310,12 +40310,12 @@
     "\"We need time to draft it\""
    ]
   ],
-  "q": "Is next week soon enough?",
+  "q": "Is next week too late?",
   "opts": [
-   "Yes. They have 15 days",
-   "Yes. They have 45 days",
-   "No. It was due before the decision",
-   "No. Notice is due within one day"
+   "No. They have 15 days",
+   "No. They have 45 days",
+   "Yes. It was due before the decision",
+   "Yes. Notice is due within one day"
   ],
   "ans": 3,
   "why": "Within one day the trustees must give notice to SEBI and in newspapers, saying why the scheme is being wound up.",
@@ -41130,12 +41130,12 @@
     "\"Buy now, value later\""
    ]
   ],
-  "q": "Can the scheme buy it now?",
+  "q": "Must the scheme wait?",
   "opts": [
-   "Yes. The price paid is the value",
-   "No. It needs a method first",
-   "Yes, up to 1 per cent",
-   "No. New instruments are banned"
+   "No. The price paid is the value",
+   "Yes. It needs a method first",
+   "No, if it stays under 1 per cent",
+   "Yes. New instruments are banned"
   ],
   "ans": 1,
   "why": "A scheme can buy a new type of asset only after the asset manager's board has approved how to value it.",
@@ -41338,7 +41338,7 @@
    ],
    [
     "Base expense ratio",
-    "1.05 per cent"
+    "0.85 per cent"
    ],
    [
     "Marketing",
@@ -41347,7 +41347,7 @@
   ],
   "q": "Is the ratio within the limit?",
   "opts": [
-   "No. The limit is 0.90 per cent",
+   "Yes. The limit is 0.90 per cent",
    "Yes. The limit is 2.10 per cent",
    "No. The limit is 0.20 per cent",
    "Yes. The limit is 1.85 per cent"
@@ -41556,12 +41556,12 @@
     "Full"
    ]
   ],
-  "q": "Can it charge this?",
+  "q": "Is this fee off limits?",
   "opts": [
-   "Yes, as it is disclosed",
-   "Yes, as it is small",
-   "No. It isn't on the list",
-   "Yes, with the trustees' consent"
+   "No, as it is disclosed",
+   "No, as it is small",
+   "Yes. It isn't on the list",
+   "No, with the trustees' consent"
   ],
   "ans": 2,
   "why": "Investors can be charged only the base ratio, brokerage, transaction costs, taxes and levies, and the exit load.",
@@ -41592,7 +41592,7 @@
    ],
    [
     "Annual report sent",
-    "20 August"
+    "20 July"
    ],
    [
     "Asset manager",
@@ -41601,7 +41601,7 @@
   ],
   "q": "Was it sent in time?",
   "opts": [
-   "No. It was due within four months",
+   "Yes. It was due within four months",
    "Yes. Six months is the limit",
    "No. It was due within one month",
    "Yes. There is no limit"
@@ -41685,11 +41685,11 @@
     "Wants ₹200"
    ]
   ],
-  "q": "Can it charge for the summary?",
+  "q": "Does the unitholder get it free?",
   "opts": [
-   "Yes, a small fee is fine",
-   "Yes, but only the postage",
-   "No. The summary is free on request",
+   "No. A small fee is fine",
+   "No, but they pay only the postage",
+   "Yes. The summary is free on request",
    "No, and it needn't send it"
   ],
   "ans": 2,
@@ -41764,7 +41764,7 @@
    ],
    [
     "Age",
-    "Six years"
+    "Nine years"
    ],
    [
     "Storage",
@@ -41776,7 +41776,7 @@
    "Yes. Five years is enough",
    "No. They stay for ten years",
    "Yes, if scanned copies exist",
-   "No. They stay for eight years"
+   "Yes. Eight years is the rule"
   ],
   "ans": 3,
   "why": "An asset manager must keep its books, records and documents for at least eight years.",
@@ -41850,7 +41850,7 @@
    ],
    [
     "Notice given",
-    "Five calendar days"
+    "Eleven calendar days"
    ],
    [
     "Special order",
@@ -41859,7 +41859,7 @@
   ],
   "q": "Is the notice long enough?",
   "opts": [
-   "No. It must be ten calendar days",
+   "Yes. Ten calendar days is the rule",
    "Yes. Five days is enough",
    "No. It must be thirty calendar days",
    "Yes. No notice is ever needed"
@@ -41897,7 +41897,7 @@
    ],
    [
     "Total across its strategies",
-    "₹6 lakh"
+    "₹12 lakh"
    ]
   ],
   "q": "Can the fund accept it?",
@@ -41905,7 +41905,7 @@
    "Yes. Mutual funds have no minimum",
    "No. The minimum is ₹50 lakh",
    "No. The minimum is ₹1 crore",
-   "No. The minimum is ₹10 lakh"
+   "Yes. The minimum is ₹10 lakh"
   ],
   "ans": 3,
   "why": "A Specialized Investment Fund needs at least ₹10 lakh from each investor across all its strategies. Accredited investors are exempt.",
@@ -42158,12 +42158,12 @@
     "High"
    ]
   ],
-  "q": "Can the old mutual fund launch it?",
+  "q": "Is that launch closed to the old mutual fund?",
   "opts": [
-   "Yes. It is still registered",
-   "Yes, after one year",
-   "No. The lite fund does that",
-   "Yes, with the trustees' approval"
+   "No. It is still registered",
+   "No, after one year",
+   "Yes. The lite fund does that",
+   "No, with the trustees' approval"
   ],
   "ans": 2,
   "why": "Once passive schemes move to a lite fund, the old mutual fund can't launch new ones that would qualify as lite schemes.",
@@ -42201,12 +42201,12 @@
     "Buy it back in April"
    ]
   ],
-  "q": "Is this allowed?",
+  "q": "Is this a breach?",
   "opts": [
-   "No. The code bans it",
-   "Yes, if the price is fair",
-   "Yes, to meet redemptions",
-   "Yes, if both funds agree"
+   "Yes. The code bans it",
+   "No, if the price is fair",
+   "No, if it is to meet redemptions",
+   "No, if both funds agree"
   ],
   "ans": 0,
   "why": "Dealers can't sell at a month or quarter end with an understanding to buy back later, whatever the purpose.",
@@ -42287,12 +42287,12 @@
     "None"
    ]
   ],
-  "q": "Is that record enough?",
+  "q": "Does the record need more?",
   "opts": [
-   "Yes. The trade itself is recorded",
-   "No. The reasons are missing",
-   "Yes, for trades under ₹50 crore",
-   "No. The trustees must sign it"
+   "No. The trade itself is recorded",
+   "Yes. The reasons are missing",
+   "No, for trades under ₹50 crore",
+   "Yes. The trustees must sign it"
   ],
   "ans": 1,
   "why": "Fund managers must write down each decision to buy or sell, with detailed reasons.",
@@ -42452,7 +42452,7 @@
    ],
    [
     "Agreement",
-    "Minimum investment of ₹8 crore"
+    "Minimum investment of ₹12 crore"
    ],
    [
     "Manager calls the client",
@@ -42464,7 +42464,7 @@
    "Yes. Accredited is enough",
    "No. It needs ₹25 crore",
    "Yes. ₹5 crore is enough",
-   "No. It needs ₹10 crore"
+   "Yes. ₹10 crore is enough"
   ],
   "ans": 3,
   "why": "A large value accredited investor has an agreement for at least ₹10 crore.",
@@ -42888,12 +42888,12 @@
     "Wants to keep trading for clients"
    ]
   ],
-  "q": "Can it keep managing portfolios?",
+  "q": "Must it stop managing portfolios?",
   "opts": [
-   "Yes, for existing clients",
-   "Yes, for thirty days",
-   "No. It must stop at once",
-   "Yes, if clients agree"
+   "No. It can keep its existing clients",
+   "No. It has thirty days",
+   "Yes, and at once",
+   "No, if clients agree"
   ],
   "ans": 2,
   "why": "While suspended, the manager must immediately stop acting as a portfolio manager.",
@@ -42928,15 +42928,15 @@
    ],
    [
     "Plan",
-    "Start in 2031"
+    "Start in 2029"
    ]
   ],
-  "q": "Is the plan fine?",
+  "q": "Is 2029 too late?",
   "opts": [
    "No. It has three years to start",
-   "Yes. There is no deadline",
-   "No. It has only one year to start",
-   "Yes, if it pays its fees"
+   "No. There is no deadline",
+   "Yes. It has only one year to start",
+   "No, if it pays its fees"
   ],
   "ans": 0,
   "why": "A portfolio manager must begin business within three years of registration.",
@@ -43060,12 +43060,12 @@
     "Full portfolio management"
    ]
   ],
-  "q": "Is the team large enough?",
+  "q": "Does it need more people?",
   "opts": [
-   "Yes. Those two roles are enough",
-   "No. One more employee is needed",
-   "No. Five people are needed",
-   "Yes, if both are certified"
+   "No. Those two roles are enough",
+   "Yes. One more employee is needed",
+   "Yes. Five people are needed",
+   "No, if both are certified"
   ],
   "ans": 1,
   "why": "The applicant needs a principal officer, a compliance officer and one more employee.",
@@ -43103,12 +43103,12 @@
     "None"
    ]
   ],
-  "q": "Does the experience meet the rule?",
+  "q": "Is there a gap in the experience?",
   "opts": [
-   "Yes. Five years is enough",
-   "No. Ten years are needed",
-   "Yes, as they are certified",
-   "No. Fund work is missing"
+   "No. Five years is enough",
+   "Yes. Ten years are needed",
+   "No, as they are certified",
+   "Yes. Fund work is missing"
   ],
   "ans": 3,
   "why": "The principal officer needs five years in the securities market, with at least two in portfolio management, investment advice or fund management.",
@@ -43275,11 +43275,11 @@
     "\"That'll be ₹500\""
    ]
   ],
-  "q": "Can the manager charge for it?",
+  "q": "Does the client get the printed copy free?",
   "opts": [
-   "Yes, for printing costs",
-   "Yes, up to ₹1,000",
-   "No. The printed copy is free",
+   "No. Printing costs can be charged",
+   "No. It can cost up to ₹1,000",
+   "Yes. The manager can't charge for it",
    "No, and it needn't provide one"
   ],
   "ans": 2,
@@ -43404,12 +43404,12 @@
     "Two years old"
    ]
   ],
-  "q": "Is that enough?",
+  "q": "Is that too little?",
   "opts": [
-   "Yes. Clients already have it",
-   "No. It must be on the website",
-   "Yes, if copies are sent quickly",
-   "No. It must be in a newspaper"
+   "No. Clients already have it",
+   "Yes. It must be on the website",
+   "No, if copies are sent quickly",
+   "Yes. It must be in a newspaper"
   ],
   "ans": 1,
   "why": "The latest Disclosure Document must be on the manager's website at all times.",
@@ -43447,12 +43447,12 @@
     "Three"
    ]
   ],
-  "q": "Is the method right?",
+  "q": "Must the method change?",
   "opts": [
-   "Yes. Any fair method will do",
-   "Yes, as three years are shown",
-   "No. Performance can't be shown",
-   "No. It must be time weighted"
+   "No. Any fair method will do",
+   "No, as three years are shown",
+   "Yes. Performance can't be shown",
+   "Yes. It must be time weighted"
   ],
   "ans": 3,
   "why": "A discretionary manager shows performance for the last three years using the Time Weighted Rate of Return.",
@@ -43662,12 +43662,12 @@
     "Not a scheduled commercial bank"
    ]
   ],
-  "q": "Can client money go there?",
+  "q": "Must it choose another bank?",
   "opts": [
-   "No. It must be a scheduled bank",
-   "Yes. The rate helps clients",
-   "Yes, up to ₹5 lakh a client",
-   "Yes, with clients' consent"
+   "Yes. It must be a scheduled bank",
+   "No. The rate helps clients",
+   "No, up to ₹5 lakh a client",
+   "No, with clients' consent"
   ],
   "ans": 0,
   "why": "Client funds are kept in a separate account with a scheduled commercial bank.",
@@ -43920,12 +43920,12 @@
     "400"
    ]
   ],
-  "q": "Is that good enough?",
+  "q": "Does it need more than that?",
   "opts": [
-   "Yes. Monthly checks are enough",
-   "No. It needs an alert system",
-   "Yes, for under 500 clients",
-   "No. The custodian must do it"
+   "No. Monthly checks are enough",
+   "Yes. It needs an alert system",
+   "No, for under 500 clients",
+   "Yes. The custodian must do it"
   ],
   "ans": 1,
   "why": "The manager must have an alert-based system to watch the limits on investments.",
@@ -44177,12 +44177,12 @@
     "The same firm"
    ]
   ],
-  "q": "Is this allowed?",
+  "q": "Is the lower price a problem?",
   "opts": [
-   "Yes. The deals are separate",
-   "Yes, if the AIF's investors know",
-   "Yes, up to 10 per cent cheaper",
-   "No. The terms can't be better"
+   "No. The deals are separate",
+   "No, if the AIF's investors know",
+   "No, up to 10 per cent cheaper",
+   "Yes. The terms can't be better"
   ],
   "ans": 3,
   "why": "A co-investor's terms can't be more favourable than the AIF's.",
@@ -44220,12 +44220,12 @@
     "\"Those roles must be split\""
    ]
   ],
-  "q": "Is the checker right?",
+  "q": "Can one person do both jobs here?",
   "opts": [
-   "Yes. They must always be split",
-   "No. This kind of firm may combine them",
-   "Yes, unless SEBI agrees",
-   "No. Every firm may combine them"
+   "No. They must always be split",
+   "Yes. This kind of firm may combine them",
+   "No, unless SEBI agrees",
+   "Yes. Every firm may combine them"
   ],
   "ans": 1,
   "why": "A co-investment portfolio manager may give the compliance role to its principal officer.",
@@ -44263,12 +44263,12 @@
     "₹5 crore"
    ]
   ],
-  "q": "Can it take this client?",
+  "q": "Must it turn this client away?",
   "opts": [
-   "Yes. The cheque is large enough",
-   "No. AIF investors only",
-   "Yes, if they are accredited",
-   "Yes, once a custodian is hired"
+   "No. The cheque is large enough",
+   "Yes. AIF investors only",
+   "No, if they are accredited",
+   "No, once a custodian is hired"
   ],
   "ans": 1,
   "why": "A co-investment portfolio manager serves only investors of the Category I or II AIFs it manages.",
@@ -44478,12 +44478,12 @@
     "Silent on it"
    ]
   ],
-  "q": "Is the report complete?",
+  "q": "Is something missing from the report?",
   "opts": [
-   "Yes, if the bond is small",
-   "No. The default must be reported",
-   "Yes, until the year end",
-   "No, but only the custodian can tell"
+   "No, if the bond is small",
+   "Yes. The default must be reported",
+   "No, until the year end",
+   "Yes, but only the custodian can tell"
   ],
   "ans": 1,
   "why": "The report must show missed coupons, other payment defaults and downgrades to default rating.",
@@ -44564,12 +44564,12 @@
     "Chartered"
    ]
   ],
-  "q": "Can the manager refuse?",
+  "q": "Must the manager let the accountant in?",
   "opts": [
-   "Yes. One audit is enough",
-   "Yes, unless SEBI orders it",
-   "No. It must cooperate with the audit",
-   "No, but the manager picks the auditor"
+   "No. One audit is enough",
+   "No, unless SEBI orders it",
+   "Yes. It must cooperate with the audit",
+   "Yes, but the manager picks the auditor"
   ],
   "ans": 2,
   "why": "A client can have a chartered accountant audit the books on their own transactions, and the manager must cooperate.",
@@ -44865,12 +44865,12 @@
     "\"It's good advertising\""
    ]
   ],
-  "q": "Is this allowed?",
+  "q": "Is this a breach?",
   "opts": [
-   "Yes. It is true",
-   "Yes, without the amounts",
-   "No. It is private",
-   "Yes, for public figures"
+   "No. It is true",
+   "No, without the amounts",
+   "Yes. It is private",
+   "No, for public figures"
   ],
   "ans": 2,
   "why": "A manager can't tell other clients or the press confidential information about a client.",
@@ -44951,11 +44951,11 @@
     "Hasn't replied"
    ]
   ],
-  "q": "Does the change apply on Monday?",
+  "q": "Does the change need the client's agreement?",
   "opts": [
-   "No. The client must agree first",
-   "Yes. Email is enough notice",
-   "Yes, after fifteen days",
+   "Yes. The client must agree first",
+   "No. Email is enough notice",
+   "No. Fifteen days' notice is enough",
    "No. Terms can never change"
   ],
   "ans": 0,
@@ -45080,12 +45080,12 @@
     "\"Its money must sit in a scheduled bank in India\""
    ]
   ],
-  "q": "Is the checker right?",
+  "q": "Is this client free of the checker's rule?",
   "opts": [
-   "Yes. All client money must",
-   "No. That fund is excepted",
-   "Yes, at least half of it",
-   "No. Such funds have no rules at all"
+   "No. It covers all client money",
+   "Yes. That fund is excepted",
+   "No. It covers at least half the money",
+   "Yes. Such funds have no rules at all"
   ],
   "ans": 1,
   "why": "An eligible fund manager keeps funds in scheduled banks, unless the fund doesn't intend to invest in Indian securities.",
@@ -45166,12 +45166,12 @@
     "\"It needs ₹5 crore\""
    ]
   ],
-  "q": "Is the checker right?",
+  "q": "Is ₹2.5 crore enough?",
   "opts": [
-   "Yes. ₹5 crore is the only figure",
-   "No. PRIM has no minimum",
-   "Yes, after the first year",
-   "No. ₹2 crore is enough for PRIM"
+   "No. ₹5 crore is the only figure",
+   "Yes. PRIM has no minimum",
+   "No. It must reach ₹5 crore after a year",
+   "Yes. ₹2 crore is enough for PRIM"
   ],
   "ans": 3,
   "why": "A firm that offers only PRIM needs a net worth of at least ₹2 crore at all times.",
@@ -45553,12 +45553,12 @@
     "5 per cent"
    ]
   ],
-  "q": "Is this FDI allowed?",
+  "q": "Is this investment blocked?",
   "opts": [
-   "Yes, as the stake is small",
-   "No. Chit funds are closed to FDI",
-   "Yes, up to 49 per cent",
-   "Yes, under the automatic route"
+   "No, as the stake is small",
+   "Yes. Chit funds are closed to FDI",
+   "No. Up to 49 per cent is open",
+   "No, under the automatic route"
   ],
   "ans": 1,
   "why": "Chit funds are on the prohibited list, with lotteries, Nidhi companies and a few others.",
@@ -45725,12 +45725,12 @@
     "A yearly royalty"
    ]
   ],
-  "q": "Is the brand licence allowed?",
+  "q": "Does the lottery ban reach the brand licence?",
   "opts": [
-   "Yes. No shares are bought",
-   "Yes, for up to five years",
-   "Yes, if the fee is small",
-   "No. That is barred too"
+   "No. No shares are bought",
+   "No, if it runs for five years or less",
+   "No, if the fee is small",
+   "Yes. A licence is barred too"
   ],
   "ans": 3,
   "why": "For lotteries, gambling and betting, foreign brand, franchise and management deals are barred too, not only investment.",
@@ -45847,19 +45847,19 @@
    ],
    [
     "Paid now",
-    "10 per cent of the price"
+    "30 per cent of the price"
    ],
    [
     "Rest",
     "Next year"
    ]
   ],
-  "q": "Is enough being paid up front?",
+  "q": "Must more be paid up front?",
   "opts": [
-   "Yes. Any amount will do",
-   "No. All of it is due now",
-   "No. At least 25 per cent is due",
-   "No. At least half is due now"
+   "No. Any amount will do",
+   "Yes. All of it is due now",
+   "No. 25 per cent is enough for now",
+   "Yes. At least half is due now"
   ],
   "ans": 2,
   "why": "For share warrants, 25 per cent is paid up front and the rest within eighteen months.",
@@ -45894,12 +45894,12 @@
    ],
    [
     "Balance paid",
-    "1 December 2026"
+    "1 June 2026"
    ]
   ],
   "q": "Was the balance on time?",
   "opts": [
-   "No. It had eighteen months",
+   "Yes. It had eighteen months",
    "Yes. It had twenty-four months",
    "No. It had twelve months",
    "Yes. There is no time limit"
@@ -46069,12 +46069,12 @@
     "To convert at ₹120"
    ]
   ],
-  "q": "Can it convert at ₹120?",
+  "q": "Is ₹120 too low?",
   "opts": [
-   "Yes. Today's value is what counts",
-   "Yes, if the investor agrees",
-   "No. ₹200 is the lowest price",
-   "No. ₹160 is the lowest price"
+   "No. Today's value is what counts",
+   "No, if the investor agrees",
+   "Yes. ₹200 is the lowest price",
+   "Yes. ₹160 is the lowest price"
   ],
   "ans": 2,
   "why": "The conversion price can't be below the fair value worked out when the instrument was issued.",
@@ -46370,11 +46370,11 @@
     "₹120"
    ]
   ],
-  "q": "Is this pricing allowed?",
+  "q": "Must foreign holders pay more than ₹120?",
   "opts": [
-   "Yes. The company sets the price",
-   "No. Foreigners can't pay less",
-   "Yes, if the board approves",
+   "No. The company sets the price",
+   "Yes. Foreigners can't pay less",
+   "No, if the board approves",
    "No. Rights issues exclude foreigners"
   ],
   "ans": 1,
@@ -46621,19 +46621,19 @@
    ],
    [
     "Reported to RBI",
-    "20 May"
+    "25 March"
    ],
    [
     "Form",
     "ESOP"
    ]
   ],
-  "q": "Was the report on time?",
+  "q": "Was the report late?",
   "opts": [
-   "Yes. It had ninety days",
+   "No. It had ninety days",
    "No. It was due in thirty days",
-   "Yes. It is due once a year",
-   "No. It was due in seven days"
+   "No. It is due once a year",
+   "Yes. It was due in seven days"
   ],
   "ans": 1,
   "why": "Form ESOP is filed within thirty days of issuing the options.",
@@ -46832,7 +46832,7 @@
   "facts": [
    [
     "Gift",
-    "Shares worth USD 70,000"
+    "Shares worth USD 45,000"
    ],
    [
     "From",
@@ -46843,12 +46843,12 @@
     "None"
    ]
   ],
-  "q": "Is the amount within the limit?",
+  "q": "Is the gift too large?",
   "opts": [
    "No. USD 50,000 is the most",
-   "Yes. Close relatives have no limit",
-   "Yes. The limit is USD 250,000",
-   "No. The most is USD 10,000"
+   "No. Close relatives have no limit",
+   "No. The limit is USD 250,000",
+   "Yes. The most is USD 10,000"
   ],
   "ans": 0,
   "why": "Securities gifted to people abroad can't exceed USD 50,000 in value in a financial year.",
@@ -46972,12 +46972,12 @@
     "The same Indian company"
    ]
   ],
-  "q": "Is RBI's approval needed?",
+  "q": "Can the pledge go ahead without RBI's approval?",
   "opts": [
-   "No, if the conditions are met",
-   "Yes. Every pledge needs it",
-   "Yes, for loans above ₹10 crore",
-   "No, and no conditions apply"
+   "Yes, if the conditions are met",
+   "No. Every pledge needs it",
+   "No. Loans above ₹10 crore need it",
+   "Yes, and no conditions apply"
   ],
   "ans": 0,
   "why": "Shares can be pledged to an Indian bank for a loan to that Indian company. Conditions include a certificate on how the loan is used.",
@@ -47144,12 +47144,12 @@
     "A chartered accountant"
    ]
   ],
-  "q": "Is that valuer right for a swap?",
+  "q": "Does the swap need a different valuer?",
   "opts": [
-   "Yes, as the value is small",
-   "Yes. Any accountant can do it",
-   "No. RBI must do the valuation",
-   "No. It needs a merchant banker"
+   "No, as the value is small",
+   "No. Any accountant can do it",
+   "Yes. RBI must do the valuation",
+   "Yes. It needs a merchant banker"
   ],
   "ans": 3,
   "why": "Every swap, whatever its size, is valued by a SEBI-registered merchant banker or a regulated investment banker abroad.",
@@ -47266,19 +47266,19 @@
    ],
    [
     "Reported",
-    "25 June"
+    "5 June"
    ],
    [
     "Form",
     "LLP (I)"
    ]
   ],
-  "q": "Was it on time?",
+  "q": "Was it late?",
   "opts": [
    "No. It had thirty days",
-   "Yes. It had sixty days",
-   "Yes. It had until 15 July",
-   "No. It had ten days"
+   "No. It had sixty days",
+   "No. It had until 15 July",
+   "Yes. It had ten days"
   ],
   "ans": 0,
   "why": "Form LLP (I) is due within thirty days of receiving the money.",
@@ -47617,12 +47617,12 @@
     "Do foreigners \"own\" the company?"
    ]
   ],
-  "q": "Is it owned by foreigners?",
+  "q": "Does it fall short of foreign ownership?",
   "opts": [
-   "Yes. Half is enough",
-   "No. It takes more than half",
-   "Yes, at any holding above 26 per cent",
-   "No. It takes 75 per cent"
+   "No. Half is enough",
+   "Yes. It takes more than half",
+   "No. Any holding above 26 per cent is enough",
+   "Yes. It takes 75 per cent"
   ],
   "ans": 1,
   "why": "Ownership means holding more than 50 per cent. Control is a separate test.",
@@ -48090,12 +48090,12 @@
     "Preparing FC-TRS"
    ]
   ],
-  "q": "Is the form needed?",
+  "q": "Can the desk skip the form?",
   "opts": [
-   "No",
-   "Yes. Every NRI sale needs it",
-   "Yes, above ₹1 crore",
-   "Yes, but filed by the NRI"
+   "Yes. This sale doesn't need it",
+   "No. Every NRI sale needs it",
+   "No. Sales above ₹1 crore need it",
+   "No, but the NRI must file it"
   ],
   "ans": 0,
   "why": "A sale between a non-repatriation holder abroad and a resident isn't reported in FC-TRS.",
@@ -48133,12 +48133,12 @@
     "Keep the money in India for three years"
    ]
   ],
-  "q": "Is the plan allowed?",
+  "q": "Must the money leave India?",
   "opts": [
-   "Yes. It can stay for five years",
-   "Yes, in a rupee deposit",
-   "No. It must leave India at once",
-   "No. Half must leave at once"
+   "No. It can stay for five years",
+   "No, in a rupee deposit",
+   "Yes. All of it, at once",
+   "Yes, but only half of it"
   ],
   "ans": 2,
   "why": "Money raised through Indian Depository Receipts must be sent out of India immediately.",
@@ -48169,19 +48169,19 @@
    ],
    [
     "Issued",
-    "Eight months ago"
+    "Fourteen months ago"
    ],
    [
     "Wants",
     "The foreign company's shares instead"
    ]
   ],
-  "q": "Can the investor convert now?",
+  "q": "Is it too early to convert?",
   "opts": [
-   "Yes, at any time",
-   "No. Three years must pass",
-   "No. One year must pass",
-   "No. They can never be converted"
+   "No. It can be done at any time",
+   "Yes. Three years must pass",
+   "No. The wait is one year",
+   "Yes. They can never be converted"
   ],
   "ans": 2,
   "why": "Indian Depository Receipts can't be turned into shares until one year after issue.",
@@ -48348,12 +48348,12 @@
     "\"It was never a venture capital undertaking\""
    ]
   ],
-  "q": "Is the desk right?",
+  "q": "Does the 2024 purchase count as venture capital?",
   "opts": [
-   "Yes. It is listed today",
-   "No. The purchase date is the test",
-   "Yes, unless the FVCI sells now",
-   "No. Listing never matters"
+   "No. It is listed today",
+   "Yes. The purchase date is the test",
+   "No, unless the FVCI sells now",
+   "Yes. Listing never matters"
   ],
   "ans": 1,
   "why": "A venture capital undertaking must be unlisted when the investment is made. Listing later doesn't undo that.",
@@ -48563,12 +48563,12 @@
     "30 per cent"
    ]
   ],
-  "q": "Can the fund be registered?",
+  "q": "Does this owner block the registration?",
   "opts": [
-   "No",
-   "Yes, if the owner stays passive",
-   "Yes, if the stake drops to 25 per cent",
-   "Yes, with extra reporting"
+   "Yes. The sanctions list rules the fund out",
+   "No, if the owner stays passive",
+   "No, if the stake drops to 25 per cent",
+   "No, with extra reporting"
   ],
   "ans": 0,
   "why": "Neither the applicant nor its beneficial owners can be on the UN sanctions list.",
@@ -48606,12 +48606,12 @@
     "\"Only entities outside India can apply\""
    ]
   ],
-  "q": "Is the desk right?",
+  "q": "Can this applicant apply?",
   "opts": [
-   "Yes. The IFSC is in India",
-   "Yes, unless it moves abroad",
-   "No. IFSC entities can apply too",
-   "No. Any Indian company can apply"
+   "No. The IFSC is in India",
+   "No, unless it moves abroad",
+   "Yes. IFSC entities can apply too",
+   "Yes. Any Indian company can apply"
   ],
   "ans": 2,
   "why": "The applicant can be set up outside India or in an International Financial Services Centre.",
@@ -48821,12 +48821,12 @@
     "To sell some today"
    ]
   ],
-  "q": "Can it sell?",
+  "q": "Is the sale blocked for now?",
   "opts": [
-   "Yes. Only new purchases are blocked",
-   "Yes, up to half",
-   "No. The fee must be paid first",
-   "Yes, if the custodian agrees"
+   "No. Only new purchases are blocked",
+   "No, if it sells only half",
+   "Yes. The fee must be paid first",
+   "No, if the custodian agrees"
   ],
   "ans": 2,
   "why": "Until the renewal fee is paid, the FVCI can't buy or sell. An FVCI registered before the 2024 change is stopped only from buying.",
@@ -48990,15 +48990,15 @@
    ],
    [
     "Plan",
-    "Send it to SEBI at month end"
+    "Send it to SEBI on Friday, 9 October"
    ]
   ],
   "q": "Is the plan right?",
   "opts": [
-   "Yes. Month end is normal",
+   "Yes. It has until month end",
    "No. It has twenty-four hours",
    "Yes. It has three months",
-   "No. It has five working days"
+   "Yes. It has five working days"
   ],
   "ans": 3,
   "why": "The DDP sends the fee to SEBI within five working days of granting the certificate.",
@@ -49036,12 +49036,12 @@
     "Raises a fee bill"
    ]
   ],
-  "q": "Should it pay the registration fee?",
+  "q": "Is it free of the registration fee?",
   "opts": [
-   "Yes. Every FVCI pays",
-   "No. It is exempt",
-   "Yes, but at half rate",
-   "No, but it pays renewal fees"
+   "No. Every FVCI pays",
+   "Yes. It is exempt",
+   "No, but it pays half",
+   "Yes, but it pays renewal fees"
   ],
   "ans": 1,
   "why": "International aid agencies with tax immunity from the Central Government pay no registration or renewal fee.",
@@ -49423,12 +49423,12 @@
     "\"The Indian custodian does KYC\""
    ]
   ],
-  "q": "Is that right?",
+  "q": "Must the FVCI do KYC on them itself?",
   "opts": [
-   "Yes. The custodian does it all",
-   "Yes, for under 50 investors",
+   "No. The custodian does it all",
+   "No, for under 50 investors",
    "No. SEBI does it",
-   "No. The FVCI must do its own"
+   "Yes. It is the FVCI's own duty"
   ],
   "ans": 3,
   "why": "The FVCI must do KYC on its own investors under its home country's rules.",
@@ -49552,12 +49552,12 @@
     "\"You need a court order\""
    ]
   ],
-  "q": "Is the FVCI right?",
+  "q": "Can SEBI inspect without a court order?",
   "opts": [
-   "No. SEBI can inspect",
-   "Yes. It is a foreign entity",
-   "Yes, unless the DDP agrees",
-   "No, but only once a year"
+   "Yes. SEBI has its own power",
+   "No. It is a foreign entity",
+   "No, unless the DDP agrees",
+   "Yes, but only once a year"
   ],
   "ans": 0,
   "why": "SEBI can inspect an FVCI on its own, or after a complaint or information.",
@@ -49853,12 +49853,12 @@
     "\"Start-ups are free of caps\""
    ]
   ],
-  "q": "Is the desk right?",
+  "q": "Does the 49 per cent limit bind this purchase?",
   "opts": [
-   "Yes. FVCIs have no caps",
-   "Yes, if it is under five years old",
-   "No. The cap still applies",
-   "No. FVCIs can't buy its shares"
+   "No. FVCIs have no caps",
+   "No, if it is under five years old",
+   "Yes. Being a start-up doesn't lift it",
+   "No. FVCIs can't buy its shares at all"
   ],
   "ans": 2,
   "why": "When an FVCI buys shares of a start-up, sector caps, entry routes and conditions apply.",
@@ -50025,12 +50025,12 @@
     "Registered"
    ]
   ],
-  "q": "Is the desk right?",
+  "q": "Can the FVCI buy these units?",
   "opts": [
-   "Yes. Units aren't allowed",
-   "No. It can buy those units",
-   "Yes, unless the fund is listed",
-   "No. It can buy units of any fund"
+   "No. Units aren't allowed",
+   "Yes. It can buy those units",
+   "No, unless the fund is listed",
+   "Yes. It can buy units of any fund"
   ],
   "ans": 1,
   "why": "An FVCI can buy units of a venture capital fund or a Category I AIF, or of their schemes.",
@@ -50154,12 +50154,12 @@
     "Main board IPO"
    ]
   ],
-  "q": "Can the IPO go ahead?",
+  "q": "Does this stop the IPO?",
   "opts": [
-   "No. One such director blocks it",
-   "Yes. The company is profitable",
-   "Yes, if the director isn't a promoter",
-   "Yes, through book building only"
+   "Yes. One such director is enough",
+   "No. The company is profitable",
+   "No, if the director isn't a promoter",
+   "No, if it uses book building"
   ],
   "ans": 0,
   "why": "An issuer can't make an IPO if any promoter or director is a fugitive economic offender.",
@@ -50326,12 +50326,12 @@
     "\"Then no main board IPO\""
    ]
   ],
-  "q": "Is the banker right?",
+  "q": "Is a main board IPO still open to it?",
   "opts": [
-   "Yes. Profit is a must",
-   "No. It can use a fixed price issue",
-   "No. SEBI can waive the test for a fee",
-   "No. Another route needs 75% for QIBs"
+   "No. Profit is a must",
+   "Yes. It can use a fixed price issue",
+   "Yes. SEBI can waive the test for a fee",
+   "Yes. Another route needs 75% for QIBs"
   ],
   "ans": 3,
   "why": "A company that fails the profit test can use book building if at least 75 per cent of the net offer goes to QIBs.",
@@ -50799,12 +50799,12 @@
     "\"Someone must hold the 20%\""
    ]
   ],
-  "q": "Is the banker right?",
+  "q": "Can the IPO go ahead with nobody holding the 20%?",
   "opts": [
-   "No. The rule doesn't apply here",
-   "Yes. The largest fund must hold it",
-   "Yes. The directors must hold it",
-   "No. The figure drops to 10%"
+   "Yes. The rule doesn't apply here",
+   "No. The largest fund must hold it",
+   "No. The directors must hold it",
+   "Yes. The figure drops to 10%"
   ],
   "ans": 0,
   "why": "The minimum promoters' contribution isn't needed when the issuer has no identifiable promoter.",
@@ -50885,12 +50885,12 @@
     "\"I'll pay on Wednesday morning\""
    ]
   ],
-  "q": "Is that in time?",
+  "q": "Is that too late?",
   "opts": [
-   "Yes. The opening day is fine",
-   "Yes. It is due by the closing day",
-   "No. It is due a day earlier",
-   "No. It was due a month ago"
+   "No. The opening day is fine",
+   "No. It is due by the closing day",
+   "Yes. It is due a day earlier",
+   "Yes. It was due a month ago"
   ],
   "ans": 2,
   "why": "Promoters must meet their contribution at least one day before the issue opens.",
@@ -50971,12 +50971,12 @@
     "\"18 months, then free\""
    ]
   ],
-  "q": "Is the desk right?",
+  "q": "Will the shares be locked for longer than the desk says?",
   "opts": [
-   "Yes. It is always 18 months",
+   "No. It is always 18 months",
    "No. It is six months",
-   "No. It lasts until the plant opens",
-   "No. This lock-in is three years"
+   "Yes. It lasts until the plant opens",
+   "Yes. This lock-in is three years"
   ],
   "ans": 3,
   "why": "If most of the fresh money is for capital expenditure, the lock-in on the minimum contribution is three years.",
@@ -51186,12 +51186,12 @@
     "\"The lock-in is over once they were lent\""
    ]
   ],
-  "q": "Is the desk right?",
+  "q": "Are the returned shares still locked in?",
   "opts": [
-   "Yes. Lending ends the lock-in",
-   "No. Locked-in shares can't be lent",
-   "No. A new full lock-in starts",
-   "No. The rest runs on return"
+   "No. Lending ends the lock-in",
+   "Yes. Locked-in shares can't be lent",
+   "Yes. A new full lock-in starts",
+   "Yes. The rest runs on return"
   ],
   "ans": 3,
   "why": "The lock-in is lifted while the shares are with the stabilising agent. The remaining period applies after they return.",
@@ -51229,12 +51229,12 @@
     "\"Nobody has written\""
    ]
   ],
-  "q": "Can comments close after 10 days?",
+  "q": "Must comments stay open for longer?",
   "opts": [
-   "Yes. No one has commented",
-   "No. It is at least 21 days",
-   "Yes, with SEBI's email",
-   "No. The public gets 60 days"
+   "No. No one has commented",
+   "Yes. It is at least 21 days",
+   "No, if SEBI agrees by email",
+   "Yes. The public gets 60 days"
   ],
   "ans": 1,
   "why": "The draft must stay open for public comments for at least 21 days from the public announcement.",
@@ -51265,18 +51265,18 @@
    ],
    [
     "Latest audited figures",
-    "Up to 31 March 2026"
+    "Up to 31 July 2026"
    ],
    [
     "Banker",
     "\"They're this year's figures\""
    ]
   ],
-  "q": "Are the figures fresh enough?",
+  "q": "Are the figures too old?",
   "opts": [
-   "Yes. They are from this year",
-   "Yes. One year is allowed",
-   "No. They must be from last month",
+   "No. They are from this year",
+   "No. One year is allowed",
+   "Yes. They must be from last month",
    "No. Six months is the limit"
   ],
   "ans": 3,
@@ -51308,19 +51308,19 @@
    ],
    [
     "Issue plans to open",
-    "5 March 2027"
+    "5 December 2026"
    ],
    [
     "Issuer",
     "\"We already have our letter\""
    ]
   ],
-  "q": "Can it open on that date?",
+  "q": "Will SEBI's letter have run out by then?",
   "opts": [
-   "Yes. The letter doesn't expire",
-   "No. It had 12 months to open",
-   "Yes, if nothing has changed",
-   "No. It had three months"
+   "No. The letter doesn't expire",
+   "No. It has 12 months to open",
+   "No, if nothing has changed",
+   "Yes. It had three months"
   ],
   "ans": 1,
   "why": "A public issue may open within twelve months from the date SEBI issues its observations.",
@@ -51358,12 +51358,12 @@
     "\"They know us best\""
    ]
   ],
-  "q": "Is this line-up allowed?",
+  "q": "Must the line-up change?",
   "opts": [
-   "Yes. Both are registered",
-   "Yes, if their link is disclosed",
-   "No. One must not be an associate",
-   "No. Associates can't take part at all"
+   "No. Both are registered",
+   "No, if their link is disclosed",
+   "Yes. One must not be an associate",
+   "Yes. Associates can't take part at all"
   ],
   "ans": 2,
   "why": "At least one lead manager must not be an associate. A lead manager that is one can only market the issue.",
@@ -51401,12 +51401,12 @@
     "Half the usual fee"
    ]
   ],
-  "q": "Can it take both jobs?",
+  "q": "Must it pick one of the two jobs?",
   "opts": [
-   "No. It can't be the registrar too",
-   "Yes. It knows the issue well",
-   "Yes, if it is a registered registrar",
-   "Yes, with the issuer's consent"
+   "Yes. It can't be the registrar too",
+   "No. It knows the issue well",
+   "No, if it is a registered registrar",
+   "No, with the issuer's consent"
   ],
   "ans": 0,
   "why": "A lead manager handling post-issue work can't also act as registrar to that issue.",
@@ -51437,19 +51437,19 @@
    ],
    [
     "Cap price",
-    "₹130"
+    "₹118"
    ],
    [
     "Issue type",
     "Book built"
    ]
   ],
-  "q": "Is the band allowed?",
+  "q": "Is the band too wide?",
   "opts": [
-   "No. The cap can't pass ₹120",
-   "Yes. The issuer sets the band",
-   "Yes, if it is disclosed early",
-   "No. The cap can't pass ₹105"
+   "No. The cap can go up to ₹120",
+   "No. The issuer sets the band",
+   "No, if it is disclosed early",
+   "Yes. The cap can't pass ₹105"
   ],
   "ans": 0,
   "why": "The cap can be at most 120 per cent of the floor price.",
@@ -51480,19 +51480,19 @@
    ],
    [
     "Cap price",
-    "₹204"
+    "₹212"
    ],
    [
     "Banker",
     "\"Narrow bands are safer\""
    ]
   ],
-  "q": "Is the band allowed?",
+  "q": "Is the band too narrow?",
   "opts": [
-   "Yes. Only wide bands are limited",
-   "Yes. Any cap above the floor works",
-   "No. The cap must be at least ₹210",
-   "No. The cap must be at least ₹240"
+   "No. Only wide bands are limited",
+   "No. Any cap above the floor works",
+   "No. ₹210 would be enough",
+   "Yes. The cap must be at least ₹240"
   ],
   "ans": 2,
   "why": "The cap must be at least 105 per cent of the floor price.",
@@ -51530,12 +51530,12 @@
     "\"Everyone will see it online\""
    ]
   ],
-  "q": "Was the band announced in time?",
+  "q": "Was the band announced too late?",
   "opts": [
-   "Yes. One day is enough",
-   "No. Two working days are needed",
-   "Yes. It can come on opening day",
-   "No. It needs seven days' notice"
+   "No. One day is enough",
+   "Yes. Two working days are needed",
+   "No. It can come on opening day",
+   "Yes. It needs seven days' notice"
   ],
   "ans": 1,
   "why": "The floor price or price band must be announced at least two working days before the issue opens.",
@@ -51616,12 +51616,12 @@
     "\"We come in early\""
    ]
   ],
-  "q": "Can the issuer agree?",
+  "q": "Must the issuer say no?",
   "opts": [
-   "Yes. Big orders earn a discount",
-   "No. Anchors get no discount",
-   "Yes, up to 10 per cent",
-   "Yes, if the anchor holds for 90 days"
+   "No. Big orders earn a discount",
+   "Yes. Anchors get no discount",
+   "No, if it is within 10 per cent",
+   "No, if the anchor holds for 90 days"
   ],
   "ans": 1,
   "why": "The price offered to anchor investors can't be lower than the price offered to other applicants.",
@@ -51659,12 +51659,12 @@
     "\"It still closes tonight\""
    ]
   ],
-  "q": "Is the desk right?",
+  "q": "Does the closing date move?",
   "opts": [
-   "No. It gets 3 more working days",
-   "Yes. The closing date is fixed",
-   "No. Bidding gets one more day",
-   "No. Bidding must start all over"
+   "Yes. It gets 3 more working days",
+   "No. The closing date is fixed",
+   "Yes. Bidding gets one more day",
+   "Yes. Bidding must start all over"
   ],
   "ans": 0,
   "why": "When the price band changes, bidding is extended by at least three working days, up to ten in total.",
@@ -51910,19 +51910,19 @@
    ],
    [
     "Set aside for shareholders of the listed parent",
-    "₹300 crore"
+    "₹180 crore"
    ],
    [
     "Banker",
     "\"The parent built this business\""
    ]
   ],
-  "q": "Is that reservation within the limit?",
+  "q": "Is that reservation too large?",
   "opts": [
-   "Yes. The parent is listed",
-   "No. The most is ₹100 crore",
+   "No. The parent is listed",
+   "Yes. The most is ₹100 crore",
    "No. The most is ₹200 crore",
-   "No. Shareholders can't have a quota"
+   "Yes. Shareholders can't have a quota"
   ],
   "ans": 2,
   "why": "A reservation for shareholders of a listed parent or subsidiary can't be more than 10 per cent of the issue size.",
@@ -51960,12 +51960,12 @@
     "₹500"
    ]
   ],
-  "q": "Is this allowed?",
+  "q": "Is this against the rules?",
   "opts": [
-   "Yes. It is a small amount",
-   "Yes. It isn't cash",
-   "No. Rewards are barred",
-   "Yes, if every applicant gets one"
+   "No. It is a small amount",
+   "No. It isn't cash",
+   "Yes. Rewards are barred",
+   "No, if every applicant gets one"
   ],
   "ans": 2,
   "why": "No one connected with the issue may offer a reward, in cash, kind or services, for making an application.",
@@ -52003,12 +52003,12 @@
     "\"The number is true\""
    ]
   ],
-  "q": "Can the advertisement run?",
+  "q": "Must the advertisement wait?",
   "opts": [
-   "No. Not while the issue is open",
-   "Yes. The number is true",
-   "Yes, if the exchange data is shown",
-   "Yes, on the last day"
+   "Yes. Not while the issue is open",
+   "No. The number is true",
+   "No, if the exchange data is shown",
+   "No, if it runs on the last day"
   ],
   "ans": 0,
   "why": "While the issue is open, no advertisement may suggest it is fully subscribed or show how investors are responding.",
@@ -52089,12 +52089,12 @@
     "\"Fewer forms to handle\""
    ]
   ],
-  "q": "Is that minimum allowed?",
+  "q": "Must the issuer change the minimum?",
   "opts": [
-   "Yes. The issuer sets the minimum",
-   "No. It must be ₹10,000 to ₹15,000",
-   "No. It must be above ₹2 lakh",
-   "No. There can be no minimum"
+   "No. The issuer sets the minimum",
+   "Yes. It must be ₹10,000 to ₹15,000",
+   "Yes. It must be above ₹2 lakh",
+   "Yes. There can be no minimum"
   ],
   "ans": 1,
   "why": "On the main board the minimum application value must be between ₹10,000 and ₹15,000.",
@@ -52297,19 +52297,19 @@
    ],
    [
     "Extra shares planned under the green shoe",
-    "20 lakh"
+    "12 lakh"
    ],
    [
     "Lender of the shares",
     "The promoters"
    ]
   ],
-  "q": "Is the extra amount allowed?",
+  "q": "Is that too many extra shares?",
   "opts": [
    "No. The most is 15 lakh shares",
-   "Yes. The promoters agreed",
-   "Yes. The limit is 25 per cent",
-   "No. No extra shares are allowed"
+   "No. The promoters agreed",
+   "No. The limit is 25 per cent",
+   "Yes. No extra shares are allowed"
   ],
   "ans": 0,
   "why": "Extra shares under a green shoe option can't be more than 15 per cent of the issue size.",
@@ -52422,19 +52422,19 @@
    ],
    [
     "Banker plans",
-    "20 anchor investors"
+    "10 anchor investors"
    ],
    [
     "Each gets",
-    "₹10 crore"
+    "₹20 crore"
    ]
   ],
-  "q": "Is the plan allowed?",
+  "q": "Are there too many anchors?",
   "opts": [
-   "Yes. Each gets over ₹5 crore",
-   "Yes. There is no limit on numbers",
-   "No. At most 2 for this size",
-   "No. At most 15 for this size"
+   "No. Each gets over ₹5 crore",
+   "No. There is no limit on numbers",
+   "Yes. At most 2 for this size",
+   "No. Up to 15 are allowed for this size"
   ],
   "ans": 3,
   "why": "Up to ₹250 crore, there must be 2 to 15 anchors, with at least ₹5 crore each.",
@@ -52558,12 +52558,12 @@
     "Wednesday"
    ]
   ],
-  "q": "Is that allowed?",
+  "q": "Must it decide sooner?",
   "opts": [
-   "Yes. Anchor allocation is flexible",
-   "Yes, before the issue closes",
-   "No. It is due by Thursday",
-   "No. It must be done on Tuesday"
+   "No. Anchor allocation is flexible",
+   "No, before the issue closes",
+   "Yes. It is due by Thursday",
+   "Yes. It must be done on Tuesday"
   ],
   "ans": 3,
   "why": "Allocation to anchors must be finished on the day they bid.",
@@ -52777,12 +52777,12 @@
     "\"We are a medium business\""
    ]
   ],
-  "q": "Can it use the SME chapter?",
+  "q": "Is it too big for the SME chapter?",
   "opts": [
-   "Yes. The issuer decides what it is",
-   "Yes, if profits are small",
-   "No. The ceiling is ₹25 crore",
-   "No. The ceiling is ₹10 crore"
+   "No. The issuer decides what it is",
+   "No, if profits are small",
+   "Yes. The ceiling is ₹25 crore",
+   "Yes. The ceiling is ₹10 crore"
   ],
   "ans": 2,
   "why": "The SME chapter is open to issuers with post-issue paid-up capital of up to ₹25 crore.",
@@ -52820,12 +52820,12 @@
     "\"That's within the retail limit\""
    ]
   ],
-  "q": "Can the investor apply for ₹1 lakh?",
+  "q": "Is the bid too small?",
   "opts": [
-   "Yes. It is a retail bid",
-   "Yes. The minimum is ₹15,000",
-   "No. The minimum is above ₹2 lakh",
-   "No. The minimum is ₹10 lakh"
+   "No. It is a retail bid",
+   "No. The minimum is ₹15,000",
+   "Yes. The minimum is above ₹2 lakh",
+   "Yes. The minimum is ₹10 lakh"
   ],
   "ans": 2,
   "why": "In an SME IPO the smallest application is two lots, and it must be worth more than ₹2 lakh.",
@@ -52856,7 +52856,7 @@
    ],
    [
     "Allottees",
-    "150"
+    "230"
    ],
    [
     "Banker",
@@ -52865,7 +52865,7 @@
   ],
   "q": "Can the shares be allotted?",
   "opts": [
-   "No. It needs at least 200 allottees",
+   "Yes. 200 allottees are enough",
    "Yes. The minimum is 50",
    "Yes. It is fully subscribed",
    "No. It needs at least 1,000 allottees"
@@ -53032,15 +53032,15 @@
    ],
    [
     "Desk",
-    "\"Anchors need ₹10 crore\""
+    "\"₹3 crore will do for an anchor here\""
    ]
   ],
   "q": "Is the desk right?",
   "opts": [
-   "Yes. The minimum never changes",
-   "No. Here ₹2 crore is enough",
-   "No. Here ₹1 crore is enough",
-   "Yes. SME issues have no anchors"
+   "No. The minimum never changes",
+   "Yes. Here ₹2 crore is enough",
+   "Yes. Here ₹1 crore is enough",
+   "No. SME issues have no anchors"
   ],
   "ans": 1,
   "why": "An anchor must apply for at least ₹10 crore on the main board and ₹2 crore on the SME exchange.",
@@ -53250,12 +53250,12 @@
     "Nil"
    ]
   ],
-  "q": "Can the bonus come from this gain?",
+  "q": "Is this gain off limits for the bonus?",
   "opts": [
-   "Yes. It is a reserve in the books",
-   "No. That reserve can't be used",
-   "Yes, if a valuer signs",
-   "Yes, for half the gain"
+   "No. It is a reserve in the books",
+   "Yes. That reserve can't be used",
+   "No, if a valuer signs",
+   "No, if it uses only half the gain"
   ],
   "ans": 1,
   "why": "Bonus shares come from genuine profits or premium received in cash. Revaluation reserves can't be used.",
@@ -53336,12 +53336,12 @@
     "Cancel it"
    ]
   ],
-  "q": "Can it cancel the bonus?",
+  "q": "Must it go through with the bonus?",
   "opts": [
-   "Yes. The board decides",
-   "No. It can't be withdrawn",
-   "Yes, before the record date",
-   "Yes, with the exchange's approval"
+   "No. The board decides",
+   "Yes. It can't be withdrawn",
+   "No, if it acts before the record date",
+   "No, with the exchange's approval"
   ],
   "ans": 1,
   "why": "Once announced, a bonus issue can't be withdrawn.",
@@ -53465,12 +53465,12 @@
     "Two, not related"
    ]
   ],
-  "q": "Is the split allowed?",
+  "q": "Is one fund getting too much?",
   "opts": [
-   "Yes. Two allottees are enough",
-   "No. It needs five allottees",
-   "No. Half is the most for one",
-   "Yes, if shareholders approve"
+   "No. Two allottees are enough",
+   "Yes. It needs five allottees",
+   "Yes. Half is the most for one",
+   "No, if shareholders approve"
   ],
   "ans": 2,
   "why": "A QIP of up to ₹250 crore needs at least two allottees, and none can get more than 50 per cent.",
@@ -53680,12 +53680,12 @@
     "Shares in the preferential issue"
    ]
   ],
-  "q": "Can it be an allottee?",
+  "q": "Is it shut out of this issue?",
   "opts": [
-   "Yes. It isn't a promoter",
-   "Yes, if it sold at a loss",
-   "No. It sold within 90 trading days",
-   "No. Past sellers are barred for good"
+   "No. It isn't a promoter",
+   "No, if it sold at a loss",
+   "Yes. It sold within 90 trading days",
+   "Yes. Past sellers are barred for good"
   ],
   "ans": 2,
   "why": "Shares can't go to anyone who sold the issuer's shares in the 90 trading days before the relevant date. Mutual funds and some others are excepted.",
@@ -53899,12 +53899,12 @@
     "\"All three must sign\""
    ]
   ],
-  "q": "Is the clerk right?",
+  "q": "Can it go in with one signature?",
   "opts": [
-   "Yes. Every holder must sign",
-   "Yes, unless one is a minor",
-   "No. No signature is needed at all",
-   "No. The first holder is enough"
+   "No. Every holder must sign",
+   "No, unless one is a minor",
+   "Yes. No signature is needed at all",
+   "Yes. The first holder is enough"
   ],
   "ans": 3,
   "why": "Only the first bidder signs, and is taken to sign for the joint holders.",
@@ -54193,18 +54193,18 @@
    ],
    [
     "Wants it open for",
-    "Four days"
+    "Ten days"
    ],
    [
     "Reason",
     "\"Our shareholders are quick\""
    ]
   ],
-  "q": "Is a four-day window allowed?",
+  "q": "Is the window too short?",
   "opts": [
-   "Yes. Three days is the minimum",
-   "Yes, if all holders agree",
-   "No. The minimum is 15 days",
+   "No. Three days is the minimum",
+   "No, if all holders agree",
+   "Yes. The minimum is 15 days",
    "No. The minimum is seven days"
   ],
   "ans": 3,
@@ -54630,12 +54630,12 @@
     "Short 4"
    ]
   ],
-  "q": "The trader says \"4 is smaller than 10\". Is that right?",
+  "q": "The trader says \"4 is smaller than 10\". Has the trade broken the ban?",
   "opts": [
-   "Yes. Only the size counts",
-   "Yes, if done through options only",
-   "No. It can go to zero, not past it",
-   "No. Positions are frozen in a ban"
+   "No. Only the size counts",
+   "No, if done through options only",
+   "Yes. It can go to zero, not past it",
+   "Yes. Positions are frozen in a ban"
   ],
   "ans": 2,
   "why": "In a ban, a position can shrink to zero. Changing from long to short isn't treated as a reduction.",
@@ -54795,19 +54795,19 @@
    ],
    [
     "Net index options position tonight",
-    "₹1,800 crore, delta-based"
+    "₹1,400 crore, delta-based"
    ],
    [
     "Shares or cash held against it",
     "None"
    ]
   ],
-  "q": "Is it within the limit?",
+  "q": "Is it over the limit?",
   "opts": [
-   "Yes. The net limit is ₹5,000 crore",
-   "Yes. The net limit is ₹10,000 crore",
+   "No. The net limit is ₹5,000 crore",
+   "No. The net limit is ₹10,000 crore",
    "No. The net limit is ₹1,500 crore",
-   "No. The net limit is ₹500 crore"
+   "Yes. The net limit is ₹500 crore"
   ],
   "ans": 2,
   "why": "At the day's end, a net index options position can't be above ₹1,500 crore on a delta basis, unless shares or cash cover the extra.",
@@ -54974,12 +54974,12 @@
     "FPI is now above 15% of the market"
    ]
   ],
-  "q": "Is this a violation?",
+  "q": "Is the FPI excused?",
   "opts": [
-   "Yes. It must be cut within an hour",
-   "No. It is a passive breach",
-   "Yes. The limit is checked every second",
-   "No. FPIs have no index limit"
+   "No. It must be cut within an hour",
+   "Yes. It is a passive breach",
+   "No. The limit is checked every second",
+   "Yes. FPIs have no index limit"
   ],
   "ans": 1,
   "why": "If the market's open interest falls and the investor added nothing, going over the limit isn't a violation.",
@@ -55182,7 +55182,7 @@
    ],
    [
     "Colleague says",
-    "\"The ₹5,000 crore daytime limit applies to you\""
+    "\"The ₹5,000 crore daytime limit doesn't apply to you\""
    ],
    [
     "Options held",
@@ -55191,10 +55191,10 @@
   ],
   "q": "Is the colleague right?",
   "opts": [
-   "No. It covers index options only",
-   "Yes. It covers all derivatives",
-   "Yes. It covers index futures and options",
-   "No. It covers single shares only"
+   "Yes. It covers index options only",
+   "No. It covers all derivatives",
+   "No. It covers index futures and options",
+   "Yes. It covers single shares only"
   ],
   "ans": 0,
   "why": "The September 2025 daytime framework applies to index options and nothing else.",
@@ -55318,12 +55318,12 @@
     "\"We have the underlying\""
    ]
   ],
-  "q": "Can it go USD 12 million short on the exchanges?",
+  "q": "Is that short position too big?",
   "opts": [
-   "Yes. Its shares cover the position",
-   "Yes, after telling its custodian",
-   "Yes, up to USD 80 million",
-   "No. Short positions stop at USD 5 million"
+   "No. Its shares cover the position",
+   "No, if it tells its custodian",
+   "No. The limit is USD 80 million",
+   "Yes. Short positions stop at USD 5 million"
   ],
   "ans": 3,
   "why": "An FPI's short positions in rupee pairs can't exceed USD 5 million. Having Indian securities lets it go further long, not short.",
@@ -55573,15 +55573,15 @@
    ],
    [
     "Through the exchange quote platform",
-    "₹30 crore"
+    "₹60 crore"
    ]
   ],
-  "q": "Has it used the Request for Quote platform enough?",
+  "q": "Did it fall short on the Request for Quote platform?",
   "opts": [
-   "Yes. Any use of it is enough",
-   "Yes. The minimum is 5%",
-   "No. It needed ₹50 crore",
-   "No. It needed all ₹500 crore"
+   "No. Any use of it is enough",
+   "No. The minimum is 5%",
+   "No. It needed only ₹50 crore",
+   "Yes. It needed all ₹500 crore"
   ],
   "ans": 2,
   "why": "At least 10% of an FPI's secondary market corporate bond trades, by value, must use the platform each quarter. 10% of ₹500 crore is ₹50 crore.",
@@ -55662,12 +55662,12 @@
     "Done on the exchange"
    ]
   ],
-  "q": "Can the exchange cancel the trades?",
+  "q": "Do the trades stand?",
   "opts": [
-   "Yes, at the FPI's request",
-   "No. The trades stand",
-   "Yes, on the same day only",
-   "Yes, if SEBI is told first"
+   "No. The FPI can have them cancelled",
+   "Yes. The exchange can't undo them",
+   "No, if they are cancelled the same day",
+   "No, if SEBI is told first"
   ],
   "ans": 1,
   "why": "Trades that cross a foreign investment limit aren't cancelled. The buyers must sell the excess instead.",
@@ -55920,11 +55920,11 @@
     "Wants to download the KYC file"
    ]
   ],
-  "q": "Can the broker download it straight away?",
+  "q": "Does the broker need the FPI's consent first?",
   "opts": [
-   "Yes. The default is no consent",
-   "No. Consent is on by default",
-   "Yes. Brokers never need consent",
+   "No. The default is no consent",
+   "Yes. Consent is on by default",
+   "No. Brokers never need consent",
    "No. Brokers can't use the KRA"
   ],
   "ans": 1,
@@ -55963,12 +55963,12 @@
     "Downloaded the file last year"
    ]
   ],
-  "q": "Does the broker need fresh consent to get the update?",
+  "q": "Will the update reach the broker without fresh consent?",
   "opts": [
-   "Yes. Every download needs consent",
-   "Yes, after twelve months have passed",
-   "No. Updates go out automatically",
-   "No, but only if the FPI resets the setting"
+   "No. Every download needs consent",
+   "No, after twelve months have passed",
+   "Yes. Updates go out automatically",
+   "Yes, but only if the FPI resets the setting"
   ],
   "ans": 2,
   "why": "When a KYC file changes, the KRA sends the new version to everyone who has uploaded, downloaded or changed it before, whatever the consent setting.",
@@ -56221,12 +56221,12 @@
     "Cash settled"
    ]
   ],
-  "q": "Can the trades be in rupees?",
+  "q": "Must it settle in foreign currency?",
   "opts": [
-   "Yes. Rupees are always accepted",
-   "Yes, if the custodian agrees",
-   "No. Foreign currency only",
-   "No. Only in gold"
+   "No. Rupees are always accepted",
+   "No, if the custodian agrees",
+   "Yes. Foreign currency only",
+   "Yes, or in gold instead"
   ],
   "ans": 2,
   "why": "Commodity derivatives for foreign investors in GIFT City must be in foreign currency.",
@@ -56522,12 +56522,12 @@
     "Meets the other tests"
    ]
   ],
-  "q": "Does the BIS membership matter?",
+  "q": "Can it register without BIS membership?",
   "opts": [
-   "Yes. All banks need BIS membership",
-   "Yes. It moves to Category II",
-   "No. Central banks are excused",
-   "No. BIS isn't used in the rules"
+   "No. All banks need BIS membership",
+   "No, except in Category II",
+   "Yes. Central banks are excused",
+   "Yes. BIS isn't used in the rules"
   ],
   "ans": 2,
   "why": "Other banks must come from a country whose central bank is a BIS member. A central bank applying for itself doesn't need to be one.",
@@ -57124,12 +57124,12 @@
     "\"You must go through a broker\""
    ]
   ],
-  "q": "Does the broker rule apply?",
+  "q": "Can it bid without a broker?",
   "opts": [
-   "Yes. The broker rule has no gaps",
-   "Yes, unless the FPI is a sovereign fund",
+   "No. The broker rule has no gaps",
+   "No, unless the FPI is a sovereign fund",
    "No. FPIs can't take part at all",
-   "No. These bids are exempt"
+   "Yes. These bids are exempt"
   ],
   "ans": 3,
   "why": "A bid in a government share sale is exempt from the broker rule. It covers sales by the Central Government and State Governments.",
@@ -57339,12 +57339,12 @@
     "Ready to submit, fee not yet paid"
    ]
   ],
-  "q": "Must the fee come with the form?",
+  "q": "Can the form go in before the fee is paid?",
   "opts": [
-   "Yes. No form is taken without it",
-   "No. It is due after the certificate",
-   "No. It is due before the certificate",
-   "No. It is due after the first trade"
+   "No. No form is taken without it",
+   "Yes. It is due after the certificate",
+   "Yes. It is due before the certificate",
+   "Yes. It is due after the first trade"
   ],
   "ans": 2,
   "why": "From 3 January 2027 the fee is due before the certificate is granted. Until then it was due when the form was submitted.",
