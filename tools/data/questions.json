@@ -8477,7 +8477,7 @@
   "ch": "II",
   "d": 3,
   "ref": "ONB/IFS/125",
-  "title": "GIFT City fund with a concentrated investor base",
+  "title": "GIFT City fund and its investors",
   "facts": [
    [
     "Applicant",
@@ -8485,11 +8485,11 @@
    ],
    [
     "Investors",
-    "12 investors"
+    "25 investors"
    ],
    [
     "Largest holder",
-    "30% of the corpus"
+    "20% of the corpus"
    ],
    [
     "Date",
@@ -8498,13 +8498,13 @@
   ],
   "q": "Does it meet the diversification-of-investors condition?",
   "opts": [
-   "No. It needs at least 20 investors, none above 25% of the corpus",
+   "Yes. It has at least 20 investors, none above 25% of the corpus",
    "Yes, if the largest investor is an NRI",
    "No. It needs at least 50 investors",
    "Yes. Twelve investors is enough"
   ],
   "ans": 0,
-  "why": "The IFSC exemption needs at least 20 investors, each contributing no more than 25% of the corpus. With 12 investors and a 30% holder, both limbs fail. An applicant must comply within three months of registration.",
+  "why": "The IFSC exemption needs at least 20 investors, each contributing no more than 25% of the corpus. With 25 investors and a 20% largest holder, both limbs are met. An applicant must comply within three months of registration.",
   "no": [
    null,
    "The 25% cap applies to every investor.",
@@ -8917,7 +8917,7 @@
   "facts": [
    [
     "Depository",
-    "Received a DDP application 45 days ago"
+    "Received a DDP application 20 days ago"
    ],
    [
     "Status",
@@ -8932,7 +8932,7 @@
   "opts": [
    "No. The depository has 60 days",
    "Yes, but only if SEBI sends a reminder",
-   "Yes. It must forward within thirty days of receipt, with recommendations and a compliance certification",
+   "No. It has thirty days from receipt, and sends its recommendations and a compliance certification",
    "No. There is no deadline for depositories"
   ],
   "ans": 2,
@@ -11856,13 +11856,13 @@
    ],
    [
     "Indian exposure",
-    "60% of the fund"
+    "40% of the fund"
    ]
   ],
   "q": "Does it meet the condition?",
   "opts": [
    "Yes. LRS is enough",
-   "No. Resident Indian contributions must be through LRS and in global funds whose Indian exposure is below 50%",
+   "Yes. Contributions come through LRS and the fund's Indian exposure is below 50%",
    "Yes, if Indian exposure is under 75%",
    "No. Resident Indians can never contribute"
   ],
@@ -18239,7 +18239,7 @@
   "facts": [
    [
     "FPI",
-    "Xenon Fund wants a 30% stake in a Category III AIF"
+    "Xenon Fund wants a 20% stake in a Category III AIF"
    ],
    [
     "AIF",
@@ -18254,18 +18254,18 @@
     "Argues it is a pooled vehicle"
    ]
   ],
-  "q": "Is Xenon's 30% stake allowed?",
+  "q": "Is Xenon's 20% stake allowed?",
   "opts": [
    "Yes. An FPI may hold up to 49% of a Category III AIF",
    "No. An FPI shall not hold more than 10% of a Category III AIF",
    "Yes. An FPI may hold any stake in a registered Category III AIF",
-   "No. An FPI shall not hold more than 25% of a Category III AIF"
+   "Yes. An FPI may hold up to 25% of a Category III AIF"
   ],
   "ans": 3,
   "why": "An FPI shall not hold more than twenty-five percent stake in a Category III AIF.",
   "no": [
    "The cap is 25%, not 49%.",
-   "The cap is 25%, not 10%. The 30% stake is over the actual cap.",
+   "The cap is 25%, not 10%.",
    "An FPI shall not hold more than 25% of a Category III AIF.",
    null
   ],
@@ -23008,22 +23008,22 @@
    ],
    [
     "Net worth",
-    "₹120 crore in total"
+    "₹140 crore in total"
    ],
    [
     "Other SEBI activity",
     "Its own rules require ₹60 crore"
    ]
   ],
-  "q": "Is ₹120 crore enough for both?",
+  "q": "Is ₹140 crore enough for both?",
   "opts": [
-   "No. Met separately, it needs ₹135 crore",
-   "Yes. ₹120 crore is above the higher of the two figures",
+   "Yes. Met separately, it needs ₹135 crore",
+   "Yes. ₹140 crore is above the higher of the two figures",
    "Yes. Only the custodian figure counts",
    "No. A custodian can't hold a second SEBI registration"
   ],
   "ans": 0,
-  "why": "The custodian must meet its net worth requirement separately and independently of the capital needed for each other activity. ₹75 crore plus ₹60 crore is ₹135 crore, so ₹120 crore falls short.",
+  "why": "The custodian must meet its net worth requirement separately and independently of the capital needed for each other activity. ₹75 crore plus ₹60 crore is ₹135 crore, so ₹140 crore is enough.",
   "no": [
    null,
    "Taking the higher figure would count the same rupees twice. The proviso says separately and independently.",
@@ -24641,7 +24641,7 @@
    ],
    [
     "Sponsor's net worth",
-    "₹18,000 crore"
+    "₹22,000 crore"
    ],
    [
     "Other conditions",
@@ -24651,7 +24651,7 @@
   "q": "Can this custodian serve the sponsor's own fund?",
   "opts": [
    "Yes. A majority stake is fine",
-   "No. The sponsor's net worth is too low",
+   "Yes. Every condition is met, net worth included",
    "Yes, because all the other conditions are met",
    "No. Any related custodian is barred"
   ],
@@ -25290,7 +25290,7 @@
    ],
    [
     "Need",
-    "₹250 crore to pay redemptions"
+    "₹180 crore to pay redemptions"
    ],
    [
     "Plan",
@@ -25299,7 +25299,7 @@
   ],
   "q": "Is the plan within the limit?",
   "opts": [
-   "No. The most is ₹200 crore",
+   "Yes. The most is ₹200 crore",
    "Yes. There is no cap for redemptions",
    "No. The most is ₹100 crore",
    "Yes, because it is for under six months"
@@ -25337,18 +25337,18 @@
    ],
    [
     "Bank offers",
-    "To extend the loan to 31 August"
+    "To extend the loan to 31 May"
    ]
   ],
   "q": "Can the scheme accept the extension?",
   "opts": [
-   "No. Six months is the longest it can borrow",
+   "Yes. It ends within six months",
    "Yes. The amount is under 20 per cent",
    "Yes, if the trustees approve",
    "No. Three months is the maximum"
   ],
   "ans": 0,
-  "why": "Borrowing for redemptions has two limits: 20 per cent of net assets, and six months. January to the end of August is eight months.",
+  "why": "Borrowing for redemptions has two limits: 20 per cent of net assets, and six months. January to the end of May is five months.",
   "no": [
    null,
    "The amount is fine, but the time limit is separate.",
@@ -25716,7 +25716,7 @@
  {
   "d": 2,
   "ref": "MFU/NAV/043",
-  "title": "A steep price for leaving",
+  "title": "A price for leaving",
   "facts": [
    [
     "Scheme",
@@ -25724,7 +25724,7 @@
    ],
    [
     "Proposed exit load",
-    "4 per cent of NAV in the first year"
+    "2.5 per cent of NAV in the first year"
    ],
    [
     "Purpose",
@@ -25736,13 +25736,13 @@
    "Yes. The scheme can choose any load",
    "Yes, if it falls to zero after a year",
    "No. The maximum is 1 per cent",
-   "No. The maximum is 3 per cent"
+   "Yes. The maximum is 3 per cent"
   ],
   "ans": 3,
   "why": "An open-ended scheme's exit load can't be more than 3 per cent of its net asset value.",
   "no": [
    "The regulation sets a ceiling.",
-   "The first-year load would still be over the ceiling.",
+   "The ceiling applies in the first year too.",
    "The ceiling is 3 per cent of NAV.",
    null
   ],
@@ -26447,7 +26447,7 @@
  {
   "d": 1,
   "ref": "IPO/ANC/021",
-  "title": "Small for an anchor",
+  "title": "Enough for an anchor?",
   "facts": [
    [
     "Investor",
@@ -26455,7 +26455,7 @@
    ],
    [
     "Application",
-    "₹6 crore"
+    "₹12 crore"
    ],
    [
     "Issue",
@@ -26464,7 +26464,7 @@
   ],
   "q": "Is the application big enough?",
   "opts": [
-   "No. An anchor needs at least ₹10 crore",
+   "Yes. An anchor needs at least ₹10 crore",
    "Yes. The minimum is ₹5 crore",
    "Yes. The minimum is ₹2 crore",
    "No. An anchor needs at least ₹100 crore"
@@ -26803,17 +26803,17 @@
    ],
    [
     "Company wants",
-    "₹350 crore from anchors"
+    "₹280 crore from anchors"
    ],
    [
     "Issue",
     "Main board, book-built"
    ]
   ],
-  "q": "Can anchors take ₹350 crore?",
+  "q": "Can anchors take ₹280 crore?",
   "opts": [
    "Yes. Anchors can take the whole QIB portion",
-   "No. The most is ₹300 crore",
+   "Yes. The most is ₹300 crore",
    "No. The most is ₹250 crore",
    "Yes, if there are at least five anchors"
   ],
@@ -27452,7 +27452,7 @@
  {
   "d": 1,
   "ref": "AIF/INV/004",
-  "title": "A very small scheme",
+  "title": "A small scheme",
   "facts": [
    [
     "Fund",
@@ -27460,7 +27460,7 @@
    ],
    [
     "New scheme corpus",
-    "₹12 crore"
+    "₹25 crore"
    ],
    [
     "Investors",
@@ -27471,7 +27471,7 @@
   "opts": [
    "Yes. The minimum is ₹5 crore",
    "Yes. ₹1 crore an investor is all that matters",
-   "No. It needs at least ₹20 crore",
+   "Yes. It needs at least ₹20 crore",
    "No. It needs at least ₹100 crore"
   ],
   "ans": 2,
@@ -27796,7 +27796,7 @@
  {
   "d": 2,
   "ref": "AIF/LIM/021",
-  "title": "Too much in one company",
+  "title": "A big stake in one company",
   "facts": [
    [
     "Fund",
@@ -27808,7 +27808,7 @@
    ],
    [
     "Plan",
-    "Put ₹120 crore in one company"
+    "Put ₹90 crore in one company"
    ]
   ],
   "q": "Is the investment within the limit?",
@@ -27816,7 +27816,7 @@
    "Yes. The limit is 50 per cent",
    "No. The most is ₹40 crore",
    "Yes. A Category II fund has no limit",
-   "No. The most is ₹100 crore"
+   "Yes. The most is ₹100 crore"
   ],
   "ans": 3,
   "why": "Category I and II funds can invest up to 25 per cent of investable funds in one company. 25 per cent of ₹400 crore is ₹100 crore.",
@@ -27851,12 +27851,12 @@
    ],
    [
     "Plan",
-    "Put ₹60 crore in one unlisted company"
+    "Put ₹35 crore in one unlisted company"
    ]
   ],
   "q": "Is the investment within the limit?",
   "opts": [
-   "No. The most is ₹40 crore",
+   "Yes. The most is ₹40 crore",
    "Yes. The most is ₹100 crore",
    "Yes. The most is ₹80 crore",
    "No. Category III can't buy unlisted shares"
@@ -28023,7 +28023,7 @@
    ],
    [
     "Investor approval",
-    "70 per cent by value"
+    "80 per cent by value"
    ],
    [
     "Price",
@@ -28034,11 +28034,11 @@
   "opts": [
    "Yes. The price is independently checked",
    "Yes. A two-thirds vote is enough",
-   "No. It needs 75 per cent approval",
+   "Yes. It has the 75 per cent approval it needs",
    "No. Deals with associates are banned"
   ],
   "ans": 2,
-  "why": "A scheme can't buy from or sell to associates without approval from 75 per cent of its investors by value. 70 per cent isn't enough.",
+  "why": "A scheme can't buy from or sell to associates without approval from 75 per cent of its investors by value. 80 per cent is enough.",
   "no": [
    "A fair price doesn't replace the vote.",
    "Two-thirds is the test for extending the term.",
@@ -28195,17 +28195,21 @@
    ],
    [
     "Sponsor and manager net worth",
-    "₹8,000 crore at most"
+    "₹24,000 crore or more, at all times"
    ],
    [
     "Directors",
     "None in common, mostly independent"
+   ],
+   [
+    "Other conditions",
+    "All met"
    ]
   ],
   "q": "Can it act for this fund?",
   "opts": [
    "Yes. Independent directors are enough",
-   "No. The net worth falls short of ₹20,000 crore",
+   "Yes. All five conditions are met",
    "No. An associate can never be the custodian",
    "Yes, if the two sign an independence undertaking"
   ],
@@ -29794,7 +29798,7 @@
  {
   "d": 3,
   "ref": "PMS/NWT/032",
-  "title": "Worth enough, but all tied up",
+  "title": "Worth enough, but mostly tied up",
   "facts": [
    [
     "Applicant's net worth",
@@ -29802,16 +29806,16 @@
    ],
    [
     "Held as",
-    "Office building and furniture"
+    "Mostly an office building and furniture"
    ],
    [
     "Cash and similar",
-    "₹10 lakh"
+    "₹60 lakh, with no charge on it"
    ]
   ],
   "q": "Does it meet the net worth rule?",
   "opts": [
-   "No. It needs ₹50 lakh in liquid assets",
+   "Yes. More than ₹50 lakh of it is liquid",
    "Yes. ₹5 crore is all that is asked for",
    "No. The full ₹5 crore must be held in cash",
    "No. The minimum net worth is now ₹10 crore"
@@ -30838,7 +30842,7 @@
    ],
    [
     "Valuation certificate",
-    "Dated 1 June"
+    "Dated 1 August"
    ],
    [
     "Company",
@@ -30847,7 +30851,7 @@
   ],
   "q": "Can the certificate be used?",
   "opts": [
-   "No. It is more than 90 days old",
+   "Yes. It is less than 90 days old",
    "Yes. It is from the same financial year",
    "Yes, if business hasn't changed",
    "No. It must be dated the same day"
@@ -31002,7 +31006,7 @@
  {
   "d": 2,
   "ref": "FDI/NOT/025",
-  "title": "A small cheque for a startup",
+  "title": "One cheque for a startup",
   "facts": [
    [
     "Issuer",
@@ -31014,21 +31018,21 @@
    ],
    [
     "Foreign investor",
-    "Offers ₹15 lakh"
+    "Offers ₹30 lakh, all at once"
    ]
   ],
   "q": "Can the startup accept?",
   "opts": [
    "Yes. Startups have no minimum",
-   "Yes, if ₹10 lakh follows next month",
-   "No. The minimum is ₹25 lakh in one go",
+   "Yes. The minimum is ₹10 lakh",
+   "Yes. The minimum is ₹25 lakh in one go",
    "No. Startups can't issue notes to foreigners"
   ],
   "ans": 2,
   "why": "A foreign investor can buy a startup's convertible note for ₹25 lakh or more, in a single tranche.",
   "no": [
    "Convertible notes sold abroad do.",
-   "The ₹25 lakh must come in a single tranche.",
+   "It is ₹25 lakh, in a single tranche.",
    null,
    "They can, from ₹25 lakh."
   ],
@@ -33160,14 +33164,14 @@
    ],
    [
     "Cheque",
-    "₹20 crore"
+    "₹30 crore"
    ]
   ],
   "q": "Is the cheque big enough?",
   "opts": [
    "Yes. ₹20 crore is the minimum",
    "No. It must be at least ₹70 crore",
-   "No. It must be at least ₹25 crore",
+   "Yes. It must be at least ₹25 crore",
    "Yes. Accredited investors have no minimum"
   ],
   "ans": 2,
@@ -34567,21 +34571,21 @@
    ],
    [
     "Also wants",
-    "₹40 crore more of Z through another AIF's units"
+    "₹15 crore more of Z through another AIF's units"
    ]
   ],
   "q": "Is the plan within the limit?",
   "opts": [
    "Yes. Units of an AIF don't count",
    "Yes. Each part is under ₹100 crore",
-   "No. Both parts count together",
+   "Yes. Together they stay under ₹100 crore",
    "No. It can't hold units of another AIF"
   ],
   "ans": 2,
-  "why": "The 25 per cent limit covers money put in directly and through units of other AIFs. ₹120 crore is over ₹100 crore.",
+  "why": "The 25 per cent limit covers money put in directly and through units of other AIFs. ₹95 crore is inside ₹100 crore.",
   "no": [
    "Investment through another AIF's units counts too.",
-   "They are added: ₹120 crore against ₹100 crore.",
+   "They are added: ₹95 crore against ₹100 crore.",
    null,
    "It can, if its documents allow it."
   ],
@@ -35255,7 +35259,7 @@
    ],
    [
     "Grant offered",
-    "₹4 lakh from a donor who isn't accredited"
+    "₹12 lakh from a donor who isn't accredited"
    ],
    [
     "Donor wants",
@@ -35264,7 +35268,7 @@
   ],
   "q": "Must the fund refuse the grant?",
   "opts": [
-   "Yes. The minimum grant is ₹10 lakh",
+   "No. It is above the ₹10 lakh minimum",
    "No. Grants have no minimum",
    "Yes. AIFs can't take grants",
    "No, as the donor wants nothing"
@@ -35275,7 +35279,7 @@
    null,
    "They do, unless the giver is accredited.",
    "Social impact funds can.",
-   "That is also required, but the size still falls short."
+   "That is also required, but the size counts too."
   ],
   "cite": "AIF Regs 2012, Reg 16(4)(b), proviso",
   "ch": "AIF",
@@ -35591,7 +35595,7 @@
  {
   "d": 2,
   "ref": "AIF/ANG/165",
-  "title": "Too big a bet for an angel",
+  "title": "A big bet for an angel",
   "facts": [
    [
     "Fund",
@@ -35599,7 +35603,7 @@
    ],
    [
     "Deal",
-    "₹30 crore in one start-up"
+    "₹20 crore in one start-up"
    ],
    [
     "Investors",
@@ -35609,7 +35613,7 @@
   "q": "Is the deal too big?",
   "opts": [
    "No. Enough investors approved",
-   "Yes. The most is ₹25 crore",
+   "No. The most is ₹25 crore",
    "Yes. The most is ₹10 crore",
    "No. Angel funds have no upper limit"
   ],
@@ -35689,12 +35693,12 @@
    ],
    [
     "Group turnover",
-    "₹450 crore"
+    "₹250 crore"
    ]
   ],
   "q": "Can the angel fund invest?",
   "opts": [
-   "No. The group is too large",
+   "Yes. The group isn't too large",
    "Yes. It is still a start-up",
    "Yes, up to ₹10 crore",
    "No. Any corporate group rules it out"
@@ -35704,7 +35708,7 @@
   "no": [
    null,
    "It must not belong to a group with turnover above ₹300 crore.",
-   "No amount is allowed here.",
+   "That isn't the limit. An angel fund can put up to ₹25 crore in one company.",
    "Only groups above ₹300 crore turnover do."
   ],
   "cite": "AIF Regs 2012, Reg 19F(1)",
@@ -37106,14 +37110,14 @@
    ],
    [
     "In favour",
-    "72 per cent by value"
+    "80 per cent by value"
    ]
   ],
   "q": "Must it keep valuing every six months?",
   "opts": [
    "No. Two-thirds is enough",
    "Yes. Six months can never change",
-   "Yes. It needs 75 per cent in favour",
+   "No. 75 per cent in favour is enough",
    "No. The manager can decide"
   ],
   "ans": 2,
@@ -37989,7 +37993,7 @@
  {
   "d": 2,
   "ref": "MFU/REG/108",
-  "title": "The late annual fee",
+  "title": "The annual fee",
   "facts": [
    [
     "Mutual fund",
@@ -37997,7 +38001,7 @@
    ],
    [
     "Annual fee",
-    "Paid on 25 April"
+    "Paid on 10 April"
    ],
    [
     "Officer",
@@ -38007,7 +38011,7 @@
   "q": "Was the fee late?",
   "opts": [
    "No. It had until 30 April",
-   "Yes. It was due before 15 April",
+   "No. It was due before 15 April",
    "Yes. It was due on 1 April",
    "No. It is due by 30 June"
   ],
@@ -38017,7 +38021,7 @@
    "The date is before 15 April.",
    null,
    "The rule gives until just before 15 April.",
-   "SEBI may accept late fees for two months, but that is still late."
+   "SEBI may accept late fees for two months, but those still count as late."
   ],
   "cite": "MF Regs 2026, Reg 4, Explanation",
   "ch": "MF",
@@ -38075,7 +38079,7 @@
  {
   "d": 2,
   "ref": "MFU/REG/110",
-  "title": "The ₹40 crore manager",
+  "title": "The ₹60 crore manager",
   "facts": [
    [
     "Asset management company",
@@ -38083,7 +38087,7 @@
    ],
    [
     "Net worth",
-    "₹40 crore"
+    "₹60 crore"
    ],
    [
     "Schemes",
@@ -38093,7 +38097,7 @@
   "q": "Does it need more net worth?",
   "opts": [
    "No. ₹35 crore is enough",
-   "Yes. It needs at least ₹50 crore",
+   "No. It needs at least ₹50 crore",
    "Yes. It needs at least ₹150 crore",
    "No, while it is profitable"
   ],
@@ -38169,7 +38173,7 @@
    ],
    [
     "Wants to buy",
-    "12 per cent of Mutual Fund B's asset manager"
+    "8 per cent of Mutual Fund B's asset manager"
    ],
    [
     "Board seat",
@@ -38178,7 +38182,7 @@
   ],
   "q": "Can the sponsor buy the stake?",
   "opts": [
-   "No. That is too much",
+   "Yes. Less than 10 per cent is allowed",
    "Yes, as it takes no board seat",
    "Yes, up to 25 per cent",
    "No. It can't own a single share"
@@ -41385,7 +41389,7 @@
    ],
    [
     "Base expense ratio",
-    "2.25 per cent"
+    "2.05 per cent"
    ]
   ],
   "q": "Is the ratio within the limit?",
@@ -41393,7 +41397,7 @@
    "Yes. The limit is 2.25 per cent",
    "No. The limit is 1.85 per cent",
    "Yes. The limit is 2.50 per cent",
-   "No. The limit is 2.10 per cent"
+   "Yes. The limit is 2.10 per cent"
   ],
   "ans": 3,
   "why": "On the first ₹500 crore of net assets, the base limit is 2.10 per cent for equity schemes and 1.85 per cent for others.",
@@ -41721,7 +41725,7 @@
    ],
    [
     "Today",
-    "30 March"
+    "20 March"
    ],
    [
     "Asset manager",
@@ -41731,7 +41735,7 @@
   "q": "Is the asset manager late?",
   "opts": [
    "No. It has 30 calendar days",
-   "Yes. It had 21 calendar days",
+   "No. It has 21 calendar days",
    "No. It has 21 working days",
    "Yes. It had 7 calendar days"
   ],
@@ -42280,17 +42284,17 @@
    ],
    [
     "Written record",
-    "\"Bought\""
+    "\"Bought on 4 June\""
    ],
    [
     "Reasons given",
-    "None"
+    "Two pages of detailed reasons"
    ]
   ],
   "q": "Does the record need more?",
   "opts": [
    "No. The trade itself is recorded",
-   "Yes. The reasons are missing",
+   "No. The reasons are written down",
    "No, for trades under ₹50 crore",
    "Yes. The trustees must sign it"
   ],
@@ -42757,13 +42761,13 @@
    ],
    [
     "Today",
-    "10 July"
+    "25 June"
    ]
   ],
   "q": "Is the applicant late?",
   "opts": [
    "No. It has sixty calendar days",
-   "Yes. It had thirty days",
+   "No. It has thirty days",
    "No. It has three months",
    "Yes. It had seven calendar days"
   ],
@@ -43358,13 +43362,13 @@
    ],
    [
     "Today",
-    "15 October"
+    "15 September"
    ]
   ],
   "q": "Is the update late?",
   "opts": [
    "No. It has twelve months",
-   "Yes. It was due within six months",
+   "No. It has six months, until 30 September",
    "No. It is updated every three years",
    "Yes. It was due within one month"
   ],
@@ -43909,11 +43913,11 @@
   "facts": [
    [
     "Manager",
-    "Checks investment limits by hand each month"
+    "Checks investment limits through its software"
    ],
    [
     "System alerts",
-    "None"
+    "On for every limit"
    ],
    [
     "Clients",
@@ -43923,7 +43927,7 @@
   "q": "Does it need more than that?",
   "opts": [
    "No. Monthly checks are enough",
-   "Yes. It needs an alert system",
+   "No. An alert system is what is asked for",
    "No, for under 500 clients",
    "Yes. The custodian must do it"
   ],
@@ -44377,7 +44381,7 @@
  {
   "d": 2,
   "ref": "PMS/WTH/150",
-  "title": "Starting again below the line",
+  "title": "Starting again at renewal",
   "facts": [
    [
     "Client",
@@ -44389,15 +44393,15 @@
    ],
    [
     "Portfolio",
-    "Now worth ₹35 lakh"
+    "Now worth ₹55 lakh"
    ]
   ],
   "q": "Can it simply be renewed?",
   "opts": [
    "Yes. The first ₹50 lakh counts",
    "Yes, for one more year",
-   "No. A renewal counts as new money",
-   "No. The client must join a mutual fund"
+   "Yes. It is above the ₹50 lakh minimum",
+   "No. A renewal needs ₹1 crore"
   ],
   "ans": 2,
   "why": "Renewing on maturity counts as a fresh investment, so the ₹50 lakh minimum applies again.",
@@ -44405,7 +44409,7 @@
    "On renewal the minimum is tested afresh.",
    "No grace is given.",
    null,
-   "They can top up to ₹50 lakh."
+   "The minimum is ₹50 lakh."
   ],
   "cite": "PMS Regs 2026, Reg 16(6)",
   "ch": "PMS",
@@ -44600,7 +44604,7 @@
    ],
    [
     "Today",
-    "1 October"
+    "20 August"
    ],
    [
     "Manager",
@@ -44611,7 +44615,7 @@
   "opts": [
    "No. It has six months",
    "No. It has a full year",
-   "Yes. It had two months",
+   "No. It has two months",
    "Yes. It had two weeks"
   ],
   "ans": 2,
@@ -45378,18 +45382,18 @@
    ],
    [
     "Indirect foreign holding",
-    "12 per cent"
+    "7 per cent"
    ]
   ],
   "q": "Is it within its limit?",
   "opts": [
    "Yes. Direct holding is only 40 per cent",
    "Yes. Only the larger figure counts",
-   "No. The two are added together",
+   "Yes. The two add up to 47 per cent",
    "No. Any indirect holding is banned"
   ],
   "ans": 2,
-  "why": "A sectoral cap covers direct and indirect foreign investment together. Here that is 52 per cent.",
+  "why": "A sectoral cap covers direct and indirect foreign investment together. Here that is 47 per cent.",
   "no": [
    "Indirect foreign holding counts too.",
    "They are added.",
@@ -46355,7 +46359,7 @@
  {
   "d": 2,
   "ref": "FDI/RIG/130",
-  "title": "Rights at a discount to locals",
+  "title": "Two prices for one rights issue",
   "facts": [
    [
     "Unlisted Indian company",
@@ -46367,15 +46371,15 @@
    ],
    [
     "Price to foreign holders",
-    "₹120"
+    "₹160"
    ]
   ],
-  "q": "Must foreign holders pay more than ₹120?",
+  "q": "Must foreign holders pay more than ₹160?",
   "opts": [
    "No. The company sets the price",
-   "Yes. Foreigners can't pay less",
+   "No. It isn't below what residents pay",
    "No, if the board approves",
-   "No. Rights issues exclude foreigners"
+   "Yes. It has to be 10 per cent above residents"
   ],
   "ans": 1,
   "why": "In an unlisted company, foreign holders can't be offered rights at a lower price than residents.",
@@ -46383,7 +46387,7 @@
    "Not below what residents pay.",
    null,
    "The board can't allow it.",
-   "They can take part."
+   "No such margin is asked for."
   ],
   "cite": "RBI Foreign Investment MD, para 6.12.1",
   "ch": "FDI",
@@ -47141,7 +47145,7 @@
    ],
    [
     "Valued by",
-    "A chartered accountant"
+    "A SEBI-registered merchant banker"
    ]
   ],
   "q": "Does the swap need a different valuer?",
@@ -47149,7 +47153,7 @@
    "No, as the value is small",
    "No. Any accountant can do it",
    "Yes. RBI must do the valuation",
-   "Yes. It needs a merchant banker"
+   "No. A merchant banker can value it"
   ],
   "ans": 3,
   "why": "Every swap, whatever its size, is valued by a SEBI-registered merchant banker or a regulated investment banker abroad.",
@@ -47739,17 +47743,17 @@
    ],
    [
     "Form DI to RBI",
-    "Filed"
+    "Filed on 10 June"
    ],
    [
     "DPIIT",
-    "Not told"
+    "Told on 12 June"
    ]
   ],
   "q": "Is anything missing?",
   "opts": [
    "No. Form DI covers everyone",
-   "Yes. DPIIT must be told too",
+   "No. RBI and DPIIT have both been told",
    "Yes. SEBI must be told as well",
    "No, if the amount is small"
   ],
@@ -50534,7 +50538,7 @@
    ],
    [
     "\"General corporate purposes\"",
-    "₹120 crore"
+    "₹90 crore"
    ],
    [
     "Rest",
@@ -50543,7 +50547,7 @@
   ],
   "q": "Is the general purposes amount allowed?",
   "opts": [
-   "No. The most is ₹100 crore",
+   "Yes. The most is ₹100 crore",
    "Yes. The limit is half the issue",
    "Yes. It only needs to be disclosed",
    "No. General purposes aren't allowed at all"
@@ -50710,7 +50714,7 @@
    ],
    [
     "Wants to sell",
-    "12% of the company"
+    "9% of the company"
    ]
   ],
   "q": "Is that within the limit?",
@@ -50718,7 +50722,7 @@
    "Yes. Small holders can sell it all",
    "No. It can sell 7%, half its stake",
    "Yes, if it is a registered fund",
-   "No. It can sell 10% of the company"
+   "Yes. It can sell 10% of the company"
   ],
   "ans": 3,
   "why": "On this route a holder of less than 20 per cent can sell shares equal to at most 10 per cent of the pre-issue capital.",
@@ -51222,7 +51226,7 @@
    ],
    [
     "Banker wants to close comments",
-    "After 10 days"
+    "After 25 days"
    ],
    [
     "Reason",
@@ -51232,7 +51236,7 @@
   "q": "Must comments stay open for longer?",
   "opts": [
    "No. No one has commented",
-   "Yes. It is at least 21 days",
+   "No. The minimum is 21 days",
    "No, if SEBI agrees by email",
    "Yes. The public gets 60 days"
   ],
@@ -51566,7 +51570,7 @@
    ],
    [
     "Price for retail",
-    "₹430"
+    "₹460"
    ],
    [
     "Issuer",
@@ -51578,7 +51582,7 @@
    "Yes. Any retail discount is fine",
    "No. Everyone must pay one price",
    "No. The retail price can't be under ₹475",
-   "No. The retail price can't be under ₹450"
+   "Yes. The retail price can go down to ₹450"
   ],
   "ans": 3,
   "why": "Retail investors and eligible employees can be offered a price up to 10 per cent lower than others.",
@@ -52031,7 +52035,7 @@
  {
   "d": 3,
   "ref": "IPO/ALC/147",
-  "title": "Too few allottees",
+  "title": "Enough allottees?",
   "facts": [
    [
     "Money raised",
@@ -52039,7 +52043,7 @@
    ],
    [
     "Prospective allottees",
-    "700"
+    "1,200"
    ],
    [
     "Issue",
@@ -52051,7 +52055,7 @@
    "Yes. The issue is fully covered",
    "Yes. The minimum is 200",
    "No. It needs at least 5,000 allottees",
-   "No. It needs at least 1,000 allottees"
+   "Yes. It needs at least 1,000 allottees"
   ],
   "ans": 3,
   "why": "A main board public issue can't be allotted if there would be fewer than 1,000 allottees.",
@@ -52078,7 +52082,7 @@
   "facts": [
    [
     "Issuer plans",
-    "A minimum application of ₹25,000"
+    "A minimum application of ₹14,000"
    ],
    [
     "Issue",
@@ -52092,7 +52096,7 @@
   "q": "Must the issuer change the minimum?",
   "opts": [
    "No. The issuer sets the minimum",
-   "Yes. It must be ₹10,000 to ₹15,000",
+   "No. ₹10,000 to ₹15,000 is allowed",
    "Yes. It must be above ₹2 lakh",
    "Yes. There can be no minimum"
   ],
@@ -52164,7 +52168,7 @@
   "facts": [
    [
     "Fresh issue",
-    "₹350 crore"
+    "₹80 crore"
    ],
    [
     "Issuer",
@@ -52178,16 +52182,16 @@
   "q": "Is the auditor enough?",
   "opts": [
    "Yes. Auditors check the accounts anyway",
-   "No. A rating agency must monitor it",
+   "Yes. An agency is needed only above ₹100 crore",
    "No. SEBI monitors it directly",
    "Yes. Monitoring starts at ₹500 crore"
   ],
   "ans": 1,
   "why": "Above ₹100 crore, leaving out the offer for sale, a SEBI-registered rating agency must monitor how the money is used.",
   "no": [
-   "A separate monitoring agency is needed.",
+   "That isn't why. The size of the fresh issue decides.",
    null,
-   "The issuer must appoint an agency.",
+   "SEBI doesn't do this. Above ₹100 crore, an agency does.",
    "It starts above ₹100 crore."
   ],
   "cite": "ICDR Regs 2018, Reg 41(1)",
@@ -52762,11 +52766,11 @@
  {
   "d": 2,
   "ref": "IPO/SME/164",
-  "title": "Too big for the SME board",
+  "title": "Right for the SME board?",
   "facts": [
    [
     "Paid-up capital after the issue",
-    "₹32 crore"
+    "₹22 crore"
    ],
    [
     "Plan",
@@ -52781,7 +52785,7 @@
   "opts": [
    "No. The issuer decides what it is",
    "No, if profits are small",
-   "Yes. The ceiling is ₹25 crore",
+   "No. The ceiling is ₹25 crore",
    "Yes. The ceiling is ₹10 crore"
   ],
   "ans": 2,
@@ -52805,7 +52809,7 @@
  {
   "d": 2,
   "ref": "IPO/SME/165",
-  "title": "A small bid in an SME issue",
+  "title": "A bid in an SME issue",
   "facts": [
    [
     "Issue",
@@ -52813,18 +52817,18 @@
    ],
    [
     "Investor wants to apply for",
-    "₹1 lakh"
+    "Two lots, worth ₹2.5 lakh"
    ],
    [
     "Broker",
-    "\"That's within the retail limit\""
+    "\"That's over the retail limit\""
    ]
   ],
   "q": "Is the bid too small?",
   "opts": [
    "No. It is a retail bid",
    "No. The minimum is ₹15,000",
-   "Yes. The minimum is above ₹2 lakh",
+   "No. The minimum is above ₹2 lakh",
    "Yes. The minimum is ₹10 lakh"
   ],
   "ans": 2,
@@ -52934,7 +52938,7 @@
  {
   "d": 3,
   "ref": "IPO/SME/168",
-  "title": "Mostly an exit",
+  "title": "Partly an exit",
   "facts": [
    [
     "SME issue",
@@ -52942,17 +52946,17 @@
    ],
    [
     "Offer for sale part",
-    "₹20 crore"
+    "₹8 crore"
    ],
    [
     "Fresh issue part",
-    "₹30 crore"
+    "₹42 crore"
    ]
   ],
   "q": "Is the offer for sale part too big?",
   "opts": [
    "No. The fresh part is larger",
-   "Yes. The most is ₹10 crore",
+   "No. The most is ₹10 crore",
    "No. The most is half the issue",
    "Yes. No offer for sale is allowed"
   ],
@@ -53450,7 +53454,7 @@
  {
   "d": 3,
   "ref": "IPO/QIP/180",
-  "title": "One big buyer",
+  "title": "Two big buyers",
   "facts": [
    [
     "QIP size",
@@ -53458,7 +53462,7 @@
    ],
    [
     "Planned allotment",
-    "₹140 crore to one fund, ₹60 crore to another"
+    "₹100 crore to one fund, ₹100 crore to another"
    ],
    [
     "Allottees",
@@ -53469,13 +53473,13 @@
   "opts": [
    "No. Two allottees are enough",
    "Yes. It needs five allottees",
-   "Yes. Half is the most for one",
+   "No. Half is the most for one",
    "No, if shareholders approve"
   ],
   "ans": 2,
   "why": "A QIP of up to ₹250 crore needs at least two allottees, and none can get more than 50 per cent.",
   "no": [
-   "The number is fine. The share isn't.",
+   "The number is one test. The share is another.",
    "Five are needed above ₹250 crore.",
    null,
    "The limit still applies."
@@ -53665,7 +53669,7 @@
  {
   "d": 3,
   "ref": "IPO/PRF/185",
-  "title": "Sold last month, wants in now",
+  "title": "Sold five months ago, wants in now",
   "facts": [
    [
     "Investor",
@@ -53673,7 +53677,7 @@
    ],
    [
     "Sold",
-    "Some of the issuer's shares 20 trading days before the relevant date"
+    "Some of the issuer's shares 100 trading days before the relevant date"
    ],
    [
     "Now wants",
@@ -53684,7 +53688,7 @@
   "opts": [
    "No. It isn't a promoter",
    "No, if it sold at a loss",
-   "Yes. It sold within 90 trading days",
+   "No. It sold more than 90 trading days before",
    "Yes. Past sellers are barred for good"
   ],
   "ans": 2,
@@ -55264,26 +55268,26 @@
   "facts": [
    [
     "On exchange one",
-    "USD 3 million, dollar-rupee"
+    "USD 2 million, dollar-rupee"
    ],
    [
     "On exchange two",
-    "USD 3 million, euro-rupee"
+    "USD 2 million, euro-rupee"
    ],
    [
     "Indian securities held",
     "None"
    ]
   ],
-  "q": "Is each position fine on its own?",
+  "q": "Are the two positions within the limit?",
   "opts": [
-   "No. Together they exceed USD 5 million",
+   "Yes. Together they stay within USD 5 million",
    "Yes. Each exchange has its own limit",
    "Yes. Each currency pair has its own limit",
    "No. FPIs can only use one exchange"
   ],
   "ans": 0,
-  "why": "The USD 5 million limit covers all rupee pairs on all exchanges together. This FPI has USD 6 million.",
+  "why": "The USD 5 million limit covers all rupee pairs on all exchanges together. This FPI has USD 4 million.",
   "no": [
    null,
    "All exchanges are added together.",
@@ -55303,7 +55307,7 @@
  {
   "d": 3,
   "ref": "INV/CUR/724",
-  "title": "A big short in the dollar-rupee pair",
+  "title": "A short in the dollar-rupee pair",
   "facts": [
    [
     "FPI",
@@ -55311,7 +55315,7 @@
    ],
    [
     "Wants",
-    "A USD 12 million short position in rupee pairs"
+    "A USD 4 million short position in rupee pairs"
    ],
    [
     "Reason given",
@@ -55322,15 +55326,15 @@
   "opts": [
    "No. Its shares cover the position",
    "No, if it tells its custodian",
-   "No. The limit is USD 80 million",
-   "Yes. Short positions stop at USD 5 million"
+   "Yes. An FPI can't go short in rupee pairs",
+   "No. Short positions can go up to USD 5 million"
   ],
   "ans": 3,
   "why": "An FPI's short positions in rupee pairs can't exceed USD 5 million. Having Indian securities lets it go further long, not short.",
   "no": [
    "Underlying shares help only with long positions.",
    "Telling the custodian doesn't lift the cap.",
-   "Holdings don't raise the short limit.",
+   "It can, up to USD 5 million.",
    null
   ],
   "cite": "SEBI circular 5 Nov 2026 (currency derivatives limits), HO/(561)2026-MRD-POD2/I/25177/2026, para 5.3.3.2",
