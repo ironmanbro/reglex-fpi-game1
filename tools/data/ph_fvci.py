@@ -1111,6 +1111,393 @@ Q Is the desk right?
 - No. It can wait until the next renewal :: It is told when it happens, in the set time.
 - Yes. Every sale of a share is told :: It is material changes.
 W A material direct or indirect change in structure, ownership or control is told to SEBI and the DDP.
+%=FVC/PHD/309
+@3|2|T|Government money, other country
+F Applicant = Foreign government's fund ; Home regulator = No IOSCO or SEBI agreement ; Its country = Not approved by the Government of India
+Q Does being a government fund carry it through?
++ No. Its country has to be approved
+- No. Government funds can't be FVCIs :: They can, if they pass the test.
+- Yes. Government money is always eligible :: Only from a country India has approved, or with an agreement in place.
+- Yes, if it invests over ₹100 crore :: The amount doesn't matter.
+W Without an agreement, a Government related investor is eligible only if its country is approved by the Government of India.
+%=FVC/PHD/312
+@3|2|T|The auditor's address
+F Applicant = Foreign fund, clean record ; Its beneficial owners = Clean, live in eligible countries ; Its auditor = Based in a country under FATF counter measures
+Q Does the auditor's country fail it on this check?
++ No. The check is on the fund and its owners
+- No. The check is on the fund alone :: Its beneficial owners are checked too.
+- Yes. Everyone who works for the fund is checked :: This condition names the applicant and its beneficial owners.
+- Yes, unless the auditor is replaced :: The auditor isn't covered by this condition.
+W Sanctions and high-risk country checks cover the applicant and its beneficial owners.
+%=FVC/PHD/315
+@3|2|T|Nothing more was asked
+F Application received = 1 September ; Extra papers asked for = None ; DDP decides = 6 October
+Q Was the DDP late?
++ Yes. It had until 1 October
+- Yes. It had until 15 September :: It has 30 days, not two weeks.
+- No. It had until 31 October :: That is 60 days. It has 30.
+- No. There is no time limit :: There is one: 30 days.
+W With nothing more asked for, the 30 days run from the application.
+%=FVC/PHD/316
+@3|1|T|A refusal on the merits
+F Application = Complete, fee paid ; Reason for refusal = "Not eligible" ; Request to SEBI = Sent ten days after the letter came
+Q Can SEBI reconsider this one?
++ Yes. The reason isn't technical
+- Yes. SEBI looks at every refusal :: Not those for missing papers or an unpaid fee.
+- No. The DDP's decision is final :: An applicant can ask SEBI to reconsider.
+- No. It had only seven days to ask :: It had 30 days.
+W SEBI can reconsider a refusal, except one for technical reasons such as missing papers or an unpaid fee.
+%=FVC/PHD/317
+@3|2|T|Six weeks to think
+F Refusal letter dated = 1 June ; Received = 8 June ; Request to SEBI sent = 20 July
+Q Was the request too late?
++ Yes. It had until 8 July
+- Yes. It had until 1 July :: The days run from receiving the letter, not from its date.
+- No. It had until 7 August :: That is 60 days. It has 30.
+- No. It had until 6 September :: That is 90 days. It has 30.
+W The applicant has 30 days from receiving the refusal.
+%=FVC/PHD/318
+@2|1|T|Heard, but not fixed
+F Application = One form is wrong ; DDP = Heard the applicant and gave it two weeks to fix the form ; Applicant = Did nothing ; DDP then = Refused, with reasons in writing
+Q Did the DDP skip a step?
++ No. The applicant had its chance
+- No. A hearing is only a courtesy :: It is required before a refusal.
+- Yes. It has to give a second chance :: One reasonable chance is what the rule asks for.
+- Yes. SEBI has to approve the refusal :: The DDP decides on its own.
+W Before a refusal, the applicant gets a hearing and time to remove the defect.
+%=FVC/PHD/322
+@3|2|T|Ten days into year six
+F Certificate granted = 1 July 2025 ; Holder = Ordinary FVCI ; Renewal fee paid = 10 July 2030
+Q Was the fee late?
++ Yes. It was due by the end of June 2030
+- Yes. It was due by the end of June 2028 :: That is three years. The block is five.
+- No. It was due by the end of June 2031 :: That is the end of year six. It is paid before year six begins.
+- No. It was due by the end of June 2035 :: That is the end of the second block.
+W The first block ends on 30 June 2030. The fee for the next one is paid before that.
+%=FVC/PHD/323
+@3|1|T|Somebody else's diary
+F Certificate granted = 1 July 2026 ; Holder = Ordinary FVCI, not a SWAGAT-FI ; DDP's diary = "Nothing to pay before June 2036"
+Q Is the diary wrong?
++ Yes. A fee is due by June 2031
+- Yes. A fee is due every year :: It is due for blocks of five years.
+- No. Every FVCI has ten years :: Ten-year blocks are only for a SWAGAT-FI.
+- No. The first renewal is free :: Only some aid agencies are free of fees.
+W Ten-year blocks are for SWAGAT-FIs. Other FVCIs pay for blocks of five years.
+%=FVC/PHD/324
+@3|2|T|Paid this morning
+F FVCI = Registered in 2025 ; Suppose = Its renewal fee was overdue ; This morning = Fee and late fee paid ; Wants = To sell some shares
+Q Does the late payment still block the sale?
++ No. The block ends when the fee is paid
+- No. Only purchases are ever blocked :: For newer FVCIs sales were blocked as well.
+- Yes. It has to wait 30 days more :: There is no waiting time after payment.
+- Yes. SEBI has to lift the block first :: It ends with the payment.
+W For newer FVCIs, buying and selling stop only until the renewal fee is paid.
+%=FVC/PHD/330
+@3|0|T|Two weeks before the change
+F Fee paid and certificate granted = 22 December 2026 ; New fee starts = 6 January 2027 ; DDP = "Collect ₹2,30,000"
+Q Does the new fee apply to this certificate?
++ No. It starts on 6 January 2027
+- No. The new fee is only for renewals :: There is a new registration fee too.
+- Yes. It applies from 1 December 2026 :: It starts on 6 January 2027.
+- Yes. It is charged on all past certificates :: It isn't charged again on certificates already granted.
+W The registration fee of ₹2,30,000 applies from 6 January 2027.
+%=FVC/PHD/331
+@3|1|T|Two blocks
+F FVCI = Ordinary ; Years covered = Six to fifteen ; Fee rate = The one in force from 6 January 2027
+Q How much is paid in renewal fees for these years?
++ ₹18,000
+- ₹9,000 :: That covers five years. These are ten.
+- ₹90,000 :: The fee is for a block, not for each year.
+- ₹4,60,000 :: That uses the registration fee.
+W ₹9,000 for each block of five years, and two blocks.
+%=FVC/PHD/332
+@3|1|T|Forty days late
+F Renewal fee = ₹9,000 ; Paid = 40 days late, in 2028 ; Late fee = ₹500 a day, up to ₹15,000
+Q How much is paid in all?
++ ₹24,000
+- ₹29,000 :: 40 days at ₹500 is ₹20,000, but the late fee stops at ₹15,000.
+- ₹15,000 :: That leaves out the renewal fee.
+- ₹9,500 :: That is one day's late fee.
+W ₹9,000 plus the most the late fee can be, ₹15,000.
+%=FVC/PHD/333
+@3|1|T|Sent on Monday
+F Certificate granted = Tuesday 12 January 2027 ; Fee sent to SEBI = Monday 18 January ; Holidays = Only weekends
+Q Did the DDP send it late?
++ No. It had until 19 January
+- No. It had until 5 February :: The monthly timetable is over. It is five working days.
+- Yes. It had until 14 January :: It has five working days, not two.
+- Yes. It had until 15 January :: Five working days end on 19 January.
+W From 6 January 2027 the fee goes to SEBI within five working days of the certificate.
+%=FVC/PHD/334
+@3|1|T|Nine days in the drawer
+F Renewal fee received by the DDP = Monday 5 April 2027 ; Sent to SEBI = Wednesday 14 April 2027 ; Holidays = Only weekends
+Q Was it sent late?
++ Yes. It had to go by 12 April
+- Yes. It had to go by 6 April :: The DDP has five working days, not one.
+- No. It had to go by 19 April :: That is ten working days. It has five.
+- No. It had to go by 5 May :: The fees no longer go month by month.
+W Renewal and late fees go to SEBI within five working days of the DDP receiving them.
+%=FVC/PHD/335
+@3|1|T|An aid agency without the letter
+F Applicant = International aid agency ; Tax privileges from the Central Government = None ; It says = "We work for the public good"
+Q Is it free of FVCI fees?
++ No. It needs those tax privileges
+- No. Nobody is free of the fees :: Aid agencies with the tax privileges are.
+- Yes. Every aid agency is free of them :: Only those given tax privileges.
+- Yes, for the first five years :: There is no such relief.
+W Only aid agencies given tax privileges by the Central Government are exempt.
+%=FVC/PHD/336
+@3|1|T|In the right order
+F FVCI = Asks its DDP to accept its surrender ; SEBI's approval = Came on Tuesday ; DDP = Accepts on Wednesday
+Q Did the DDP act too early?
++ No. SEBI had already approved
+- No. The DDP needs no approval :: It accepts only after SEBI approves.
+- Yes. It has to wait 30 days :: There is no such wait.
+- Yes. RBI has to approve as well :: This rule asks for SEBI's approval.
+W The DDP accepts a surrender after getting SEBI's approval.
+%=FVC/PHD/339
+@3|0|T|Two holding companies
+F Company A = Core investment company, holds infrastructure companies ; Company B = Core investment company, holds retail chains ; Both = Unlisted and Indian
+Q Which can be a venture capital undertaking?
++ Only company A
+- Only company B :: The exception is for the infrastructure sector.
+- Both, as both are core investment companies :: Only those in the infrastructure sector.
+- Neither, as finance companies are shut out :: Core investment companies in infrastructure are let in.
+W Finance companies are out, except core investment companies in infrastructure, and asset and infrastructure finance companies.
+%=FVC/PHD/340
+@3|1|T|The jeweller who lends
+F Company = Unlisted and Indian ; Its business now = Loans against gold ; It says = "We are really a technology company"
+Q Does the gold financing bar shut it out?
++ Yes. Lending against gold is its business
+- Yes. Any link with gold is enough :: The bar is on gold financing.
+- No. It uses technology to do it :: What counts is that it finances against gold.
+- No. The bar is for listed companies :: It is part of the test for unlisted ones.
+W The bar is on gold financing, whatever the company calls itself.
+%=FVC/PHD/341
+@3|1|T|What is in a name?
+F Fund's name = "Bharat Venture Fund" ; Registered as = Category II AIF ; 1996 rules = Never registered under them
+Q Is it a venture capital fund under the FVCI rules?
++ No. It is in the wrong category
+- No. No AIF is a venture capital fund :: Category I funds in the venture capital sub-category are.
+- Yes. Its name says so :: The registration counts, not the name.
+- Yes. Every AIF is one :: Only those in one sub-category of Category I.
+W It has to be a fund under the 1996 rules, or an AIF in the venture capital sub-category of Category I.
+%=FVC/PHD/347
+@3|1|T|Three years to go
+F FVCI = Not a SWAGAT-FI ; Life cycle = Three more years ; In unlisted equity = 55 per cent
+Q Has it broken the 66.67 per cent rule?
++ No. It has until its life cycle ends
+- No. 55 per cent is more than half :: It needs 66.67 per cent in the end.
+- Yes. The split is checked every year :: It has to be reached by the end of the life cycle.
+- Yes. It had two years from registration :: The date is the end of the life cycle.
+W The split has to be reached by the end of the fund's life cycle.
+%=FVC/PHD/348
+@3|2|T|A trusted investor keeps quiet
+F SWAGAT-FI = Registered as an FVCI ; Investment strategy = Not sent to SEBI ; It says = "The investment conditions don't apply to us"
+Q Is it right?
++ No. Only the two percentages fall away
+- No. All the conditions apply to it in full :: The two percentages don't.
+- Yes. A SWAGAT-FI is free of all the conditions :: Only the 66.67 and 33.33 per cent limits don't apply.
+- Yes, for its first ten years :: There is no such period.
+W A SWAGAT-FI still discloses its strategy. Only the percentage limits don't apply.
+%=FVC/PHD/352
+@3|1|T|A company with a life of its own
+F FVCI = Wants to use an old trading company as its vehicle ; The company = Set up years ago to trade in cloth, and still does ; Desk = "Any company can be a vehicle"
+Q Is it the kind of vehicle the rule means?
++ No. It wasn't created for such investments
+- No. Vehicles are never allowed :: Those created for these investments are.
+- Yes. Any company can be a vehicle :: It has to be created for the purpose.
+- Yes, if it is unlisted :: Being unlisted isn't the test.
+W The rule covers special purpose vehicles created to facilitate investment under these regulations.
+%=FVC/PHD/353
+@3|1|T|All of it in one fund
+F FVCI = Wants to put all its money into one fund ; Fund = Category I AIF ; Junior = "It has to spread its money"
+Q Can it put everything in this fund?
++ Yes. One fund can take it all
+- Yes, if it keeps a third outside :: It may invest all of its committed money there.
+- No. It has to spread it over three funds :: One fund is allowed.
+- No. RBI's list has no Category I AIFs :: It names them.
+W SEBI lets an FVCI put all its committed money in one fund, and RBI's list names Category I AIFs.
+%=FVC/PHD/365
+@3|1|T|The same start-up, this time shares
+F Start-up's sector = Foreign holding capped at 49 per cent ; FVCI wants = New shares, taking foreign holding to 52 per cent ; It says = "Start-ups are open in every sector"
+Q Does the cap stop this purchase?
++ Yes. Caps apply when it buys shares
+- Yes. FVCIs can't buy start-up shares :: They can, within the cap.
+- No. Start-ups have no caps :: The sector is open, but the cap still applies to shares.
+- No. FVCI money isn't counted :: It is, when it goes into equity instruments.
+W An FVCI can buy into a start-up in any sector, but for equity instruments the caps apply.
+%=FVC/PHD/366
+@3|1|T|A sector on the automatic route
+F Company = Unlisted, in the infrastructure sector ; Its sub-sector = 100 per cent, automatic route ; FVCI = Wants to buy shares
+Q Does it need Government approval for the sector?
++ No. The route here is automatic
+- No. An FVCI never needs it :: It does where the entry route asks for it.
+- Yes. Infrastructure always needs it :: Here the route is automatic.
+- Yes. Foreign venture money always needs it :: It follows the entry route of the sector.
+W FVCI purchases of equity follow the entry route of the sector, and here that is automatic.
+%=FVC/PHD/371
+@3|1|T|The rupee account
+F FVCI needs = An account for its Indian deals ; Opens = A special non-resident rupee account with its designated bank ; Junior = "It has to be in foreign currency"
+Q Is this a right kind of account?
++ Yes. Rupee or foreign currency will do
+- Yes. Any account in India will do :: Only these two kinds are named.
+- No. It has to be in foreign currency :: The special rupee account is allowed as well.
+- No. It has to be an NRE account :: That is for non-resident Indians.
+W An FVCI uses a special non-resident rupee account or a foreign currency account with its designated bank.
+%=FVC/PHD/372
+@3|1|T|A scheduled bank, but
+F FVCI picks = A large scheduled bank ; RBI's authorisation to act as banker to FVCIs = Not given ; FVCI = "It is a scheduled bank, so it is fine"
+Q Can it be the designated bank?
++ No. It needs RBI's authorisation too
+- No. It has to be a foreign bank :: It is a scheduled bank in India.
+- Yes. Any scheduled bank can be one :: It also has to be authorised by RBI for this.
+- Yes, if SEBI doesn't object :: The authorisation comes from RBI.
+W The designated bank is a scheduled bank authorised by RBI to act as banker to the FVCI.
+%=FVC/PHD/373
+@3|2|T|The right use
+F Investor = Registered as an FVCI and as an FPI ; Foreign currency account = Opened for FVCI deals ; Pays from it = For unlisted shares bought as an FVCI
+Q Is this use of the account all right?
++ Yes. It is an FVCI deal
+- Yes. It can be used for any deal in India :: It is only for FVCI transactions.
+- No. Shares are paid for in cash only :: They are paid for through banking channels or these accounts.
+- No. An FPI can't keep such an account :: It holds the account as an FVCI.
+W The foreign currency account is used only for FVCI transactions, and this is one.
+%=FVC/PHD/375
+@3|1|T|Tax first, then abroad
+F FVCI = Sold shares for ₹40 crore ; Tax of ₹3 crore = Paid ; Wants = To send ₹37 crore abroad
+Q Can the bank send it?
++ Yes. Proceeds after tax can go abroad
+- Yes. It could have sent all ₹40 crore :: Only the amount net of taxes can go.
+- No. The money has to stay for a year :: There is no such wait.
+- No. It has to go to the rupee account first :: It can go abroad directly.
+W Sale and maturity proceeds can go abroad net of taxes, or be credited to the FVCI's account.
+%=FVC/PHD/379
+@3|1|T|Two at the same depository
+F FVCI = Has one demat account at depository A, as an FVCI ; Asks for = A second one at depository A, as an FVCI ; Reason = "One for each fund manager"
+Q Does the one-account rule stop this?
++ Yes. It is one per depository
+- Yes. It is one in the whole country :: It could have one at another depository.
+- No. It is two per depository :: It is one.
+- No. A good reason is enough :: The rule has no such exception.
+W The DDP checks that no other FVCI account is held at that same depository.
+%=FVC/PHD/380
+@3|0|T|Only the address moved
+F Change = The fund moved to a new office in the same city ; Owners and control = Unchanged ; Structure = Unchanged
+Q Does this change call for a new eligibility check?
++ No. Structure and control are the same
+- No. A check is made only once :: It is made again when ownership or control changes.
+- Yes. Every change calls for one :: The rule names changes in structure, constitution, ownership or control.
+- Yes, if the move is within a year :: The timing makes no difference.
+W The DDP re-assesses eligibility on a change in structure or constitution, or in ownership or control.
+%=FVC/PHD/381
+@3|1|T|A wall in between
+F Bank = Is both DDP and lender ; Registration team = Separate people, separate bosses ; Lending team = Can't see its files
+Q Does this meet the rule on conflicts?
++ Yes. The two activities are kept apart
+- Yes. A bank has no conflicts :: It can. That is why the work is separated.
+- No. A lender can't be a DDP :: It can, if the activities are kept apart.
+- No. The client has to agree in writing :: The rule asks for separation, not consent.
+W Registration work is segregated from the DDP's other activities.
+%=FVC/PHD/383
+@3|0|T|Six years ago
+F FVCI's records = From 2020 ; Today = December 2026 ; Plan = Destroy them to save space
+Q Is it free to destroy them?
++ No. It keeps them for eight years
+- No. It keeps them for ten years :: The FVCI rule says eight.
+- Yes. It keeps them for five years :: The FVCI rule says eight.
+- Yes, as no case is pending :: The eight years run anyway.
+W An FVCI keeps books, records and documents for eight years.
+%=FVC/PHD/384
+@2|1|T|Told in a letter
+F FVCI = Moved its records to a new office ; Told SEBI = By letter, with the address ; SEBI's reply = None so far
+Q Has it done what this rule asks?
++ Yes. It told SEBI in writing
+- Yes. Even a phone call would have done :: It has to be in writing.
+- No. SEBI has to approve the office first :: SEBI has to be told, not asked.
+- No. It has to wait for SEBI's reply :: No reply is needed.
+W The place where records are kept is given to SEBI in writing.
+%=FVC/PHD/393
+@3|1|T|The first time
+F FVCI = Late with one report in 2026 ; Before that = Never late in ten years ; Desk's note = "Repeated defaults"
+Q Is the desk's label right?
++ No. This is a single default
+- No. A late report is never a default :: It is one, but only one.
+- Yes. One default is enough for the label :: The ground is repeated defaults.
+- Yes. A report counts once for each day :: One late report is one default.
+W Cancellation for repeated defaults needs more than one. Other action is still possible.
+%=FVC/PHD/395
+@3|2|T|After the enquiry
+F FVCI = Convicted of fraud abroad ; Enquiry = Held under the Intermediaries Regulations ; Finding = Fraud
+Q Can SEBI cancel the certificate now?
++ Yes. The enquiry has been held
+- Yes. It never needed an enquiry :: It did. No order can come before one.
+- No. A court has to order it :: SEBI makes the order itself.
+- No. The FVCI has to agree first :: Its agreement isn't needed.
+W A penalty or cancellation comes only after an enquiry under the Intermediaries Regulations.
+%=FVC/PHD/399
+@3|2|T|A one-year test
+F Firm = Wants to test a new product live ; Asks = SEBI for relief from some FVCI rules ; Period asked = 12 months
+Q Is the period too long?
++ No. 12 months is the most allowed
+- No. 24 months is the most allowed :: The limit is 12 months.
+- Yes. 6 months is the most allowed :: The limit is 12 months.
+- Yes. SEBI can't relax these rules :: It can, on conditions, for up to 12 months.
+W For the regulatory sandbox SEBI can exempt someone for up to twelve months, on conditions.
+%=FVC/PHD/404
+@2|2|T|The reasons in a letter
+F DDP = Refuses an application ; Chance to fix = Given, not used ; Letter to the applicant = Says no, and lists the reasons
+Q Is the refusal told in the right way?
++ Yes. It is in writing, with the reasons
+- Yes. A call would have done just as well :: The decision has to be in writing.
+- No. SEBI has to sign the letter :: The DDP tells the applicant itself.
+- No. It has to be published as well :: It goes to the applicant.
+W The decision goes to the applicant in writing, with the grounds.
+%=FVC/PHD/408
+@2|0|T|The certificate came on Friday
+F Client = Got its FVCI certificate on Friday ; Order = First purchase, on Monday ; Junior at the DDP = "Stop it for 30 days"
+Q Is the client allowed to invest as an FVCI now?
++ Yes. It is registered
+- Yes. An application would have been enough :: Only registered FVCIs can invest.
+- No. New FVCIs wait 30 days :: There is no such wait.
+- No. SEBI has to clear the first purchase :: The certificate is what counts.
+W The DDP makes sure that only registered FVCIs invest, and this one is.
+%=FVC/PHD/414
+@3|1|T|Asking isn't enough
+F FVCI = Registered in 2023 ; SWAGAT-FI tests = Not met ; It says = "Existing FVCIs can opt in"
+Q Can it have the status?
++ No. It has to meet the tests first
+- No. Only new applicants can have it :: Existing FVCIs can, if they meet the tests.
+- Yes. Any existing FVCI can opt in :: Only one that meets the eligibility tests.
+- Yes, if it pays a higher fee :: Money doesn't replace the tests.
+W An existing FPI or FVCI can opt for SWAGAT-FI status if it meets the eligibility criteria.
+%=FVC/PHD/417
+@3|0|T|Code, no machines
+F Company = Writes software for hospitals ; Hardware = It makes none ; Status = Unlisted, not a start-up
+Q Is its work on the FVCI list?
++ Yes. Software development is named
+- Yes. Any work for hospitals is named :: Hospitals aren't why. Software development is.
+- No. It has to make hardware as well :: The list covers hardware and software development.
+- No. Only start-ups are on the list :: Start-ups have their own rule, for any sector.
+W The list says IT related to hardware and software development.
+%=FVC/PHD/418
+@3|0|T|Goats
+F Company = Goat farm, sold for meat ; Status = Unlisted, not a start-up ; It says = "Poultry is on the list, so we are too"
+Q Is its business on the FVCI list?
++ No. Poultry and dairy are named, goats aren't
+- No. No farm business of any kind is on the list :: Poultry and dairy are.
+- Yes. All animal farming is covered by the word poultry :: Poultry means birds.
+- Yes. Any unlisted Indian company is on the list :: The list names sectors.
+W Dairy and poultry are named. Other farming isn't, unless the company is a start-up.
+%=FVC/PHD/419
+@3|0|T|Selling it, not making it
+F Company = Buys bio-diesel and sells it to truck owners ; Makes = Nothing itself ; Status = Unlisted, not a start-up
+Q Is its business on the FVCI list?
++ No. The list says production
+- No. Fuel of any kind is shut out :: Production of bio-fuels is on the list.
+- Yes. Bio-fuels are on the list :: Their production is. This company only sells.
+- Yes, if it sells nothing else :: Selling isn't production.
+W Production of bio-fuels is on the list. Trading in them isn't named.
 """
 A = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards2.py"))["parse"]
 CASES = A(TEXT, "FVC", "FVC/PHD", 301)

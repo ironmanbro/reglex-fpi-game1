@@ -612,6 +612,420 @@ Q Is there anything to report?
 - Yes, to SEBI, within seven days :: It goes to the exchanges, and faster.
 - No. It is only for sales above 1 per cent :: There is no such threshold.
 W Promoter group transactions between filing and closing are reported to the exchanges within 24 hours.
+%=IPO/PHD/303
+@3|2|T|The smallest anchor on the list
+F Anchor's bid = ₹10 crore ; Exchange = Main board ; Allotment planned = ₹5 crore
+Q Is either figure too small?
++ No. Both are right at the minimum
+- Yes. The allotment has to be ₹10 crore :: ₹10 crore is for the bid. The allotment needs ₹5 crore.
+- Yes. The bid has to be ₹15 crore :: The main board minimum is ₹10 crore.
+- No. The main board sets no minimums :: It sets one for the bid and one for the allotment.
+W On the main board an anchor bids at least ₹10 crore and is allotted at least ₹5 crore.
+%=IPO/PHD/306
+@3|1|T|A bigger anchor book
+F Shares for QIBs = ₹400 crore ; Anchor book planned = ₹260 crore ; Anchors = All say yes
+Q Is the anchor book too large?
++ Yes. It can be ₹240 crore at most
+- Yes. It can be ₹200 crore at most :: The share is 60 per cent, not half.
+- No. It can be ₹300 crore at most :: 60 per cent of ₹400 crore is ₹240 crore.
+- No. The banker sets the size :: The rules set a limit.
+W Up to 60 per cent of the QIB part can go to anchors. 60 per cent of ₹400 crore is ₹240 crore.
+%=IPO/PHD/307
+@2|2|T|Paid on Monday
+F Anchor still owes = The extra ₹12 a share ; Issue closed = Wednesday ; Balance paid = The next Monday
+Q Was the balance late?
++ Yes. It was due by Friday
+- No. It had until the listing day :: The two days run from the close of the issue.
+- No. It had five working days :: It had two days.
+- Yes. It was due on Wednesday itself :: It had two days after the close.
+W The anchor pays the balance within two days of the issue closing.
+%=IPO/PHD/314
+@2|2|T|One lot fewer
+F Bidder = Individual ; Lot = 30 shares at ₹500, or ₹15,000 ; Bid = 13 lots
+Q Is this a retail bid?
++ Yes. It comes to ₹1.95 lakh
+- Yes. Any individual's bid is retail :: Only up to ₹2 lakh.
+- No. Retail stops at ₹1 lakh :: It stops at ₹2 lakh.
+- No. Retail is for one lot only :: A retail bidder can take more lots, within ₹2 lakh.
+W 13 lots cost ₹1.95 lakh, within the retail limit of ₹2 lakh.
+%=IPO/PHD/315
+@2|0|T|Cut-off, filled in by an individual
+F Bidder = Individual ; Bid = ₹1.9 lakh ; Price box = "Cut-off"
+Q Is the price box all right?
++ Yes. A retail individual can use cut-off
+- Yes. Any bidder can use cut-off here :: It is offered to retail individual investors.
+- No. Every bid needs a price in rupees :: Retail individuals can bid at cut-off instead.
+- No. Cut-off is only for institutions :: It is the other way round.
+W Retail individual investors may bid at cut-off instead of naming a price.
+%=IPO/PHD/316
+@2|2|T|The desk that wants it all
+F Bidder = Family trust ; Bid = ₹30 lakh ; Desk = Wants all ₹30 lakh blocked with the bid
+Q Is the desk asking for too much?
++ No. Every applicant pays in full
+- Yes. 10 per cent is enough at this stage :: The entire application money is payable.
+- Yes. Only retail bidders pay in full :: All applicants do.
+- No, but only as it is a trust :: The type of bidder makes no difference.
+W The entire application money is payable as margin by every applicant.
+%=IPO/PHD/317
+@2|1|T|Small, new and registered
+F Bidder = Alternative investment fund ; SEBI registration = Granted last week ; Size = Only ₹25 crore
+Q Is it a QIB?
++ Yes. Registration with SEBI is enough
+- Yes. Any fund is, registered or not :: It has to be registered with SEBI.
+- No. It is too small :: The definition sets no size for these funds.
+- No. It has to be registered for a year :: There is no waiting time.
+W A mutual fund, venture capital fund, AIF or FVCI registered with SEBI is a QIB.
+%=IPO/PHD/318
+@3|1|T|Six days, fifty lakh
+F Money blocked = ₹50 lakh ; Delay beyond the allowed time = 6 days ; Year = 365 days
+Q About how much interest is due?
++ ₹12,300
+- ₹8,200 :: That uses 10 per cent. The rate is 15 per cent.
+- ₹7,50,000 :: That is interest for a whole year.
+- ₹1,23,000 :: That is ten times too much.
+W ₹50 lakh x 15 per cent x 6/365 is about ₹12,300.
+%=IPO/PHD/319
+@2|2|T|A week without holidays
+F Issue closes = Monday ; Rest of the week = All working days ; Listing planned = Friday
+Q Is Friday a day late?
++ Yes. The shares list by Thursday
+- No. The limit is six working days :: That was the old limit. It is now three.
+- No. The limit is four working days :: It is three working days after the close.
+- Yes. The shares list by Wednesday :: Wednesday is T+2. The limit is T+3.
+W T is Monday. Three working days later is Thursday.
+%=IPO/PHD/320
+@3|0|T|The same bids, all new shares
+F Issue = Fresh shares only ; Offer for sale = None ; Bids = 82 per cent of the offer
+Q Does it fail the minimum subscription test?
++ Yes. It needs 90 per cent
+- No. 75 per cent is enough :: The minimum is 90 per cent.
+- No. New shares are left out of the test :: A pure offer for sale is left out, not fresh shares.
+- Yes. It needs 100 per cent :: 90 per cent of the offer is enough for this test.
+W A fresh issue needs bids for at least 90 per cent of the offer.
+%=IPO/PHD/323
+@3|1|T|Four months in all
+F Holder = FVCI ; Bought fully paid convertible preference shares = 1 February 2026 ; Turned into shares = 1 May 2026 ; IPO allotment = 1 June 2026
+Q Are its shares still locked in after the IPO?
++ Yes, until 31 July 2026
+- Yes, until 31 October 2026 :: That counts from the conversion. The earlier holding counts too.
+- Yes, until 30 November 2026 :: That counts from the IPO. For an FVCI the six months run from its purchase.
+- No. FVCIs never have a lock-in :: They need six months from the purchase.
+W Six months run from the purchase on 1 February 2026, counting both securities.
+%=IPO/PHD/326
+@3|2|T|A larger pledge
+F Shares after the issue = 10 crore ; Promoters hold = 2.6 crore ; Of these, pledged to a bank = 80 lakh
+Q Are the promoters short of their 20 per cent?
++ Yes. Only 18 per cent can be counted
+- Yes. They need 26 per cent free :: They need 20 per cent that can be counted.
+- No. They hold 26 per cent :: Pledged shares can't be counted.
+- No, if the bank gives a letter :: Shares pledged with a creditor stay out.
+W Take off the 80 lakh pledged: 1.8 crore of 10 crore is 18 per cent.
+%=IPO/PHD/327
+@3|1|T|The pledge that went bad
+F Shares = Locked in and pledged to a bank ; Borrower = Didn't repay, so the bank took the shares ; Lock-in left = Four months
+Q Can the bank sell them now?
++ No. The lock-in still runs
+- No. A bank can never sell them :: It can once the lock-in is over.
+- Yes. Taking the shares ends the lock-in :: The lock-in goes on after the pledge is invoked.
+- Yes, if it only recovers the loan :: The lock-in has no such exception.
+W After a pledge is invoked the lock-in continues, and the new holder can't transfer the shares until it ends.
+%=IPO/PHD/328
+@3|2|T|The buyer who wants out
+F Buyer = Holds locked-in shares of its own ; Bought = More locked-in shares, three months left ; Plan = Sell those next week
+Q Has the lock-in on the bought shares ended?
++ No. The remaining three months move with them
+- No. It starts again for six months :: Only the remaining time carries over.
+- Yes. A transfer ends the lock-in :: It continues with the buyer.
+- Yes, as the buyer isn't a promoter :: The rest of the lock-in still applies.
+W Locked-in shares can move to another holder of locked-in shares, and the rest of the lock-in moves with them.
+%=IPO/PHD/331
+@2|1|T|Thirteen months
+F Offer for sale by = An early investor ; Fully paid shares bought = 1 June 2025 ; Draft offer document filed = 1 July 2026
+Q Has the investor held them long enough?
++ Yes. It is over a year before the filing
+- Yes. Six months would be enough :: The rule asks for one year.
+- No. It takes two years before the filing :: The rule asks for one year.
+- No. It takes 18 months before the filing :: The rule asks for one year.
+W Shares in an offer for sale must be held for at least one year before the draft offer document is filed.
+%=IPO/PHD/332
+@2|1|T|Five rupees more
+F Floor = ₹250 ; Cap = ₹305 ; Banker = "It is only a little over"
+Q Is the cap too high?
++ Yes. It can be ₹300 at most
+- Yes. It can be ₹275 at most :: The limit is 120 per cent of the floor, not 110.
+- No. It can be ₹312 at most :: That is about 125 per cent. The limit is 120.
+- No. A small excess is allowed :: There is no margin above 120 per cent.
+W The cap may be up to 120 per cent of the floor. 120 per cent of ₹250 is ₹300.
+%=IPO/PHD/333
+@3|1|T|Just wide enough
+F Floor = ₹400 ; Cap = ₹420 ; Question from the board = "Do we have to widen it?"
+Q Is the band too narrow?
++ No. ₹420 is right at the minimum
+- No. Any width is fine :: The cap has to be at least 105 per cent of the floor.
+- Yes. The cap has to be at least ₹440 :: That is 110 per cent. The minimum is 105.
+- Yes. The cap has to be at least ₹480 :: That is 120 per cent, the most it can be.
+W The cap must be at least 105 per cent of the floor. 105 per cent of ₹400 is ₹420.
+%=IPO/PHD/334
+@3|1|T|Two more days
+F Closing day in the document = Wednesday ; Band revised = Tuesday ; New closing day = Friday ; Holidays = Only weekends
+Q Is the extension too short?
++ Yes. It has to run to Monday at least
+- Yes. It has to run to Wednesday at least :: Three working days are added, not five.
+- No. One working day would be enough :: That is for strikes and similar trouble, not a new price band.
+- No. The issuer can choose any day :: A revised band adds at least three working days.
+W A revised band adds at least three working days: Thursday, Friday and Monday.
+%=IPO/PHD/335
+@2|1|T|Ninety rupees off
+F Issue price = ₹800 ; Retail price planned = ₹710 ; Reason = "Small investors deserve a good deal"
+Q Is the discount too big?
++ Yes. The price can't go below ₹720
+- Yes. The price can't go below ₹760 :: The limit is 10 per cent, not 5.
+- No. The price can go down to ₹680 :: That is 15 per cent off. The limit is 10.
+- No. The company can choose any discount :: The rules limit it to 10 per cent.
+W 10 per cent off ₹800 is ₹720, so ₹710 is too low.
+%=IPO/PHD/336
+@3|2|T|One lakh over the line
+F Issue = Main board, book built, ₹1,000 crore ; Non-institutional part = ₹150 crore ; Bidder's application = ₹11 lakh
+Q Which part does this bid compete in?
++ The ₹100 crore for bids above ₹10 lakh
+- The ₹50 crore for bids up to ₹10 lakh :: The bid is over ₹10 lakh.
+- The whole ₹150 crore :: The part is split in two at ₹10 lakh.
+- The QIB part :: The size of a bid doesn't make a QIB.
+W One-third is for bids above ₹2 lakh and up to ₹10 lakh. Two-thirds is for bids above ₹10 lakh.
+%=IPO/PHD/337
+@3|2|T|Eighty crore for retail
+F Company = No profit record, so it uses the QIB-heavy route ; Net offer = ₹800 crore ; Retail quota planned = ₹80 crore
+Q Is the retail quota too large?
++ No. It is right at the limit
+- No. Retail could have ₹280 crore :: That is 35 per cent, for companies on the usual route.
+- Yes. It can be ₹40 crore at most :: The limit is 10 per cent, not 5.
+- Yes. Retail gets nothing on this route :: It can get up to 10 per cent.
+W On this route not more than 10 per cent goes to retail. 10 per cent of ₹800 crore is ₹80 crore.
+%=IPO/PHD/338
+@3|2|T|More lots than bidders
+F Retail shares = 30 lakh ; Lot = 30 shares ; Retail bidders = 80,000, all with valid bids
+Q Can a retail bidder end up with nothing?
++ No. There is a lot for each of them
+- No. Retail bidders always get a lot :: Only as far as the shares go round.
+- Yes. A draw picks the winners :: A draw is needed when there are fewer lots than bidders.
+- Yes. The smallest bids drop out :: Every retail bidder gets at least a lot when there are enough.
+W 30 lakh shares make 1 lakh lots, more than the 80,000 bidders. Each gets at least one lot.
+%=IPO/PHD/339
+@2|1|T|A smaller green shoe
+F Issue = 2 crore shares ; Over-allotment planned = 28 lakh shares ; Banker = "Do we have to cut it?"
+Q Is the over-allotment over the limit?
++ No. It can be 30 lakh at most
+- No. It can be 40 lakh at most :: That is 20 per cent. The limit is 15.
+- Yes. It can be 20 lakh at most :: That is 10 per cent. The limit is 15.
+- Yes. It can be 10 lakh at most :: That is 5 per cent. The limit is 15.
+W 15 per cent of 2 crore is 30 lakh shares.
+%=IPO/PHD/340
+@3|1|T|Still buying on day 24
+F Trading permission = 1 June 2026 ; Stabilising agent = Bought shares on 24 June 2026 ; Junior = "Isn't that too late?"
+Q Was the purchase too late?
++ No. The window is up to 30 days
+- No. The window is up to 60 days :: It is up to 30 days.
+- Yes. The window is up to 15 days :: It is up to 30 days.
+- Yes. The agent buys only on listing day :: Stabilising can go on after that day.
+W Stabilising can run for up to 30 days from trading permission. 24 June is inside it.
+%=IPO/PHD/341
+@3|1|T|Over the weekend
+F Stabilisation period ended = Thursday ; Agent returns the borrowed shares = The following Monday ; Holidays = Only weekends
+Q Is Monday past the last date?
++ No. It is the second working day
+- No. The agent has five working days :: It has two working days at the most.
+- Yes. The last date was Friday :: Friday is the first working day. Two are allowed.
+- Yes. The last date was Saturday :: Working days are counted, and Saturday isn't one here.
+W Borrowed shares go back at once, and at the latest two working days after the period ends.
+%=IPO/PHD/342
+@2|1|T|UPI at six lakh
+F Bidder = Individual ; Bid = ₹6 lakh ; Payment = UPI mandate
+Q Can UPI be used?
++ No. UPI stops at ₹5 lakh
+- No. UPI stops at ₹2 lakh :: The limit for IPO bids is ₹5 lakh.
+- Yes. An individual can use it for any amount :: The limit applies to individuals too.
+- Yes. UPI stops at ₹10 lakh :: The limit is ₹5 lakh.
+W UPI can be used for IPO bids of up to ₹5 lakh.
+%=IPO/PHD/343
+@2|1|T|Dad sends the money first
+F Bidder = Daughter, own PAN and demat account ; Father = Transfers ₹1 lakh to her on Monday ; Blocked on Tuesday = In her own bank account
+Q Is this a third-party bid?
++ No. The account used is hers
+- No. A family member's account can be used :: It can't. Here the account is her own.
+- Yes. The money came from her father :: The rule looks at whose account the bid is made from.
+- Yes, unless he signs a letter :: No letter is needed. The account is hers.
+W The rule is about bids made from someone else's bank account or UPI. Here it is the bidder's own.
+%=IPO/PHD/350
+@3|2|T|Nine months on
+F Instrument = Unlisted warrants, preferential ; Allotted = 1 July 2026 ; Outside investor wants to transfer them = 1 April 2027
+Q Are the warrants still locked in?
++ Yes, until 30 June 2027
+- Yes, until 31 December 2027 :: That is 18 months. The lock-in is one year.
+- No. Six months are over :: Six months is for shares. Unlisted warrants have one year.
+- No. Warrants have no lock-in :: Unlisted ones are locked in for a year.
+W Unlisted convertibles and warrants are locked in for one year from allotment.
+%=IPO/PHD/351
+@2|1|T|A year and a half
+F Issue = Preferential warrants of a listed company ; Term = 18 months from allotment ; Lawyer = "Shorten it to a year"
+Q Is the term too long?
++ No. 18 months is the most allowed
+- No. Up to 60 months is allowed :: That is for convertibles sold in a QIP.
+- Yes. It has to be 12 months or less :: Up to 18 months is allowed.
+- Yes. It has to be 6 months or less :: Up to 18 months is allowed.
+W Convertibles from a preferential issue can run for up to 18 months.
+%=IPO/PHD/352
+@3|1|T|A longer QIP bond
+F Issue = Qualified institutions placement of convertible bonds ; Term = Six years ; Buyers = All agree
+Q Is the term too long?
++ Yes. It can run for up to 60 months
+- Yes. It can run for up to 18 months :: That is for a preferential issue.
+- No. It can run for up to 120 months :: The limit is 60 months.
+- No. The buyers can agree to any term :: The limit applies whatever they agree.
+W Convertibles sold in a QIP can run for up to 60 months. Six years is 72.
+%=IPO/PHD/353
+@2|1|T|The certificates are gone
+F Allottee = Wants new shares in a preferential issue ; Held on paper until last month = 200 shares, now in demat ; In-principle approval = Not yet asked for
+Q Do the old paper shares still stand in the way?
++ No. All it holds is in demat now
+- No. Old holdings are never checked :: They all have to be in demat.
+- Yes. They have to be in demat for a year :: The rule sets no such time.
+- Yes. Anyone who held paper shares is out :: Only shares still on paper are a problem.
+W Every share the allottee already holds has to be in demat before in-principle approval is sought.
+%=IPO/PHD/354
+@3|1|T|A sale from long ago
+F Proposed allottee = A fund with 4 per cent ; Last sale = 100 trading days before the relevant date ; Since then = No sale or transfer
+Q Does the old sale bar it?
++ No. The bar looks back 90 trading days
+- No. The bar looks back 60 trading days :: It looks back 90. The sale is still older than that.
+- Yes. The bar looks back a full year :: It looks back 90 trading days.
+- Yes. A seller can never be an allottee :: The bar covers only recent sales.
+W The bar is on anyone who sold in the 90 trading days before the relevant date. This sale is older.
+%=IPO/PHD/355
+@2|0|T|Two buyers, half each
+F QIP size = ₹200 crore ; Allottees = Two unrelated funds ; Each gets = 50 per cent
+Q Are two buyers too few?
++ No. Two are enough at this size
+- No. Even one would be enough :: The minimum is two.
+- Yes. It needs at least five :: That is above ₹250 crore.
+- Yes. It needs at least three :: Up to ₹250 crore the minimum is two.
+W Up to ₹250 crore a QIP needs at least two allottees, and none can get more than half.
+%=IPO/PHD/356
+@3|1|T|Six names, two related
+F QIP size = ₹400 crore ; Allottees = Six funds ; Two of them = Under the same control
+Q Are there enough buyers?
++ Yes. They count as five
+- Yes. They count as six :: The two related funds count as one.
+- No. They count as four :: Only two are related, so one name is lost.
+- No. It needs at least ten :: Above ₹250 crore it needs five.
+W Buyers under the same control are one allottee. Above ₹250 crore five are needed.
+%=IPO/PHD/357
+@2|0|T|Second thoughts, too late
+F QIP = Closed yesterday ; Fund's bid = ₹60 crore ; Wants = To cut it to ₹40 crore
+Q Can it?
++ No. The issue has closed
+- No. A QIP bid can never be cut :: It can be, until the issue closes.
+- Yes, until the shares are allotted :: The bar starts when the issue closes.
+- Yes, if it cuts by less than half :: No cut is allowed after the close.
+W In a QIP bids can't be withdrawn or lowered after the issue closes.
+%=IPO/PHD/358
+@3|0|T|Thirteen months after the QIP
+F Shares = Allotted in a QIP 13 months ago ; Buyer = Another fund, price agreed ; Plan = Off-market transfer
+Q Is the QIP limit on off-market sales over?
++ Yes. It lasts one year
+- Yes. It lasts six months :: It lasts one year from allotment.
+- No. It lasts two years :: It lasts one year from allotment.
+- No. QIP shares are always sold on an exchange :: Only during the first year.
+W For one year from allotment, QIP shares can be sold only on a recognised stock exchange.
+%=IPO/PHD/359
+@3|1|T|Three weeks later
+F Company = Did a QIP on 1 June ; Next QIP planned = 22 June ; Banker = "Isn't that too soon?"
+Q Is it too soon?
++ No. Two weeks have passed
+- No. No gap is needed between QIPs :: Two weeks have to pass.
+- Yes. Three months have to pass :: The gap is two weeks.
+- Yes. Six months have to pass :: The gap is now two weeks.
+W A second QIP has to wait until two weeks after the first.
+%=IPO/PHD/360
+@2|1|T|A quick rights issue
+F Rights issue opens = 1 June 2026 ; Closes = 5 June 2026 ; Company = "Everyone knows about it already"
+Q Is the period too short?
++ Yes. It needs at least 7 days
+- Yes. It needs at least 15 days :: The minimum is 7 days.
+- No. It needs at least 3 days :: The minimum for a rights issue is 7 days.
+- No. The company can choose the period :: It has to be between 7 and 30 days.
+W A rights issue stays open for at least 7 and at most 30 days.
+%=IPO/PHD/361
+@3|0|T|Ten shares
+F Client holds = 10 shares ; Ratio = 3 rights shares for every 8 held
+Q How many can the client apply for by right?
++ 3
+- 4 :: The fraction is dropped, not rounded up.
+- 3, plus cash for the fraction :: The fraction is ignored.
+- None, as 10 isn't a multiple of 8 :: The entitlement is worked out and rounded down.
+W 10 x 3 / 8 is 3.75. The fraction is dropped.
+%=IPO/PHD/362
+@3|2|T|A week before the close
+F Rights issue closes = Friday 26 June 2026 ; Holidays = Only weekends ; Client wants to sell on the exchange = Friday 19 June
+Q Can the rights entitlement still trade that day?
++ Yes. Trading stops three working days before the close
+- Yes. Trading goes on until the issue closes on 26 June :: It has to stop at least three working days earlier.
+- No. Trading stops ten working days before the close :: It is three working days.
+- No. Entitlements are only transferred off-market :: They trade on the exchange too.
+W Trading in entitlements ends at least three working days before the issue closes. 19 June is five working days before.
+%=IPO/PHD/363
+@3|2|T|Plain paper, no money
+F Holder = Got no application form ; Applies = On plain paper, with all the details ; Money = "I'll send it next week"
+Q Is this a good application?
++ No. The money has to come with it
+- No. Plain paper is never accepted :: It is, for holders who didn't get the form.
+- Yes. The money can follow within a week :: It comes along with the application.
+- Yes, if the holder is in the register :: The money is needed as well.
+W A holder who hasn't received the form may apply on plain paper along with the money.
+%=IPO/PHD/365
+@2|0|T|Too small for an anchor?
+F Anchor's bid = ₹1.5 crore ; Exchange = SME ; Banker = "The ₹10 crore rule is only for the main board"
+Q Is the bid too small?
++ Yes. It has to be ₹2 crore or more
+- Yes. It has to be ₹10 crore or more :: That is for the main board.
+- No. It has to be ₹1 crore or more :: The SME minimum is ₹2 crore.
+- No. The SME exchange has no minimum :: It has one: ₹2 crore.
+W An anchor bids at least ₹2 crore on the SME exchange and ₹10 crore on the main board.
+%=IPO/PHD/366
+@2|1|T|Two lots on the SME exchange
+F Bidder = Individual ; Bid = Two lots, ₹2.4 lakh ; Issue = On the SME exchange
+Q Is the bid large enough?
++ Yes. It is above ₹2 lakh
+- Yes. The SME exchange takes any size :: It takes bids above ₹2 lakh.
+- No. It has to be above ₹5 lakh :: The line is ₹2 lakh.
+- No. It has to be above ₹10 lakh :: The line is ₹2 lakh.
+W On the SME exchange a bid is for at least two lots and above ₹2 lakh.
+%=IPO/PHD/367
+@3|1|T|Just over a thousand
+F Exchange = Main board ; Prospective allottees = 1,050 ; Lawyer = "That is far too few"
+Q Does the number of allottees stop the issue?
++ No. It needs at least 1,000
+- No. It needs at least 200 :: That is for the SME exchange.
+- Yes. It needs at least 1,500 :: The minimum is 1,000.
+- Yes. It needs at least 2,000 :: The minimum is 1,000.
+W On the main board no allotment is made if there are fewer than 1,000 prospective allottees.
+%=IPO/PHD/368
+@3|0|T|Newer numbers
+F Latest audited figures in the document = 31 March 2026 ; Issue opens = 10 September 2026 ; Junior = "They are almost half a year old"
+Q Are the figures too old?
++ No. They can be up to six months old
+- No. They can be up to a year old :: The limit is six months.
+- Yes. They can be up to three months old :: The limit is six months.
+- Yes. They can be up to 135 days old :: This rule says six months.
+W Audited figures can't be more than six months old when the issue opens. These are just over five.
+%=IPO/PHD/369
+@3|0|T|A gift before the filing
+F Gift = Promoter gave 50,000 shares to a relative ; Date = A month before the draft offer document was filed ; Desk = "Report it within 24 hours"
+Q Does the 24-hour report cover this gift?
++ No. The rule starts with the filing
+- No. A gift isn't a transaction in securities :: A gift counts, if it falls in the period.
+- Yes. The rule covers the year before too :: It covers the time from the filing to the close.
+- Yes. Every promoter gift is reported :: Only those from the filing to the close come under this rule.
+W The 24-hour report covers promoter transactions between the filing and the close of the issue.
 """
 A = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards2.py"))["parse"]
 CASES = A(TEXT, "IPO", "IPO/PHD", 301)
