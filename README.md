@@ -31,6 +31,8 @@ All entities are fictional. Built only from public SEBI material. Not legal advi
 | `supabase/supabase-setup.sql` | Creates the `scores` table and its access rules |
 | `designs/noir/index.html` | Early noir prototype (built-in questions only) |
 | `tools/` | Scripts that rebuild the workbook and CSV from `tools/data/questions.json`, and extract regulation quotes |
+| `tickets.js` | Trade Desk: the rules, and the recipes that make a fresh ticket from each |
+| `modes.js`, `modes.css`, `modes-data.js` | The extra ways to learn, and their hand-written content (case references, hidden numbers, rule changes, paths, desk emails) |
 | `tests/e2e/`, `.github/workflows/e2e.yml` | Playwright end-to-end tests and CI (`tests/` also holds older reference scripts) |
 
 **Where the right answer sits.** The position of the correct option (A to D) is planned for each round, not left to chance: never the same position three times in a row, no A,B,A,B pattern, no A,B,C staircase, and all four positions used about equally. Daily and room rounds plan it from the same seed, so everyone sees the same order.
@@ -120,6 +122,31 @@ A host opens a room from the start screen and gets a 5-letter code and link. The
 - Backend: `supabase/rooms.sql` (run once in the Supabase SQL editor). Tables are closed to visitors; the page calls functions only (`room_create`, `room_join`, `room_decide`, `room_start`, `room_answer`, `room_reveal`, `room_next`, `room_close`, `room_state`, `room_public_list`, `room_player_log`). The page polls `room_state` every 1.5 seconds. Rooms are deleted after 24 hours.
 - Limit: scores are counted in the browser. The server caps points per answer and enforces file order, but a player who reads the public CSV can answer perfectly. Fine for friends, a class or a team; not for prizes.
 - Design and plan: `docs/superpowers/specs/2026-12-04-rooms-design.md`, `docs/superpowers/plans/2026-12-04-rooms.md`.
+
+## Extra ways to learn
+
+The home page has three tabs: **Play**, **Learn** and **Progress**.
+
+| Mode | What it does | Direct link |
+|---|---|---|
+| Trade Desk | Eight tickets a shift: orders, settlements, deadlines and tax, with new names, amounts and dates every time | `?mode=trade` |
+| Stamp It | Yes/No files against a 60-second clock; swipe, tap or arrow keys | `?mode=stamp` |
+| Redacted | Find the hidden number in a real rule, ten at a time | `?mode=redacted` |
+| A Day on the Desk | Three days of eight emails; a wrong reply can come back later that day | `?mode=desk` |
+| Learning paths | Three tracks of seven days, five files a day | `?mode=paths` |
+| What changed | Recent and upcoming rule changes, with files to practise | `?mode=changes` |
+| Numbers wall | Cards for limits, fees and deadlines | `?mode=numbers` |
+| Case map | Topics cleared, started and missed on this device | `?mode=map` |
+
+- Rules, explanations and quotes always come from `questions.csv`. Only `modes-data.js` is written by hand.
+- **No repeats.** `meet()` in `index.html` records every file dealt in any mode, on that device. `freshest()` deals files nobody has met there first. `holds()` in `modes.js` keeps some files for one mode: 150 for the daily (30 days, same for everyone), the Redacted and desk files, and up to 90 for Stamp It. Rooms, challenges and Review my misses can still bring a file back.
+- **Trade Desk** tickets are made by `tickets.js`. Most rules point to a case in `questions.csv`; the tax rules carry their own quotes. After changing it, run `node tests/check_tickets.js`, which works every answer out a second time.
+- **Check the tax tickets after every Finance Act.** They were written on 23 December 2026 from: the Income-tax Act, 2025 (sections 2(101), 108, 196, 198, 210, 393) as published in the Gazette on 21 August 2025; the Finance Bill, 2026, whose list of amended sections leaves the rates in 196, 198 and 210 alone; the Taxation and Other Laws (Amendment) Act, 2026 (No. 21 of 2026); NSE circular NSE/FATAX/73524 for STT; and NSE's stamp duty page. The Finance Act, 2026 as passed was not read.
+- After changing either file, run `node tests/check_modes.js`. It fails if a case is missing or a hidden number is no longer in its quote. It can't tell whether the wording of a rule change, a wall answer or an email is still right, so reread those when a case changes.
+- Stamp It picks its files automatically: a question that starts "Is", "Can", "Must" and so on, with a plain "Yes." or "No." answer and short facts. Conditional answers are left out.
+- Stamp It, Redacted and A Day on the Desk keep their scores in the browser. They don't change career rank or send anything to the database. Missed files join "Review my misses".
+- After an answer, the deciding fact (`key_fact`) gets a red circle, and the number listed in `modes-data.js` is highlighted in the quote.
+- If you change `modes.js`, `tickets.js`, `modes.css` or `modes-data.js`, raise its `?v=` number in both `index.html` and `sw.js`.
 
 ## Practice, streaks, desks and names
 
