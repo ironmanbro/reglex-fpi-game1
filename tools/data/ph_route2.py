@@ -1000,6 +1000,411 @@ Q Which can the angel fund back?
 - Only B, as it isn't promoted by the group :: Being related to it is enough.
 - Only A :: Its group is far over the line.
 W The start-up can't be promoted by, or related to, a group whose turnover is over ₹300 crore.
+%=RTE/CLS/132
+@3|0|T|A newer fund of the same kind
+F Fund = Registered as an AIF under the 2012 rules, venture capital sub-category ; Investor = Overseas company ; Plan = Buy units
+Q Is this fund an investment vehicle under the foreign investment rules?
++ Yes. AIFs are named there
+- Yes. Every venture fund is one :: Funds under the 1996 rules aren't.
+- No. Only REITs and InvITs are :: AIFs are named too.
+- No. Venture funds are always left out :: Only those under the 1996 rules are.
+W REITs, InvITs and AIFs are investment vehicles. A fund under the 1996 rules isn't.
+%=RTE/CLS/135
+@3|1|T|No way out but shares
+F Instrument = Preference shares ; Term = Fully paid, must convert into equity shares, no cash option ; Buyer = Overseas company
+Q Which rules cover the issue?
++ Foreign investment rules, as conversion is compulsory
+- Borrowing rules, as preference shares are always debt :: Only those that needn't fully convert are.
+- Borrowing rules, until they have been turned into shares :: They count as equity from the start.
+- Whichever of the two sets of rules the company picks :: The terms decide, not the company.
+W Preference shares that must fully convert are equity instruments. The others are debt.
+%=RTE/CLS/150
+@3|2|T|Shares first this time
+F Event = Resident sells shares of an unlisted company to a foreign buyer ; Shares moved = 1 June 2026 ; Money received = 1 July 2026 ; FC-TRS filed = 10 August 2026
+Q Was the form late?
++ Yes. It was due by 31 July
+- Yes. It was due by 1 July :: The form has 60 days, not 30.
+- No. It was due by 30 August :: That counts from the money. The shares moved first.
+- No. It was due by 30 September :: The days run from the earlier date.
+W 60 days run from the transfer or the money, whichever is earlier. Here that is 1 June.
+%=RTE/CLS/153
+@2|2|T|Units in August, form in October
+F Event = AIF issues units to an overseas investor ; Date = 5 August 2026 ; Form InVI filed = 1 October 2026
+Q Is anything wrong?
++ Yes. The form was due within 30 days
+- Yes. The form should have been FC-GPR :: Units go in Form InVI.
+- No. The form was due within 60 days :: It has 30 days from the issue.
+- No. The form was due at the year's end :: It has 30 days from the issue.
+W An investment vehicle reports units issued abroad in Form InVI within 30 days.
+%=RTE/CLS/154
+@2|2|T|The form that waited for the agreement
+F Event = LLP receives capital from an overseas partner ; Money in = 1 July 2026 ; Form LLP (I) filed = 14 August 2026 ; LLP = "The agreement came on 20 July"
+Q Was the form late?
++ Yes. It was due by 31 July
+- Yes. It was due by 15 July :: It has 30 days, not two weeks.
+- No. It was due by 19 August :: That counts from the agreement. The money counts.
+- No. It was due by 30 August :: 60 days is for Form LLP (II).
+W An LLP reports capital received in Form LLP (I) within 30 days of receiving the money.
+%=RTE/CLS/155
+@2|1|T|Receipts, a month and a half later
+F Event = Depository receipts issued abroad against Indian shares ; Close of issue = 10 May 2026 ; Form DRR filed = 25 June 2026, by the domestic custodian
+Q What is wrong?
++ The date. It was due within 30 days
+- The filer. The company has to file :: The domestic custodian files.
+- The form. It has to be FC-GPR :: Receipts go in Form DRR.
+- Nothing. It was due within 60 days :: It was due within 30.
+W The domestic custodian files Form DRR within 30 days of the close of the issue.
+%=RTE/CLS/156
+@2|2|T|Seven weeks after the note
+F Event = Start-up issues a convertible note to an overseas angel ; Date = 1 June 2026 ; Form CN filed = 20 July 2026
+Q Was the form late?
++ Yes. It was due within 30 days
+- Yes. It was due within 7 days :: It has 30.
+- No. It was due within 60 days :: It has 30.
+- No. It is due when the note converts :: The issue of the note starts the clock.
+W A start-up files Form CN within 30 days of issuing a convertible note to a foreigner.
+%=RTE/CLS/158
+@2|2|T|The right account
+F Investor = FVCI ; Paying for = Shares of an unlisted biotech company ; Paid from = Its foreign currency account in India
+Q Can the purchase be paid from this account?
++ Yes. The FVCI route names it
+- Yes. Any account of the FVCI will do :: Only two kinds are named, besides money from abroad.
+- No. Only a rupee account will do :: The foreign currency account is named too.
+- No. Money has to come from abroad each time :: It can also come from these accounts.
+W An FVCI can pay from abroad, or from its foreign currency or SNRR account.
+%=RTE/CLS/160
+@3|1|T|The same NRI, another basis
+F Buyer = NRI ; Basis = Repatriation ; Target = New shares of an unlisted company ; Price = Below fair value
+Q Is the buyer let off from the pricing rules?
++ No. That is only for non-repatriation
+- No. NRIs are never let off :: They are, on a non-repatriation basis.
+- Yes. NRIs are let off on every basis :: Only when the money stays in India.
+- Yes. Unlisted shares have no pricing rules :: They do for foreign investors.
+W The pricing guidelines don't apply to investment on a non-repatriation basis. On a repatriation basis they do.
+%=RTE/CLS/161
+@3|3|T|Eight rupees above
+F Buyer = Overseas company, FDI ; Target = New shares of an unlisted company ; Fair value = ₹100 ; Offer = ₹108
+Q Is the price all right under the floor rule?
++ Yes. It is above ₹100
+- Yes. FDI has no floor price :: It has one: the fair value.
+- No. It has to be exactly ₹100 :: ₹100 is the lowest price, not the only one.
+- No. It has to be ₹110 at least :: The floor is the fair value.
+W New shares can't go to a foreign investor below the fair value. Above it is fine.
+%=RTE/CLS/163
+@3|0|T|Bonus shares
+F Holder = FPI with 5 per cent of a listed company ; Event = Gets bonus shares ; Desk = "They come from the company, so they are FDI"
+Q Is the desk right?
++ No. They stay portfolio investment
+- No. Bonus shares aren't foreign investment :: They are, of the same kind as the holding.
+- Yes. Anything the company issues is FDI :: They keep the nature of the original holding.
+- Yes, until they are sold on the exchange :: They keep the nature of the original holding.
+W Rights and bonus shares keep the nature of the original investment, FDI or FPI.
+%=RTE/CLS/165
+@3|1|T|Not a rupee from abroad
+F Fund = Category III AIF ; Investors = All resident Indians ; Manager = "We still buy only what FPIs can"
+Q Does the FPI list bind this fund?
++ No. It has no foreign investment
+- No. It never binds an Indian fund :: It does once foreign money comes in.
+- Yes. It binds every Category III fund :: Only those with foreign investment.
+- Yes. It binds every AIF :: It is about Category III funds with foreign investment.
+W A Category III AIF with foreign investment can make portfolio investments only in what FPIs are allowed to buy.
+%=RTE/CLS/172
+@2|0|T|The university's fund
+F Applicant = University fund from the United States ; Wants = Listed Indian shares ; Desk = "Category II, it isn't a pension fund"
+Q Is the desk right?
++ No. University funds are Category I
+- No. University funds can't be FPIs :: They can, in Category I.
+- Yes. Only pension funds are Category I :: University funds are named beside them.
+- Yes. Universities are treated as companies :: They are named in Category I.
+W Pension funds and university funds are Category I.
+%=RTE/CLS/178
+@3|0|T|A bank nobody supervises
+F Applicant = Calls itself a bank ; Regulated or supervised at home = By no one ; Wants = Category I as a regulated entity
+Q Does the word "bank" get it in as a regulated entity?
++ No. It has to be regulated
+- No. Banks can't be Category I :: Regulated ones can.
+- Yes. Every bank is Category I :: Only appropriately regulated ones on this ground.
+- Yes, if it invests its own money :: Whose money it is doesn't replace regulation.
+W Appropriately regulated banks, insurers, asset managers and the like are Category I.
+%=RTE/CLS/183
+@3|1|T|Seventy-four
+F Applicant = Unregulated company in Jersey ; Owner = Regulated insurer from a FATF country, 74 per cent ; Undertaking = Insurer will sign
+Q Does its owner's stake fall short for Category I?
++ Yes. The owner needs at least 75 per cent
+- Yes. The owner needs at least 90 per cent :: The line is 75.
+- No. The owner needs at least 51 per cent :: The line is 75.
+- No. The undertaking makes up for it :: The undertaking is needed on top of the stake.
+W The eligible entity has to own at least 75 per cent, directly or indirectly.
+%=RTE/CLS/187
+@3|1|T|Too much from NRIs
+F Applicant = Foreign fund ; NRIs together = 56 per cent of the corpus ; Largest single NRI = 9 per cent ; Resident Indians = None
+Q Do the NRIs hold too much?
++ Yes. Together they have to be below 50 per cent
+- Yes. Together they have to be below 25 per cent :: 25 per cent is the line for one of them.
+- No. Together they have to be below 75 per cent :: The line is 50.
+- No. Each of them is below 25 per cent :: The total has its own line.
+W One NRI, OCI or resident Indian stays below 25 per cent, and all of them together below 50.
+%=RTE/CLS/193
+@3|1|T|Sold first, then changed
+F FPI = Ordinary, wants to become a GS-FPI ; Shares = All sold last week ; Still holds = Government securities only
+Q Do its holdings now fit the change?
++ Yes. Only government securities are left
+- Yes. Holdings are never looked at :: The DDP makes sure the rest has been sold.
+- No. It has to sell everything it holds :: Government securities can stay.
+- No. It has to wait a year after selling :: There is no such wait.
+W The DDP makes sure that everything except government securities has been sold.
+%=RTE/CLS/198
+@3|1|T|A private deal with a bank
+F Investor = FPI ; Wants = A private contract with a bank on Indian shares, not traded on any exchange ; Desk = "Derivatives are on the FPI list"
+Q Does this contract fit that item on the list?
++ No. It has to be exchange traded
+- No. FPIs can't use derivatives :: They can, on a recognised exchange.
+- Yes. All derivatives fit :: Only those traded on a recognised exchange.
+- Yes. A bank on the other side is enough :: The place of trading is the test.
+W Derivatives traded on a recognised exchange are on the FPI list.
+%=RTE/CLS/203
+@3|1|T|Thirteen months of receipts
+F Receipts issued = 1 May 2026 ; Holder asks to swap = 1 June 2027 ; For = The foreign company's shares
+Q Can the receipts be swapped now?
++ Yes. A year has passed
+- Yes. Receipts can be swapped any time :: Not within a year of issue.
+- No. Two years have to pass :: It is one year.
+- No. Three years have to pass :: It is one year.
+W The receipts can't be redeemed into shares within one year of issue.
+%=RTE/CLS/206
+@3|2|T|Two per cent too many
+F Company's foreign limit = 49 per cent ; Foreigners hold = 41 per cent ; Planned receipts abroad = Against 10 per cent
+Q Is the plan over the limit?
++ Yes. There is room for 8 per cent
+- Yes. There is room for 5 per cent :: 49 less 41 is 8.
+- No. There is room for 49 per cent :: Receipts are added to the other holdings.
+- No. Receipts aren't foreign holding :: The shares behind them count.
+W Shares behind receipts are added to other foreign holdings.
+%=RTE/CLS/212
+@3|1|T|A farm of one's own
+F Investor = NRI, non-repatriation basis ; Company = Grows vegetables on its own land ; Desk = "This money counts as domestic, so anything goes"
+Q Is the desk right?
++ No. Farming companies are shut even here
+- No. This money counts as foreign :: It is deemed domestic, but some sectors are still shut.
+- Yes. Domestic money has no closed sectors :: Farming, plantations, nidhis and real estate are shut.
+- Yes, up to 49 per cent :: No share is allowed.
+W Even here, nidhi companies, plantations, farming, real estate business and trading in development rights are shut.
+%=RTE/CLS/224
+@3|0|T|Sixty lakh, no badge
+F Client = Not accredited, no link to the fund ; Money = ₹60 lakh ; Wants = An ordinary AIF ; Desk = "₹60 lakh is fine here"
+Q Is the desk right?
++ No. It takes ₹1 crore
+- No. It takes ₹2 crore :: It is ₹1 crore.
+- Yes. It takes ₹50 lakh :: That is for an ordinary PMS.
+- Yes. It takes ₹25 lakh :: That is for the fund's or manager's own staff and directors.
+W The ₹1 crore minimum doesn't apply to an accredited investor. This client isn't one.
+%=RTE/CLS/225
+@3|0|T|The auditor's thirty lakh
+F Investor = Partner in the firm that audits the AIF, ₹30 lakh ; Accredited = No ; Desk = "Close to the fund, so ₹25 lakh is enough"
+Q Is the desk right?
++ No. The lower minimum is for staff and directors
+- No. Even the fund's own staff need ₹1 crore :: Staff and directors need ₹25 lakh.
+- Yes. Anyone who works with the fund can use it :: It is for employees and directors of the fund or its manager.
+- Yes. ₹25 lakh is the minimum for everyone :: The usual minimum is ₹1 crore.
+W ₹25 lakh is for employees or directors of the AIF or of its manager.
+%=RTE/CLS/226
+@3|1|T|Five thousand, ordinary fund
+F Investor = Individual, not accredited, ₹5,000 ; Fund = Category II AIF that lends to companies ; Desk = "AIFs start at ₹1,000 now"
+Q Is the desk right?
++ No. That is for one kind of social fund
+- No. No AIF takes less than ₹1 crore :: That kind of social impact fund does.
+- Yes. The new minimum is for all AIFs :: It is for one kind of social impact fund.
+- Yes, for individuals in any AIF :: Only in that kind of fund.
+W ₹1,000 is for social impact funds that buy only securities of non-profits listed or registered on a social stock exchange.
+%=RTE/CLS/227
+@3|0|T|Rich, but no certificate
+F Investor = Not accredited, offers ₹5 crore ; Wants = To join an angel fund ; Manager = "At that size it doesn't matter"
+Q Can the angel fund take the money?
++ No. The investor has to be accredited
+- No. An angel fund takes ₹2 crore at most :: No such limit is set per investor.
+- Yes. ₹5 crore is above the minimum :: The size doesn't replace accreditation.
+- Yes. Anyone can join an angel fund :: Only accredited investors can.
+W Angel funds raise money only from accredited investors.
+%=RTE/CLS/231
+@3|1|T|Eighty per cent venture
+F Fund = Registered as a venture capital fund ; In unlisted shares of venture companies or SME listings = 80 per cent ; Rest = Listed companies
+Q Is the venture part large enough for the label?
++ Yes. It needs at least 75 per cent
+- Yes. It needs at least 50 per cent :: It needs 75.
+- No. It needs at least 85 per cent :: It needs 75.
+- No. It needs all of it there :: It needs 75 per cent.
+W A venture capital fund puts at least 75 per cent of its investable funds there.
+%=RTE/CLS/232
+@3|1|T|One notch lower
+F Fund = Category II AIF ; Bond = Listed, rated A ; Junior = "Listed bonds never count"
+Q Does the bond count towards what the fund mainly invests in?
++ Yes. Listed debt rated A or below counts
+- Yes. All listed debt counts :: Only debt rated A or below.
+- No. Only unlisted securities count :: Listed debt rated A or below counts too.
+- No. It has to be rated below A :: A itself is included.
+W A Category II fund invests mainly in unlisted securities or listed debt rated A or below.
+%=RTE/CLS/234
+@2|1|T|Cash and shares together
+F Client = Ordinary client, not accredited ; Brings = Shares worth ₹35 lakh and ₹16 lakh in cash ; Wants = A PMS, not the PRIM kind
+Q Is it enough?
++ Yes. It comes to ₹51 lakh
+- Yes. ₹25 lakh is enough :: That is for the PRIM kind.
+- No. The cash alone has to be ₹50 lakh :: Funds and securities are added.
+- No. ₹1 crore is needed :: That is for an AIF.
+W Funds and securities are added, and have to reach ₹50 lakh.
+%=RTE/CLS/235
+@3|0|T|Twenty lakh for PRIM
+F Client = Not accredited, ₹20 lakh ; Date = May 2027 ; Service = PRIM manager
+Q Is this too little?
++ Yes. It takes ₹25 lakh
+- Yes. It takes ₹50 lakh :: That is for an ordinary PMS.
+- No. It takes ₹10 lakh :: It takes ₹25 lakh.
+- No. It takes ₹15 lakh :: It takes ₹25 lakh.
+W From 1 April 2027 the PRIM kind starts at ₹25 lakh, and the ordinary PMS stays at ₹50 lakh.
+%=RTE/CLS/240
+@3|1|T|Eleven crore
+F Client = Accredited investor ; PMS account = ₹11 crore ; Desk = "Large value starts at ₹25 crore"
+Q Is the desk right for a PMS?
++ No. It starts at ₹10 crore
+- No. It starts at ₹5 crore :: It starts at ₹10 crore.
+- Yes. It starts at ₹25 crore :: That is for an AIF.
+- Yes. A PMS has no such label :: It has one, from ₹10 crore.
+W A large value accredited investor is accredited and has at least ₹10 crore with the manager.
+%=RTE/CLS/241
+@3|0|T|Twenty-six crore
+F Investor = Accredited, ₹26 crore ; Wants = A large value fund for accredited investors, an AIF ; Desk = "The line is still ₹70 crore"
+Q Is the desk right?
++ No. The line is ₹25 crore
+- No. The line is ₹10 crore :: That is for a PMS.
+- Yes. The line is ₹70 crore :: That was the earlier line.
+- Yes. The line is ₹50 crore :: It is ₹25 crore.
+W Large value means ₹10 crore in a PMS and ₹25 crore in an AIF.
+%=RTE/CLS/243
+@3|1|T|Leverage without asking
+F Fund = Category III AIF ; Plan = Borrow to buy more, within the limit ; Investors = Haven't been asked for consent
+Q Is anything missing?
++ Yes. The investors have to consent
+- Yes. It has to become a Category II fund :: Category II funds can't use leverage to invest.
+- No. The limit alone is enough :: Consent is needed as well.
+- No. Leverage is the manager's own choice :: It takes the investors' consent.
+W A Category III fund can use leverage with its investors' consent and up to a limit.
+%=RTE/CLS/244
+@3|0|T|One of its own kind
+F Buyer = Special situation fund ; Wants = Units of another special situation fund ; Junior = "It takes no AIF money at all"
+Q Can the second fund take the money?
++ Yes. Its own kind is the exception
+- Yes. It can take money from any AIF :: Only from another special situation fund.
+- No. It takes no AIF money at all :: It takes it from its own kind.
+- No. An AIF can never buy an AIF's units :: Some can, as here.
+W Of AIFs, only another special situation fund can invest in it.
+%=RTE/CLS/245
+@3|1|T|Five lakh for a start-up
+F Start-up wants = ₹5 lakh ; Offered by = An angel fund ; Start-up = "Small is fine for angels"
+Q Is the amount too small for an angel fund?
++ Yes. It has to be ₹10 lakh or more
+- Yes. It has to be ₹25 lakh or more :: The lower end is ₹10 lakh.
+- No. It has to be ₹1 lakh or more :: The lower end is ₹10 lakh.
+- No. Angel funds have no lower end :: They have one: ₹10 lakh.
+W An angel fund puts ₹10 lakh to ₹25 crore in one company.
+%=RTE/CLS/250
+@3|0|T|Really one's own
+F Shares are held in the name of = A resident Indian ; Beneficial owner = The same person ; Money from abroad = None
+Q Does this count as foreign investment?
++ No. No one abroad is behind it
+- No. Shares in a resident's name never count :: They do if someone abroad is the beneficial owner.
+- Yes. It counts until the owner proves otherwise :: Nothing here points to an owner abroad.
+- Yes, if the company also has foreign shareholders :: Each holding is looked at by itself.
+W Shares held by a resident for a foreign beneficial owner count as foreign investment. These aren't.
+%=RTE/CLS/257
+@3|1|T|Not on any exchange
+F Client = Wants a hedge in an ordinary PMS portfolio ; Contract offered = Private, with a bank ; Date = May 2027 ; Client says = "I agree to it in writing"
+Q Does the client's consent make this contract possible?
++ No. It has to be exchange traded
+- No. A PMS can't use derivatives :: It can, if they are exchange traded.
+- Yes. Consent opens every product :: It doesn't change what the manager may invest in.
+- Yes, for hedging only :: The contract still has to be exchange traded.
+W A portfolio manager may invest in exchange traded derivatives.
+%=RTE/CLS/259
+@3|1|T|Seventy in shares
+F Scheme says = "Equity oriented" ; In shares and similar = 70 per cent ; Rest = Bonds
+Q Is the label right?
++ Yes. It needs at least 65 per cent
+- Yes. It needs at least 50 per cent :: It needs 65.
+- No. It needs at least 80 per cent :: It needs 65.
+- No. It needs at least 75 per cent :: It needs 65.
+W An equity oriented scheme has at least 65 per cent in equity and related instruments.
+%=RTE/CLS/260
+@3|2|T|One series too far
+F Company = Listed ; Buyer = FPI, no group ; Holds of series A of its warrants = 4 per cent ; Holds of series B = 11 per cent
+Q Is either series over the portfolio line?
++ Yes. Series B is over it
+- Yes. Both are, as they add up to 15 per cent :: Each series is tested alone.
+- No. The average is 7.5 per cent :: Averages don't count. Each series is tested alone.
+- No. The line is only for shares :: It covers each series of equity instruments, warrants too.
+W The test is under 10 per cent of each series.
+%=RTE/CLS/263
+@3|0|T|A right that came later
+F Holder = Moved from Pune to Oslo in 2020, holds shares on a repatriation basis ; Rights issued = In 2026 ; Right used = In 2026, from Oslo
+Q Does the special rule for rights issued to residents apply?
++ No. The holder already lived abroad
+- No. That rule is only for companies :: It is for individuals who moved abroad.
+- Yes. The holder once lived in India :: What counts is where they lived when the right was issued.
+- Yes. All rights used abroad fall under it :: Only those issued while resident.
+W A right issued to someone while resident gives shares on a non-repatriation basis. This one came later.
+%=RTE/CLS/264
+@3|0|T|Options granted abroad
+F Employee = Lives in Dubai since 2019 ; Options granted = In 2023 ; Used = In 2026, from Dubai ; Desk = "Non-repatriation, as with all options"
+Q Is the desk right?
++ No. That is for options granted in India
+- No. Options have no such basis at all :: They do, if granted while resident.
+- Yes. All stock options are treated so :: Only those granted while the person was resident.
+- Yes, as the company is Indian :: Where the person lived at the grant decides.
+W Options granted while resident lead to shares on a non-repatriation basis. These were granted abroad.
+%=RTE/CLS/267
+@3|2|T|Sold on day eight
+F Seller = FPI, its purchase broke the sectoral limit ; Settlement = Monday 1 June 2026 ; Excess sold = Wednesday 10 June, to a resident ; Holidays = Only weekends
+Q Was the sale too late to cure it?
++ Yes. It had until Monday 8 June
+- Yes. It had until Tuesday 2 June :: It had five trading days, not one.
+- No. It had until Monday 15 June :: That is ten trading days. It had five.
+- No. It had until Wednesday 1 July :: It had five trading days.
+W The excess is sold within five trading days after settlement to an eligible person resident in India.
+%=RTE/CLS/274
+@3|1|T|Nineteen isn't twenty
+F Company = Wants to be an accredited investor ; Net worth = ₹35 crore ; Securities market exposure = ₹19 crore
+Q Does it pass either test?
++ No. It falls short on both
+- No. Companies can't be accredited :: They can, on either test.
+- Yes. The two add up to ₹54 crore :: They aren't added up.
+- Yes. ₹35 crore of net worth is enough :: It takes ₹50 crore.
+W A company needs a net worth of ₹50 crore or a securities market exposure of ₹20 crore.
+%=RTE/CLS/276
+@3|1|T|Six crore of net worth
+F Firm = Wants to manage clients' portfolios ; Net worth = ₹6 crore ; Date = After 1 April 2027 ; Adviser = "You can only have a PRIM licence"
+Q Is the adviser right on net worth?
++ No. It is enough for either licence
+- No. It is too little for either licence :: PRIM takes ₹2 crore and the ordinary licence ₹5 crore.
+- Yes. The ordinary licence takes ₹10 crore :: It takes ₹5 crore.
+- Yes. The ordinary licence takes ₹25 crore :: It takes ₹5 crore.
+W A PRIM manager needs ₹2 crore of net worth. An ordinary portfolio manager needs ₹5 crore.
+%=RTE/CLS/277
+@3|0|T|A smaller gift
+F Giver = Company, ₹6 lakh, wants no return ; Receiver = Social impact fund, not the kind that backs only listed non-profits ; Desk = "Grants have no minimum"
+Q Is the desk right?
++ No. A grant starts at ₹10 lakh
+- No. A grant starts at ₹1 crore :: It starts at ₹10 lakh.
+- Yes. A grant can be any amount :: It starts at ₹10 lakh.
+- Yes. A grant starts at ₹5 lakh :: It starts at ₹10 lakh.
+W A social impact fund may accept grants of at least ₹10 lakh.
+%=RTE/CLS/283
+@3|1|T|A smaller group behind it
+F Company = New start-up promoted by a group ; Group's turnover = ₹250 crore ; Buyer = Angel fund ; Junior = "No group can be behind it"
+Q Does the group behind it rule the start-up out?
++ No. The line is ₹300 crore
+- No. A group's size doesn't matter :: It does, above ₹300 crore.
+- Yes. The line is ₹200 crore :: It is ₹300 crore.
+- Yes. The line is ₹100 crore :: It is ₹300 crore.
+W The start-up can't be promoted by, or related to, a group whose turnover is over ₹300 crore.
 """
 TEXT = TEXT.replace(" ; Neither = Accredited... no", " ; Accredited = Neither")
 A = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards2.py"))["parse"]

@@ -552,6 +552,258 @@ Q Is the notice period too long?
 - Yes. The longest is 10 working days :: 10 working days is the limit on restricting redemptions.
 - No. Weekly redemption allows any notice :: The limit applies to all strategies.
 W Notice for redemption can't be longer than 15 working days.
+%=MFU/PHD/305
+@2|1|T|Twenty-eight and careful
+F Scheme = Focused Fund ; Shares held = 28 companies ; Equity = 74 per cent of total assets
+Q What is wrong?
++ It has too little in equity
+- It holds too many stocks :: The most is 30. It has 28.
+- It holds too few stocks :: There is a maximum, not a minimum, in this rule.
+- Nothing. Both figures are fine :: Equity has to be at least 80 per cent.
+W A Focused Fund can hold 30 stocks at most, with at least 80 per cent in equity.
+%=MFU/PHD/306
+@3|1|T|Too much alike
+F Fund house = Runs a Value Fund and a Contra Fund ; Shared holdings between the two = 57 per cent ; Manager = "Good ideas suit both"
+Q Is the overlap too large?
++ Yes. It can be 50 per cent at most
+- Yes. It can be 25 per cent at most :: The limit is 50.
+- No. It can be 60 per cent at most :: The limit is 50.
+- No. There is no limit on overlap :: There is one for these two: 50 per cent.
+W A fund house can offer both a Value and a Contra fund if their portfolios overlap by not more than 50 per cent.
+%=MFU/PHD/307
+@2|1|T|Number 262 on the list
+F Company = Listed, ranked by full market value ; Rank on the AMFI list = 262 ; Scheme = Mid Cap Fund
+Q Does it count as a mid cap?
++ No. Mid caps stop at 250
+- No. Mid caps stop at 200 :: They stop at 250.
+- Yes. Mid caps stop at 300 :: They stop at 250.
+- Yes. Mid caps stop at 500 :: They stop at 250. From 251 it is a small cap.
+W Large cap is 1 to 100, mid cap 101 to 250 and small cap 251 onwards, by full market value.
+%=MFU/PHD/308
+@3|2|T|Six weeks after the new list
+F Scheme = Mid Cap Fund ; New AMFI list = Pushed it out of line on 1 July ; Back in line = 14 August
+Q Did it take too long?
++ Yes. It had one month
+- Yes. It had 15 days :: It had one month.
+- No. It had two months :: It had one month.
+- No. It had 60 business days :: That is the longest extension for other passive breaches.
+W When the AMFI list changes, schemes rebalance within one month.
+%=MFU/PHD/309
+@3|2|T|Ninety more days, please
+F Scheme = Corporate bond fund, open-ended ; First 30 business days = Used up ; Investment Committee = Wants to give 90 business days more
+Q Is that too much?
++ Yes. It can give 60 at most
+- Yes. It can give 30 at most :: It can give up to 60.
+- No. It can give 120 at most :: It can give up to 60.
+- No. It can give as many as it likes :: Its limit is 60 business days.
+W The normal time is 30 business days. The Investment Committee can add up to 60 more.
+%=MFU/PHD/310
+@2|0|T|Back in line on Monday
+F Scheme = Went past both time limits, but back in its asset mix since Monday ; Asset manager plans = A new scheme next month ; Junior = "We are barred for a year"
+Q Does the old breach still bar the new scheme?
++ No. The bar ended with the rebalancing
+- No. A breach never bars new schemes :: It does, once both time limits have passed.
+- Yes. The bar lasts one year :: It lasts until the portfolio is rebalanced.
+- Yes. The bar lasts 90 days :: It lasts until the portfolio is rebalanced.
+W The asset manager can't launch a new scheme until the portfolio is rebalanced. Now it is.
+%=MFU/PHD/311
+@2|1|T|Two weeks and two days
+F Event = A market-wide freeze in bond trading ; Redemptions restricted = 12 working days in a row ; Approvals = Both boards
+Q Does the restriction go too far?
++ Yes. The most is 10 working days
+- Yes. The most is 5 working days :: It is 10, in any 90 calendar days.
+- No. The most is 15 working days :: It is 10, in any 90 calendar days.
+- No. The boards can set any period :: The limit is 10 working days.
+W A restriction can last up to 10 working days in any 90 calendar days.
+%=MFU/PHD/312
+@3|1|T|Nobody can sell anything
+F Scheme = Credit risk fund ; Problem = The whole bond market has frozen ; Approvals = Boards of the asset manager and the trustees
+Q Does the bar on restrictions for one bad holding apply?
++ No. The whole market is the problem
+- No. A fund can always restrict redemptions :: Only in market-wide trouble.
+- Yes. Any illiquid bond brings it in :: Here it isn't one bond, but the market.
+- Yes. Credit risk funds can never restrict :: They can, in market-wide trouble.
+W The bar is for the illiquidity of one security after a poor decision, not for market-wide trouble.
+%=MFU/PHD/313
+@3|2|T|A cut, but not deep enough
+F Bond = Rated by two agencies ; Agency A = Still AA ; Agency B = Cut from AA to A ; Scheme document = Allows a segregated portfolio
+Q Can the fund side-pocket the bond for this cut?
++ No. It is still investment grade
+- No. Both agencies have to cut it :: The more cautious rating counts.
+- Yes. Any cut is enough :: It has to fall below investment grade.
+- Yes. The agencies differ :: A difference isn't the trigger.
+W The more cautious rating counts, and the trigger is a cut to below investment grade.
+%=MFU/PHD/314
+@3|1|T|The payment that didn't come
+F Bond = Unrated ; Issuer = Failed to pay the interest due on Monday ; Scheme document = Allows a segregated portfolio
+Q Is this a trigger for a side pocket?
++ Yes. It is an actual default
+- Yes. Any bad news on the issuer is enough :: For unrated debt it takes an actual default.
+- No. The principal has to be missed too :: Interest or principal is enough.
+- No. Unrated paper can't be side-pocketed :: It can, after an actual default.
+W For unrated debt, the trigger is an actual default in interest or principal.
+%=MFU/PHD/317
+@2|1|T|Four weeks after allotment
+F New fund offer closed = 20 May 2026 ; Units allotted = 27 May 2026 ; All money invested = 24 June 2026
+Q Was the money invested too late?
++ No. The limit is 30 business days
+- No. The limit is 90 business days :: It is 30, counted from allotment.
+- Yes. The limit is 10 business days :: It is 30, counted from allotment.
+- Yes. The limit is 15 business days :: It is 30, counted from allotment.
+W Money from a new fund offer is invested within 30 business days of allotment. Four weeks is about 20.
+%=MFU/PHD/322
+@2|1|T|Four per cent unrated
+F Scheme = Credit risk fund ; Unrated debt = 4 per cent of net assets ; Approvals = Both boards agreed beforehand
+Q Is this over a limit?
++ No. Unrated debt can go to 5 per cent
+- No. Unrated debt can go to 10 per cent :: The limit is 5.
+- Yes. Unrated debt can go to 3 per cent :: The limit is 5.
+- Yes. Unrated debt can go to 2 per cent :: The limit is 5.
+W Unrated debt is limited to 5 per cent of net assets, and needs both boards' approval as well.
+%=MFU/PHD/325
+@3|2|T|No housing finance in it
+F Scheme = Short term debt fund ; Financial services sector = 27 per cent of net assets ; Of which, housing finance companies = None
+Q Is the sector over its limit?
++ Yes. It can be 20 per cent here
+- Yes. It can be 15 per cent here :: The limit is 20.
+- No. It can be 30 per cent here :: The extra 10 is only for housing finance companies.
+- No. It can be 35 per cent here :: The limit is 20.
+W A debt scheme can hold 20 per cent in a sector. The extra 10 per cent is for housing finance companies rated AA and above.
+%=MFU/PHD/328
+@2|0|T|Three months, to the day
+F Deposit offered = 90 days ; Reason = Money waiting to be invested ; Junior = "The longest is a month"
+Q Is the term too long?
++ No. The longest is 91 days
+- No. The longest is 180 days :: It is 91.
+- Yes. The longest is 30 days :: It is 91.
+- Yes. The longest is 60 days :: It is 91.
+W Deposits for money waiting to be invested can't run beyond 91 days.
+%=MFU/PHD/329
+@3|1|T|The bank came second
+F Scheme = Liquid fund ; Its deposit = With bank A, running for two more months ; Bank A = Now wants to invest in the same scheme
+Q Can the bank invest while the deposit runs?
++ No. It has to wait until the deposit ends
+- No. A bank can never invest in a liquid fund :: It can, if the scheme has no deposit with it.
+- Yes. Only the deposit came first :: The bar works in both directions.
+- Yes, up to 10 per cent of the scheme :: No share is allowed while the deposit runs.
+W A scheme and a bank can't be in each other at once: no deposit with a bank that invests in the scheme, and no investment while the deposit runs.
+%=MFU/PHD/331
+@2|1|T|Just over the line
+F Buyer = Liquid fund ; Offered = A treasury bill with 97 days left ; Seller = Another scheme of the same fund house
+Q Is the bill too long for the liquid fund?
++ Yes. It can be 91 days at most
+- Yes. It can be 60 days at most :: The limit is 91.
+- No. It can be 120 days at most :: The limit is 91.
+- No. Moves between schemes are let off :: The limit applies to them too.
+W Liquid funds buy paper of up to 91 days, even from a sister scheme.
+%=MFU/PHD/332
+@3|1|T|Too much collateral
+F Scheme = Overnight fund ; Holds = 8 per cent in treasury bills with 28 days left ; Purpose = Margin and collateral
+Q Is this over the limit?
++ Yes. It can be 5 per cent at most
+- Yes. It can be 2 per cent at most :: The limit is 5.
+- No. It can be 10 per cent at most :: The limit is 5.
+- No. Treasury bills have no limit here :: They do in an overnight fund, as they run beyond a day.
+W An overnight fund can keep up to 5 per cent in government paper of up to 30 days, for margin and collateral.
+%=MFU/PHD/338
+@3|1|T|A liquid fund after lunch
+F Scheme = Liquid fund ; Application = Tuesday, 12 noon ; Money in the scheme's account = Tuesday, 3 pm ; Holidays = None
+Q Does the investor get Monday's closing NAV?
++ No. The money came after 1:30 pm
+- No. Liquid funds always use the same day's NAV :: By 1:30 pm they use the NAV of the day before.
+- Yes. The application came in time :: The money has to be there by 1:30 pm too.
+- Yes. The cut-off is 3 pm :: For liquid funds it is 1:30 pm.
+W For liquid funds, both the order and the money have to be in by 1:30 pm to get the NAV of the day before.
+%=MFU/PHD/341
+@2|2|T|Paid on Friday
+F Scheme = Indian equity fund ; Units redeemed = Monday 1 June 2026 ; Paid = Friday 5 June 2026 ; Holidays = Only weekends
+Q Was the payment late?
++ Yes. It was due by Thursday
+- Yes. It was due by Tuesday :: It has three working days, not one.
+- No. It was due by the next Monday :: Five working days are for schemes that invest mostly abroad.
+- No. It was due in ten working days :: It has three working days.
+W Redemption money is paid within three working days.
+%=MFU/PHD/342
+@3|0|T|Mostly at home
+F Scheme = 35 per cent in overseas shares, the rest in India ; Units redeemed = Monday 1 June 2026 ; Manager plans to pay = Monday 8 June 2026 ; Holidays = Only weekends
+Q Does the scheme get the longer time for overseas funds?
++ No. It needs 80 per cent abroad
+- No. There is no longer time for any fund :: There is, with at least 80 per cent abroad.
+- Yes. It needs 25 per cent abroad :: The line is 80.
+- Yes. It needs 10 per cent abroad :: The line is 80.
+W Only a scheme with at least 80 per cent in overseas investments has five working days.
+%=MFU/PHD/347
+@3|2|T|Guarding against a fall
+F Scheme = Invests in US shares ; Trade = Index futures on a recognised US exchange ; Purpose = To protect the shares it holds from a fall
+Q Does the purpose of this trade fit the rule?
++ Yes. It is a hedge
+- Yes. Any purpose is fine on an exchange :: Only hedging and portfolio balancing are.
+- No. It has to be for profit :: Trading for profit is what isn't allowed.
+- No. Overseas futures are never allowed :: They are, to hedge or rebalance.
+W Overseas derivatives have to trade on a recognised exchange and be used only for hedging or portfolio balancing.
+%=MFU/PHD/350
+@3|1|T|Three trusts, twelve per cent
+F Scheme = Multi asset fund ; Units held = 4 per cent of NAV in each of three InvITs ; Total = 12 per cent of NAV
+Q Which limit does it break?
++ The one for all InvITs together
+- The one for a single issuer :: That is 5 per cent. Each is at 4.
+- Both of them :: Each issuer is within its 5 per cent.
+- Neither of them :: The total can't be above 10 per cent.
+W For InvITs the limits are 5 per cent of NAV in one issuer and 10 per cent in all.
+%=MFU/PHD/351
+@3|2|T|The bars are still here
+F Scheme = Multi asset fund ; Received = Gold bars, when a futures contract settled ; Held since = 1 March 2026 ; Today = 1 October 2026
+Q Has it kept the bars too long?
++ Yes. It had 180 days
+- Yes. It had 30 days :: That is for some other goods. Gold and silver have 180 days.
+- No. It had 365 days :: It had 180.
+- No. Gold can be kept for good :: Bars received this way have to be sold.
+W Gold and silver received on settlement have to be sold within 180 calendar days. This is 214.
+%=MFU/PHD/352
+@3|2|T|Fifty kilos too many
+F Scheme = Gold ETF ; Gold in the vault = 500 kg ; Gold futures sold = 550 kg
+Q Is the futures position allowed?
++ No. It is net short by 50 kg
+- No. A gold ETF can't sell futures at all :: It can, while it isn't net short.
+- Yes. It is within 20 per cent of the metal :: No net short position is allowed.
+- Yes. Futures aren't added to the metal :: The two are looked at together.
+W The physical metal and the contracts are looked at together, and the scheme can't be net short.
+%=MFU/PHD/354
+@2|1|T|An index of eight
+F Planned ETF = Tracks a thematic index ; Stocks in the index = 8 ; Largest weight = 20 per cent
+Q Is the index too narrow for the ETF?
++ Yes. It needs at least 10 stocks
+- Yes. It needs at least 20 stocks :: It needs 10.
+- No. It needs at least 5 stocks :: It needs 10.
+- No. Thematic indices are let off :: They have their own weight limit, but need 10 stocks too.
+W An index for an ETF or index fund needs at least 10 stocks.
+%=MFU/PHD/357
+@3|2|T|Two days after allotment
+F Buyer = Close-ended debt scheme ; Units allotted = Monday 1 June 2026 ; Transfer from a sister scheme = Wednesday 3 June 2026
+Q Is the transfer too late?
++ No. It had three business days
+- No. It had 30 business days :: It had three.
+- Yes. It had to be on the day of allotment :: It had three business days.
+- Yes. It had one business day :: It had three.
+W A close-ended scheme can take transfers in the first three business days after allotment.
+%=MFU/PHD/362
+@2|2|T|Shorter than allowed
+F Vehicle = Specialised investment fund ; Net assets = ₹400 crore ; Unhedged short futures = ₹130 crore
+Q Is the short position too large?
++ Yes. It can go up to ₹100 crore
+- Yes. It can go up to ₹40 crore :: That is 10 per cent. The limit is 25.
+- No. It can go up to ₹200 crore :: That is half. The limit is 25 per cent.
+- No. It can go up to ₹400 crore :: The limit is 25 per cent.
+W Unhedged short exposure can reach 25 per cent of net assets: ₹100 crore here.
+%=MFU/PHD/363
+@2|2|T|A month's notice
+F Vehicle = Specialised investment fund ; Redemptions = Once a week ; Notice period planned = 20 working days
+Q Is the notice period too long?
++ Yes. The longest is 15 working days
+- Yes. The longest is 5 working days :: It is 15.
+- No. The longest is 30 working days :: It is 15.
+- No. The fund sets any notice it likes :: The limit is 15 working days.
+W Notice for redemption can't be longer than 15 working days.
 """
 A = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards2.py"))["parse"]
 CASES = A(TEXT, "MF", "MFU/PHD", 301)

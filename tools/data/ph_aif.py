@@ -564,6 +564,267 @@ Q Can the fund go ahead on that approval?
 - Yes, on paying the fee now :: The fee doesn't revive the approval.
 - No. It lapsed after 15 days :: Fifteen days is the time to pay the fee.
 W SEBI's approval lasts six months from its letter.
+%=AIF/PHD/304
+@3|1|T|Back in good standing
+F Investor = Foreign, stopped meeting the country conditions last year ; Today = Meets them again ; Fund's plan = Call ₹5 crore from it for a new deal
+Q Can the manager call the money?
++ Yes. The stop ends once it qualifies again
+- Yes. The conditions matter only on day one :: They matter for every later call as well.
+- No. Its commitment lapsed last year :: The calls were only on hold.
+- No. It has to join again as a new investor :: It stayed in the fund all along.
+W No money is called from the investor for investing until it meets the conditions again. Now it does.
+%=AIF/PHD/305
+@2|2|T|Seven crore more
+F Corpus = ₹500 crore ; Investable funds = ₹460 crore ; Plan = ₹122 crore in overseas start-ups
+Q Is the plan over the limit?
++ Yes. The most is ₹115 crore
+- Yes. The most is ₹46 crore :: That is 10 per cent. The limit is 25.
+- No. The most is ₹125 crore :: That is 25 per cent of the corpus. Investable funds count.
+- No. The most is ₹230 crore :: That is half. The limit is 25 per cent.
+W 25 per cent of the investable funds of ₹460 crore is ₹115 crore.
+%=AIF/PHD/306
+@3|1|T|Not listed anywhere
+F Target = Overseas technology company ; Shares = Not listed in India or abroad ; Junior = "It isn't listed, so we can't buy it"
+Q Is the junior right that being unlisted rules it out?
++ No. Being unlisted is what the rule asks for
+- No. Listed or not makes no difference :: It does. A listed company is ruled out.
+- Yes. It has to be listed abroad :: A listing abroad would rule it out.
+- Yes. It has to be listed in India :: A listing in India would rule it out.
+W The overseas window is for offshore companies whose shares aren't listed in India or abroad.
+%=AIF/PHD/307
+@2|2|T|Still inside the window
+F SEBI's approval = USD 20 million overseas limit ; Used = USD 8 million ; Time since approval = Three months
+Q Can the fund still use the other USD 12 million?
++ Yes. It has four months in all
+- Yes. It has twelve months in all :: The window is four months.
+- No. It had two months in all :: The window is four months.
+- No. The limit has to be used in one go :: It can be used in parts, within the four months.
+W The limit has to be used within four months of SEBI's approval.
+%=AIF/PHD/309
+@2|1|T|Reported on Wednesday
+F Overseas investment made = Monday 1 June 2026 ; Use of the limit reported = Wednesday 10 June ; Holidays = Only weekends
+Q Was the report late?
++ Yes. It was due by 8 June
+- Yes. It was due by 4 June :: Three working days are for a sale. This has five.
+- No. It was due by 15 June :: That is ten working days. It has five.
+- No. It was due by 1 July :: It has five working days, not a month.
+W Use of the limit is reported within five working days.
+%=AIF/PHD/310
+@2|1|T|Five days for a sale?
+F Overseas stake sold = Monday 1 June 2026 ; Sale details sent to SEBI = Monday 8 June ; Holidays = Only weekends
+Q Were the sale details late?
++ Yes. They were due by 4 June
+- Yes. They were due by 2 June :: The fund has three working days, not one.
+- No. They were due by 8 June :: Five working days are for an investment. A sale has three.
+- No. They were due by 1 July :: The fund has three working days.
+W A sale is reported within three working days, an investment within five.
+%=AIF/PHD/311
+@3|1|T|Sold at a loss
+F Invested abroad = USD 10 million ; Sold for = USD 6 million ; Fund wants = To invest abroad again
+Q Up to what amount do the sale proceeds return to the overseas limit?
++ USD 6 million, for all AIFs
+- USD 6 million, only for this fund :: Any AIF can use it.
+- USD 10 million, for all AIFs :: Only the proceeds received return, and those are USD 6 million.
+- USD 4 million, for all AIFs :: That is the loss.
+W What returns is the sale money received, up to the amount first invested. Any AIF can use it.
+%=AIF/PHD/312
+@2|2|T|A small stake in Singapore
+F Fund = Category II AIF, with an overseas limit ; Overseas target = Unlisted start-up in Singapore ; Offer = 6 per cent of the shares, no joint venture
+Q Does the bar on ventures and subsidiaries stop this deal?
++ No. It would be neither
+- No. The bar is only for Category III :: It is for all AIFs.
+- Yes. Any stake abroad is a joint venture :: A small stake with no joint venture isn't one.
+- Yes. An AIF can't own shares abroad :: It can, within the overseas limit.
+W The bar is on joint ventures and wholly owned subsidiaries, not on every stake.
+%=AIF/PHD/315
+@2|2|T|Back in line on day 25
+F Fund = Category III AIF on the NAV basis ; One share = Went over 10 per cent of NAV, only because its price rose ; Fund = Brought it back within the limit on day 25
+Q Did the fund take too long?
++ No. It had 30 days
+- No. A price rise is never a breach :: It is a passive breach, and has to be put right.
+- Yes. It had one working day :: That is for leverage.
+- Yes. It had 15 days :: It had 30.
+W A breach caused only by market prices is rectified within 30 days.
+%=AIF/PHD/321
+@3|0|T|Bought this time
+F Fund's position = Has bought put options on a bank's shares ; Risk sheet says = Short exposure ; Trader = "But we bought them, so it's long"
+Q Is the risk sheet right?
++ Yes. A bought put is short exposure
+- Yes. All options are short exposure :: A sold put is long exposure.
+- No. Anything bought is long exposure :: A put gains when the price falls.
+- No. A bought put isn't exposure at all :: It counts, as short exposure.
+W A bought put counts as short, and a sold put counts as long.
+%=AIF/PHD/322
+@3|2|T|Over by twenty
+F NAV = ₹200 crore ; Of which, units of other AIFs = ₹40 crore ; Total exposure = ₹340 crore ; Fund = Category III
+Q Is the exposure over the limit?
++ Yes. The most is ₹320 crore
+- Yes. The most is ₹160 crore :: That is one time. The limit is two times.
+- No. The most is ₹400 crore :: The AIF units have to come out first.
+- No. The most is ₹360 crore :: The units come out before doubling.
+W Take off the ₹40 crore of AIF units, then double: 2 x ₹160 crore = ₹320 crore.
+%=AIF/PHD/326
+@2|2|T|Fixed on Tuesday
+F Fund = Category III AIF ; Leverage went over 2 times = Friday ; Back within the limit = Tuesday ; Holidays = Only weekends
+Q Did it take too long?
++ Yes. It had until the end of Monday
+- Yes. It had until the end of Friday :: It had until the end of the next working day.
+- No. It had until the end of Wednesday :: It had one working day.
+- No. It had 30 days :: That is for a passive breach of the concentration limit.
+W The excess is squared off by the end of the next working day.
+%=AIF/PHD/327
+@2|2|T|A smaller withdrawal
+F Scheme = Open-ended, Category III ; Investor holds = ₹1.6 crore, not accredited ; Wants to redeem = ₹50 lakh
+Q Does the minimum investment stop this withdrawal?
++ No. ₹1.1 crore would be left
+- No. The minimum counts only at entry :: It also has to be kept after a partial redemption.
+- Yes. ₹1.5 crore has to be left :: ₹1 crore has to be left.
+- Yes. Partial withdrawals aren't allowed :: They are, if the minimum stays in.
+W After a partial redemption the investor must still hold at least ₹1 crore.
+%=AIF/PHD/328
+@2|1|T|Open for business again
+F Scheme = Open-ended, Category III ; Redemptions = Suspended in May, open again since Monday ; New investor = Wants to buy units on Wednesday
+Q Does the old suspension still bar new money?
++ No. The bar ends with the suspension
+- No. New money is never barred :: It is, while redemptions are suspended.
+- Yes, for 30 days after it ends :: There is no such wait.
+- Yes, until the next financial year :: The bar is only during the suspension.
+W New subscriptions are barred only while redemptions are suspended.
+%=AIF/PHD/329
+@2|2|T|Four months below the line
+F Scheme = Open-ended, Category III ; Fell below ₹20 crore = 10 June 2026 ; Size on 12 October 2026 = ₹18 crore
+Q What has to happen now?
++ The scheme is wound up
+- The scheme gets three months more :: It had three months, and they are over.
+- The sponsor pays a fine and goes on :: The rule asks for redemption of all units and winding up.
+- Nothing, as ₹18 crore is close enough :: It has to be back at ₹20 crore.
+W If the size isn't restored within three months, all units are redeemed and the scheme is wound up.
+%=AIF/PHD/332
+@2|1|T|Large enough for special situations
+F Fund = Special situation fund ; First scheme's corpus = ₹120 crore ; Junior = "It needs ₹500 crore"
+Q Is the scheme too small?
++ No. It needs at least ₹100 crore
+- No. It needs at least ₹20 crore :: That is the usual floor. This kind needs ₹100 crore.
+- Yes. It needs at least ₹150 crore :: The floor is ₹100 crore.
+- Yes. It needs at least ₹200 crore :: The floor is ₹100 crore.
+W A special situation fund's scheme needs a corpus of at least ₹100 crore.
+%=AIF/PHD/335
+@3|2|T|The next scheme
+F Investor = Accredited when it joined scheme 1 ; Accreditation = Lapsed last year ; Now wants = To join scheme 2, for accredited investors only
+Q Does its status in scheme 1 carry over to scheme 2?
++ No. It counts only for scheme 1
+- No. It ended in scheme 1 as well :: There it lasts for the life of the scheme.
+- Yes. Once accredited, always accredited :: The status is fixed scheme by scheme.
+- Yes, if both schemes have the same manager :: It has to be accredited when it joins scheme 2.
+W Status is fixed when the investor joins a scheme and lasts for that scheme's life, not for others.
+%=AIF/PHD/336
+@2|2|T|The same nine crore, a smaller house
+F Net worth, all in = ₹9 crore ; Financial assets = ₹4 crore ; Own home, included above = ₹1 crore ; Yearly income = ₹60 lakh
+Q Does this person miss the ₹7.5 crore net worth test?
++ No. It is ₹8 crore without the home
+- No. It is ₹9 crore, home included :: The main home comes out first.
+- Yes. Only the ₹4 crore in financial assets counts :: Other assets count too, except the main home.
+- Yes. The income is below ₹1 crore :: The question is about the net worth test.
+W The main home comes out first: ₹9 crore less ₹1 crore is ₹8 crore.
+%=AIF/PHD/339
+@2|1|T|Eleven months in
+F Eligible to launch = 1 June 2026 ; First close planned = 30 April 2027 ; Junior = "We had six months, so we file again"
+Q Is the plan in time?
++ Yes. It has 12 months
+- Yes. It has 18 months :: It has 12.
+- No. It had 6 months :: It has 12.
+- No. It had 9 months :: It has 12.
+W A first close has to come within 12 months of the date the fund may launch the scheme.
+%=AIF/PHD/341
+@3|1|T|Cold feet after the close
+F Investor = Signed for ₹10 crore ; First close = Declared last month ; It says = "I can still cut it freely"
+Q Does the free right to cut still apply?
++ No. It ended with the first close
+- No. There never was such a right :: There was one until the first close.
+- Yes. It lasts until the final close :: It lasts until the first close.
+- Yes. It lasts for 90 days after :: It ends when the first close is declared.
+W Until the first close, an investor may withdraw or reduce its commitment.
+%=AIF/PHD/346
+@3|2|T|Five weeks later
+F First loan repaid = 20 June 2026 ; Fund = Category II AIF ; Next loan planned = 27 July 2026
+Q Has enough time passed since the first loan?
++ Yes. More than 30 days have passed
+- Yes. No gap is needed between loans :: Thirty days have to pass.
+- No. The gap is 60 days :: It is 30.
+- No. The gap is 90 days :: It is 30.
+W Thirty days must pass between two borrowings, counted from the date of repayment.
+%=AIF/PHD/347
+@3|2|T|Shares, not a promise
+F Fund = Category II AIF ; Company = Indian, runs toll roads ; Lender asks for = A pledge of the fund's shares, for the company's road loan
+Q Can the fund give it?
++ Yes. A pledge isn't a guarantee
+- Yes. Guarantees are allowed as well :: They aren't, for Category I and II funds.
+- No. A pledge is a kind of guarantee :: The rules treat them separately.
+- No. The fund can't help with any loan :: It can pledge shares of an infrastructure company.
+W The fund may create a charge on its shares in an infrastructure company. It can't guarantee the loan.
+%=AIF/PHD/348
+@3|2|T|A pledge that fits
+F Scheme's time left = Four years ; Lender's loan = Ten years ; Pledge offered = Three years, on the fund's shares in a power company
+Q Can the pledge run that long?
++ Yes. It ends before the scheme does
+- Yes. A pledge can run as long as the loan :: It can't outlive the scheme.
+- No. It can be two years at most :: It can run for the scheme's remaining life.
+- No. It can be one year at most :: It can run for the scheme's remaining life.
+W The pledge can't last longer than the remaining tenure of the scheme.
+%=AIF/PHD/350
+@2|1|T|Signed on Thursday
+F Scheme = New, Category II ; Custodian = Appointed on Thursday ; First investment = Friday ; Junior = "It had to be in place at the first close"
+Q Was the custodian in place in time?
++ Yes. It was in place before the first deal
+- Yes. It is needed only for listed shares :: It is needed before the first investment of any kind.
+- No. It had to be there at the first close :: It has to be there before the first investment.
+- No. It has to be there 30 days before a deal :: There is no such period.
+W The custodian is appointed before the scheme's first investment.
+%=AIF/PHD/353
+@2|2|T|Bought in 2023
+F Shares = Unlisted, on paper ; Company = Under no duty to go demat, not controlled by AIFs ; AIF bought them = March 2023
+Q Does the 1 July 2025 rule force these into demat?
++ No. It covers later purchases
+- No. AIFs can hold any shares on paper :: Not those bought on or after 1 July 2025.
+- Yes. It covers all AIF holdings :: Older ones are exempt, with a few exceptions.
+- Yes. It covers purchases since 2020 :: It covers those on or after 1 July 2025.
+W Investments made on or after 1 July 2025 have to be in demat. Older ones are exempt, with a few exceptions that don't apply here.
+%=AIF/PHD/357
+@3|1|T|Two groups, not one
+F Scheme = Wants to bid as a QIB in an IPO ; Largest investors = Two unrelated companies, with 30 and 22 per cent ; Others = Below 5 per cent each, all unrelated
+Q Does the 50 per cent check apply before the bid?
++ No. No one group reaches it
+- No. It applies only to foreign investors :: It applies whoever the investors are.
+- Yes. The two add up to 52 per cent :: They are added only if they belong to one group.
+- Yes. It applies above 25 per cent :: The line is 50 per cent.
+W The check is for one investor, or investors of one group, with 50 per cent or more.
+%=AIF/PHD/360
+@3|2|T|Short of the vote
+F Scheme = Has unsold shares at the end of its liquidation period ; Bids arranged = For 15 per cent of their value ; Investors in favour = 68 per cent by value
+Q Can it enter a dissolution period?
++ No. It needs 75 per cent by value
+- No. Bids for 25 per cent are a must :: With enough consent it can go on without them.
+- Yes. More than half have agreed :: It needs 75 per cent by value.
+- Yes. The bids alone are enough :: They are below 25 per cent.
+W When bids fall short of 25 per cent, 75 per cent of investors by value must agree.
+%=AIF/PHD/361
+@3|1|T|Four years on
+F Scheme's life ended = 30 June 2026 ; Kept back = ₹2 crore, for closing expenses ; Manager plans to keep it until = June 2030
+Q Is that too long?
++ Yes. The most is three years
+- Yes. The most is one year :: It is three years.
+- No. The most is five years :: It is three years.
+- No. It can be kept until it is all spent :: There is a limit of three years.
+W Money kept for closing expenses can be held for up to three years from the end of the fund's life.
+%=AIF/PHD/364
+@2|1|T|Five months later
+F SEBI approved a new sponsor = 1 February 2026 ; Change made = 1 July 2026 ; Junior = "The approval lasted only three months"
+Q Had the approval lapsed?
++ No. It is valid for six months
+- No. It is valid for one year :: It is six months.
+- Yes. It is valid for three months :: It is six months.
+- Yes. It is valid for 15 days :: 15 days is the time to pay the fee after the change.
+W SEBI's approval lasts six months from its letter.
 """
 A = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards2.py"))["parse"]
 CASES = A(TEXT, "AIF", "AIF/PHD", 301)
