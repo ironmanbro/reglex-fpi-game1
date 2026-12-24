@@ -795,6 +795,366 @@ Q Does the lack of cash stop the deal?
 - Yes. Only software can be swapped :: Machinery is named.
 - No. Used or new makes no difference :: Used machines are left out.
 W Shares can be issued against imported capital goods, but not second-hand ones, on the conditions set.
+%=FDI/PHD/303
+@3|1|T|Never above eight
+F Investor = Registered FPI ; Highest it ever held = 8 per cent of a listed company ; Holds now = 7 per cent
+Q Is the 7 per cent treated as FDI?
++ No. It never reached 10 per cent
+- Yes. Any fall in the stake makes it FDI :: The rule is about FDI that falls below 10 per cent.
+- Yes. 5 per cent is where FDI starts :: In a listed company it starts at 10 per cent.
+- No. An FPI's stake can never become FDI :: It can, if it crosses 10 per cent and is reclassified.
+W The "once FDI, always FDI" rule needs a stake that was FDI first. This one never was.
+%=FDI/PHD/308
+@3|1|T|All of it, in year five
+F Issuer = Unlisted Indian company ; Instrument = Debentures, fully paid, all of which must convert in year five ; Buyer = Foreign company
+Q Is it an equity instrument?
++ Yes. All of it must convert
+- No. It is debt until year five :: What counts is that it must convert in full.
+- Yes. Any convertible debenture is :: An optional or partial one isn't.
+- No. Debentures are never equity :: Those that must convert in full are.
+W Only debentures that are fully, compulsorily and mandatorily convertible are equity instruments.
+%=FDI/PHD/309
+@3|1|T|A preference share with a choice
+F Instrument = Preference shares, fully paid ; Terms = The holder may convert in year seven, or take the money ; Buyer = Foreign company
+Q How are they treated?
++ As debt instruments
+- As equity instruments :: They would be if they had to convert.
+- As equity, if the holder means to convert :: What the holder means to do isn't the test.
+- As half debt and half equity :: They aren't split.
+W Preference shares that don't have to convert in full are debt instruments.
+%=FDI/PHD/312
+@3|1|T|Out after ten months
+F Exit option used = Month 10 ; Sector rule = No lock-in of its own ; Price = Fair value on that day
+Q Is it too early to exit?
++ Yes. One year applies anyway
+- No. The sector has no lock-in :: One year is the least, whatever the sector says.
+- No. The price is fair value :: The price is a separate test. The time still counts.
+- Yes. Three years apply anyway :: The general lock-in is one year.
+W The lock-in is one year or the sector's own, whichever is longer.
+%=FDI/PHD/313
+@2|1|T|An exit with a promise
+F Clause = Founders must buy the shares back in year three ; Price = What was paid, plus 12 per cent a year ; Investor = Foreign, unlisted company
+Q Is there a problem with the clause?
++ Yes. It assures the exit price
+- No. Founders may promise any return :: Not to a foreign investor.
+- No, if the return is below 15 per cent :: No level of assured return is allowed.
+- Yes. Foreigners can't have an exit right :: They can, at the price ruling at the time.
+W A foreign investor can have an exit right, but not an assured price. It leaves at the price ruling then.
+%=FDI/PHD/317
+@3|1|T|An empty company in an open sector
+F Indian company = No business and no investments yet ; Plans = Making furniture, automatic route with no FDI conditions ; Foreign money = Ready
+Q Does it need Government approval first?
++ No. The planned business is open
+- Yes. Every empty company needs it :: Only if the business planned needs it.
+- No. Empty companies are always let off :: Not if the plan is in a Government route sector.
+- Yes, until it starts making sales :: Sales aren't the test.
+W A company with no operations can take foreign money automatically for an open business with no FDI conditions.
+%=FDI/PHD/320
+@3|1|T|The founder's sale doesn't help
+F Sector rule = Minimum capital of ₹50 crore ; New shares issued = Face value ₹6 crore, premium ₹40 crore ; Bought from a founder = ₹15 crore
+Q Is it short of the minimum?
++ Yes. Only ₹46 crore counts
+- No. ₹61 crore counts :: What the founder received isn't the company's capital.
+- Yes. Only ₹6 crore counts :: The premium counts too.
+- No. ₹55 crore counts, without face value :: Face value counts, and the founder's sale doesn't.
+W What the company received on issue counts, premium included. Money paid to a seller doesn't.
+%=FDI/PHD/321
+@2|0|T|The investor who names the firm
+F Foreign investor = Specifies an audit firm with an international network ; Indian company plans = To appoint only that firm ; Shares held = 30 per cent
+Q Does anyone else have to join the audit?
++ Yes. An auditor from outside its network joins
+- No. The investor may choose the auditor :: It may, but then the audit is a joint one.
+- No. 30 per cent isn't control :: The size of the stake doesn't matter.
+- Yes. Foreign networks can't audit in India :: They can. Here a second auditor is added.
+W If the foreign investor specifies a firm with an international network, the audit is joint, and one auditor is from outside that network.
+%=FDI/PHD/323
+@3|3|T|Another company, another sum
+F Cap = 49 per cent ; Direct foreign holding = 20 per cent ; Indirect foreign holding = 22 per cent ; New foreign investor wants = 8 per cent
+Q Is there room for the 8 per cent?
++ No. The total would be 50
+- Yes. Direct holding would be only 28 :: Indirect holding is added.
+- Yes. The 49 is for each investor :: It is one limit for all foreign investment.
+- No. The cap is already full :: 42 per cent is held, so 7 more would fit.
+W Direct and indirect holdings are added: 20 + 22 + 8 = 50, above 49.
+%=FDI/PHD/324
+@3|2|T|Receipts on shares this time
+F Cap = 49 per cent ; Foreign equity = 44 per cent ; Depository receipts on its shares = 7 per cent more
+Q Has the company crossed the cap?
++ Yes. The total is 51 per cent
+- No. Depository receipts never count :: Only those based on debt are left out.
+- No. Only 44 per cent counts :: Receipts on shares are added.
+- Yes. Receipts count double :: They count once.
+W Only receipts based on debt are left out of the cap. Those based on shares are counted.
+%=FDI/PHD/325
+@3|2|T|Still only a lender
+F Cap = 49 per cent ; Foreign equity = 44 per cent ; Foreign lender = Has a loan it could turn into 7 per cent. Hasn't yet
+Q Has the company crossed the cap?
++ No. It is still a loan
+- Yes. The right to convert is enough :: Equity counts when the debt has been converted.
+- No. Shares from a loan never count :: They do, once they are issued.
+- Yes. Foreign loans count as holding :: A loan isn't equity.
+W Equity that results from converting debt is counted. Until then it is debt.
+%=FDI/PHD/330
+@3|2|T|Two neighbours, an ordinary sector
+F Investor 1 = Company in Pakistan ; Investor 2 = Company in Nepal ; Target of both = A textile maker in India ; Both offer = To seek Government approval
+Q Who can be considered?
++ Both, with approval
+- Only investor 2 :: Pakistani investors are shut out of only some sectors, and textiles isn't one.
+- Neither, as both share a border :: The border brings in approval, not a ban.
+- Both, without approval :: Both need the Government route.
+W Land-border investors need approval. For Pakistan, defence, space, atomic energy and the prohibited sectors stay shut.
+%=FDI/PHD/331
+@3|1|T|Roads and offices
+F Company 1 = Builds toll roads ; Company 2 = Builds and sells offices ; Foreign investor = Wants both
+Q Which can it invest in?
++ Both of them
+- Only company 1 :: Building commercial premises is let off as well.
+- Neither, as real estate is closed :: Dealing in land for profit is. Building isn't.
+- Only company 2 :: Building roads is let off as well.
+W "Real estate business" doesn't include townships, homes, offices, roads or bridges that a company builds.
+%=FDI/PHD/332
+@3|1|T|A lease that is really a sale
+F Indian company = Leases out plots it has bought ; Leases = Amount to a transfer of the land under the rules ; Calls it = "Rental income"
+Q Does the let-off for rent cover this?
++ No. These leases are transfers
+- Yes. It is called rent :: What it is matters, not the name.
+- Yes. Any lease income is let off :: Not where the lease amounts to a transfer.
+- No. Rent is never let off :: Ordinary rent is.
+W Rent is outside real estate business only if the lease doesn't amount to a transfer.
+%=FDI/PHD/334
+@3|1|T|Just inside sixty days
+F Money received = 1 April 2026 ; Shares issued = 27 May 2026 ; Company asks = "Do we have to refund it?"
+Q Must the money go back?
++ No. The 60 days ran until 31 May
+- Yes. The shares had to be out by 1 May :: The company has 60 days, not 30.
+- No. The company can keep it for 180 days :: The period is 60 days.
+- Yes. The shares had to be out by 16 April :: 15 days is for the refund, after the 60 are over.
+W Money goes back only if the shares aren't issued within 60 days of receiving it.
+%=FDI/PHD/335
+@3|2|T|The same issue, filed later
+F Money received = 2 June ; Shares issued = 20 July ; Form FC-GPR filed = 28 August
+Q Was the form in time?
++ No. It was due by 19 August
+- Yes. It had until 18 September :: That is 60 days. The form has 30.
+- No. It was due by 2 July :: The days run from the issue, not from the money.
+- Yes. It had until the end of August :: The period is 30 days from the issue.
+W FC-GPR is due within 30 days of issuing the shares.
+%=FDI/PHD/336
+@3|0|T|A resident sells
+F Seller = A resident of Surat ; Buyer = A foreign company, repatriable ; Sale = Off the exchange
+Q Who files Form FC-TRS?
++ The resident seller
+- The foreign company :: The duty falls on the resident side.
+- The Indian company whose shares are sold :: It files for new shares, not for this sale.
+- Both of them, one form each :: One form is filed, by the resident.
+W The duty falls on the resident, whether buying or selling.
+%=FDI/PHD/337
+@3|1|T|Shares first, money later
+F Shares transferred = 10 January 2026 ; Money received = 20 February 2026 ; Form FC-TRS filed = 20 March 2026
+Q Was the form late?
++ Yes. It was due by 11 March
+- No. It had until 21 April :: That counts from the money. The transfer came first.
+- Yes. It was due by 9 February :: The form has 60 days, not 30.
+- No. It had until 31 March :: The days don't run to the month's end.
+W 60 days run from the transfer or the money, whichever comes first. Here that is 10 January.
+%=FDI/PHD/340
+@3|3|T|A founder in no hurry
+F Seller = Founder living in India ; Buyer = Foreign fund, repatriable ; Fair value = ₹500 a share, unlisted ; Agreed price = ₹560
+Q Is the price too high?
++ No. Fair value is the least here
+- Yes. It can't be above ₹500 :: That holds when a foreigner sells to a resident.
+- Yes. It can't be above ₹550 :: There is no 10 per cent limit.
+- No. There is no pricing rule for founders :: There is one: not below fair value.
+W When a resident sells to a foreign buyer, fair value is a floor. There is no ceiling.
+%=FDI/PHD/342
+@3|0|T|Fresh when signed, old when paid
+F Valuation certificate = 80 days old when the agreement was signed ; Investment made = Three weeks later ; Company = Unlisted
+Q Does it need a new certificate?
++ Yes. It was over 90 days old by then
+- No. It was fresh when they signed :: The test is on the day of the investment.
+- No. It is good for 180 days :: The limit is 90 days.
+- Yes. It has to be under 30 days old :: The limit is 90 days.
+W The certificate can't be more than 90 days old on the day of the investment. Here it was 101.
+%=FDI/PHD/345
+@3|2|T|Forty per cent and no special rights
+F Foreign holding = 40 per cent ; Resident holding = 60 per cent, one Indian family ; Foreign side's rights = One director out of nine
+Q Is the company foreign owned or controlled?
++ Neither
+- Owned, but not controlled :: Ownership takes more than 50 per cent.
+- Controlled, but not owned :: One director in nine doesn't give control.
+- Both, as 40 per cent is above 26 :: 26 per cent isn't the line for either.
+W Ownership needs more than 50 per cent. Control needs a right to name most directors or to steer policy.
+%=FDI/PHD/348
+@3|1|T|A subsidiary, but not in full
+F Company A = Indian, 60 per cent foreign held ; A owns = 80 per cent of Company B ; Others in B = Residents
+Q How much indirect foreign investment does B have?
++ 80 per cent
+- 60 per cent :: That cut is only for a wholly owned subsidiary.
+- 48 per cent :: The two holdings aren't multiplied.
+- 20 per cent :: That is what residents hold.
+W A foreign owned company's whole stake counts. It is cut to the parent's own level only when the subsidiary is wholly owned.
+%=FDI/PHD/349
+@3|2|T|The bank down the road
+F Company A = Indian, owned from abroad ; Plan = Buy into another Indian company ; Funding = A term loan from a bank in Mumbai
+Q Is this money off limits?
++ Yes. It was borrowed in India
+- No. A company may borrow as it likes :: Not to fund downstream investment.
+- No, up to half the price :: No part can come from such a loan.
+- Yes. Only new equity from abroad will do :: Debt raised abroad and own reserves can be used too.
+W A foreign owned company brings the money from abroad or uses its own reserves, not funds borrowed in India.
+%=FDI/PHD/352
+@3|2|T|Forty days after the switch
+F Company A bought 30 per cent of B = 2021, while Indian owned ; A became foreign owned = 10 May 2026 ; Form DI filed = 19 June 2026
+Q Was it late?
++ Yes. It was due by 9 June
+- No. It had 60 days from 10 May :: The period is 30 days.
+- Yes. It was due in 2021 :: In 2021 the stake wasn't foreign investment.
+- No. Old holdings are never reported :: They are, once the owner turns foreign owned.
+W The old holding is reported in Form DI within 30 days of the day A turned foreign owned.
+%=FDI/PHD/353
+@3|1|T|The same family, another account
+F Company A = Indian, wholly owned by an NRI ; NRI's basis = Repatriation ; A buys = 51 per cent of Company B
+Q Is this indirect foreign investment in B?
++ Yes. The NRI can take the money out
+- No. NRI money is always domestic :: Only money invested without repatriation is.
+- No. A is an Indian company :: It is owned from abroad, so its stake counts.
+- Yes. Any NRI holding counts :: Without repatriation it wouldn't.
+W Only investment by NRIs without repatriation is deemed domestic. This one is with repatriation.
+%=FDI/PHD/354
+@3|1|T|Last year's reserves
+F Foreign owned Indian company = Wants to buy into another company ; Money = Last year's profit, taxed and moved to reserves ; Desk = "Money has to come from abroad"
+Q Does the desk's point stop this?
++ No. After-tax reserves can be used
+- Yes. Only money from abroad will do :: Internal accruals are allowed too.
+- No. Any profit can be used :: It has to be taxed and moved to reserves first.
+- Yes, unless RBI approves the use :: No such approval is asked for.
+W Internal accruals can fund a downstream investment: profits moved to reserves after tax.
+%=FDI/PHD/363
+@3|0|T|A note in an open sector
+F Start-up's sector = Automatic route, 100 per cent ; Instrument = Convertible note of ₹40 lakh, in one tranche ; Founder = "We need approval before the note"
+Q Is the founder right?
++ No. Only approval route sectors need it
+- Yes. Every note to a foreigner needs it :: It is needed only where foreign investment needs it.
+- No. Notes never need approval :: In a Government route sector they do.
+- Yes. Notes above ₹25 lakh need it :: ₹25 lakh is the minimum, not a line for approval.
+W A start-up needs approval for a note only if foreign investment in its sector needs it.
+%=FDI/PHD/364
+@3|2|T|The note's own deadline
+F Convertible note issued = 5 June 2026 ; Buyer = Foreign investor ; Form CN filed = 20 July 2026
+Q Was it late?
++ Yes. It was due by 5 July
+- No. It had 60 days :: 60 days is for FC-TRS. This form has 30.
+- No. It is due when the note converts :: The issue itself is reported.
+- Yes. It was due by 20 June :: The period is 30 days, not 15.
+W The issue of a convertible note is reported in Form CN within 30 days.
+%=FDI/PHD/365
+@3|2|T|Forty days after the grant
+F Options granted to staff abroad = 1 March 2026 ; Shares issued so far = None ; Form ESOP filed = 10 April 2026
+Q Was the form late?
++ Yes. It was due by 31 March
+- No. No shares have been issued yet :: The grant of the options starts the clock.
+- No. It had until 30 April :: The period is 30 days, not 60.
+- Yes. It was due by 16 March :: The period is 30 days, not 15.
+W Form ESOP is due within 30 days of issuing the options.
+%=FDI/PHD/371
+@3|1|T|A day later in the week
+F FPI = Crossed 10 per cent on Thursday's trade ; Settled = Friday ; Approvals = None taken ; Holidays = Only weekends
+Q By when must the excess be sold?
++ The Friday after
+- The Thursday after :: That counts from the trade. The days run from settlement.
+- The Wednesday after :: That counts the weekend as trading days.
+- Two weeks from Friday :: The period is five trading days.
+W Five trading days after settlement on Friday are Monday to the next Friday.
+%=FDI/PHD/372
+@3|1|T|Bought on the exchange instead
+F FPI = Switching to FDI ; Crossed 10 per cent by = Buying shares on the exchange ; Desk = Preparing FC-GPR for the company
+Q Which report covers these shares?
++ Form FC-TRS, from the FPI
+- Form FC-GPR, from the company :: That is for new shares.
+- Form FC-TRS, from the company :: The FPI files this one.
+- None, as the exchange has the data :: The switch still has to be reported.
+W Shares bought in the market: the FPI files FC-TRS. New shares: the company files FC-GPR.
+%=FDI/PHD/377
+@3|0|T|Fully open, no strings
+F Sector = 100 per cent automatic, with no performance conditions ; Business 1 = A company ; Business 2 = An LLP ; Foreign investor = Wants both
+Q Where can it invest under the automatic route?
++ In both
+- Only in the company :: An LLP can take it too when the sector is fully open.
+- Only in the LLP :: A company can take it as well.
+- In neither :: The sector is open to foreign investment.
+W An LLP can take foreign capital where 100 per cent is automatic and there are no performance conditions.
+%=FDI/PHD/378
+@3|1|T|A larger subsidiary
+F Foreign parent = Spent USD 650,000 on set-up ; 5 per cent of the subsidiary's authorised capital = USD 700,000 ; Other limit = USD 500,000
+Q How much can be covered by shares?
++ USD 500,000
+- USD 650,000 :: What was spent is above the lower limit.
+- USD 700,000 :: The lower of the two limits applies.
+- USD 1,200,000 :: The two limits aren't added.
+W The limit is 5 per cent of authorised capital or USD 500,000, whichever is less.
+%=FDI/PHD/379
+@3|1|T|The one in charge buys more
+F Foreign company = Holds 55 per cent of a listed company as FDI ; Control = Acquired in 2022 under the takeover rules, and still held ; Wants = To buy 2 per cent more on the exchange
+Q Can it buy on the exchange as FDI?
++ Yes. It already controls the company
+- No. FDI can never be bought there :: It can, by an investor already in control.
+- Yes. Any FDI investor can :: Only one that has control.
+- No. It first has to sell to below 50 :: Nothing asks for that.
+W A foreign direct investor can buy on an Indian exchange if it already controls the company under the takeover rules and still does.
+%=FDI/PHD/380
+@3|3|T|Sold too well to go abroad
+F Seller = Foreign investor, repatriable shares ; Buyer = Resident ; Fair value = ₹500, unlisted ; Price = ₹560, tax paid
+Q Can the bank send the whole amount abroad?
++ No. The price was above fair value
+- Yes. The shares were repatriable :: That is one test. The price has to follow the rules too.
+- Yes. The tax has been paid :: Tax is a separate test.
+- No. Sale money always stays in India :: It can go when the rules are met.
+W The bank can remit if the holding was repatriable and the price followed the rules. A foreign seller can't get more than fair value from a resident.
+%=FDI/PHD/384
+@3|1|T|Counting from the money
+F Foreign partner = Sold its LLP share to a resident ; Money received = 1 September 2026 ; Form LLP (II) filed = 12 November 2026
+Q Was the form late?
++ Yes. It was due by 31 October
+- No. It had 90 days :: The period is 60 days.
+- Yes. It was due by 1 October :: 30 days is for Form LLP (I).
+- No. It is due at the year's end :: The days run from the money.
+W A transfer of an LLP share is reported in Form LLP (II) within 60 days of receiving the money.
+%=FDI/PHD/385
+@3|3|T|Selling an LLP share for less
+F Seller = Foreign partner ; Buyer = Resident ; Fair price = ₹3 crore ; Agreed price = ₹2.6 crore
+Q Is the price too low?
++ No. Fair price is only a ceiling here
+- Yes. It can't be below ₹3 crore :: That holds when a resident sells to a foreigner.
+- Yes. It can't be below ₹2.7 crore :: There is no 10 per cent margin.
+- No. An LLP share has no pricing rule :: It has one. This sale is inside it.
+W From a foreign partner to a resident, the price can't be more than the fair price. It can be less.
+%=FDI/PHD/386
+@3|2|T|Into an LLP, in an open sector
+F Investor = Indian company, foreign owned ; Target = LLP ; LLP's sector = 100 per cent automatic, no FDI conditions
+Q Does the LLP's form stop this investment?
++ No. The sector is fully open
+- Yes. LLPs can't take indirect money :: They can, where the sector is fully open.
+- No. An LLP can take it in any sector :: Only in fully open ones.
+- Yes, unless the LLP becomes a company :: It doesn't have to.
+W Indirect foreign investment can go into an LLP where 100 per cent is automatic and there are no FDI conditions.
+%=FDI/PHD/387
+@3|2|T|A bank that wanted the shares
+F Bank = Indian, mostly foreign owned ; Holds = 12 per cent of a payments company ; Why = A long-term strategic stake
+Q Is this indirect foreign investment in the payments company?
++ Yes. Strategic stakes are counted
+- No. A bank's holdings never count :: Only some are left out, such as shares from failed loans.
+- No. 12 per cent is too small :: The size isn't the test.
+- Yes. Every share a bank holds counts :: Its trading book and shares from failed loans don't.
+W Shares from loan defaults, restructuring or the trading book are left out. A bank's strategic stake is counted.
+%=FDI/PHD/389
+@3|1|T|An old machine, no cash
+F Supplier abroad = Sends a machine it has used for six years ; Wants = Shares in return ; Sector = Automatic route ; Independent valuation = Done
+Q Is this machine ruled out as payment for shares?
++ Yes. Second-hand machines are left out
+- No. An independent valuer has priced it :: Valuation is needed, but the machine has to be new.
+- No, at half its value :: No part of it qualifies.
+- Yes. Shares are only for cash :: New capital goods can pay for shares.
+W Shares can be issued against imported capital goods, but not second-hand ones.
 """
 A = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards2.py"))["parse"]
 CASES = A(TEXT, "FDI", "FDI/PHD", 301)

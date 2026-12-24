@@ -882,6 +882,339 @@ Q What is the problem?
 - The client didn't choose the shares :: In a discretionary service it doesn't have to.
 - Nothing, as both are in one group :: Being in one group doesn't help.
 W A portfolio manager can't invest client money on the advice of another entity. It can use research, but has to decide for itself.
+%=PMS/PHD/301
+@2|1|T|Fifty lakh, then a little each month
+F Client = Not accredited ; First payment = ₹50 lakh, in one go ; Later payments = ₹2 lakh a month
+Q Are the later payments too small?
++ No. Only the first one has to be ₹50 lakh
+- Yes. Every payment has to be ₹50 lakh :: The minimum is on the first single amount.
+- Yes. Each one has to be ₹10 lakh :: No such figure is given for later payments.
+- No. A client can start with any amount :: The start is just where the minimum applies.
+W The first lump sum has to be ₹50 lakh. The line doesn't set a floor for what follows.
+%=PMS/PHD/303
+@2|2|T|Matched daily, but only in total
+F Client money = Held together in one separate bank account ; Matched every day = The account's total balance ; Client by client = Matched once a month
+Q Does the daily check fall short?
++ Yes. It has to go client by client
+- No. It is done every day :: Daily is right, but the match has to be client-wise.
+- No, as long as the total agrees :: A right total can hide two wrong clients.
+- Yes. It has to be done twice a day :: Once a day is what the circular asks for.
+W Each client's funds are matched with the bank account every day, not just the total.
+%=PMS/PHD/304
+@2|1|T|Whose money is it?
+F Client A = Buy trade settles today ; Money used = A's own, from yesterday's sale ; Kept in = The common client account
+Q Can this money pay for A's trade?
++ Yes. It is A's own money
+- No. Pooled money can't pay for trades :: It can, for the client it belongs to.
+- Yes. Any money in the pool will do :: Another client's money wouldn't do.
+- No. It has to go back to A first :: Nothing asks for that.
+W The bar is on using one client's money for another. A's money can serve A.
+%=PMS/PHD/308
+@3|1|T|All but one
+F Financial year ended = 31 March 2026 ; Certificates in by 10 April = From 19 of 20 distributors ; The last one = Came on 22 April
+Q Was any of them late?
++ Yes. The last was due by 15 April
+- No. 22 April is within 30 days :: The period is 15 calendar days.
+- No. Most of them came early :: Each distributor has to certify in time.
+- Yes. They were all due by 31 March :: The 15 days start when the year ends.
+W Every distributor certifies its own compliance within 15 calendar days of the year's end.
+%=PMS/PHD/310
+@3|2|T|Signed by both, but why?
+F Order = 1,000 shares, 500 each for A and B ; Final allocation = 700 to A and 300 to B ; Reason on file = "A is our larger client" ; Approval = In writing beforehand, by both officers
+Q Is the new split in order?
++ No. That reason isn't an exigency
+- Yes. Both officers signed beforehand :: Approval is needed, but so is a real exigency.
+- Yes. A larger client can come first :: Size doesn't earn a better allocation.
+- No. The split can never be changed :: It can, in an exigency and with approval.
+W A change from the planned split is only for an exigency, and needs both officers' prior written approval.
+%=PMS/PHD/311
+@2|1|T|What about my watch?
+F Dealing room = Mobiles left at the door ; On a dealer's wrist = A smartwatch that takes calls ; Orders = Placed only on recorded lines
+Q Does the watch have to stay outside?
++ Yes. It is a communication device too
+- No. The bar is only on phones :: Other communication devices are named as well.
+- No, if it is on silent :: The device itself can't come in.
+- Yes. Even recorded lines are barred inside :: Recorded telephone lines are what is allowed.
+W Mobile phones and any other communication devices stay out. Only recorded lines are allowed.
+%=PMS/PHD/314
+@3|1|T|One agency or several?
+F Portfolio = Corporate bonds ; Price used = From one valuation agency on APMI's panel ; Other agencies on the panel = Not asked
+Q Is the pricing acceptable?
++ Yes. One agency on the panel is enough
+- No. At least two have to be asked :: The circular says one or more.
+- Yes. Any professional valuer will do :: It has to be an agency on the panel.
+- No. All the panel's prices are averaged :: No average is asked for.
+W Debt prices come from one or more of the agencies on APMI's panel.
+%=PMS/PHD/317
+@3|1|T|Only one side is a portfolio manager
+F Trade = Corporate bonds, agreed one to one ; Buyer = A portfolio manager ; Seller = An insurance company
+Q Does the rule for trades between portfolio managers force this one onto the platform?
++ No. It needs one on both sides
+- Yes. One on either side is enough :: The rule speaks of both sides.
+- Yes. Every bond trade has to go there :: Other trades count towards a monthly 10 per cent target.
+- No. One-to-one trades never go there :: The platform has a one-to-one mode.
+W The rule covers trades with a portfolio manager on both sides. For the rest, at least 10 per cent by value a month goes through the platform.
+%=PMS/PHD/318
+@2|1|T|A small margin, a large exposure
+F Client's funds with the manager = ₹60 lakh ; Derivatives exposure planned = ₹75 lakh ; Margin needed = ₹12 lakh
+Q Is the position too large?
++ Yes. Exposure stops at ₹60 lakh
+- No. The margin is well within the funds :: The limit is on exposure, not on margin.
+- No, if the client agrees in writing :: The client's consent doesn't lift the limit.
+- Yes. Exposure stops at ₹30 lakh :: The limit is the whole of the client's funds, not half.
+W Total derivative exposure can't be more than the client's funds with the manager.
+%=PMS/PHD/319
+@2|1|T|The custodian came first
+F New plan = Exchange traded commodity derivatives for clients ; Custodian = SEBI registered, appointed last week ; First trade = Tomorrow
+Q Does the custodian rule hold up the trade?
++ No. The custodian is already in place
+- Yes. It has to be in place for a year :: No such period is given.
+- No. Goods won't be held on day one :: That isn't the reason. The appointment is needed anyway.
+- Yes. SEBI has to approve the choice :: It has to be SEBI registered. No approval of the choice is asked for.
+W A SEBI-registered custodian has to be appointed before the first commodity derivative trade. It was.
+%=PMS/PHD/324
+@3|1|T|A bond that can turn into shares
+F Rule = Portfolio manager's limits on associates ; Holding = Convertible debentures of an associate ; Converted so far = None
+Q How is it classed for these limits?
++ As a hybrid security
+- As debt, until it converts :: Convertible debt is named among the hybrids.
+- As equity, as it can convert :: For these limits it is a hybrid.
+- Half as debt and half as equity :: It isn't split.
+W Hybrids include REIT units, InvIT units and convertible debt securities.
+%=PMS/PHD/325
+@3|2|T|Asked once, or every time?
+F First purchase of a group company's shares = In May, after the client's written yes ; Second purchase planned = In August ; Limits agreed = Both fit inside them
+Q Does August need a fresh consent?
++ No. It is taken once, before the first
+- Yes. Each purchase needs its own :: The consent is a one-time one.
+- Yes. It runs out every quarter :: No expiry is given.
+- No. Consent was never needed :: It was, before the first purchase.
+W The client's positive consent for investing in associates is a one-time one, taken beforehand.
+%=PMS/PHD/328
+@2|1|T|The lowest rung that still counts
+F Service = Discretionary ; Bond = Listed, rated BBB minus by a rating agency ; Issuer = Not related to the manager
+Q Does the bar on junk bonds stop this purchase?
++ No. BBB minus is investment grade
+- Yes. Only A and above can be bought :: The line is investment grade, which starts at BBB minus.
+- Yes. Only AAA can be bought :: No such level is asked for.
+- No. The bar is only on unlisted bonds :: It covers listed ones as well.
+W Discretionary services can't buy anything below investment grade. BBB minus is the lowest investment grade rating.
+%=PMS/PHD/331
+@3|0|T|The same bonds, but the manager decides
+F Service = Discretionary ; Holding planned = Bonds of the manager's sister company ; Size = 20 per cent of the client's assets ; Client's consent = Given
+Q Does the 15 per cent limit for one associate apply here?
++ Yes. Only services such as advice are let off
+- No. The client has consented :: Consent is needed as well. It doesn't lift the limit.
+- No. One associate can have 30 per cent :: 30 per cent is for all associates together.
+- Yes. It applies to advice as well :: Advisory services are outside the limits.
+W Advisory and co-investment services are outside the associate limits. A discretionary service isn't.
+%=PMS/PHD/335
+@3|1|T|The same note, on a screen
+F Client = New, signing up through an app ; Fee annexure = Signed separately ; Line saying "I have understood the fees" = Typed by the client
+Q Is the annexure in order?
++ Yes. In digital sign-up it can be typed
+- No. It always has to be handwritten :: Handwriting is for clients signing on paper.
+- Yes. The signature alone is enough :: The client's own note is needed too.
+- No. The line has to be read out on video :: The circular doesn't ask for that.
+W On paper the note is handwritten. In digital sign-up the client types it or writes it on the screen.
+%=PMS/PHD/336
+@2|0|T|The month that ended on a Friday
+F Month ended = Friday 31 July 2026 ; Holidays = Only weekends
+Q What is the last day to upload the report to SEBI?
++ Tuesday 11 August
+- Friday 7 August :: That is seven calendar days. Weekends don't count.
+- Monday 10 August :: That is the sixth working day.
+- Friday 14 August :: That is the tenth working day.
+W Seven working days from Monday 3 August: 3, 4, 5, 6, 7, 10 and 11 August.
+%=PMS/PHD/337
+@2|1|T|Right month, wrong date inside
+F Certificate sent = 20 September 2026 ; Net worth shown as on = 30 June 2026 ; Signed by = A chartered accountant
+Q What is wrong?
++ It has to show 31 March's net worth
+- It was due by 30 June :: It is due within six months, by 30 September.
+- The principal officer has to sign it :: That is the compliance certificate. This one is the accountant's.
+- Nothing. A later figure is more useful :: The date is fixed.
+W The certificate shows net worth as on 31 March, and is sent within six months of the year's end.
+%=PMS/PHD/338
+@3|2|T|The right signature, ten days on
+F Year ended = 31 March 2026 ; Document = Certificate of compliance with the regulations ; Sent = 10 June 2026 ; Signed by = The principal officer
+Q Was it in time?
++ No. It was due by 30 May
+- Yes. It is due by 30 June :: The period is 60 calendar days, not three months.
+- Yes. It is due by 30 September :: That is the date for the net worth certificate.
+- No. It was due by 30 April :: The period is 60 calendar days, not 30.
+W The compliance certificate goes in within 60 calendar days of the year's end.
+%=PMS/PHD/339
+@3|1|T|The clients who only take advice
+F Audit = Firm-level performance ; Left out by the manager = 40 clients who only take advice ; Managed clients = All included
+Q Does this leave a gap in the audit?
++ No. It covers managed portfolios
+- Yes. Every client has to be in :: Advisory clients don't have a portfolio managed by the firm.
+- No. The manager can leave out any group :: It can't leave out discretionary or non-discretionary clients.
+- Yes, if they are over 10 per cent of clients :: Their share doesn't matter.
+W The firm-level audit covers all discretionary and non-discretionary portfolios.
+%=PMS/PHD/342
+@3|1|T|Two arms, one limit each
+F Year's brokerage, all clients = ₹10 crore ; Paid to associate 1 = ₹1.8 crore ; Paid to associate 2 = ₹1.7 crore
+Q Is this over the limit?
++ No. Each one stays under ₹2 crore
+- Yes. Together they are above ₹2 crore :: The limit is for each associate, not for all of them.
+- Yes. Each one has to stay under ₹1 crore :: The limit is 20 per cent, not 10.
+- No. Each one can take ₹5 crore :: The limit is 20 per cent, not 50.
+W Each associate can take up to 20 per cent by value of a service: ₹2 crore here.
+%=PMS/PHD/346
+@3|0|T|The client who has the last word
+F Service = Non-discretionary, the client approves each trade ; Fee = Based on gains, with no high water mark ; Client = Agreed in writing
+Q Does the high water mark rule bite here?
++ Yes. Only advice is left out of it
+- No. The client approves each trade :: Non-discretionary services are named in the rule.
+- No. The client agreed to go without it :: The agreement can't drop it.
+- Yes. It covers advice as well :: Advisory services are left out.
+W The high water mark applies to discretionary and non-discretionary services.
+%=PMS/PHD/351
+@2|1|T|The ninth of July
+F Complaint figures for = June 2026 ; Put on the website = Thursday 9 July ; Officer = "That's the seventh working day"
+Q Were they late?
++ Yes. They were due by 7 July
+- No. It has seven working days :: That is for the monthly report to SEBI. This is a calendar date.
+- No. They were due by 15 July :: The date is the 7th.
+- Yes. They were due by 30 June :: They go up in the month that follows.
+W Complaint data go on the website by the 7th of the next month, working day or not.
+%=PMS/PHD/352
+@3|2|T|What the document doesn't say
+F Client = Accredited investor ; Brings = ₹20 lakh ; Disclosure Document = Says nothing on smaller amounts from such clients
+Q Can the manager accept the money as things stand?
++ No. The document has to cover it first
+- Yes. Accredited investors have no minimum :: That comes with a condition: disclosure and agreed terms.
+- Yes, if the client signs a waiver :: The let-off rests on disclosure, not on a waiver.
+- No. Accredited investors need ₹50 lakh too :: They can bring less, once it is disclosed and agreed.
+W The minimum doesn't apply to an accredited investor, subject to disclosure in the document and the terms agreed.
+%=PMS/PHD/354
+@2|1|T|Billed when the quarter is over
+F Fee = 0.25 per cent of assets for the quarter ; Billed = After the quarter ends ; Agreement = Sets out the fee
+Q Does the bar on up-front fees stop this bill?
++ No. It is for a period already served
+- Yes. Fixed fees are barred :: Fees charged up front are. This one comes after.
+- Yes. Only a share of profits is allowed :: A fixed fee is allowed too.
+- No. Up-front fees are fine if agreed :: They are barred, whatever the agreement says.
+W The bar is on fees taken up front, directly or indirectly.
+%=PMS/PHD/355
+@3|1|T|A yes for one, silence on the other
+F Trades planned today = Two, each with another client of the manager ; Consent for trade 1 = Given this morning, for that trade ; Consent for trade 2 = None
+Q Which can go ahead?
++ Only trade 1
+- Both, as the client has agreed today :: The consent was for one trade.
+- Neither, as clients can't trade together :: They can, with specific consent.
+- Both, if they are at the market price :: The price doesn't replace the consent.
+W Each such off-market transfer needs the client's specific consent.
+%=PMS/PHD/358
+@2|1|T|Direct plan, extra line on the bill
+F Client's portfolio = Mutual fund units, direct plan ; Extra line on the bill = "Distribution support, 0.40 per cent" ; Charged by = The portfolio manager
+Q Does this line break a rule?
++ Yes. Distribution fees are barred
+- No. The units are in the direct plan :: The plan is right, but the fee isn't allowed.
+- No, if it is below 0.50 per cent :: No size is allowed.
+- Yes. A portfolio of funds can't carry any fee :: The bar is on distribution related fees.
+W Portfolio managers use direct plans, and can't charge any distribution related fee.
+%=PMS/PHD/359
+@3|1|T|This time an agency rated it
+F Bond = Issued by the manager's associate ; Rating = AA, from a registered rating agency ; Client's consent = Given ; Limits on associates = Met
+Q Does the bar on unrated paper stop this purchase?
++ No. An agency has rated it
+- Yes. The issuer is an associate :: Only its unrated paper is barred.
+- Yes. Associates' paper has to be AAA :: No such level is asked for.
+- No. The bar is only on shares :: It covers unrated securities of any kind.
+W Client money can't go into unrated securities of an associate. Rated ones can fit, with consent and within limits.
+%=PMS/PHD/361
+@3|1|T|The fund that brought its own custodian
+F Portfolio manager = Also manages an eligible investment fund ; Fund's custodian = Already appointed, under the fund's own regulations ; It invests in = Indian shares
+Q Does the manager have to appoint another one?
++ No. The fund already has one
+- Yes. The manager always appoints its own :: Not where the fund has already done so.
+- No. Such funds never need a custodian :: They do. This one has it already.
+- Yes, as the fund buys Indian shares :: That is why one is needed, but it is in place.
+W The duty falls away when the fund has already appointed a custodian under the law that applies to it.
+%=PMS/PHD/362
+@2|1|T|Twenty lakh, two plans
+F Client = Not accredited ; Money = ₹20 lakh ; Wants = Either ordinary PMS, or a portfolio of mutual funds only
+Q Which one can it have?
++ Neither of them
+- Only the mutual-fund-only service :: That starts at ₹25 lakh.
+- Only the ordinary PMS :: That starts at ₹50 lakh.
+- Either, if ₹5 lakh follows next year :: The minimum is tested on what is brought in.
+W The mutual-fund-only route starts at ₹25 lakh, and ordinary PMS at ₹50 lakh.
+%=PMS/PHD/363
+@3|1|T|All funds, but look at the plans
+F Service = PRIM ; Basket = An index fund, direct. A gold ETF. A liquid fund, regular plan ; Client = Happy with all three
+Q Which one has to go?
++ The liquid fund, in the regular plan
+- The gold ETF :: Exchange traded funds are allowed.
+- The index fund :: Index funds are allowed.
+- None. All three are mutual funds :: They are, but only direct plans fit.
+W PRIM money goes only into direct plans of mutual funds, including index funds and ETFs.
+%=PMS/PHD/365
+@2|1|T|Fifteen of which days?
+F Principal officer changed = 1 September 2026 ; Clients told = 21 September 2026 ; Officer = "That's within 15 working days"
+Q Were the clients told too late?
++ Yes. They had to know by 16 September
+- No. 15 working days hadn't passed :: The rule counts calendar days.
+- No. They had to know by 30 September :: The period is 15 calendar days.
+- Yes. They had to know by 8 September :: Seven days is for a different update.
+W A material change is disclosed to clients within fifteen calendar days.
+%=PMS/PHD/367
+@3|1|T|Inside the window
+F Current three-year block ends = 30 September 2028 ; Payment planned = 16 August 2028
+Q Is that the right time?
++ Yes. The window opened on 1 July
+- No. It is too early :: Three months before 30 September is 1 July.
+- No. It had to be paid by 1 July :: That is when the window opens, not when it shuts.
+- Yes. Any time in the block will do :: Only its last three months will.
+W The fee for the next block is paid within the three months before the current one ends.
+%=PMS/PHD/368
+@2|1|T|Late, but not too late
+F Registered = 1 June 2027 ; Business began = 15 March 2030
+Q Was that too late?
++ No. It had until June 2030
+- Yes. It had until June 2028 :: The period is three years, not one.
+- Yes. It had until December 2029 :: The period is three years, not two and a half.
+- No. There is no time limit :: There is one: three years.
+W Business has to begin within three years of registration.
+%=PMS/PHD/394
+@3|2|T|Which deposits count?
+F Minimum net worth = ₹5 crore ; Actual net worth = ₹9 crore ; Free bank deposits = ₹40 lakh ; Pledged deposits = ₹80 lakh
+Q Is the liquid assets test met?
++ No. Only ₹40 lakh counts
+- Yes. ₹1.2 crore counts :: Pledged deposits aren't free of charge, so they don't count.
+- Yes. ₹40 lakh is above ₹25 lakh :: The test is 10 per cent of the minimum, not 5.
+- No. It needs ₹90 lakh :: The test is on the ₹5 crore minimum, not on actual net worth.
+W 10 per cent of the minimum net worth, ₹50 lakh, has to be in liquid assets with no charge on them.
+%=PMS/PHD/395
+@3|1|T|Two directors, a little less
+F Company = Unlisted, wants to sell bonds to the manager's clients ; Director 1 holds = 12 per cent ; Director 2 holds = 7 per cent ; Other links = None
+Q Do these holdings make it an associate of the manager?
++ No. Together they hold 19 per cent
+- Yes. Together they are above 10 per cent :: The line is above 20 per cent.
+- No. Directors' holdings are never added :: They are, but 19 is still under the line.
+- Yes. Any holding by a director is enough :: It takes more than 20 per cent.
+W Directors' holdings are added, and it takes more than 20 per cent.
+%=PMS/PHD/396
+@3|1|T|The same draft, a larger client
+F Client = Accredited investor, investing ₹12 crore ; Draft agreement = Drops several items on the regulations' list ; Both sides = Agree
+Q Does the list stop this draft?
++ No. A client this large is let off the list
+- Yes. Every agreement has to follow it :: One kind of client is let off.
+- No. All accredited clients are let off :: Only a large value one is, from ₹10 crore.
+- Yes. The let-off starts at ₹25 crore :: It starts at ₹10 crore in PMS.
+W The list of contents doesn't apply to a large value accredited investor, who invests at least ₹10 crore.
+%=PMS/PHD/398
+@3|1|T|Research read, then judged
+F Fund manager = Reads the group's research, buys some ideas and rejects others ; Own analysis = On file for each decision ; Service = Discretionary
+Q Does the bar on acting on others' advice catch this?
++ No. The manager decides for itself
+- Yes. Outside research can't be used :: It can be read. The decision has to be the manager's own.
+- No. Advice from the group is let off :: The group isn't let off.
+- Yes, unless the client sees the research :: Showing it to the client isn't the test.
+W A portfolio manager can't invest on another entity's advice. Using research as one input to its own decision is different.
 """
 A = runpy.run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), "cards2.py"))["parse"]
 CASES = A(TEXT, "PMS", "PMS/PHD", 301)
