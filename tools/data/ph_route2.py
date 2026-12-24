@@ -98,11 +98,11 @@ Q Which category is open to the fund through this path?
 - None. It can't be an FPI at all :: Unregulated funds can be Category II.
 W Without the manager's undertaking, this way into Category I is closed.
 %=ONB/CAT/209
-@3|1|N|Seventy-five, or just under
-F Applicant = Unregulated company in Jersey ; Owner = Regulated insurer from a FATF country, 74 per cent ; Undertaking = Insurer will sign
+@3|1|N|Seventy-five, or just over
+F Applicant = Unregulated company in Jersey ; Owner = Regulated insurer from a FATF country, 76 per cent ; Undertaking = Insurer will sign
 Q Does its owner's stake fall short for Category I?
-+ Yes. The owner needs at least 75 per cent
-- No. 74 per cent is control :: The test here is 75 per cent ownership.
++ No. The owner needs at least 75 per cent
+- No. More than half is control :: The test here is 75 per cent ownership.
 - No. The undertaking is enough :: Both are needed.
 - Yes. The owner needs 100 per cent :: 75 is enough.
 W The eligible entity has to own at least 75 per cent, directly or indirectly.
@@ -302,9 +302,9 @@ Q Which paper fits the client?
 W Depository receipts abroad stand for Indian securities. Indian Depository Receipts stand for foreign shares.
 %fimd Annex 8 para 1.4 :: The aggregate of eligible instruments which may be issued or transferred to foreign depositories, along with eligible instruments already held by persons resident outside India, shall not exceed the limit on foreign holding
 @3|2|N|Room for receipts
-F Company's foreign limit = 49 per cent ; Foreigners hold = 41 per cent ; Planned receipts abroad = Against 10 per cent
+F Company's foreign limit = 49 per cent ; Foreigners hold = 41 per cent ; Planned receipts abroad = Against 7 per cent
 Q Is the plan over the limit?
-+ Yes. There is room for 8 per cent
++ No. There is room for 8 per cent
 - No. Receipts aren't foreign holding :: The shares behind them count.
 - No. Each route has its own 49 :: All are added.
 - Yes. There is room for 5 per cent :: 49 less 41 is 8.
@@ -723,10 +723,10 @@ Q Whose own licence covers this purchase?
 - Neither. Only FDI can :: The FVCI route covers this sector.
 W Biotechnology is on the FVCI sector list, and the company is unlisted.
 %=RTE/IND/006
-@3|1|N|Eleven per cent for one person
-F Investor = Individual living in Spain, not of Indian origin ; Company = Listed ; Wants = 11 per cent, on the exchange ; Control = None
+@3|1|N|Eight per cent for one person
+F Investor = Individual living in Spain, not of Indian origin ; Company = Listed ; Wants = 8 per cent, on the exchange ; Control = None
 Q Is this too much for the route for individuals abroad?
-+ Yes. One person stays below 10 per cent
++ No. One person stays below 10 per cent
 - No. Up to 24 per cent is fine :: That is for all such individuals together.
 - No, with a company resolution :: That doesn't lift one person's limit.
 - Yes. One person stays below 5 per cent :: The line is 10 per cent.

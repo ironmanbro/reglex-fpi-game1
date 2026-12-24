@@ -20,9 +20,9 @@ Q Does the scheme fall short of its label?
 W A Large & Mid Cap Fund needs at least 35 per cent in each. Mid caps are at 31.
 %mfmc para 3.8.1, item 1 :: Minimum investment in equity & An open ended equity … equity related instruments- 75% of
 @3|2|N|Three quarters, split three ways
-F Scheme = Multi Cap Fund ; Large caps = 40 per cent ; Mid caps = 22 per cent ; Small caps = 28 per cent
+F Scheme = Multi Cap Fund ; Large caps = 35 per cent ; Mid caps = 26 per cent ; Small caps = 29 per cent
 Q Does the split break a rule?
-+ Yes. Mid caps have to be at least 25 per cent
++ No. Each part is at least 25 per cent
 - No. Equity adds up to 90 per cent :: The total is fine, but each part needs 25 per cent.
 - No. The manager can choose any mix :: That is a Flexi Cap Fund.
 - Yes. Large caps can't go above 25 per cent :: 25 per cent is a floor, not a ceiling.
@@ -91,9 +91,9 @@ Q What happens to the plan?
 W Until the portfolio is rebalanced, the asset manager can't launch any new scheme or charge exit load on that one.
 %mfmc para 5.3.1(b) :: Restrictions on redemption may be imposed for a specified period of time not exceeding 10 working days in any 90 calendar days period.
 @2|1|N|Slowing the exits
-F Event = A market-wide freeze in bond trading ; Redemptions restricted = 12 working days in a row
+F Event = A market-wide freeze in bond trading ; Redemptions restricted = 9 working days in a row
 Q Does the restriction go too far?
-+ Yes. The most is 10 working days in 90 days
++ No. Up to 10 working days in 90 days is allowed
 - No. A crisis has no fixed limit :: Even then there is a limit.
 - No. The most is 15 working days :: The limit is 10.
 - Yes. Redemptions can never be restricted :: They can, in a systemic crisis.
@@ -265,10 +265,10 @@ Q On what amount can the fee be charged?
 - ₹80 crore :: That is the part that is fee-free.
 W No management fee can be charged on money parked in short-term bank deposits.
 %mfmc para 13.2.1 :: shall make investment in /purchase debt and money market securities with maturity of upto 91 days only.
-@2|1|N|Ninety-five days to go
-F Buyer = Liquid fund ; Offered = A treasury bill with 95 days left ; Seller = Another scheme of the same fund house
+@2|1|N|Eighty-eight days to go
+F Buyer = Liquid fund ; Offered = A treasury bill with 88 days left ; Seller = Another scheme of the same fund house
 Q Is the bill too long for the liquid fund?
-+ Yes. It has to be 91 days or less
++ No. It has to be 91 days or less
 - No. Treasury bills have no credit risk :: The limit is on time, not on credit.
 - No. Moves between schemes are let off :: The rule covers those as well.
 - Yes. It has to be 30 days or less :: 30 days is for overnight funds' collateral.
@@ -466,11 +466,11 @@ Q Can it start trading?
 - No. Mutual funds can't trade commodity derivatives :: They can, in the permitted schemes.
 W A registered custodian for goods is appointed before the scheme starts in commodity derivatives.
 %mfmc para 4.3.1(a) :: The index shall have a minimum of 10 stocks as its constituents
-@2|1|N|An index of eight
-F Planned ETF = Tracks a thematic index ; Stocks in the index = 8 ; Largest weight = 20 per cent
+@2|1|N|An index of twelve
+F Planned ETF = Tracks a thematic index ; Stocks in the index = 12 ; Largest weight = 20 per cent
 Q Is the index too narrow for the ETF?
-+ Yes. It needs at least 10 stocks
-- No. No stock is above 35 per cent :: The weight is fine, but the number isn't.
++ No. It needs at least 10 stocks
+- No. No stock is above 35 per cent :: Weight is a separate test. The number of stocks counts too.
 - Yes. It needs at least 30 stocks :: 30 is the ceiling for a focused fund.
 - No. Thematic indices are let off :: They get a higher weight limit, not fewer stocks.
 W An index for an ETF or index fund needs at least 10 stocks.
@@ -536,18 +536,18 @@ Q Is the minimum met?
 W The ₹10 lakh is measured at PAN level across all strategies of the specialised fund.
 %mfmc para 21.6.1(a) :: This provision allows an investment strategy under the SIF to take unhedged short exposure through derivative instruments of up to 25% of net assets
 @2|1|N|How short can it go?
-F Vehicle = Specialised investment fund ; Net assets = ₹400 crore ; Unhedged short futures = ₹120 crore
+F Vehicle = Specialised investment fund ; Net assets = ₹400 crore ; Unhedged short futures = ₹90 crore
 Q Is the short position too large?
-+ Yes. It can go up to ₹100 crore
++ No. It can go up to ₹100 crore
 - No. It can go up to ₹200 crore :: 50 per cent isn't the limit.
 - Yes. It can't take unhedged shorts at all :: It can, up to 25 per cent. That is its special feature.
 - No. It can go up to twice its net assets :: That is a Category III AIF.
 W Unhedged short exposure can reach 25 per cent of net assets: ₹100 crore here.
 %mfmc para 21.7.2 :: Maximum duration of notice period shall not exceed 15 working days.
-@2|1|C|A month's notice, please
-F Vehicle = Specialised investment fund ; Redemptions = Once a week ; Notice period planned = 20 working days
+@2|1|C|Twelve days' notice, please
+F Vehicle = Specialised investment fund ; Redemptions = Once a week ; Notice period planned = 12 working days
 Q Is the notice period too long?
-+ Yes. The longest is 15 working days
++ No. The longest is 15 working days
 - No. The fund sets its own terms :: It can, but only up to the limit.
 - Yes. The longest is 10 working days :: 10 working days is the limit on restricting redemptions.
 - No. Weekly redemption allows any notice :: The limit applies to all strategies.

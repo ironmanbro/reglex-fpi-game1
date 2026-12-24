@@ -3,9 +3,9 @@ import os, runpy
 TEXT = """
 %icdr Schedule XIII, Part A, para 10(c)(I)(ii) :: a minimum of 5 such investors and a maximum of 15 such investors for allocation up to two hundred fifty crore rupees and an additional 15 such investors for every additional two hundred fifty crore rupees or part thereof, shall be permitted
 @3|0|N|How many anchors at ₹600 crore?
-F Anchor book = ₹600 crore ; Exchange = Main board ; Banker's list = 48 investors
+F Anchor book = ₹600 crore ; Exchange = Main board ; Banker's list = 42 investors
 Q Is the list too long?
-+ Yes. It can have 45 at most
++ No. It can have 45 at most
 - Yes. It can have 30 at most :: The part above ₹500 crore adds another 15.
 - No. It can have 60 at most :: 15 plus 15 for each extra ₹250 crore or part gives 45.
 - No. There is no limit above ₹250 crore :: The number grows with size, but it is still limited.
@@ -222,13 +222,13 @@ Q Is this capital spending for the lock-in?
 W Capital expenditure includes repaying existing loans taken for that purpose, so the longer lock-ins apply.
 %=IPO/PRO/119
 @3|2|N|Counting the promoters' twenty
-F Shares after the issue = 10 crore ; Promoters hold = 2.6 crore ; Of these, pledged to a bank = 70 lakh
+F Shares after the issue = 10 crore ; Promoters hold = 2.6 crore ; Of these, pledged to a bank = 50 lakh
 Q Are the promoters short of their 20 per cent?
-+ Yes. Only 19 per cent can be counted
++ No. 21 per cent can be counted
 - No. They hold 26 per cent :: Pledged shares can't be part of the minimum.
 - No, if the bank gives a letter :: The rule leaves out pledged shares.
 - Yes. They need 26 per cent free :: The minimum is 20.
-W Take off the 70 lakh pledged: 1.9 crore of 10 crore is 19 per cent.
+W Take off the 50 lakh pledged: 2.1 crore of 10 crore is 21 per cent.
 %=IPO/LCK/044
 @3|1|T|The pledge that came good
 F Shares = Locked in and pledged to a bank ; Borrower = Repaid the loan ; Lock-in left = Four months ; Borrower asks = Free the shares for sale
@@ -383,9 +383,9 @@ Q What is likely to happen to the bid?
 W Bids using someone else's bank account or UPI are liable to be rejected.
 %icdr Regulation 164(1) :: the price of the equity shares to be allotted pursuant to the preferential issue shall be not less than higher of the following:
 @3|2|N|The higher of two averages
-F Average price, 90 trading days = ₹210 ; Average price, 10 trading days = ₹235 ; Price agreed with the investor = ₹225
+F Average price, 90 trading days = ₹210 ; Average price, 10 trading days = ₹235 ; Price agreed with the investor = ₹238
 Q Is the agreed price too low?
-+ Yes. It has to be at least ₹235
++ No. It has to be at least ₹235
 - No. It is above the 90-day average :: It has to be at or above the higher of the two.
 - No. It is above the average of both :: The two aren't averaged.
 - Yes. It has to be at least ₹258.50 :: No 10 per cent is added here.
@@ -523,10 +523,10 @@ Q Is the gap too short?
 - No. There is no gap between QIPs :: There is one.
 W A second QIP has to wait until two weeks after the first.
 %=IPO/RTS/197
-@2|1|N|A rights issue of 35 days
-F Rights issue opens = 1 June 2026 ; Closes = 5 July 2026
+@2|1|N|A rights issue of 25 days
+F Rights issue opens = 1 June 2026 ; Closes = 25 June 2026
 Q Is the period too long?
-+ Yes. It can't be over 30 days
++ No. It can be up to 30 days
 - No. It is above the minimum of 7 days :: There is a maximum too.
 - Yes. It can't be over 15 days :: The maximum is 30.
 - No. The company sets the period :: Only from 7 to 30 days.

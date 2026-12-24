@@ -153,12 +153,12 @@ Q How should it be done?
 - Through a broker, with a contract note :: The mode of trade is laid down.
 W When both sides are portfolio managers, the bond trade goes through the platform in one-to-one mode.
 %pmsmc para 3.2.3 :: The total exposure of the portfolio client in derivatives should not exceed his portfolio funds placed with the Portfolio Manager
-@2|1|N|Futures bigger than the portfolio
-F Client's portfolio = ₹80 lakh ; Derivatives exposure planned = ₹95 lakh ; Agreement = Allows derivatives
+@2|1|N|Futures against the portfolio
+F Client's portfolio = ₹80 lakh ; Derivatives exposure planned = ₹70 lakh ; Agreement = Allows derivatives
 Q Is the plan over the limit?
-+ Yes. Exposure can't pass ₹80 lakh
++ No. Exposure can go up to ₹80 lakh
 - No. The agreement allows derivatives :: It can, but only up to the portfolio's size.
-- No. The margin is only ₹15 lakh :: The limit is on exposure, not on margin.
+- No. Only the margin counts :: The limit is on exposure, not on margin.
 - Yes. Clients can't use derivatives at all :: They can, on recognised exchanges.
 W A client's derivative exposure can't be more than the funds placed with the manager. It should invest, not borrow.
 %pmsmc para 3.3.2.1 :: Portfolio Managers shall appoint SEBI registered Custodians before dealing in Exchange Traded Commodity Derivatives.
@@ -650,14 +650,14 @@ Q Can the client take its money and shares back now?
 - Yes, if the manager agrees to it :: The client doesn't need the manager's consent.
 W A client can withdraw early when either side ends the service, whatever the agreement says.
 %=PMS/MIN/009
-@2|1|N|Thirty in cash, sixteen in shares
-F Client = Not accredited ; Brings = ₹30 lakh in cash and ₹16 lakh in shares ; Service = Ordinary PMS
+@2|1|N|Thirty in cash, twenty-two in shares
+F Client = Not accredited ; Brings = ₹30 lakh in cash and ₹22 lakh in shares ; Service = Ordinary PMS
 Q Is the account short of the minimum?
-+ Yes. Cash and shares come to ₹46 lakh
-- Yes. The cash alone has to be ₹50 lakh :: Right outcome, wrong reason. Shares count too.
++ No. Cash and shares come to ₹52 lakh
+- Yes. The cash alone has to be ₹50 lakh :: Shares count too.
 - No. The minimum is only ₹25 lakh :: That is for the mutual-fund-only route.
 - No, if the shares are likely to rise :: Only today's worth counts.
-W Money and securities are added, and here they fall short of ₹50 lakh.
+W Money and securities are added, and here they come to ₹52 lakh, above the ₹50 lakh minimum.
 %=PMS/WTH/150
 @3|1|T|Rolling over, above the line
 F Agreement = Ends today, client wants three more years ; Portfolio now = ₹52 lakh ; Client = Not accredited, first came in with ₹50 lakh

@@ -37,9 +37,9 @@ Q What should the manager do?
 W An investor that stops meeting the conditions stays in the fund, but no more money can be called from it for investing until it meets them again.
 %aifmc para 5.1.3 :: Such investments shall not exceed 25% of the investable funds of the scheme of the AIF.
 @2|1|N|A quarter abroad
-F Corpus = ₹500 crore ; Investable funds = ₹460 crore ; Plan = ₹120 crore in overseas start-ups
+F Corpus = ₹500 crore ; Investable funds = ₹460 crore ; Plan = ₹110 crore in overseas start-ups
 Q Is the plan over the limit?
-+ Yes. The most is ₹115 crore
++ No. The most is ₹115 crore
 - No. The most is ₹125 crore :: The 25 per cent is on investable funds, not on the corpus.
 - Yes. The most is ₹46 crore :: The overseas limit is 25 per cent, not 10.
 - No. SEBI's approval sets the only limit :: The scheme's own 25 per cent applies too.

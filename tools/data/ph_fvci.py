@@ -745,9 +745,9 @@ Q Is that enough?
 W The place where records are kept is given to SEBI in writing.
 %=FVC/OBL/021
 @3|1|N|A notice from home
-F FVCI = Home regulator opened proceedings on Thursday 5 March ; Told SEBI and the DDP = Tuesday 24 March ; Holidays = Only weekends
+F FVCI = Home regulator opened proceedings on Thursday 5 March ; Told SEBI and the DDP = Friday 13 March ; Holidays = Only weekends
 Q Was it late?
-+ Yes. It was due by 16 March
++ No. It was due by 16 March
 - No. The case isn't decided yet :: Pending proceedings count too.
 - No. It had 30 days :: It has seven working days.
 - Yes. It was due by 12 March :: Seven working days run to 16 March.

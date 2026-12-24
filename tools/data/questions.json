@@ -61578,7 +61578,7 @@
  {
   "d": 3,
   "ref": "RTE/CLS/183",
-  "title": "Seventy-five, or just under",
+  "title": "Seventy-five, or just over",
   "facts": [
    [
     "Applicant",
@@ -61586,7 +61586,7 @@
    ],
    [
     "Owner",
-    "Regulated insurer from a FATF country, 74 per cent"
+    "Regulated insurer from a FATF country, 76 per cent"
    ],
    [
     "Undertaking",
@@ -61595,9 +61595,9 @@
   ],
   "q": "Does its owner's stake fall short for Category I?",
   "opts": [
-   "No. 74 per cent is control",
+   "No. More than half is control",
    "No. The undertaking is enough",
-   "Yes. The owner needs at least 75 per cent",
+   "No. The owner needs at least 75 per cent",
    "Yes. The owner needs 100 per cent"
   ],
   "ans": 2,
@@ -62590,13 +62590,13 @@
    ],
    [
     "Planned receipts abroad",
-    "Against 10 per cent"
+    "Against 7 per cent"
    ]
   ],
   "q": "Is the plan over the limit?",
   "opts": [
    "No. Receipts aren't foreign holding",
-   "Yes. There is room for 8 per cent",
+   "No. There is room for 8 per cent",
    "No. Each route has its own 49",
    "Yes. There is room for 5 per cent"
   ],
@@ -64670,7 +64670,7 @@
  {
   "d": 3,
   "ref": "RTE/CLS/253",
-  "title": "Eleven per cent for one person",
+  "title": "Eight per cent for one person",
   "facts": [
    [
     "Investor",
@@ -64682,7 +64682,7 @@
    ],
    [
     "Wants",
-    "11 per cent, on the exchange"
+    "8 per cent, on the exchange"
    ],
    [
     "Control",
@@ -64694,7 +64694,7 @@
    "No. Up to 24 per cent is fine",
    "No, with a company resolution",
    "Yes. One person stays below 5 per cent",
-   "Yes. One person stays below 10 per cent"
+   "No. One person stays below 10 per cent"
   ],
   "ans": 3,
   "why": "One individual's holding has to stay under 10 per cent, and all such individuals together within 24 per cent.",
@@ -66246,14 +66246,14 @@
    ],
    [
     "Plan",
-    "₹120 crore in overseas start-ups"
+    "₹110 crore in overseas start-ups"
    ]
   ],
   "q": "Is the plan over the limit?",
   "opts": [
    "No. The most is ₹125 crore",
    "Yes. The most is ₹46 crore",
-   "Yes. The most is ₹115 crore",
+   "No. The most is ₹115 crore",
    "No. SEBI's approval sets the only limit"
   ],
   "ans": 2,
@@ -68970,20 +68970,20 @@
    ],
    [
     "Large caps",
-    "40 per cent"
+    "35 per cent"
    ],
    [
     "Mid caps",
-    "22 per cent"
+    "26 per cent"
    ],
    [
     "Small caps",
-    "28 per cent"
+    "29 per cent"
    ]
   ],
   "q": "Does the split break a rule?",
   "opts": [
-   "Yes. Mid caps have to be at least 25 per cent",
+   "No. Each part is at least 25 per cent",
    "No. Equity adds up to 90 per cent",
    "No. The manager can choose any mix",
    "Yes. Large caps can't go above 25 per cent"
@@ -69334,13 +69334,13 @@
    ],
    [
     "Redemptions restricted",
-    "12 working days in a row"
+    "9 working days in a row"
    ]
   ],
   "q": "Does the restriction go too far?",
   "opts": [
    "No. A crisis has no fixed limit",
-   "Yes. The most is 10 working days in 90 days",
+   "No. Up to 10 working days in 90 days is allowed",
    "No. The most is 15 working days",
    "Yes. Redemptions can never be restricted"
   ],
@@ -70210,7 +70210,7 @@
  {
   "d": 2,
   "ref": "MFU/PHD/331",
-  "title": "Ninety-five days to go",
+  "title": "Eighty-eight days to go",
   "facts": [
    [
     "Buyer",
@@ -70218,7 +70218,7 @@
    ],
    [
     "Offered",
-    "A treasury bill with 95 days left"
+    "A treasury bill with 88 days left"
    ],
    [
     "Seller",
@@ -70230,7 +70230,7 @@
    "No. Treasury bills have no credit risk",
    "No. Moves between schemes are let off",
    "Yes. It has to be 30 days or less",
-   "Yes. It has to be 91 days or less"
+   "No. It has to be 91 days or less"
   ],
   "ans": 3,
   "why": "Liquid funds buy paper of up to 91 days, even from a sister scheme.",
@@ -71206,7 +71206,7 @@
  {
   "d": 2,
   "ref": "MFU/PHD/354",
-  "title": "An index of eight",
+  "title": "An index of twelve",
   "facts": [
    [
     "Planned ETF",
@@ -71214,7 +71214,7 @@
    ],
    [
     "Stocks in the index",
-    "8"
+    "12"
    ],
    [
     "Largest weight",
@@ -71223,7 +71223,7 @@
   ],
   "q": "Is the index too narrow for the ETF?",
   "opts": [
-   "Yes. It needs at least 10 stocks",
+   "No. It needs at least 10 stocks",
    "No. No stock is above 35 per cent",
    "Yes. It needs at least 30 stocks",
    "No. Thematic indices are let off"
@@ -71232,7 +71232,7 @@
   "why": "An index for an ETF or index fund needs at least 10 stocks.",
   "no": [
    null,
-   "The weight is fine, but the number isn't.",
+   "Weight is a separate test. The number of stocks counts too.",
    "30 is the ceiling for a focused fund.",
    "They get a higher weight limit, not fewer stocks."
   ],
@@ -71570,7 +71570,7 @@
    ],
    [
     "Unhedged short futures",
-    "₹120 crore"
+    "₹90 crore"
    ]
   ],
   "q": "Is the short position too large?",
@@ -71578,7 +71578,7 @@
    "No. It can go up to ₹200 crore",
    "Yes. It can't take unhedged shorts at all",
    "No. It can go up to twice its net assets",
-   "Yes. It can go up to ₹100 crore"
+   "No. It can go up to ₹100 crore"
   ],
   "ans": 3,
   "why": "Unhedged short exposure can reach 25 per cent of net assets: ₹100 crore here.",
@@ -71602,7 +71602,7 @@
  {
   "d": 2,
   "ref": "MFU/PHD/363",
-  "title": "A month's notice, please",
+  "title": "Twelve days' notice, please",
   "facts": [
    [
     "Vehicle",
@@ -71614,12 +71614,12 @@
    ],
    [
     "Notice period planned",
-    "20 working days"
+    "12 working days"
    ]
   ],
   "q": "Is the notice period too long?",
   "opts": [
-   "Yes. The longest is 15 working days",
+   "No. The longest is 15 working days",
    "No. The fund sets its own terms",
    "Yes. The longest is 10 working days",
    "No. Weekly redemption allows any notice"
@@ -71658,13 +71658,13 @@
    ],
    [
     "Banker's list",
-    "48 investors"
+    "42 investors"
    ]
   ],
   "q": "Is the list too long?",
   "opts": [
    "Yes. It can have 30 at most",
-   "Yes. It can have 45 at most",
+   "No. It can have 45 at most",
    "No. It can have 60 at most",
    "No. There is no limit above ₹250 crore"
   ],
@@ -72774,7 +72774,7 @@
    ],
    [
     "Of these, pledged to a bank",
-    "70 lakh"
+    "50 lakh"
    ]
   ],
   "q": "Are the promoters short of their 20 per cent?",
@@ -72782,10 +72782,10 @@
    "No. They hold 26 per cent",
    "No, if the bank gives a letter",
    "Yes. They need 26 per cent free",
-   "Yes. Only 19 per cent can be counted"
+   "No. 21 per cent can be counted"
   ],
   "ans": 3,
-  "why": "Take off the 70 lakh pledged: 1.9 crore of 10 crore is 19 per cent.",
+  "why": "Take off the 50 lakh pledged: 2.1 crore of 10 crore is 21 per cent.",
   "no": [
    "Pledged shares can't be part of the minimum.",
    "The rule leaves out pledged shares.",
@@ -73566,13 +73566,13 @@
    ],
    [
     "Price agreed with the investor",
-    "₹225"
+    "₹238"
    ]
   ],
   "q": "Is the agreed price too low?",
   "opts": [
    "No. It is above the 90-day average",
-   "Yes. It has to be at least ₹235",
+   "No. It has to be at least ₹235",
    "No. It is above the average of both",
    "Yes. It has to be at least ₹258.50"
   ],
@@ -74242,7 +74242,7 @@
  {
   "d": 2,
   "ref": "IPO/PHD/360",
-  "title": "A rights issue of 35 days",
+  "title": "A rights issue of 25 days",
   "facts": [
    [
     "Rights issue opens",
@@ -74250,14 +74250,14 @@
    ],
    [
     "Closes",
-    "5 July 2026"
+    "25 June 2026"
    ]
   ],
   "q": "Is the period too long?",
   "opts": [
    "No. It is above the minimum of 7 days",
    "Yes. It can't be over 15 days",
-   "Yes. It can't be over 30 days",
+   "No. It can be up to 30 days",
    "No. The company sets the period"
   ],
   "ans": 2,
@@ -74898,16 +74898,16 @@
    ],
    [
     "Paid at issue",
-    "₹10 a share"
+    "₹30 a share"
    ],
    [
     "Company",
-    "\"That's the whole face value\""
+    "\"That's more than the face value\""
    ]
   ],
   "q": "Is too little paid?",
   "opts": [
-   "Yes. At least ₹25 is needed",
+   "No. ₹25 would have been enough",
    "No. ₹2.50 would have been enough",
    "No. The face value is paid in full",
    "Yes. At least ₹50 is needed"
@@ -75158,11 +75158,11 @@
  {
   "d": 3,
   "ref": "FDI/PHD/312",
-  "title": "Out after 14 months",
+  "title": "Out after 38 months",
   "facts": [
    [
     "Exit option used",
-    "Month 14"
+    "Month 38"
    ],
    [
     "Sector rule",
@@ -75177,14 +75177,14 @@
   "opts": [
    "No. One year is over",
    "No. The price isn't an assured one",
-   "Yes. The sector's three years win",
+   "No. The sector's three years are over",
    "Yes. An exit option is never allowed"
   ],
   "ans": 2,
   "why": "The lock-in is one year or the sector's own, whichever is longer.",
   "no": [
    "The longer lock-in applies.",
-   "The price is fine, but the time isn't.",
+   "Price is a separate test. The lock-in still has to be over.",
    null,
    "It is, without an assured price."
   ],
@@ -75518,7 +75518,7 @@
    ],
    [
     "New shares issued",
-    "Face value ₹5 crore, premium ₹40 crore"
+    "Face value ₹5 crore, premium ₹50 crore"
    ],
    [
     "Bought from a founder",
@@ -75527,10 +75527,10 @@
   ],
   "q": "Is it short of the minimum?",
   "opts": [
-   "No. ₹65 crore counts",
-   "Yes. Only ₹45 crore counts",
+   "No. ₹75 crore counts",
+   "No. ₹55 crore counts",
    "Yes. Only ₹5 crore counts",
-   "No. ₹60 crore counts, without face value"
+   "No. ₹70 crore counts, without face value"
   ],
   "ans": 1,
   "why": "What the company received on issue counts, premium included. Money paid to a seller doesn't.",
@@ -75662,18 +75662,18 @@
    ],
    [
     "New foreign investor wants",
-    "5 per cent"
+    "2 per cent"
    ]
   ],
-  "q": "Would the 5 per cent break the cap?",
+  "q": "Would the 2 per cent break the cap?",
   "opts": [
-   "No. Direct holding would be only 50",
-   "Yes. The total would be 76",
+   "No. Direct holding would be only 47",
+   "No. The total would be 73",
    "No. Indirect holding isn't counted",
    "Yes. The cap is already crossed"
   ],
   "ans": 1,
-  "why": "45 + 26 + 5 = 76, above 74. Only 3 per cent more would fit.",
+  "why": "45 + 26 + 2 = 73, inside 74. Up to 3 per cent would fit.",
   "no": [
    "Indirect holding is added.",
    null,
@@ -76286,13 +76286,13 @@
    ],
    [
     "Form FC-TRS filed",
-    "10 May"
+    "28 April"
    ]
   ],
   "q": "Was the form late?",
   "opts": [
    "No. It was due by 19 June",
-   "Yes. It was due by 4 May",
+   "No. It was due by 4 May",
    "Yes. It was due by 4 April",
    "No. It was due by 20 May"
   ],
@@ -77086,7 +77086,7 @@
    ],
    [
     "Gift planned in January",
-    "Shares worth USD 25,000 to a sister abroad"
+    "Shares worth USD 15,000 to a sister abroad"
    ],
    [
     "Same financial year",
@@ -77098,7 +77098,7 @@
    "No. The limit is for each person",
    "No. Each gift is under USD 50,000",
    "Yes. Only one gift a year is allowed",
-   "Yes. The two add up to USD 55,000"
+   "No. The two add up to USD 45,000"
   ],
   "ans": 3,
   "why": "All securities gifted to people abroad in a financial year count towards USD 50,000.",
@@ -82382,7 +82382,7 @@
    ],
    [
     "Told SEBI and the DDP",
-    "Tuesday 24 March"
+    "Friday 13 March"
    ],
    [
     "Holidays",
@@ -82392,7 +82392,7 @@
   "q": "Was it late?",
   "opts": [
    "No. The case isn't decided yet",
-   "Yes. It was due by 16 March",
+   "No. It was due by 16 March",
    "No. It had 30 days",
    "Yes. It was due by 12 March"
   ],
@@ -84918,7 +84918,7 @@
  {
   "d": 2,
   "ref": "PMS/PHD/318",
-  "title": "Futures bigger than the portfolio",
+  "title": "Futures against the portfolio",
   "facts": [
    [
     "Client's portfolio",
@@ -84926,7 +84926,7 @@
    ],
    [
     "Derivatives exposure planned",
-    "₹95 lakh"
+    "₹70 lakh"
    ],
    [
     "Agreement",
@@ -84935,9 +84935,9 @@
   ],
   "q": "Is the plan over the limit?",
   "opts": [
-   "Yes. Exposure can't pass ₹80 lakh",
+   "No. Exposure can go up to ₹80 lakh",
    "No. The agreement allows derivatives",
-   "No. The margin is only ₹15 lakh",
+   "No. Only the margin counts",
    "Yes. Clients can't use derivatives at all"
   ],
   "ans": 0,
@@ -87310,7 +87310,7 @@
  {
   "d": 2,
   "ref": "PMS/PHD/373",
-  "title": "Thirty in cash, sixteen in shares",
+  "title": "Thirty in cash, twenty-two in shares",
   "facts": [
    [
     "Client",
@@ -87318,7 +87318,7 @@
    ],
    [
     "Brings",
-    "₹30 lakh in cash and ₹16 lakh in shares"
+    "₹30 lakh in cash and ₹22 lakh in shares"
    ],
    [
     "Service",
@@ -87328,14 +87328,14 @@
   "q": "Is the account short of the minimum?",
   "opts": [
    "Yes. The cash alone has to be ₹50 lakh",
-   "Yes. Cash and shares come to ₹46 lakh",
+   "No. Cash and shares come to ₹52 lakh",
    "No. The minimum is only ₹25 lakh",
    "No, if the shares are likely to rise"
   ],
   "ans": 1,
-  "why": "Money and securities are added, and here they fall short of ₹50 lakh.",
+  "why": "Money and securities are added, and here they come to ₹52 lakh, above the ₹50 lakh minimum.",
   "no": [
-   "Right outcome, wrong reason. Shares count too.",
+   "Shares count too.",
    null,
    "That is for the mutual-fund-only route.",
    "Only today's worth counts."

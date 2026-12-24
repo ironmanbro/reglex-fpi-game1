@@ -45,9 +45,9 @@ Q Was the balance in time?
 - Yes. Warrants have no time limit :: They have 18 months.
 W The balance on share warrants is due within eighteen months.
 @3|2|N|A quarter of what?
-F Partly paid shares = Face value ₹10, premium ₹90 ; Paid at issue = ₹10 a share ; Company = "That's the whole face value"
+F Partly paid shares = Face value ₹10, premium ₹90 ; Paid at issue = ₹30 a share ; Company = "That's more than the face value"
 Q Is too little paid?
-+ Yes. At least ₹25 is needed
++ No. ₹25 would have been enough
 - No. ₹2.50 would have been enough :: The premium counts too.
 - No. The face value is paid in full :: The quarter is of the total price.
 - Yes. At least ₹50 is needed :: A quarter is enough.
@@ -98,12 +98,12 @@ Q Can they convert at ₹220?
 - Yes. There is no floor on conversion :: There is: fair value at issue.
 W Conversion can't be below the fair value worked out when the instrument was issued. Today's value doesn't matter.
 %=FDI/INS/120
-@3|2|C|Out after 14 months
-F Exit option used = Month 14 ; Sector rule = A lock-in of three years ; Price = Fair value on that day
+@3|2|C|Out after 38 months
+F Exit option used = Month 38 ; Sector rule = A lock-in of three years ; Price = Fair value on that day
 Q Is it too early to exit?
-+ Yes. The sector's three years win
++ No. The sector's three years are over
 - No. One year is over :: The longer lock-in applies.
-- No. The price isn't an assured one :: The price is fine, but the time isn't.
+- No. The price isn't an assured one :: Price is a separate test. The lock-in still has to be over.
 - Yes. An exit option is never allowed :: It is, without an assured price.
 W The lock-in is one year or the sector's own, whichever is longer.
 %=FDI/PRI/020
@@ -169,12 +169,12 @@ Q What happens to the money?
 W Without the licence the money is repatriated, unless the company fits the rule for companies with no operations.
 %=FDI/RTE/129
 @3|2|N|Counting minimum capital
-F Sector rule = Minimum capital of ₹50 crore ; New shares issued = Face value ₹5 crore, premium ₹40 crore ; Bought from a founder = ₹20 crore
+F Sector rule = Minimum capital of ₹50 crore ; New shares issued = Face value ₹5 crore, premium ₹50 crore ; Bought from a founder = ₹20 crore
 Q Is it short of the minimum?
-+ Yes. Only ₹45 crore counts
-- No. ₹65 crore counts :: What a founder received doesn't count.
++ No. ₹55 crore counts
+- No. ₹75 crore counts :: What a founder received doesn't count.
 - Yes. Only ₹5 crore counts :: The premium counts too.
-- No. ₹60 crore counts, without face value :: Face value counts, and the founder's sale doesn't.
+- No. ₹70 crore counts, without face value :: Face value counts, and the founder's sale doesn't.
 W What the company received on issue counts, premium included. Money paid to a seller doesn't.
 %=FDI/RTE/128
 @2|1|T|The investor who names no one
@@ -196,13 +196,13 @@ Q Who is answerable for the sectoral cap?
 W The company receiving the foreign investment must comply with the cap.
 %=FDI/DEF/104
 @3|2|N|Three layers, one cap
-F Cap = 74 per cent ; Direct foreign holding = 45 per cent ; Indirect foreign holding = 26 per cent ; New foreign investor wants = 5 per cent
-Q Would the 5 per cent break the cap?
-+ Yes. The total would be 76
-- No. Direct holding would be only 50 :: Indirect holding is added.
+F Cap = 74 per cent ; Direct foreign holding = 45 per cent ; Indirect foreign holding = 26 per cent ; New foreign investor wants = 2 per cent
+Q Would the 2 per cent break the cap?
++ No. The total would be 73
+- No. Direct holding would be only 47 :: Indirect holding is added.
 - No. Indirect holding isn't counted :: The cap is a composite one.
 - Yes. The cap is already crossed :: 71 per cent is still inside it.
-W 45 + 26 + 5 = 76, above 74. Only 3 per cent more would fit.
+W 45 + 26 + 2 = 73, inside 74. Up to 3 per cent would fit.
 %fimd para 2.27.1 :: FCCBs and DRs having underlying of instruments being in the nature of debt shall not be included in the sectoral cap.
 @3|2|N|What counts towards the cap?
 F Cap = 49 per cent ; Foreign equity = 44 per cent ; Depository receipts on debt = Worth 7 per cent more
@@ -321,9 +321,9 @@ Q Who files Form FC-TRS?
 W The duty falls on the resident, or on the holder without repatriation.
 %=FDI/REP/014
 @3|2|N|Money first, shares later
-F Money received = 5 March ; Shares transferred = 20 April ; Form FC-TRS filed = 10 May
+F Money received = 5 March ; Shares transferred = 20 April ; Form FC-TRS filed = 28 April
 Q Was the form late?
-+ Yes. It was due by 4 May
++ No. It was due by 4 May
 - No. It was due by 19 June :: The earlier event starts the clock.
 - Yes. It was due by 4 April :: It has 60 days, not 30.
 - No. It was due by 20 May :: 30 days from the transfer isn't the rule.
@@ -482,9 +482,9 @@ Q Can this money be used?
 W Internal accruals are profits moved to reserves after tax.
 %=FDI/TRF/143
 @3|2|N|Two gifts in one year
-F Gift in May = Shares worth USD 30,000 to a brother abroad ; Gift planned in January = Shares worth USD 25,000 to a sister abroad ; Same financial year = Yes
+F Gift in May = Shares worth USD 30,000 to a brother abroad ; Gift planned in January = Shares worth USD 15,000 to a sister abroad ; Same financial year = Yes
 Q Is the second gift over the limit?
-+ Yes. The two add up to USD 55,000
++ No. The two add up to USD 45,000
 - No. The limit is for each person :: It covers all gifts to people abroad.
 - No. Each gift is under USD 50,000 :: The year's total counts.
 - Yes. Only one gift a year is allowed :: The number isn't limited, the value is.
